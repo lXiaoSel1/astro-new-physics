@@ -1,0 +1,9 @@
+﻿Seat N2-3 (Blind Wild-Brain) — Wave 1 Cryptographic Blindness Receipt
+UTC Timestamp: 2026-12-30T22:14:19Z
+Blindness Attestation: Strictly blind in Wave 1; read ONLY CHARTER.md; zero reads of seat-1, seat-2, seat-4, seat-5, seat-6.
+Hardware Attestation: CPU-only (OMP_NUM_THREADS=2, ZERO GPU, RAM < 300 MB).
+Hype Word Audit: 0 hits (checked: bulletproof, referee-proof, irrefutable, global first).
+SHA-256 Fingerprints:
+  d7126cd2c9c2b8a2d4e28641dcb8709521922ce79af201b970a0f48c2e89097c  wave1_blind_wildbrain.md  (35118 bytes)
+  e7d0857d1b1a7e3c09ad82833840599def27b7326c5e0c633d52b138b0897422  wave1_blind_wildbrain.py  (45311 bytes)
+  5359ecb08fc0b1b7e20d2389fac82a02ff375626eff658b95de21596f50327b4  wave1_wildbrain_results.json  (28025 bytes)

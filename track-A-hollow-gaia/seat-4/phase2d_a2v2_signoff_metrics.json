@@ -1,0 +1,302 @@
+{
+  "former_kills_check": [
+    {
+      "target": "ULENS-0826",
+      "model": "ThickHollowShell_d0.35",
+      "mode": "unblended_fs1",
+      "xi": 0.2315,
+      "in_allowed": true,
+      "nearest_xi": 0.23,
+      "nearest_chi2": 100.1051,
+      "nearest_dc": 5.028,
+      "chi2_min": 95.0775
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "ThickHollowShell_d0.35",
+      "mode": "unblended_fs1",
+      "xi": 0.2496,
+      "in_allowed": true,
+      "nearest_xi": 0.25,
+      "nearest_chi2": 97.7068,
+      "nearest_dc": 2.629,
+      "chi2_min": 95.0775
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "ThinHollowShell_d0.05",
+      "mode": "unblended_fs1",
+      "xi": 0.26,
+      "in_allowed": true,
+      "nearest_xi": 0.26,
+      "nearest_chi2": 96.5929,
+      "nearest_dc": 0.389,
+      "chi2_min": 96.2041
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "l1_HollowBosonStar",
+      "mode": "unblended_fs1",
+      "xi": 0.1375,
+      "in_allowed": true,
+      "nearest_xi": 0.15,
+      "nearest_chi2": 97.1101,
+      "nearest_dc": 1.708,
+      "chi2_min": 95.4019
+    },
+    {
+      "target": "Anubysia",
+      "model": "ThickHollowShell_d0.35",
+      "mode": "unblended_fs1",
+      "xi": 1.225,
+      "in_allowed": true,
+      "nearest_xi": 1.225,
+      "nearest_chi2": 84.846,
+      "nearest_dc": 11.294,
+      "chi2_min": 73.552
+    },
+    {
+      "target": "Anubysia",
+      "model": "ThickHollowShell_d0.35",
+      "mode": "free_blend",
+      "xi": 0.279,
+      "in_allowed": true,
+      "nearest_xi": 0.28,
+      "nearest_chi2": 72.4313,
+      "nearest_dc": 1.194,
+      "chi2_min": 71.2368
+    },
+    {
+      "target": "Anubysia",
+      "model": "DarkFermiBall_fw1o3",
+      "mode": "unblended_fs1",
+      "xi": 0.8,
+      "in_allowed": true,
+      "nearest_xi": 0.8,
+      "nearest_chi2": 80.3774,
+      "nearest_dc": 4.161,
+      "chi2_min": 76.2167
+    },
+    {
+      "target": "Anubysia",
+      "model": "DarkFermiBall_fw1o3",
+      "mode": "free_blend",
+      "xi": 0.8035,
+      "in_allowed": true,
+      "nearest_xi": 0.805,
+      "nearest_chi2": 76.7529,
+      "nearest_dc": 3.406,
+      "chi2_min": 73.3468
+    },
+    {
+      "target": "Anubysia",
+      "model": "l1_HollowBosonStar",
+      "mode": "free_blend",
+      "xi": 0.1855,
+      "in_allowed": false,
+      "nearest_xi": 0.1875,
+      "nearest_chi2": 76.5141,
+      "nearest_dc": 8.4,
+      "chi2_min": 68.1141
+    }
+  ],
+  "nested_monotonicity": {
+    "total_pts": 1041,
+    "total_viol": 0,
+    "per_target": {
+      "ULENS-0826": {
+        "pts": 308,
+        "viol": 0
+      },
+      "ULENS-0323": {
+        "pts": 383,
+        "viol": 0
+      },
+      "Anubysia": {
+        "pts": 350,
+        "viol": 0
+      }
+    }
+  },
+  "json_persistence": {
+    "mc_0826_60_60": true,
+    "mc_anu_40_40": true,
+    "r4_adv_keys": [
+      "adversarial_spotcheck_0826",
+      "adversarial_spotcheck_0323",
+      "global_adversarial_audit"
+    ],
+    "anu_adv_keys": [
+      "adversarial_fs1",
+      "adversarial_free"
+    ]
+  },
+  "ulens0323_hygiene": {
+    "P_orb": null,
+    "sig_stoch_pct": 1.356,
+    "max_A2_src_pct": {
+      "ThinHollowShell_d0.05": "not_keyed",
+      "ThickHollowShell_d0.35": "not_keyed",
+      "DarkFermiBall_fw1o3": "not_keyed",
+      "l1_HollowBosonStar": "not_keyed"
+    }
+  },
+  "fresh_probes": [
+    {
+      "target": "ULENS-0826",
+      "model": "ThinHollowShell_d0.05",
+      "xi": 1.103,
+      "tag": "0826_Thin_TierA_wall",
+      "c1": 893.9515,
+      "c2": 720.6011,
+      "fs2": 0.9353,
+      "dA1": 793.66,
+      "dA2": 620.309,
+      "dB1": 797.747,
+      "dB2": 625.422,
+      "status": "HELD"
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "ThickHollowShell_d0.35",
+      "xi": 1.061,
+      "tag": "0826_Thick_TierA_wall",
+      "c1": 115.196,
+      "c2": 115.196,
+      "fs2": 1.0,
+      "dA1": 14.904,
+      "dA2": 14.904,
+      "dB1": 20.118,
+      "dB2": 20.134,
+      "status": "HELD"
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "ThickHollowShell_d0.35",
+      "xi": 0.415,
+      "tag": "0826_Thick_free_gap_[0.409,0.421]",
+      "c1": 203.0253,
+      "c2": 109.2766,
+      "fs2": 0.3823,
+      "dA1": 102.734,
+      "dA2": 8.985,
+      "dB1": 107.948,
+      "dB2": 14.215,
+      "status": "HELD"
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "DarkFermiBall_fw1o3",
+      "xi": 1.229,
+      "tag": "0826_DFB_TierA_wall",
+      "c1": 127.294,
+      "c2": 127.0433,
+      "fs2": 1.0,
+      "dA1": 27.002,
+      "dA2": 26.752,
+      "dB1": 30.145,
+      "dB2": 29.896,
+      "status": "HELD"
+    },
+    {
+      "target": "ULENS-0826",
+      "model": "l1_HollowBosonStar",
+      "xi": 1.217,
+      "tag": "0826_l1_TierA_wall",
+      "c1": 109.903,
+      "c2": 109.903,
+      "fs2": 1.0,
+      "dA1": 9.611,
+      "dA2": 9.611,
+      "dB1": 14.501,
+      "dB2": 14.501,
+      "status": "HELD"
+    },
+    {
+      "target": "Anubysia",
+      "model": "ThinHollowShell_d0.05",
+      "xi": 0.2905,
+      "tag": "Anu_Thin_fs1_gap_[0.281,0.300]",
+      "c1": 83.1169,
+      "c2": 75.0421,
+      "fs2": 0.2226,
+      "dA1": 5.277,
+      "dA2": 0.001,
+      "dB1": 6.9,
+      "dB2": 0.991,
+      "status": "HELD"
+    },
+    {
+      "target": "Anubysia",
+      "model": "ThinHollowShell_d0.05",
+      "xi": 1.097,
+      "tag": "Anu_Thin_TierA_wall",
+      "c1": 347.0681,
+      "c2": 283.0198,
+      "fs2": 0.9265,
+      "dA1": 269.228,
+      "dA2": 207.979,
+      "dB1": 270.851,
+      "dB2": 208.969,
+      "status": "HELD"
+    },
+    {
+      "target": "Anubysia",
+      "model": "ThickHollowShell_d0.35",
+      "xi": 1.258,
+      "tag": "Anu_Thick_TierA_wall",
+      "c1": 102.8936,
+      "c2": 83.2612,
+      "fs2": 1.0,
+      "dA1": 25.054,
+      "dA2": 8.22,
+      "dB1": 29.342,
+      "dB2": 12.024,
+      "status": "HELD"
+    },
+    {
+      "target": "Anubysia",
+      "model": "DarkFermiBall_fw1o3",
+      "xi": 0.7625,
+      "tag": "Anu_DFB_fs1_disclosed_edge",
+      "c1": 81.7105,
+      "c2": 81.7102,
+      "fs2": 1.0,
+      "dA1": 3.87,
+      "dA2": 6.669,
+      "dB1": 5.494,
+      "dB2": 8.363,
+      "status": "HELD"
+    },
+    {
+      "target": "Anubysia",
+      "model": "DarkFermiBall_fw1o3",
+      "xi": 1.224,
+      "tag": "Anu_DFB_TierA_wall",
+      "c1": 99.8926,
+      "c2": 98.7058,
+      "fs2": 1.0,
+      "dA1": 22.053,
+      "dA2": 23.665,
+      "dB1": 23.676,
+      "dB2": 25.359,
+      "status": "HELD"
+    },
+    {
+      "target": "Anubysia",
+      "model": "l1_HollowBosonStar",
+      "xi": 0.952,
+      "tag": "Anu_l1_TierA_free_wall",
+      "c1": 81.4885,
+      "c2": 80.7409,
+      "fs2": 0.6364,
+      "dA1": 3.649,
+      "dA2": 5.7,
+      "dB1": 9.22,
+      "dB2": 12.627,
+      "status": "HELD"
+    }
+  ],
+  "fresh_tierA_kills": 0,
+  "fresh_undisclosed_tierB_kills": 0
+}

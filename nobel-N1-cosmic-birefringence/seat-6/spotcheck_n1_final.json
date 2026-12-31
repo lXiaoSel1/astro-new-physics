@@ -1,0 +1,271 @@
+{
+  "hashes": {
+    "manifest": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\data\\manifest.json",
+      "bytes": 285565,
+      "sha256": "93a66da89b2f0adcd5da4cd6c6b8416b2a847bbb2e15446e1eb4be52d5322a66",
+      "prefix_match": true
+    },
+    "seat1_audit": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-1\\wave2_sign_unit_prior_audit.md",
+      "bytes": 17621,
+      "sha256": "92b0e5ad0ba1cffce423fa967694733f882e3730a5a883064f1758d19ed27559",
+      "prefix_match": true
+    },
+    "seat2_w1": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave1_blue_theory.md",
+      "bytes": 46785,
+      "sha256": "37f7c21670a43d95d9740f9648ecc86222d79f64e33a1ed177a795607f130501",
+      "prefix_match": true
+    },
+    "seat2_w2_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave2_real_data_report.md",
+      "bytes": 38717,
+      "sha256": "bffbb51789f3e287bec0894ccf2d86e6acfd74bdb658dc687cfc0deed30690b6",
+      "prefix_match": true
+    },
+    "seat2_w2_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave2_real_data_results.json",
+      "bytes": 118435,
+      "sha256": "1ced7c7ae27790930ee73ab239ebeea9d40f5db7248c9017ff4b02ef283541c9",
+      "prefix_match": true
+    },
+    "seat3_w1": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-3\\wave1_blind_wildbrain.md",
+      "bytes": 32475,
+      "sha256": "0512b8e6e04627b4344fb476ca5b1a59085287d4176d4da2c4f9b2bc0f462c1d",
+      "prefix_match": true
+    },
+    "seat3_w2_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-3\\wave2_real_wilson_acoustic_report.md",
+      "bytes": 29589,
+      "sha256": "de4c47eefbcb29c733f3908685f4a3b1ad2bf750a7fce62340b6ea85d98ab24f",
+      "prefix_match": true
+    },
+    "seat3_w2_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-3\\wave2_real_wilson_acoustic_results.json",
+      "bytes": 123965,
+      "sha256": "8cf5a2d74622052a08ae098c0f2f94ce80f093130c795ab64008aff52b9471ac",
+      "prefix_match": true
+    },
+    "seat4_w1": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-4\\wave1_blind_redteam.md",
+      "bytes": 40894,
+      "sha256": "1343b235f4acc73276a50af9b3b75ade1ecd6c98dc759d110068b50f1ba0ebca",
+      "prefix_match": true
+    },
+    "seat4_w2_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-4\\wave2_redteam_report.md",
+      "bytes": 36195,
+      "sha256": "f869b571ab50c912c9658530409cceef059101babd1b77427b2aee9d4f6696ff",
+      "prefix_match": true
+    },
+    "seat4_w2_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-4\\wave2_redteam_results.json",
+      "bytes": 41272,
+      "sha256": "77325d65d154c1a494d76ac0dfadbb2dab0ed68b96b21c933ace5815f22abbf3",
+      "prefix_match": true
+    },
+    "seat5_p2a_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-5\\wave2_phase2a_raw_audit.md",
+      "bytes": 17321,
+      "sha256": "48c4ad4497bb0de7ccf6ff2ca602e5ba737d59dd553a1e5350776ab23df9b452",
+      "prefix_match": true
+    },
+    "seat5_p2b_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-5\\wave2_phase2b_verification_report.md",
+      "bytes": 25635,
+      "sha256": "ed1b38265c96730ee14af2a4d5b63a7b99fbefef0579eda0b80a6909f3de04f7",
+      "prefix_match": true
+    },
+    "seat5_p2b_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-5\\wave2_phase2b_verification.json",
+      "bytes": 86470,
+      "sha256": "fdda24a56fba7fdb3757e440a889309ee20ec0f77c9b739de721b36a8f4e086c",
+      "prefix_match": true
+    },
+    "seat6_rubric": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-6\\baseline_rubric_and_priority.md",
+      "bytes": 42393,
+      "sha256": "74fb36f90156ec43bc31e9fd6094f5ec6115af73f7cc053a5359801a60819d9f",
+      "prefix_match": true
+    }
+  },
+  "manifest_check": {
+    "schema_version": "1.1",
+    "manifest_total_files": 584,
+    "manifest_list_len": 584,
+    "disk_files_excl_manifest": 584,
+    "manifest_total_bytes": 1355626386,
+    "disk_total_bytes": 1355626386,
+    "patch3_beta_present": true,
+    "patch3_temp_present": true,
+    "stale_019_note_remaining": true,
+    "lollipop_units": "C_ell (NOT D_ell!) in uK_CMB^2 (columns: ell, EE, BB, EB; verified against fiducial_lolEB_planck2018_tensor_lensedCls.dat: fid_EE/th_Cl_EE = 1.0011 at ell=100; clcov_lolEB_NPIPE.fits is 897x897 mode-major [0:299]=EE, [299:598]=BB, [598:897]=EB)"
+  },
+  "banned_hype_scan": {
+    "seat1_audit": [],
+    "seat2_w1": [],
+    "seat2_w2_md": [],
+    "seat2_w2_json": [],
+    "seat3_w1": [],
+    "seat3_w2_md": [],
+    "seat3_w2_json": [],
+    "seat4_w1": [],
+    "seat4_w2_md": [],
+    "seat4_w2_json": [],
+    "seat5_p2a_md": [],
+    "seat5_p2b_md": [
+      {
+        "pattern": "\\bbulletproof\\b",
+        "context": "259 JSON, `0` banned hype words across `bulletproof`, `referee-proof`, `irrefutable`, `glob"
+      },
+      {
+        "pattern": "\\breferee[- ]proof\\b",
+        "context": "anned hype words across `bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel"
+      },
+      {
+        "pattern": "\\birrefutable\\b",
+        "context": "across `bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):**"
+      },
+      {
+        "pattern": "\\bglobal first\\b",
+        "context": "roof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):**    - `seat-2/wa"
+      },
+      {
+        "pattern": "\\bnobel discovery\\b",
+        "context": "proof`, `irrefutable`, `global first`, `nobel discovery`):**    - `seat-2/wave2_real_data_resul"
+      }
+    ],
+    "seat5_p2b_json": []
+  },
+  "patch_verification": {
+    "PATCH1_no_stale_0766_in_seat4": true,
+    "PATCH1_0624_present_in_seat4": true,
+    "PATCH2_seat1_relabelled": true,
+    "PATCH2_seat2_relabelled": true,
+    "PATCH2_seat4_relabelled": true,
+    "PATCH3_manifest_584_synced": true,
+    "PATCH4_seat3_spin2_labelled": true,
+    "N1_3_thm3BC_retired": true
+  },
+  "json_top_keys": {
+    "seat2": [
+      "metadata",
+      "deliverable_1_act_dr6_sacc",
+      "deliverable_2_planck_hillipop_and_eskilt",
+      "deliverable_3_lollipop_tomography",
+      "deliverable_4_kill3_survival_matrix"
+    ],
+    "seat3": [
+      "metadata",
+      "part_1a_planck_pr4_hillipop_wilson_loop",
+      "part_1b_act_dr6_wilson_loop",
+      "part_1c_pysm2_dust2comp_calibration",
+      "part_2a_act_dr6_acoustic_filter",
+      "part_2b_planck_acoustic_filter",
+      "part_3_4_ce1b_ce2e_and_forecast"
+    ],
+    "seat4": [
+      "metadata",
+      "ingested_real_data_sha256",
+      "front1_real_data_null_fits",
+      "front2_attack_on_N1_3",
+      "front3_attack_on_N1_2",
+      "front4_wave2_counterexample_register"
+    ],
+    "seat5": [
+      "metadata",
+      "verdict",
+      "gates_passed",
+      "gates_total",
+      "gates",
+      "mandatory_dossier_patches",
+      "block_a_act_dr6",
+      "block_b_planck_and_pysm2",
+      "block_c_counterexamples",
+      "block_d_hygiene_and_transcription"
+    ]
+  },
+  "seat2_joint_section_keys": [
+    "deliverable_4_kill3_survival_matrix"
+  ],
+  "hartlap_prior_spotcheck": {
+    "CaseA_Hartlap_on_ACT_optics_prior_too": {
+      "s_act": 0.10951,
+      "s_plk": 0.20569,
+      "raw_beta": 0.2282,
+      "raw_sig": 0.0967,
+      "raw_Z": 2.361,
+      "mit_beta": 0.2172,
+      "mit_Z": 2.247
+    },
+    "CaseB_Hartlap_on_ACT_stat_only": {
+      "s_act": 0.0956,
+      "s_plk": 0.20569,
+      "raw_beta": 0.2243,
+      "raw_sig": 0.0867,
+      "raw_Z": 2.587,
+      "mit_beta": 0.2154,
+      "mit_Z": 2.484
+    },
+    "CaseC_No_Hartlap_on_ACT_only_Planck": {
+      "s_act": 0.0936,
+      "s_plk": 0.20569,
+      "raw_beta": 0.2237,
+      "raw_sig": 0.0852,
+      "raw_Z": 2.626,
+      "mit_beta": 0.2151,
+      "mit_Z": 2.525
+    }
+  },
+  "eskilt_rb_check": {
+    "sqrt_sig_ac2_minus_sig_bb2": 0.06363,
+    "reported_sig_ac_minus_bb": 0.0636,
+    "exact_match": true
+  },
+  "trials_factor_audit": {
+    "N1_3_splitnull_WL_4p00_36trials": {
+      "z_loc": 4.005,
+      "p_loc": 6.201748114859967e-05,
+      "n_trials": 36,
+      "p_glob_sidak": 0.0022302079377620743,
+      "z_glob_sidak": 3.058
+    },
+    "N1_3_splitnull_WL_4p05_72trials": {
+      "z_loc": 4.052,
+      "p_loc": 5.078166511891661e-05,
+      "n_trials": 72,
+      "p_glob_sidak": 0.00364969633654022,
+      "z_glob_sidak": 2.907
+    },
+    "N1_2_ACT_lmin600_f150_f090_3p39_3cuts": {
+      "z_loc": 3.393,
+      "p_loc": 0.0006913163823567421,
+      "n_trials": 3,
+      "p_glob_sidak": 0.0020725157224414925,
+      "z_glob_sidak": 3.08
+    },
+    "N1_4_100Ax100B_odd_even_3p36_6splits": {
+      "z_loc": 3.36,
+      "p_loc": 0.0007794247251640635,
+      "n_trials": 6,
+      "p_glob_sidak": 0.004667445271972603,
+      "z_glob_sidak": 2.829
+    },
+    "N1_4_PA5_150_90_2p47_2tubes": {
+      "z_loc": 2.468,
+      "p_loc": 0.013587031963496792,
+      "n_trials": 2,
+      "p_glob_sidak": 0.02698945648941642,
+      "z_glob_sidak": 2.212
+    },
+    "N1_4_LoLLiPoP_101_150_2p79_5windows": {
+      "z_loc": 2.79,
+      "p_loc": 0.005270804155809905,
+      "n_trials": 5,
+      "p_glob_sidak": 0.026077667461548715,
+      "z_glob_sidak": 2.225
+    }
+  }
+}

@@ -1,0 +1,1028 @@
+{
+  "metadata": {
+    "seat": "N1-4 (Red Team Adversary)",
+    "wave": 5,
+    "mission": "Authoritative single-spec CE-1B (principal Wishart + auxiliary ell=81), raw ACT BIC harmonization (0.152598 -> 0.152593), and independent adversarial pre-arm benchmarks for N1-2, N1-3, and N1-5 Wave 5.",
+    "runtime_sec": 7.713,
+    "hardware": "CPU-only, OMP=MKL=OPENBLAS=NUMEXPR=2",
+    "json_standard": "RFC-8259 strict (allow_nan=False)",
+    "report_generation": "Rendered 100% programmatically from parsed wave5_redteam_closeout.json",
+    "seat6_accessed": false,
+    "script_sha256": "6f96e000e662433e9f772b2332194b0d1e2231b5eeaaa907c9a3ffd5498d82a4"
+  },
+  "W5_1_authoritative_CE1B_single_spec": {
+    "runtime_sec": 0.36,
+    "classification": "SYNTHETIC EXISTENCE CONSTRUCTION satisfying selected physical diagnostics",
+    "observational_compatibility_status": "OPEN \u2014 neither certified nor ruled out against full multi-observable Planck 2018 XI / Clark et al. (2021) mask- and scale-dependent constraints.",
+    "canonical_shared_parameters": {
+      "H_OVER_KB_K_per_GHz": 0.04799243073,
+      "T_CMB_K": 2.7255,
+      "nu0_GHz": 353.0,
+      "freqs_GHz": [
+        100.0,
+        143.0,
+        217.0,
+        353.0
+      ],
+      "cloud_1_MBB": {
+        "beta_d": 1.65,
+        "T_d_K": 21.0,
+        "f_a_exact": [
+          0.01702829106618631,
+          0.03750909312855374,
+          0.12336271800377166,
+          1.0
+        ]
+      },
+      "cloud_2_MBB": {
+        "beta_d": 1.25,
+        "T_d_K": 13.5,
+        "f_b_exact": [
+          0.03428558253979591,
+          0.0634880247727504,
+          0.16724336011518842,
+          1.0
+        ]
+      },
+      "mbb_formula": "f(nu; beta_d, T_d) = (nu/nu0)^(beta_d - 1) * [expm1(x_d0)/expm1(x_d)] * [(expm1(x_c)^2/exp(x_c)) / (expm1(x_c0)^2/exp(x_c0))]",
+      "mixing_parameters": {
+        "w_1b": 0.25,
+        "sqrt_w_1b": 0.5,
+        "r12": 0.85,
+        "sqrt_1_minus_r12_sq": 0.526782687642637,
+        "dtheta_0_deg": -1.15,
+        "intrinsic_E_over_B": 2.0,
+        "intrinsic_T_over_E": 25.0,
+        "intrinsic_r_TE_0": 0.36
+      },
+      "orientation_standard": "H_ij = E[P_i^* P_j] = (EE_ij + BB_ij) + i*(EB_ij - EB_ji); Phi_143_217_353 = arg(H_12 * H_23 * H_31)"
+    },
+    "part_A_principal_23bin_real8_wishart": {
+      "specification": {
+        "experiment_scope": "CMB (Planck PR3 theory) + 2-cloud constant-twist (-1.15 deg) dust (D_E1=3200*(ell/80)^(-0.42), D_B1=0.5*D_E1) + Planck HFI polarization white noise with Gaussian beams.",
+        "ell_grid": {
+          "start": 51,
+          "stop_inclusive": 491,
+          "step_d_ell": 20,
+          "n_bins": 23
+        },
+        "f_sky": 0.93,
+        "dof_convention_authoritative": "df_b = int(round((2*ell_b + 1) * 20.0 * 0.93)) used identically in BOTH analytic 2/df_b and Wishart(df_b, S8_tot/df_b).",
+        "dust_norm_1b_formula": "norm_1b = (1 + sqrt(w)*r12*cos(2*dth))^2 + 0.5*(sqrt(w)*r12*sin(2*dth))^2 + w*(1 - r12^2)",
+        "dust_norm_1b_value": 2.099169782077569,
+        "hfi_noise_uK_arcmin": [
+          118.0,
+          70.0,
+          105.0,
+          439.0
+        ],
+        "hfi_fwhm_arcmin": [
+          9.66,
+          7.27,
+          5.01,
+          4.86
+        ],
+        "n_wishart_draws_per_bin": 4000,
+        "primary_rng_seed": 20261233,
+        "secondary_rng_seed": 20261255,
+        "analytic_variance_formula": "Var(Phi_b) = (2 / df_b) * Tr((M_phi @ S8_tot)^2), where M_phi = d(Phi)/d(S8_tot) symmetrized over edges (1,2),(2,3),(3,1)."
+      },
+      "max_latent_vs_explicit_S8_diff": 4.440892098500626e-16,
+      "noiseless_8x8_min_eig_all_23_bins": -5.96193551504474e-16,
+      "noiseless_8x8_strictly_PSD": true,
+      "stacked_SNR_analytic_intdf_authoritative": 0.1787938441358321,
+      "stacked_SNR_analytic_floatdf_sensitivity": 0.1787916064090917,
+      "stacked_SNR_wishart_primary_seed20261233": 0.1786815729098377,
+      "stacked_SNR_wishart_secondary_seed20261255": 0.17844513370896276,
+      "median_sigma_analytic_deg": 0.4187036903758305,
+      "median_sigma_wishart_primary_deg": 0.42414683667045755,
+      "per_bin_reference_table": [
+        {
+          "ell": 51.0,
+          "df_int": 1916,
+          "df_float": 1915.8000000000002,
+          "phi_true_deg": -0.0006221783406618583,
+          "sigma_analytic_intdf_deg": 0.020279988536380616,
+          "sigma_wishart_primary_deg": 0.020173919262547968
+        },
+        {
+          "ell": 71.0,
+          "df_int": 2660,
+          "df_float": 2659.8,
+          "phi_true_deg": -0.0012320229519347749,
+          "sigma_analytic_intdf_deg": 0.037760038863442785,
+          "sigma_wishart_primary_deg": 0.03790572243546296
+        },
+        {
+          "ell": 91.0,
+          "df_int": 3404,
+          "df_float": 3403.8,
+          "phi_true_deg": -0.0021750186602021394,
+          "sigma_analytic_intdf_deg": 0.060500533281248596,
+          "sigma_wishart_primary_deg": 0.060745136962908966
+        },
+        {
+          "ell": 111.0,
+          "df_int": 4148,
+          "df_float": 4147.8,
+          "phi_true_deg": -0.003199517051516212,
+          "sigma_analytic_intdf_deg": 0.08682750419905572,
+          "sigma_wishart_primary_deg": 0.08734165376865029
+        },
+        {
+          "ell": 131.0,
+          "df_int": 4892,
+          "df_float": 4891.8,
+          "phi_true_deg": -0.0039464776223467855,
+          "sigma_analytic_intdf_deg": 0.11511954516474329,
+          "sigma_wishart_primary_deg": 0.11461585047421166
+        },
+        {
+          "ell": 151.0,
+          "df_int": 5636,
+          "df_float": 5635.8,
+          "phi_true_deg": -0.004135455201767347,
+          "sigma_analytic_intdf_deg": 0.14459589411650056,
+          "sigma_wishart_primary_deg": 0.14522072775061567
+        },
+        {
+          "ell": 171.0,
+          "df_int": 6380,
+          "df_float": 6379.8,
+          "phi_true_deg": -0.0037507078727620122,
+          "sigma_analytic_intdf_deg": 0.17593079465491082,
+          "sigma_wishart_primary_deg": 0.1742793524312154
+        },
+        {
+          "ell": 191.0,
+          "df_int": 7124,
+          "df_float": 7123.8,
+          "phi_true_deg": -0.0031910189308664333,
+          "sigma_analytic_intdf_deg": 0.21128928115341514,
+          "sigma_wishart_primary_deg": 0.21362275176679948
+        },
+        {
+          "ell": 211.0,
+          "df_int": 7868,
+          "df_float": 7867.8,
+          "phi_true_deg": -0.003354385714905391,
+          "sigma_analytic_intdf_deg": 0.25340591597614337,
+          "sigma_wishart_primary_deg": 0.25430444733250596
+        },
+        {
+          "ell": 231.0,
+          "df_int": 8612,
+          "df_float": 8611.800000000001,
+          "phi_true_deg": -0.005392613359470379,
+          "sigma_analytic_intdf_deg": 0.3035144808005989,
+          "sigma_wishart_primary_deg": 0.29775885890870035
+        },
+        {
+          "ell": 251.0,
+          "df_int": 9356,
+          "df_float": 9355.800000000001,
+          "phi_true_deg": -0.009944795013862742,
+          "sigma_analytic_intdf_deg": 0.35984799365663683,
+          "sigma_wishart_primary_deg": 0.35347438754166216
+        },
+        {
+          "ell": 271.0,
+          "df_int": 10100,
+          "df_float": 10099.800000000001,
+          "phi_true_deg": -0.016355874448509715,
+          "sigma_analytic_intdf_deg": 0.4187036903758305,
+          "sigma_wishart_primary_deg": 0.42414683667045755
+        },
+        {
+          "ell": 291.0,
+          "df_int": 10844,
+          "df_float": 10843.800000000001,
+          "phi_true_deg": -0.022931943730548403,
+          "sigma_analytic_intdf_deg": 0.4766628775742864,
+          "sigma_wishart_primary_deg": 0.4727711815749783
+        },
+        {
+          "ell": 311.0,
+          "df_int": 11588,
+          "df_float": 11587.800000000001,
+          "phi_true_deg": -0.028128455146112875,
+          "sigma_analytic_intdf_deg": 0.5314436359558418,
+          "sigma_wishart_primary_deg": 0.5352174275887609
+        },
+        {
+          "ell": 331.0,
+          "df_int": 12332,
+          "df_float": 12331.800000000001,
+          "phi_true_deg": -0.031371092199139174,
+          "sigma_analytic_intdf_deg": 0.582016486688118,
+          "sigma_wishart_primary_deg": 0.589393757311788
+        },
+        {
+          "ell": 351.0,
+          "df_int": 13076,
+          "df_float": 13075.800000000001,
+          "phi_true_deg": -0.032945457550295,
+          "sigma_analytic_intdf_deg": 0.6288896043846918,
+          "sigma_wishart_primary_deg": 0.6263542963079991
+        },
+        {
+          "ell": 371.0,
+          "df_int": 13820,
+          "df_float": 13819.800000000001,
+          "phi_true_deg": -0.03349495656764103,
+          "sigma_analytic_intdf_deg": 0.6741127358949294,
+          "sigma_wishart_primary_deg": 0.6649015017269204
+        },
+        {
+          "ell": 391.0,
+          "df_int": 14564,
+          "df_float": 14563.800000000001,
+          "phi_true_deg": -0.03360653528515203,
+          "sigma_analytic_intdf_deg": 0.7207948580837458,
+          "sigma_wishart_primary_deg": 0.7371686303204109
+        },
+        {
+          "ell": 411.0,
+          "df_int": 15308,
+          "df_float": 15307.800000000001,
+          "phi_true_deg": -0.033604955097037835,
+          "sigma_analytic_intdf_deg": 0.772590118805879,
+          "sigma_wishart_primary_deg": 0.7776676717530839
+        },
+        {
+          "ell": 431.0,
+          "df_int": 16052,
+          "df_float": 16051.800000000001,
+          "phi_true_deg": -0.033478898901696655,
+          "sigma_analytic_intdf_deg": 0.8335387439838,
+          "sigma_wishart_primary_deg": 0.8215668408224737
+        },
+        {
+          "ell": 451.0,
+          "df_int": 16796,
+          "df_float": 16795.8,
+          "phi_true_deg": -0.03288258993580015,
+          "sigma_analytic_intdf_deg": 0.9081913141071207,
+          "sigma_wishart_primary_deg": 0.9073868889770798
+        },
+        {
+          "ell": 471.0,
+          "df_int": 17540,
+          "df_float": 17539.8,
+          "phi_true_deg": -0.03128933272273217,
+          "sigma_analytic_intdf_deg": 1.0014485365857548,
+          "sigma_wishart_primary_deg": 0.9923070380208249
+        },
+        {
+          "ell": 491.0,
+          "df_int": 18284,
+          "df_float": 18283.8,
+          "phi_true_deg": -0.028532226306104476,
+          "sigma_analytic_intdf_deg": 1.1154642246498039,
+          "sigma_wishart_primary_deg": 1.1053291887544467
+        }
+      ]
+    },
+    "part_B_auxiliary_ell81_twist_diagnostic_authoritative": {
+      "specification": {
+        "experiment_scope": "Dust-only unit-normalized (e1=1.0, b1=0.5, t1=25.0, te1=0.36*sqrt(25)=1.8) single-multipole ell=81 12x12 (T,E,B) x 4-freq diagnostic \u2014 explicitly distinct from Part A CMB+noise Wishart SNR.",
+        "ell_aux": 81.0,
+        "twist_multiplier_formula": "g_twist(ell) = 1.0 + 0.40 * cos(pi * ell / 450.0) * exp(-ell / 900.0)",
+        "twist_multiplier_at_ell81": 1.3086630486846615,
+        "dtheta_eff_formula": "dtheta_eff(ell) = dtheta_0 * g_twist(ell)",
+        "latent_6field_model": {
+          "latent_vector": "[T1, E1, B1, T_perp, E_perp, B_perp]^T ~ N(0, block_diag(Sigma_3, Sigma_3))",
+          "Sigma_3_rows": [
+            [
+              25.0,
+              1.7999999999999998,
+              0.0
+            ],
+            [
+              1.7999999999999998,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.5
+            ]
+          ],
+          "cloud_2_equations": {
+            "T2": "sqrt(w) * (r12 * T1 + sqrt(1 - r12^2) * T_perp)",
+            "E2": "sqrt(w) * (r12 * (cos(2*dth)*E1 - sin(2*dth)*B1) + sqrt(1 - r12^2) * E_perp)",
+            "B2": "sqrt(w) * (r12 * (sin(2*dth)*E1 + cos(2*dth)*B1) + sqrt(1 - r12^2) * B_perp)"
+          },
+          "observed_4freq_fields": "X(nu_i) = f_a(nu_i)*X1 + f_b(nu_i)*X2 for X in {T, E, B}"
+        },
+        "explicit_TP_covariance_blocks": {
+          "TT": "(f_a f_a^T + w f_b f_b^T + sqrt(w) r12 (f_a f_b^T + f_b f_a^T)) * t1",
+          "TE": "(f_a f_a^T + w (r12^2 cos(2*dth) + 1 - r12^2) f_b f_b^T + sqrt(w) r12 cos(2*dth) f_a f_b^T + sqrt(w) r12 f_b f_a^T) * te1",
+          "TB": "(w r12^2 sin(2*dth) f_b f_b^T + sqrt(w) r12 sin(2*dth) f_a f_b^T) * te1",
+          "EE": "f_a f_a^T e1 + f_b f_b^T e2 + (f_a f_b^T + f_b f_a^T) sqrt(w) r12 cos(2*dth) e1",
+          "BB": "f_a f_a^T b1 + f_b f_b^T b2 + (f_a f_b^T + f_b f_a^T) sqrt(w) r12 cos(2*dth) b1",
+          "EB": "f_b f_b^T w r12^2 cos(2*dth) sin(2*dth) (e1 - b1) + f_a f_b^T sqrt(w) r12 sin(2*dth) e1 - f_b f_a^T sqrt(w) r12 sin(2*dth) b1"
+        }
+      },
+      "twist_scan_rows": [
+        {
+          "dtheta_0_deg": 0.0,
+          "dtheta_eff_deg": 0.0,
+          "E_over_B_353": 2.0,
+          "r_TE_353": 0.35999999999999993,
+          "r_TB_353": 0.0,
+          "psi_TB_353_deg": 0.0,
+          "psi_EB_353_deg": 0.0,
+          "psi_EB_143_deg": 0.0,
+          "R_BB_217_353": 0.9991995017259013,
+          "R_EE_217_353": 0.9991995017259013,
+          "decorr_BB_217_353_pct": 0.0800498274098671,
+          "decorr_EE_217_353_pct": 0.0800498274098671,
+          "C_E2B2_over_C_E1E1": 0.0,
+          "cov_353_TEB_entries": {
+            "TT_353": 52.5,
+            "TE_353": 3.7799999999999994,
+            "TB_353": 0.0,
+            "EE_353": 2.1,
+            "EB_353": 0.0,
+            "BB_353": 1.05
+          },
+          "max_latent_vs_explicit_M12_diff": 1.7763568394002505e-15,
+          "min_eig_12x12_TEB": -2.3645373609296845e-15
+        },
+        {
+          "dtheta_0_deg": -0.575,
+          "dtheta_eff_deg": -0.7524812529936803,
+          "E_over_B_353": 1.9998219996289979,
+          "r_TE_353": 0.3599946594130837,
+          "r_TB_353": -0.0038563153577614476,
+          "psi_TB_353_deg": -0.2170027030027926,
+          "psi_EB_353_deg": -0.21700239080969508,
+          "psi_EB_143_deg": -0.29499002239672756,
+          "R_BB_217_353": 0.9991965089512654,
+          "R_EE_217_353": 0.9991984897388216,
+          "decorr_BB_217_353_pct": 0.08034910487345615,
+          "decorr_EE_217_353_pct": 0.0801510261178362,
+          "C_E2B2_over_C_E1E1": -0.0023711069210591487,
+          "cov_353_TEB_entries": {
+            "TT_353": 52.5,
+            "TE_353": 3.7796239657268984,
+            "TB_353": -0.028630531293598653,
+            "EE_353": 2.099644500760791,
+            "EB_353": -0.00795210717322263,
+            "BB_353": 1.0499156930718394
+          },
+          "max_latent_vs_explicit_M12_diff": 1.7763568394002505e-15,
+          "min_eig_12x12_TEB": -3.4258316658212744e-15
+        },
+        {
+          "dtheta_0_deg": -1.15,
+          "dtheta_eff_deg": -1.5049625059873606,
+          "E_over_B_353": 1.9992883181459575,
+          "r_TE_353": 0.35997864033659827,
+          "r_TB_353": -0.007710899353520931,
+          "psi_TB_353_deg": -0.43396030393608676,
+          "psi_EB_353_deg": -0.43395780554703955,
+          "psi_EB_143_deg": -0.5899498381570002,
+          "R_BB_217_353": 0.9991875331954388,
+          "R_EE_217_353": 0.9991954519624608,
+          "decorr_BB_217_353_pct": 0.08124668045611516,
+          "decorr_EE_217_353_pct": 0.08045480375391545,
+          "C_E2B2_over_C_E1E1": -0.00473567173960668,
+          "cov_353_TEB_entries": {
+            "TT_353": 52.5,
+            "TE_353": 3.778496122330643,
+            "TB_353": -0.05724131061192203,
+            "EE_353": 2.098578377200341,
+            "EB_353": -0.015893821956355615,
+            "BB_353": 1.0496627015489493
+          },
+          "max_latent_vs_explicit_M12_diff": 1.7763568394002505e-15,
+          "min_eig_12x12_TEB": -7.251935453392487e-17
+        }
+      ],
+      "headline_at_m1p15deg": {
+        "dtheta_0_deg": -1.15,
+        "dtheta_eff_deg": -1.5049625059873606,
+        "E_over_B_353": 1.9992883181459575,
+        "r_TE_353": 0.35997864033659827,
+        "r_TB_353": -0.007710899353520931,
+        "psi_TB_353_deg": -0.43396030393608676,
+        "psi_EB_353_deg": -0.43395780554703955,
+        "psi_EB_143_deg": -0.5899498381570002,
+        "R_BB_217_353": 0.9991875331954388,
+        "R_EE_217_353": 0.9991954519624608,
+        "decorr_BB_217_353_pct": 0.08124668045611516,
+        "decorr_EE_217_353_pct": 0.08045480375391545,
+        "C_E2B2_over_C_E1E1": -0.00473567173960668,
+        "cov_353_TEB_entries": {
+          "TT_353": 52.5,
+          "TE_353": 3.778496122330643,
+          "TB_353": -0.05724131061192203,
+          "EE_353": 2.098578377200341,
+          "EB_353": -0.015893821956355615,
+          "BB_353": 1.0496627015489493
+        },
+        "max_latent_vs_explicit_M12_diff": 1.7763568394002505e-15,
+        "min_eig_12x12_TEB": -7.251935453392487e-17
+      },
+      "zero_twist_baseline_decorr_BB_pct": 0.0800498274098671,
+      "twist_decorr_increment_pp": 0.0011968530462480587,
+      "quadratic_scaling_ratio_full_over_half": 3.999141906293135,
+      "wave4_discrepancy_postmortem_retired_seat5_variant": {
+        "status": "RETIRED_WAVE4_SEAT5_VARIANT_FOR_DIAGNOSIS_ONLY",
+        "root_causes_of_wave4_mismatch": [
+          "Twist formula typo: Seat 5 Wave 4 used power law (81/200)^(-0.30) = 1.311485 while its comment cited 1.308663 (Seat 4's damped cosine 1 + 0.40*cos(pi*81/450)*exp(-81/900)).",
+          "T-P covariance mismatch: Seat 5 Wave 4 used a T1-only shortcut atan2(fb*sqw*r12*s2, fa + fb*sqw*r12*c2) omitting Cloud-2 temperature T2, shifting psi_TB from -0.433960 deg to -0.449758 deg."
+        ],
+        "twist_multiplier_power_law": 1.3114854991366567,
+        "E_over_B_353": 1.9992852468528646,
+        "psi_TB_353_deg": -0.4497576671211552,
+        "twist_decorr_increment_pp": 0.0012020197396767074
+      }
+    }
+  },
+  "W5_2_raw_ACT_BIC_harmonization": {
+    "runtime_sec": 3.921,
+    "n_pts_joint": 1590,
+    "harmonization_summary": {
+      "inherited_wave3_wave4_raw_BIC_crossing": 0.152598,
+      "harmonized_exact_raw_BIC_crossing": 0.15259281721328624,
+      "reproduced_wave3_round4_bug_value": 0.15259818386145493,
+      "root_cause": "Wave 3 seat-4/wave3_redteam_closeout.py line 696 passed eval_act_rho(...)['naive_delta_BIC_free_minus_null'] = round(dbic, 4) into scipy.optimize.brentq, shifting the zero crossing by +5.37e-6 from 0.152592817 (0.152593) to 0.152598184 (0.152598)."
+    },
+    "conventions": {
+      "raw_peff_eq_1_authoritative": {
+        "peff_vector": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rho0_beta_deg": 0.21195252375556942,
+        "rho0_sigma_deg": 0.0726637172684354,
+        "rho0_Z": 2.916896240975,
+        "BIC_crossing_rho_inter_exact": 0.15259281721328624,
+        "BIC_crossing_wave3_round4_artifact": 0.15259818386145493,
+        "rho0p50_beta_deg": 0.21192688088081074,
+        "rho0p50_sigma_deg": 0.08844905011560197,
+        "rho0p50_Z": 2.3960334294582535,
+        "B10_tau0p30_rho0p50": 3.9665394430180423
+      },
+      "seat2_peff_1000p5_3000p5": {
+        "peff_vector": [
+          1.0282526397749394,
+          1.0085515148653876,
+          1.0061922560827796,
+          0.9987270450545914,
+          0.9993918945421031
+        ],
+        "rho0_beta_deg": 0.2101166448020363,
+        "rho0_sigma_deg": 0.07242409797299712,
+        "rho0_Z": 2.90119795320581,
+        "BIC_crossing_rho_inter_exact": 0.13873992949904299,
+        "BIC_crossing_wave3_round4_artifact": 0.1387422652968388,
+        "rho0p50_beta_deg": 0.21001918194660646,
+        "rho0p50_sigma_deg": 0.08829299490368941,
+        "rho0p50_Z": 2.378661887907379,
+        "B10_tau0p30_rho0p50": 3.8146461963366294
+      },
+      "seat5_table1_sensitivity_4000p5": {
+        "peff_vector": [
+          1.028356399322401,
+          1.00851755956215,
+          1.0028513006385336,
+          0.9987247897317235,
+          1.00194367398932
+        ],
+        "rho0_beta_deg": 0.21010405259870982,
+        "rho0_sigma_deg": 0.07243651720526476,
+        "rho0_Z": 2.900526705381678,
+        "BIC_crossing_rho_inter_exact": 0.13836770153001143,
+        "BIC_crossing_wave3_round4_artifact": 0.1383681162251928,
+        "rho0p50_beta_deg": 0.21007080664695485,
+        "rho0p50_sigma_deg": 0.088308125997536,
+        "rho0p50_Z": 2.37883891515053,
+        "B10_tau0p30_rho0p50": 3.8164550964480517
+      }
+    }
+  },
+  "W5_3_adversarial_prearm_targets": {
+    "runtime_sec": 3.411,
+    "Target_3A_Codex_H1_Theorem32_CE": {
+      "priority": "Codex Round 3 Priority 2 (for N1-2 Wave 5)",
+      "Y_matrix": [
+        [
+          2.9698463103929544,
+          0.17101007166283436
+        ],
+        [
+          0.17101007166283436,
+          2.9698463103929544
+        ]
+      ],
+      "Y_identity_diff": 4.440892098500626e-16,
+      "analytic_first_derivative_dbeta_da_at_0": 0.0,
+      "analytic_second_derivative_d2beta_da2_at_0": -1.4558809370648094,
+      "curve_evaluations": [
+        {
+          "common_alpha_deg": 0.0,
+          "beta_deg": 5.0,
+          "S_fg_diag": [
+            1.0000000000000004,
+            1.9396926207859086
+          ],
+          "S_fg_offdiag_abs": 2.7755575615628914e-17,
+          "S_fg_strictly_PD": true,
+          "profile_chi2_batched": 0.0,
+          "profile_chi2_w1": 0.0,
+          "fisher_rank": 4,
+          "fisher_dim": 5,
+          "fisher_rank_w1": 4,
+          "e_beta_proj_res_batched_eigh": 0.0,
+          "e_beta_proj_res_batched_svd": 0.0,
+          "e_beta_proj_res_w1_eigh": 0.0,
+          "analytic_proj_res_abs_t_beta": 0.0,
+          "analytic_tangent_ker_norm_Ft": 0.0
+        },
+        {
+          "common_alpha_deg": 0.001,
+          "beta_deg": 4.999999987295042,
+          "S_fg_diag": [
+            1.0000119386035267,
+            1.939680682182381
+          ],
+          "S_fg_offdiag_abs": 0.0,
+          "S_fg_strictly_PD": true,
+          "profile_chi2_batched": 0.0,
+          "profile_chi2_w1": 0.0,
+          "fisher_rank": 4,
+          "fisher_dim": 5,
+          "fisher_rank_w1": 4,
+          "e_beta_proj_res_batched_eigh": 1.2704957918726372e-05,
+          "e_beta_proj_res_batched_svd": 1.2704957918726399e-05,
+          "e_beta_proj_res_w1_eigh": 1.270495791895327e-05,
+          "analytic_proj_res_abs_t_beta": 1.2704957918953275e-05,
+          "analytic_tangent_ker_norm_Ft": 3.863107755561965e-14
+        },
+        {
+          "common_alpha_deg": 1.0,
+          "beta_deg": 4.987302248223374,
+          "S_fg_diag": [
+            1.0117776488530565,
+            1.927914971932852
+          ],
+          "S_fg_offdiag_abs": 2.7755575615628914e-17,
+          "S_fg_strictly_PD": true,
+          "profile_chi2_batched": 9.244463733058733e-33,
+          "profile_chi2_w1": 9.244463733058733e-33,
+          "fisher_rank": 4,
+          "fisher_dim": 5,
+          "fisher_rank_w1": 4,
+          "e_beta_proj_res_batched_eigh": 0.01268952865742661,
+          "e_beta_proj_res_batched_svd": 0.01268952865742689,
+          "e_beta_proj_res_w1_eigh": 0.012689528657426443,
+          "analytic_proj_res_abs_t_beta": 0.012689528657426724,
+          "analytic_tangent_ker_norm_Ft": 7.607194788443444e-15
+        }
+      ],
+      "exact_refutation": "Refutes Wave-4 Theorem 3.2 claim that c in row(J(theta_0)) is equivalent to nonlinear local identifiability of c^T theta. At a=0, rank(F)=4/5 and e_beta lies in row(F) to machine precision (<=3.2e-16), yet beta(a) varies at second order (d2beta/da2 = -4*tan(20 deg) = -1.45588) along an exact zero-chi2 PSD diagonal-foreground curve inside the fundamental domain.",
+      "survival_conditions_for_N1_2": [
+        "Separate pointwise first-order estimability (c in row(J(theta_0))) from nonlinear local identifiability.",
+        "Sufficient full-rank criterion (Immersion Theorem): rank(J(theta_0)) = p implies strict local identifiability of the full vector theta and every c^T theta.",
+        "Sufficient rank-deficient criterion (Constant-Rank / Rothenberg 1971): constant rank(J(theta)) = r AND c in row(J(theta)) throughout an open neighborhood U of theta_0 implies local identifiability of c^T theta (explicitly violated here since proj_res grows as 2*tan(20 deg)*|a| for a != 0).",
+        "Fix 3-bin logical phrasing: the 3-bin F=1 rank-6/6 example disproves SUFFICIENCY of 1 in span(F) for non-identifiability under restricted templates (not 'necessity for non-identifiability')."
+      ]
+    },
+    "Target_3B_H3_SingleStart_vs_Multistart_5deg": {
+      "priority": "Codex Round 3 Priority 1 (for N1-2 Wave 5)",
+      "rows": [
+        {
+          "fit_model": "H1",
+          "sky_model": "H1",
+          "beta_inj_deg": 5.0,
+          "single_start_beta_deg": 5.000000000345601,
+          "single_start_abs_err_deg": 3.4560088124635513e-10,
+          "single_start_converged": true,
+          "single_start_chi2": 6.763511990851478e-17,
+          "single_start_passes_1e6": true,
+          "multistart_beta_deg": 5.000000000345601,
+          "multistart_abs_err_deg": 3.4560088124635513e-10,
+          "multistart_max_alpha_err_deg": 8.454537070434753e-10,
+          "multistart_converged": true,
+          "multistart_chi2": 6.763511990851478e-17,
+          "multistart_passes_1e10": false
+        },
+        {
+          "fit_model": "H2",
+          "sky_model": "H1",
+          "beta_inj_deg": 5.0,
+          "single_start_beta_deg": 4.999999999106638,
+          "single_start_abs_err_deg": 8.933618289574952e-10,
+          "single_start_converged": true,
+          "single_start_chi2": 1.214363892957529e-18,
+          "single_start_passes_1e6": true,
+          "multistart_beta_deg": 4.999999999106638,
+          "multistart_abs_err_deg": 8.933618289574952e-10,
+          "multistart_max_alpha_err_deg": 9.625444330474409e-10,
+          "multistart_converged": true,
+          "multistart_chi2": 1.214363892957529e-18,
+          "multistart_passes_1e10": false
+        },
+        {
+          "fit_model": "H2",
+          "sky_model": "H2",
+          "beta_inj_deg": 5.0,
+          "single_start_beta_deg": 4.999999999705669,
+          "single_start_abs_err_deg": 2.943307819691654e-10,
+          "single_start_converged": true,
+          "single_start_chi2": 7.97626170994846e-18,
+          "single_start_passes_1e6": true,
+          "multistart_beta_deg": 4.999999999705669,
+          "multistart_abs_err_deg": 2.943307819691654e-10,
+          "multistart_max_alpha_err_deg": 4.922339758017813e-10,
+          "multistart_converged": true,
+          "multistart_chi2": 7.97626170994846e-18,
+          "multistart_passes_1e10": false
+        },
+        {
+          "fit_model": "H3",
+          "sky_model": "H1",
+          "beta_inj_deg": 5.0,
+          "single_start_beta_deg": 5.005304962300915,
+          "single_start_abs_err_deg": 0.00530496230091515,
+          "single_start_converged": false,
+          "single_start_chi2": 1.322342092402509e-05,
+          "single_start_passes_1e6": false,
+          "multistart_beta_deg": 5.0000000000000036,
+          "multistart_abs_err_deg": 3.552713678800501e-15,
+          "multistart_max_alpha_err_deg": 3.885780586188048e-15,
+          "multistart_converged": true,
+          "multistart_chi2": 9.02680844844395e-28,
+          "multistart_passes_1e10": true
+        },
+        {
+          "fit_model": "H3",
+          "sky_model": "H3",
+          "beta_inj_deg": 5.0,
+          "single_start_beta_deg": 5.000173048801638,
+          "single_start_abs_err_deg": 0.00017304880163759861,
+          "single_start_converged": true,
+          "single_start_chi2": 1.2476298297512313e-08,
+          "single_start_passes_1e6": false,
+          "multistart_beta_deg": 5.000000000000003,
+          "multistart_abs_err_deg": 2.6645352591003757e-15,
+          "multistart_max_alpha_err_deg": 2.6645352591003757e-15,
+          "multistart_converged": true,
+          "multistart_chi2": 8.52086784737918e-28,
+          "multistart_passes_1e10": true
+        }
+      ],
+      "single_start_H3_max_err_deg": 0.00530496230091515,
+      "multistart_H3_max_err_deg": 3.552713678800501e-15,
+      "multistart_all5_max_err_deg": 8.933618289574952e-10,
+      "silent_false_convergence_confirmed": true,
+      "survival_condition_for_N1_2": "Unify production and certification optimization into ONE policy (e.g., unified multistart or tightened zero-start polish passing ALL 18 noiseless cases to < 1e-10 deg) and re-run every MC coverage ensemble affected by the solver change."
+    },
+    "Target_3C_Theorem1_CircularComplex_RMS": {
+      "priority": "Codex Round 3 Priority 7 (for N1-3 Wave 5)",
+      "seed": 20261231,
+      "n_draws": 2000,
+      "beta_deg": 0.28,
+      "bands": {
+        "dust_band_30_150": {
+          "ell_range": [
+            30,
+            150
+          ],
+          "f_sky": 0.65,
+          "n_eff_modes": 14040.0,
+          "S_C": 2.0,
+          "S_D": 2.5,
+          "exact_circular_complex_half_var": {
+            "rms_phi_beta0_deg": 0.03024581660523593,
+            "rms_dphi_deg": 0.00029367368901547797,
+            "p95_abs_dphi_deg": 0.0005606853366173527
+          },
+          "wave4_doubled_var_bug": {
+            "rms_phi_beta0_deg": 0.04276325487968128,
+            "rms_dphi_deg": 0.0004154688612347257,
+            "p95_abs_dphi_deg": 0.0007885596967133941
+          },
+          "ratio_doubled_over_exact_rms_dphi": 1.4147296021906428,
+          "analytic_first_order_circular_rms_phi0_deg": 0.0299710020444795,
+          "analytic_first_order_circular_rms_dphi_deg": 0.0002929307268814828
+        },
+        "mid_band_850_1150": {
+          "ell_range": [
+            850,
+            1150
+          ],
+          "f_sky": 0.65,
+          "n_eff_modes": 390000.0,
+          "S_C": 25.0,
+          "S_D": 0.4,
+          "exact_circular_complex_half_var": {
+            "rms_phi_beta0_deg": 1.1914467867960042e-05,
+            "rms_dphi_deg": 1.1555773793897891e-07,
+            "p95_abs_dphi_deg": 2.2238771931715662e-07
+          },
+          "wave4_doubled_var_bug": {
+            "rms_phi_beta0_deg": 1.6849385225812655e-05,
+            "rms_dphi_deg": 1.6342267883488548e-07,
+            "p95_abs_dphi_deg": 3.144300915250321e-07
+          },
+          "ratio_doubled_over_exact_rms_dphi": 1.4142080119392957,
+          "analytic_first_order_circular_rms_phi0_deg": 1.1798229918311965e-05,
+          "analytic_first_order_circular_rms_dphi_deg": 1.1531359748188898e-07
+        }
+      },
+      "additional_N1_3_qualifications": [
+        "Band-averaged split-null requires nonzero averaged coherence W != 0 (matched weights can cancel to W = 0 where phase is undefined).",
+        "Remove obsolete conjugation wording in Seat 3 report line 30 to match standardized H_ij = E[P_i^* P_j]."
+      ]
+    },
+    "Target_3D_HiLLiPoP_100Ax100B_1deg_and_ACT_Peaks": {
+      "priority": "Codex Round 3 Priority 6 (for N1-3 Wave 5)",
+      "hillipop_100Ax100B_uniform_1deg_injection": {
+        "wave4_2window_restricted_gamma_even_deg": 0.7141922245942517,
+        "wave4_2window_restricted_gamma_odd_deg": 0.6586363932336757,
+        "wave4_2window_spurious_contrast_deg": 0.05555583136057596,
+        "cause": "Shared 5-mode smooth projection fits across ell in [50, 1490], including multipoles outside the two restricted peak windows, pulling the two window estimators unequally under nonzero common rotation.",
+        "repaired_3window_with_complement_gamma_even_deg": 0.9999999999999982,
+        "repaired_3window_with_complement_gamma_odd_deg": 0.9999999999999997,
+        "repaired_3window_with_complement_gamma_out_deg": 1.000000000000001,
+        "repaired_3window_contrast_deg": -1.4432899320127035e-15
+      },
+      "act_dr6_raw_sacc_peak_indices": {
+        "pa4_f220": {
+          "n_bins": 28,
+          "ell_min_data": 1000.5,
+          "ell_max_data": 2825.5,
+          "k_phys_min": 4,
+          "k_phys_max": 10,
+          "even_peaks": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "odd_peaks": [
+            5,
+            7,
+            9
+          ]
+        },
+        "pa5_f090": {
+          "n_bins": 28,
+          "ell_min_data": 1000.5,
+          "ell_max_data": 2825.5,
+          "k_phys_min": 4,
+          "k_phys_max": 10,
+          "even_peaks": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "odd_peaks": [
+            5,
+            7,
+            9
+          ]
+        },
+        "pa5_f150": {
+          "n_bins": 32,
+          "ell_min_data": 800.5,
+          "ell_max_data": 2825.5,
+          "k_phys_min": 3,
+          "k_phys_max": 10,
+          "even_peaks": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "odd_peaks": [
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        "pa6_f090": {
+          "n_bins": 28,
+          "ell_min_data": 1000.5,
+          "ell_max_data": 2825.5,
+          "k_phys_min": 4,
+          "k_phys_max": 10,
+          "even_peaks": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "odd_peaks": [
+            5,
+            7,
+            9
+          ]
+        },
+        "pa6_f150": {
+          "n_bins": 36,
+          "ell_min_data": 600.5,
+          "ell_max_data": 2825.5,
+          "k_phys_min": 3,
+          "k_phys_max": 10,
+          "even_peaks": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "odd_peaks": [
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      },
+      "survival_conditions_for_N1_3": [
+        "Correct ACT acoustic split labels from '{2,4}/{3,5}' to exact raw SACC peak families: k in {4,6,8,10} vs {5,7,9} (pa4_f220, pa5_f090, pa6_f090) and {4,6,8,10} vs {3,5,7,9} (pa5_f150, pa6_f150).",
+        "Either scope the existing 2-window HiLLiPoP 5-mode comparison strictly to the sharp zero-EB null (gamma=0), OR add the complement-window nuisance template (recovering 1.000000 vs 1.000000 deg with 0.000000 deg contrast)."
+      ]
+    },
+    "Target_3E_Percival2014_Eq8_18_LoLLiPoP": {
+      "priority": "Codex Round 3 Priority 7 (exact reference benchmark for N1-5 Wave 5)",
+      "citation": "Percival et al. (2014), MNRAS 439, 2531 (arXiv:1312.4841), Eqs. 8 & 18",
+      "parameters": {
+        "N_s": 400,
+        "n_b": 29,
+        "n_p": 1
+      },
+      "lollipop_ell_2_30_finite_angle": {
+        "gamma_hat_deg": -2.455822374761834,
+        "sigma_raw_deg": 1.8398782612209628
+      },
+      "percival_factors": {
+        "h_hartlap": 0.924812030075188,
+        "A": 1.4728625082848516e-05,
+        "B": 0.002717431327785551,
+        "m1_numerator_1_plus_B_nb_minus_np": 1.0760880771779955,
+        "m1_denominator_1_plus_A_plus_B_np_plus_1": 1.005449591280654,
+        "m1_full": 1.0702556214751335,
+        "m1_omitted_denominator_wave4_bug": 1.0760880771779955
+      },
+      "sigma_percival_full_denominator_deg": 1.979274874709062,
+      "sigma_wave4_omitted_denominator_deg": 1.9846606666370672,
+      "delta_deg_full_minus_omitted": -0.005385791928005146
+    }
+  },
+  "frozen_wave1_to_wave4_preservation": {
+    "wave1_blind_redteam.md": {
+      "bytes": 40894,
+      "sha256": "1343b235f4acc73276a50af9b3b75ade1ecd6c98dc759d110068b50f1ba0ebca",
+      "expected_sha256": "1343b235f4acc73276a50af9b3b75ade1ecd6c98dc759d110068b50f1ba0ebca",
+      "matches_frozen_receipt": true
+    },
+    "wave1_redteam_counterexamples.py": {
+      "bytes": 79267,
+      "sha256": "b9d7c1df8e91b7436214eee3d2f3a162c5c710cd57a9800713109597aa189356",
+      "expected_sha256": "b9d7c1df8e91b7436214eee3d2f3a162c5c710cd57a9800713109597aa189356",
+      "matches_frozen_receipt": true
+    },
+    "wave1_redteam_results.json": {
+      "bytes": 90236,
+      "sha256": "db47086399a4fcfb5746f4aca7d0ef60beb09d52c9d9241cff6f9a93b4fe16a1",
+      "expected_sha256": "db47086399a4fcfb5746f4aca7d0ef60beb09d52c9d9241cff6f9a93b4fe16a1",
+      "matches_frozen_receipt": true
+    },
+    "wave2_redteam_real_attack.py": {
+      "bytes": 99618,
+      "sha256": "d8ac93226e5f5ecb0c0e04f9aa3d8591e42a25172936bfab11a88c557bb50538",
+      "expected_sha256": "d8ac93226e5f5ecb0c0e04f9aa3d8591e42a25172936bfab11a88c557bb50538",
+      "matches_frozen_receipt": true
+    },
+    "wave2_redteam_report.md": {
+      "bytes": 36195,
+      "sha256": "f869b571ab50c912c9658530409cceef059101babd1b77427b2aee9d4f6696ff",
+      "expected_sha256": "f869b571ab50c912c9658530409cceef059101babd1b77427b2aee9d4f6696ff",
+      "matches_frozen_receipt": true
+    },
+    "wave2_redteam_results.json": {
+      "bytes": 41272,
+      "sha256": "77325d65d154c1a494d76ac0dfadbb2dab0ed68b96b21c933ace5815f22abbf3",
+      "expected_sha256": "77325d65d154c1a494d76ac0dfadbb2dab0ed68b96b21c933ace5815f22abbf3",
+      "matches_frozen_receipt": true
+    },
+    "wave3_redteam_closeout.py": {
+      "bytes": 67046,
+      "sha256": "dc696e6f6c61f95db60cd2718a3125c68f9ebf788c72e8e3894f7d365e9c19aa",
+      "expected_sha256": "dc696e6f6c61f95db60cd2718a3125c68f9ebf788c72e8e3894f7d365e9c19aa",
+      "matches_frozen_receipt": true
+    },
+    "wave3_redteam_report.md": {
+      "bytes": 28885,
+      "sha256": "78ce48d18c497524b4f1ddb7f2a6f5cac13f7af870482120e7ba6f0decd82477",
+      "expected_sha256": "78ce48d18c497524b4f1ddb7f2a6f5cac13f7af870482120e7ba6f0decd82477",
+      "matches_frozen_receipt": true
+    },
+    "wave3_redteam_results.json": {
+      "bytes": 29901,
+      "sha256": "e11ca7ac6bbe4d02acc804234c2b0cc503fca3aadca684537d2bb65eccca7c50",
+      "expected_sha256": "e11ca7ac6bbe4d02acc804234c2b0cc503fca3aadca684537d2bb65eccca7c50",
+      "matches_frozen_receipt": true
+    },
+    "wave4_redteam_closeout.py": {
+      "bytes": 54238,
+      "sha256": "ca2507111d5748669895c3fb1f847a728291d9e926d670e4f79733c8769012f0",
+      "expected_sha256": "ca2507111d5748669895c3fb1f847a728291d9e926d670e4f79733c8769012f0",
+      "matches_frozen_receipt": true
+    },
+    "wave4_redteam_report.md": {
+      "bytes": 12540,
+      "sha256": "6e8b349028df2e1bf9cea81de63a217dd2b9936fab18bb847bf06bb706c18718",
+      "expected_sha256": "6e8b349028df2e1bf9cea81de63a217dd2b9936fab18bb847bf06bb706c18718",
+      "matches_frozen_receipt": true
+    },
+    "wave4_redteam_results.json": {
+      "bytes": 14330,
+      "sha256": "e14dda15257d871ab6a0f4dc0759da6d6672d2a14d2b37867f64b04efcfac304",
+      "expected_sha256": "e14dda15257d871ab6a0f4dc0759da6d6672d2a14d2b37867f64b04efcfac304",
+      "matches_frozen_receipt": true
+    }
+  },
+  "W5_4_dynamic_verdict_summary": {
+    "gates": {
+      "CE1B_single_spec_match": "PASS",
+      "ACT_raw_harmonization": "PASS",
+      "PreArm_Thm32_H1_CE": "PASS",
+      "PreArm_H3_multistart_vs_single": "PASS",
+      "PreArm_Thm1_circular_RMS": "PASS",
+      "PreArm_HiLLiPoP_1deg_and_ACT_peaks": "PASS",
+      "PreArm_Percival_Eq8_18": "PASS",
+      "Wave1_to_Wave4_immutability": "PASS"
+    },
+    "n_gates_passed": 8,
+    "n_gates_total": 8,
+    "overall_verdict": "PASS"
+  },
+  "W5_4_negative_control_audit": {
+    "n_controls_passed": 6,
+    "n_controls_total": 6,
+    "all_controls_flipped_PASS_to_FAIL": true,
+    "cases": [
+      {
+        "control_id": "NC1_CE1B_powerlaw_twist_drift",
+        "target_gate": "CE1B_single_spec_match",
+        "mutated_gate_verdict": "FAIL",
+        "mutated_overall_verdict": "FAIL",
+        "rendered_markdown_flipped_to_FAIL": true,
+        "negative_control_passed": true
+      },
+      {
+        "control_id": "NC2_ACT_unharmonized_0p152598",
+        "target_gate": "ACT_raw_harmonization",
+        "mutated_gate_verdict": "FAIL",
+        "mutated_overall_verdict": "FAIL",
+        "rendered_markdown_flipped_to_FAIL": true,
+        "negative_control_passed": true
+      },
+      {
+        "control_id": "NC3_Thm32_corrupted_chi2",
+        "target_gate": "PreArm_Thm32_H1_CE",
+        "mutated_gate_verdict": "FAIL",
+        "mutated_overall_verdict": "FAIL",
+        "rendered_markdown_flipped_to_FAIL": true,
+        "negative_control_passed": true
+      },
+      {
+        "control_id": "NC4_H3_multistart_failure",
+        "target_gate": "PreArm_H3_multistart_vs_single",
+        "mutated_gate_verdict": "FAIL",
+        "mutated_overall_verdict": "FAIL",
+        "rendered_markdown_flipped_to_FAIL": true,
+        "negative_control_passed": true
+      },
+      {
+        "control_id": "NC5_Percival_omitted_denominator",
+        "target_gate": "PreArm_Percival_Eq8_18",
+        "mutated_gate_verdict": "FAIL",
+        "mutated_overall_verdict": "FAIL",
+        "rendered_markdown_flipped_to_FAIL": true,
+        "negative_control_passed": true
+      },
+      {
+        "control_id": "NC6_Wave4_hash_tamper",
+        "target_gate": "Wave1_to_Wave4_immutability",
+        "mutated_gate_verdict": "FAIL",
+        "mutated_overall_verdict": "FAIL",
+        "rendered_markdown_flipped_to_FAIL": true,
+        "negative_control_passed": true
+      }
+    ]
+  }
+}

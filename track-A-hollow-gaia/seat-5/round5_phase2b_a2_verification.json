@@ -1,0 +1,637 @@
+{
+  "audit_1_raw_arrays_and_green": {
+    "total_grid_points": 1647,
+    "expected_1647": true,
+    "total_saved_solution_vectors": 3294,
+    "nested_violations": 0,
+    "pm_nesting_ok": {
+      "ULENS_0826_Regime1_PhotOnly": true,
+      "ULENS_0826_Regime2_Conditional": true,
+      "Anubysia_Regime1_PhotOnly": true,
+      "Anubysia_Regime2_Conditional": true,
+      "ULENS_0323_Regime1_Secondary_ELL": true
+    },
+    "schema_errors": [],
+    "max_delta_chi2_consistency_err": 1.0000003385357559e-05,
+    "max_fs_consistency_err": 4.998904522990344e-06,
+    "ulens_0323_max_A1_src_pct": 12.9961,
+    "ulens_0323_max_A2_src_pct": 15.0,
+    "ulens_0323_cap_15pct_ok": true,
+    "n_green_reevals": 24,
+    "max_abs_dchi2_vs_green": 0.0023414879059799887,
+    "max_abs_dA2_pct_vs_green": 0.00025783399489220926,
+    "all_green_lt_1e3": false,
+    "green_reevals": [
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.3,
+        "chi2_a2": 104.40485,
+        "chi2_green": 104.404854,
+        "abs_dchi2": 3.8e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.39,
+        "chi2_a2": 106.6458,
+        "chi2_green": 106.64581,
+        "abs_dchi2": 1.01e-05
+      },
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "DarkFermiBall_fw1o3",
+        "mode": "unblended_fs1",
+        "xi": 1.22,
+        "chi2_a2": 102.88831,
+        "chi2_green": 102.88994,
+        "abs_dchi2": 0.0016303
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.36,
+        "chi2_a2": 72.98796,
+        "chi2_green": 72.98796,
+        "abs_dchi2": 3e-07
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.6,
+        "chi2_a2": 77.86771,
+        "chi2_green": 77.86771,
+        "abs_dchi2": 2e-07
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.625,
+        "chi2_a2": 79.54116,
+        "chi2_green": 79.541165,
+        "abs_dchi2": 5.4e-06
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "DarkFermiBall_fw1o3",
+        "mode": "unblended_fs1",
+        "xi": 1.215,
+        "chi2_a2": 78.43593,
+        "chi2_green": 78.438271,
+        "abs_dchi2": 0.0023415
+      },
+      {
+        "regime": "ULENS_0323_Regime1_Secondary_ELL",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.38,
+        "chi2_a2": 55.71546,
+        "chi2_green": 55.715431,
+        "abs_dchi2": 2.91e-05,
+        "A2_src_pct_a2": 11.8548,
+        "A2_src_pct_green": 11.85506
+      },
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "PointMass",
+        "mode": "free_blend",
+        "xi": 0.0,
+        "chi2_a2": 100.29156,
+        "chi2_green": 100.291562,
+        "abs_dchi2": 2.2e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "ThinHollowShell_d0.05",
+        "mode": "free_blend",
+        "xi": 1.08,
+        "chi2_a2": 103.95349,
+        "chi2_green": 103.953488,
+        "abs_dchi2": 1.7e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "l1_HollowBosonStar",
+        "mode": "unblended_fs1",
+        "xi": 1.215,
+        "chi2_a2": 109.43302,
+        "chi2_green": 109.433017,
+        "abs_dchi2": 3.1e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime1_PhotOnly",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.7,
+        "chi2_a2": 123.75315,
+        "chi2_green": 123.753149,
+        "abs_dchi2": 1.2e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime2_Conditional",
+        "model": "PointMass",
+        "mode": "unblended_fs1",
+        "xi": 0.0,
+        "chi2_a2": 100.38553,
+        "chi2_green": 100.385531,
+        "abs_dchi2": 1.5e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime2_Conditional",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "unblended_fs1",
+        "xi": 0.36,
+        "chi2_a2": 126.90673,
+        "chi2_green": 126.906731,
+        "abs_dchi2": 1.5e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime2_Conditional",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.05,
+        "chi2_a2": 107.00266,
+        "chi2_green": 107.002656,
+        "abs_dchi2": 3.5e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime2_Conditional",
+        "model": "l1_HollowBosonStar",
+        "mode": "unblended_fs1",
+        "xi": 0.8,
+        "chi2_a2": 109.31056,
+        "chi2_green": 109.310556,
+        "abs_dchi2": 4.4e-06
+      },
+      {
+        "regime": "ULENS_0826_Regime2_Conditional",
+        "model": "l1_HollowBosonStar",
+        "mode": "unblended_fs1",
+        "xi": 1.26,
+        "chi2_a2": 310.3234,
+        "chi2_green": 310.323399,
+        "abs_dchi2": 1.1e-06
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "PointMass",
+        "mode": "free_blend",
+        "xi": 0.0,
+        "chi2_a2": 75.03739,
+        "chi2_green": 75.037389,
+        "abs_dchi2": 7e-07
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "ThinHollowShell_d0.05",
+        "mode": "free_blend",
+        "xi": 2.15,
+        "chi2_a2": 87.69159,
+        "chi2_green": 87.691594,
+        "abs_dchi2": 4.3e-06
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "DarkFermiBall_fw1o3",
+        "mode": "free_blend",
+        "xi": 1.39,
+        "chi2_a2": 82.07436,
+        "chi2_green": 82.074376,
+        "abs_dchi2": 1.62e-05
+      },
+      {
+        "regime": "Anubysia_Regime1_PhotOnly",
+        "model": "l1_HollowBosonStar",
+        "mode": "free_blend",
+        "xi": 1.06,
+        "chi2_a2": 83.8907,
+        "chi2_green": 83.890705,
+        "abs_dchi2": 4.6e-06
+      },
+      {
+        "regime": "Anubysia_Regime2_Conditional",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "unblended_fs1",
+        "xi": 1.08,
+        "chi2_a2": 80.86462,
+        "chi2_green": 80.864617,
+        "abs_dchi2": 2.9e-06
+      },
+      {
+        "regime": "Anubysia_Regime2_Conditional",
+        "model": "ThickHollowShell_d0.35",
+        "mode": "free_blend",
+        "xi": 1.5,
+        "chi2_a2": 79.29569,
+        "chi2_green": 79.295687,
+        "abs_dchi2": 3.1e-06
+      },
+      {
+        "regime": "ULENS_0323_Regime1_Secondary_ELL",
+        "model": "DarkFermiBall_fw1o3",
+        "mode": "free_blend",
+        "xi": 1.525,
+        "chi2_a2": 66.8872,
+        "chi2_green": 66.887234,
+        "abs_dchi2": 3.38e-05,
+        "A2_src_pct_a2": 3.2563,
+        "A2_src_pct_green": 3.25652
+      }
+    ],
+    "pass": false
+  },
+  "audit_2_qcqp_intervals_and_data": {
+    "qcqp_audit": {
+      "fixed_tests": {
+        "Codex_A4": {
+          "fs1_a2_A1_A2": [
+            0.0640979,
+            0.15
+          ],
+          "fs1_indep_A1_A2": [
+            0.0640979,
+            0.15
+          ],
+          "free_a2_A1_A2": [
+            0.0639924,
+            0.15
+          ],
+          "free_indep_A1_A2": [
+            0.0639925,
+            0.15
+          ],
+          "dchi2_fs1": 1.1823431123048067e-11,
+          "dchi2_free": 4.044159140903503e-08
+        },
+        "DualCone_Blend": {
+          "fs1_a2_A1_A2": [
+            0.15,
+            0.15
+          ],
+          "fs1_indep_A1_A2": [
+            0.15,
+            0.15
+          ],
+          "free_a2_A1_A2": [
+            0.15,
+            0.15
+          ],
+          "free_indep_A1_A2": [
+            0.15,
+            0.15
+          ],
+          "dchi2_fs1": 4.656612873077393e-10,
+          "dchi2_free": 5.877154762856662e-09
+        }
+      },
+      "n_random_tests": 30,
+      "max_abs_dchi2_vs_indep": 1.5780096873641014e-06,
+      "max_rel_dchi2_vs_indep": 3.7232249947779766e-10,
+      "max_abs_dA_vs_indep": 1.110120744995946e-06,
+      "max_cap_violation": 5.551115123125783e-17,
+      "nesting_violations": 0,
+      "all_rel_lt_1e8_and_abs_lt_1e5": true
+    },
+    "interval_audit": {
+      "synthetic_diffs": 0,
+      "n_outer_table_checked": 160,
+      "outer_recomp_mismatches": [
+        [
+          "ULENS_0323_Regime1_Secondary_ELL",
+          "l1_HollowBosonStar",
+          "fs1_dc3p84",
+          0.73801,
+          0.738
+        ]
+      ],
+      "pass": false
+    },
+    "anubysia_bit64_audit": {
+      "n_raw": 94,
+      "n_rejected_bit64": 2,
+      "exact_match_acq_bit4096": true,
+      "rejected_times_tcb": [
+        1954.1813,
+        1954.2553
+      ],
+      "n_clean": 92,
+      "n_far_baseline": 62,
+      "sig_floor_pct": 0.8559,
+      "matches_a2_json": true
+    },
+    "epoch_counts_and_parallax": {
+      "ulens_0826_n_clean": 99,
+      "anubysia_n_clean": 92,
+      "ulens_0323_n_clean": 84,
+      "total_clean_epochs": 275,
+      "ulens_0323_n_far": 23,
+      "ulens_0323_sig_stoch_pct": 1.3556,
+      "ulens_0323_max_A_cat_far": 1.01081,
+      "parallax_max_diff_vs_a2": 0.0
+    }
+  },
+  "audit_3_fc_calibration_forensics": {
+    "n_calibration_sets": 14,
+    "total_mc_samples": 1400,
+    "n_zero_spike_q95_cases": 5,
+    "max_q95_recomp_diff": 0.00045000000000250395,
+    "max_cov384_recomp_diff": 0.0,
+    "max_obs_T_recomp_diff": 4.999999999988347e-05,
+    "raw_checks": [
+      {
+        "set": "ULENS_0826_Regime1",
+        "item": "ThinHollowShell_d0.05__xi_1.150",
+        "n_mc": 100,
+        "n_zeros": 100,
+        "q95_recomp": 0.0,
+        "q95_rep": 0.0,
+        "cov384_recomp": 1.0,
+        "cov384_rep": 1.0,
+        "q95_pair_recomp": -61.7761,
+        "q95_pair_rep": -61.7763,
+        "med_pair_recomp": -88.454,
+        "med_pair_rep": -88.4539,
+        "obs_FC_diff": 4e-05,
+        "injected_piE_mag": 0.6805
+      },
+      {
+        "set": "ULENS_0826_Regime1",
+        "item": "ThickHollowShell_d0.35__xi_1.400",
+        "n_mc": 100,
+        "n_zeros": 70,
+        "q95_recomp": 2.8824,
+        "q95_rep": 2.8826,
+        "cov384_recomp": 0.98,
+        "cov384_rep": 0.98,
+        "q95_pair_recomp": -2.4841,
+        "q95_pair_rep": -2.4841,
+        "med_pair_recomp": -12.2145,
+        "med_pair_rep": -12.2147,
+        "obs_FC_diff": 4e-05,
+        "injected_piE_mag": 0.5356
+      },
+      {
+        "set": "ULENS_0826_Regime1",
+        "item": "ThickHollowShell_d0.35__xi_1.800",
+        "n_mc": 100,
+        "n_zeros": 60,
+        "q95_recomp": 2.6664,
+        "q95_rep": 2.6665,
+        "cov384_recomp": 0.98,
+        "cov384_rep": 0.98,
+        "q95_pair_recomp": -14.8236,
+        "q95_pair_rep": -14.8232,
+        "med_pair_recomp": -32.7985,
+        "med_pair_rep": -32.7986,
+        "obs_FC_diff": 2e-05,
+        "injected_piE_mag": 0.8455
+      },
+      {
+        "set": "ULENS_0826_Regime1",
+        "item": "DarkFermiBall_fw1o3__xi_1.260",
+        "n_mc": 100,
+        "n_zeros": 77,
+        "q95_recomp": 2.8812,
+        "q95_rep": 2.8817,
+        "cov384_recomp": 0.98,
+        "cov384_rep": 0.98,
+        "q95_pair_recomp": -14.8773,
+        "q95_pair_rep": -14.8769,
+        "med_pair_recomp": -31.6,
+        "med_pair_rep": -31.6,
+        "obs_FC_diff": 1e-05,
+        "injected_piE_mag": 0.1793
+      },
+      {
+        "set": "ULENS_0826_Regime1",
+        "item": "l1_HollowBosonStar__xi_1.260",
+        "n_mc": 100,
+        "n_zeros": 30,
+        "q95_recomp": 2.8326,
+        "q95_rep": 2.8329,
+        "cov384_recomp": 0.97,
+        "cov384_rep": 0.97,
+        "q95_pair_recomp": -17.1067,
+        "q95_pair_rep": -17.107,
+        "med_pair_recomp": -38.281,
+        "med_pair_rep": -38.2807,
+        "obs_FC_diff": 5e-05,
+        "injected_piE_mag": 0.6544
+      },
+      {
+        "set": "ULENS_0826_Regime2_Cond",
+        "item": "ThinHollowShell_d0.05__xi_1.150",
+        "n_mc": 100,
+        "n_zeros": 100,
+        "q95_recomp": 0.0,
+        "q95_rep": 0.0,
+        "cov384_recomp": 1.0,
+        "cov384_rep": 1.0,
+        "q95_pair_recomp": -126.0501,
+        "q95_pair_rep": -126.0504,
+        "med_pair_recomp": -167.9305,
+        "med_pair_rep": -167.9307,
+        "obs_FC_diff": 1e-05,
+        "injected_piE_mag": 0.1303
+      },
+      {
+        "set": "ULENS_0826_Regime2_Cond",
+        "item": "ThickHollowShell_d0.35__xi_1.150",
+        "n_mc": 100,
+        "n_zeros": 98,
+        "q95_recomp": 0.0,
+        "q95_rep": 0.0,
+        "cov384_recomp": 1.0,
+        "cov384_rep": 1.0,
+        "q95_pair_recomp": -9.8534,
+        "q95_pair_rep": -9.8534,
+        "med_pair_recomp": -49.0375,
+        "med_pair_rep": -49.0376,
+        "obs_FC_diff": 4e-05,
+        "injected_piE_mag": 0.189
+      },
+      {
+        "set": "ULENS_0826_Regime2_Cond",
+        "item": "DarkFermiBall_fw1o3__xi_1.260",
+        "n_mc": 100,
+        "n_zeros": 92,
+        "q95_recomp": 0.4399,
+        "q95_rep": 0.4401,
+        "cov384_recomp": 0.98,
+        "cov384_rep": 0.98,
+        "q95_pair_recomp": -35.2453,
+        "q95_pair_rep": -35.2456,
+        "med_pair_recomp": -59.34,
+        "med_pair_rep": -59.3404,
+        "obs_FC_diff": 1e-05,
+        "injected_piE_mag": 0.1311
+      },
+      {
+        "set": "ULENS_0826_Regime2_Cond",
+        "item": "l1_HollowBosonStar__xi_1.260",
+        "n_mc": 100,
+        "n_zeros": 5,
+        "q95_recomp": 14.1848,
+        "q95_rep": 14.1851,
+        "cov384_recomp": 0.6,
+        "cov384_rep": 0.6,
+        "q95_pair_recomp": -1.137,
+        "q95_pair_rep": -1.1373,
+        "med_pair_recomp": -22.739,
+        "med_pair_rep": -22.7393,
+        "obs_FC_diff": 0.0,
+        "injected_piE_mag": 0.1775
+      },
+      {
+        "set": "Anubysia_Regime1",
+        "item": "ThinHollowShell_d0.05__xi_1.150",
+        "n_mc": 100,
+        "n_zeros": 99,
+        "q95_recomp": 0.0,
+        "q95_rep": 0.0,
+        "cov384_recomp": 0.99,
+        "cov384_rep": 0.99,
+        "q95_pair_recomp": -8.9857,
+        "q95_pair_rep": -8.9861,
+        "med_pair_recomp": -28.6835,
+        "med_pair_rep": -28.6836,
+        "obs_FC_diff": 3e-05,
+        "injected_piE_mag": 0.5196
+      },
+      {
+        "set": "Anubysia_Regime1",
+        "item": "ThickHollowShell_d0.35__xi_1.625",
+        "n_mc": 100,
+        "n_zeros": 68,
+        "q95_recomp": 3.0938,
+        "q95_rep": 3.0936,
+        "cov384_recomp": 0.98,
+        "cov384_rep": 0.98,
+        "q95_pair_recomp": 1.9652,
+        "q95_pair_rep": 1.9655,
+        "med_pair_recomp": -4.922,
+        "med_pair_rep": -4.9219,
+        "obs_FC_diff": 0.0,
+        "injected_piE_mag": 0.4593
+      },
+      {
+        "set": "Anubysia_Regime1",
+        "item": "ThickHollowShell_d0.35__xi_1.800",
+        "n_mc": 100,
+        "n_zeros": 78,
+        "q95_recomp": 2.5829,
+        "q95_rep": 2.5825,
+        "cov384_recomp": 0.97,
+        "cov384_rep": 0.97,
+        "q95_pair_recomp": -0.1564,
+        "q95_pair_rep": -0.1565,
+        "med_pair_recomp": -12.105,
+        "med_pair_rep": -12.105,
+        "obs_FC_diff": 3e-05,
+        "injected_piE_mag": 0.5999
+      },
+      {
+        "set": "Anubysia_Regime1",
+        "item": "DarkFermiBall_fw1o3__xi_1.260",
+        "n_mc": 100,
+        "n_zeros": 100,
+        "q95_recomp": 0.0,
+        "q95_rep": 0.0,
+        "cov384_recomp": 1.0,
+        "cov384_rep": 1.0,
+        "q95_pair_recomp": -6.1872,
+        "q95_pair_rep": -6.1871,
+        "med_pair_recomp": -23.029,
+        "med_pair_rep": -23.0289,
+        "obs_FC_diff": 5e-05,
+        "injected_piE_mag": 0.2175
+      },
+      {
+        "set": "Anubysia_Regime1",
+        "item": "l1_HollowBosonStar__xi_1.260",
+        "n_mc": 100,
+        "n_zeros": 27,
+        "q95_recomp": 5.6872,
+        "q95_rep": 5.6877,
+        "cov384_recomp": 0.92,
+        "cov384_rep": 0.92,
+        "q95_pair_recomp": 3.1498,
+        "q95_pair_rep": 3.1495,
+        "med_pair_recomp": -5.9425,
+        "med_pair_rep": -5.9426,
+        "obs_FC_diff": 3e-05,
+        "injected_piE_mag": 0.5502
+      }
+    ],
+    "forensic_sensitivity": {
+      "Anubysia_R1_ThickShell_1.625_fine50": {
+        "n_mc": 50,
+        "n_zeros": 4,
+        "median": 0.6738,
+        "q95": 4.6575,
+        "max": 12.9981,
+        "cov_at_3p841": 0.9,
+        "frac_ge_obs": 0.02,
+        "obs_T_FC": 8.9195,
+        "excluded_at_95": true
+      },
+      "ULENS0826_R1_ThickShell_1.400_fine50": {
+        "n_mc": 50,
+        "n_zeros": 0,
+        "median": 0.6821,
+        "q95": 3.1324,
+        "max": 3.9397,
+        "cov_at_3p841": 0.96,
+        "frac_ge_obs": 0.0,
+        "obs_T_FC": 12.0239,
+        "excluded_at_95": true
+      },
+      "ULENS0826_R1_ThinShell_1.150_ultrafine20": {
+        "n_mc": 20,
+        "n_zeros": 20,
+        "median": 0.0,
+        "q95": 0.0,
+        "max": 0.0,
+        "cov_at_3p841": 1.0,
+        "frac_ge_obs": 0.0,
+        "obs_T_FC": 190.8351,
+        "excluded_at_95": true
+      },
+      "ULENS0826_R2_l1BS_1.260_fixed_pi_25": {
+        "n_mc": 25,
+        "n_zeros": 1,
+        "median": 5.0352,
+        "q95": 9.6682,
+        "max": 11.6821,
+        "cov_at_3p841": 0.44,
+        "frac_ge_obs": 0.0,
+        "obs_T_FC": 213.1625,
+        "excluded_at_95": true
+      },
+      "ULENS0826_R2_l1BS_1.260_resampled_pi_25": {
+        "n_mc": 25,
+        "n_zeros": 16,
+        "median": 0.0,
+        "q95": 1.8733,
+        "max": 5.7282,
+        "cov_at_3p841": 0.96,
+        "frac_ge_obs": 0.0,
+        "obs_T_FC": 213.1625,
+        "excluded_at_95": true
+      }
+    },
+    "raw_recomp_pass": true
+  },
+  "audit_4_markdown_transcription": {
+    "n_checked_table_values": 365,
+    "n_mismatches": 0,
+    "mismatches": [],
+    "pass": true
+  },
+  "wall_seconds": 112.64
+}

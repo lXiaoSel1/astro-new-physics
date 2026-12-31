@@ -1,0 +1,206 @@
+{
+  "fetched_at_utc": "2026-12-30T07:49:27.648771+00:00",
+  "papers": {
+    "1701.01476": {
+      "id": "1701.01476",
+      "title": "Collisions of Dark Matter Axion Stars with Astrophysical Sources",
+      "authors": [
+        "Joshua Eby",
+        "Madelyn Leembruggen",
+        "Joseph Leeney",
+        "Peter Suranyi",
+        "L.C.R. Wijewardhana"
+      ],
+      "versions_utc": {
+        "v1": "Thu, 5 Jan 2017 21:00:40 UTC",
+        "v2": "Mon, 1 May 2017 18:32:12 UTC"
+      },
+      "v1_utc": "Thu, 5 Jan 2017 21:00:40 UTC",
+      "journal_ref": "JHEP (2017) 2017: 99",
+      "comments": "19 pages, 5 figures. v2: References added, typos corrected",
+      "abstract": "If QCD axions form a large fraction of the total mass of dark matter, then axion stars could be very abundant in galaxies. As a result, collisions with each other, and with other astrophysical bodies, can occur. We calculate the rate and analyze the consequences of three classes of collisions, those occurring between a dilute axion star and: another dilute axion star, an ordinary star, or a neutron star. In all cases we attempt to quantify the most important astrophysical uncertainties; we also pay particular attention to scenarios in which collisions lead to collapse of otherwise stable axion stars, and possible subsequent decay through number changing interactions. Collisions between two axion stars can occur with a high total rate, but the low relative velocity required for collapse to occur leads to a very low total rate of collapses. On the other hand, collisions between an axion star and an ordinary star have a large rate, $\\Gamma_\\odot \\sim 3000$ collisions/year/galaxy, and for sufficiently heavy axion stars, it is plausible that most or all such collisions lead to collapse. We identify in this case a parameter space which has a stable region and a region in which collision triggers collapse, which depend on the axion number ($N$) in the axion star, and a ratio of mass to radius cubed characterizing the ordinary star ($M_s/R_s^3$). Finally, we revisit the calculation of collision rates between axion stars and neutron stars, improving on previous estimates by taking cylindrical symmetry of the neutron star distribution into account. Collapse and subsequent decay through collision processes, if occurring with a significant rate, can affect dark matter phenomenology and the axion star mass distribution.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\1701.01476_source.txt",
+        "size": 70507
+      }
+    },
+    "1604.00669": {
+      "id": "1604.00669",
+      "title": "Nonrelativistic Effective Field Theory for Axions",
+      "authors": [
+        "Eric Braaten",
+        "Abhishek Mohapatra",
+        "Hong Zhang"
+      ],
+      "versions_utc": {
+        "v1": "Sun, 3 Apr 2016 18:48:48 UTC",
+        "v2": "Fri, 2 Dec 2016 21:27:23 UTC"
+      },
+      "v1_utc": "Sun, 3 Apr 2016 18:48:48 UTC",
+      "journal_ref": "Phys. Rev. D 94, 076004 (2016)",
+      "comments": "21 pages, 8 figures, Published Version",
+      "abstract": "Axions can be described by a relativistic field theory with a real scalar field $\\phi$ whose self-interaction potential is a periodic function of $\\phi$. Low-energy axions, such as those produced in the early universe by the vacuum misalignment mechanism, can be described more simply by a nonrelativistic effective field theory with a complex scalar field $\\psi$ whose effective potential is a function of $\\psi^*\\psi$. We determine the coefficients in the expansion of the effective potential to fifth order in $\\psi^*\\psi$ by matching low-energy axion scattering amplitudes. In order to describe a Bose-Einstein condensate of axions that is too dense to expand the effective potential in powers of $\\psi^*\\psi$, we develop a sequence of systematically improvable approximations to the effective potential that include terms of all orders in $\\psi^*\\psi$.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\1604.00669_source.txt",
+        "size": 79918
+      }
+    },
+    "physics/0010058": {
+      "id": "physics/0010058",
+      "title": "Electromagnetic energy penetration in the self-induced transparency regime of relativistic laser-plasma interactions",
+      "authors": [
+        "M. Tushentsov",
+        "F. Cattani",
+        "A. Kim",
+        "D. Anderson",
+        "M. Lisak"
+      ],
+      "versions_utc": {
+        "v1": "Tue, 24 Oct 2000 13:07:15 UTC"
+      },
+      "v1_utc": "Tue, 24 Oct 2000 13:07:15 UTC",
+      "journal_ref": "",
+      "comments": "9 pages, 4 figures, submitted for publication to PRL",
+      "abstract": "Two scenarios for the penetration of relativistically intense laser radiation into an overdense plasma, accessible by self-induced transparency, are presented. For supercritical densities less than 1.5 times the critical one, penetration of laser energy occurs by soliton-like structures moving into the plasma. At higher background densities laser light penetrates over a finite length only, that increases with the incident intensity. In this regime plasma-field structures represent alternating electron layers separated by about half a wavelength by depleted regions.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\physics_0010058_source.txt",
+        "size": 20436
+      }
+    },
+    "1209.3322": {
+      "id": "1209.3322",
+      "title": "Effect of electron heating on self-induced transparency in relativistic intensity laser-plasma interaction",
+      "authors": [
+        "E. Siminos",
+        "M. Grech",
+        "S. Skupin",
+        "T. Schlegel",
+        "V. T. Tikhonchuk"
+      ],
+      "versions_utc": {
+        "v1": "Fri, 14 Sep 2012 20:50:16 UTC",
+        "v2": "Thu, 15 Nov 2012 20:58:26 UTC"
+      },
+      "v1_utc": "Fri, 14 Sep 2012 20:50:16 UTC",
+      "journal_ref": "Phys. Rev. E 86, 056404 (2012)",
+      "comments": "13 pages, 12 figures; fixed some typos and improved discussion of review material",
+      "abstract": "The effective increase of the critical density associated with the interaction of relativistically intense laser pulses with overcritical plasmas, known as self-induced transparency, is revisited for the case of circular polarization. A comparison of particle-in-cell simulations to the predictions of a relativistic cold-fluid model for the transparency threshold demonstrates that kinetic effects, such as electron heating, can lead to a substantial increase of the effective critical density compared to cold-fluid theory. These results are interpreted by a study of separatrices in the single-electron phase space corresponding to dynamics in the stationary fields predicted by the cold-fluid model. It is shown that perturbations due to electron heating exceeding a certain finite threshold can force electrons to escape into the vacuum, leading to laser pulse propagation. The modification of the transparency threshold is linked to the temporal pulse profile, through its effect on electron heating.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\1209.3322_source.txt",
+        "size": 92188
+      }
+    },
+    "2609.28704": {
+      "id": "2609.28704",
+      "title": "Plasma instability splits axion-photon conversion lines",
+      "authors": [
+        "Elizabeth A. Tolman"
+      ],
+      "versions_utc": {
+        "v1": "Wed, 23 Sep 2026 18:39:41 UTC"
+      },
+      "v1_utc": "Wed, 23 Sep 2026 18:39:41 UTC",
+      "journal_ref": "",
+      "comments": "Accepted for publication in Physical Review D; 12 pages, 4 figures",
+      "abstract": "The axion coupling to electromagnetism may leave signatures of uncertain nature in astrophysical spectra; one is thought to be a single line centered at the axion frequency $\\omega = \\sqrt{\\left(m_a c^2/\\hbar\\right)^2 + c^2 k_a^2}$, with $m_a c^2/\\hbar$ the axion Compton frequency and $\\hbar k_a$ its momentum. If a parametric plasma instability is excited, this signature is transformed into a set of lines, which may be proportionally spaced and linearly polarized. A Crab pulsar signal at a frequency near recent cosmological predictions for the axion Compton frequency has some qualitative similarity to this signature, though this similarity is not evidence that the signal is caused by axions.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\2609.28704_source.txt",
+        "size": 56533
+      }
+    },
+    "astro-ph/9605095": {
+      "id": "astro-ph/9605095",
+      "title": "Tidal Stablization of Neutron Stars and White Dwarfs",
+      "authors": [
+        "Dong Lai"
+      ],
+      "versions_utc": {
+        "v1": "Thu, 16 May 1996 01:30:42 UTC"
+      },
+      "v1_utc": "Thu, 16 May 1996 01:30:42 UTC",
+      "journal_ref": "Phys.Rev.Lett. 76 (1996) 4878-4881",
+      "comments": "Revtex, 3 ps figures. Phys. Rev. Letters, in press",
+      "abstract": "What happens to a neutron star or white dwarf near its maximum mass limit when it is brought into a close binary orbit with a companion? Such situation may occur in the progenitors of Type Ia supernovae and in coalescing neutron star binaries. Using an energy variational principle, we show that tidal field reduces the central density of the compact object, making it more stable against radial collapse. For a cold white dwarf, the tidal field increases the maximum stable mass only slightly, but can actually lower the maximum central density by as much as $30\\%$. Thus a white dwarf in a close binary may be more susceptible to general relativistic instability than the instability associated with electron capture and pycronuclear reaction (depending on the white dwarf composition). We analyse the radial stability of neutron star using post-Newtonian approximation with an ideal degenerate neutron gas equation of state. The tidal stablization effect implies that the neutron star in coalescing neutron star-neutron star or neutron star-black hole binaries does not collapse prior to merger or tidal disruption.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\astro-ph_9605095_source.txt",
+        "size": 24659
+      }
+    },
+    "2205.10336": {
+      "id": "2205.10336",
+      "title": "Tidal disruption of solitons in self-interacting ultralight axion dark matter",
+      "authors": [
+        "Noah Glennon",
+        "Ethan O. Nadler",
+        "Nathan Musoke",
+        "Arka Banerjee",
+        "Chanda Prescod-Weinstein",
+        "Risa H. Wechsler"
+      ],
+      "versions_utc": {
+        "v1": "Fri, 20 May 2022 17:45:34 UTC",
+        "v2": "Wed, 6 Jul 2022 16:08:20 UTC"
+      },
+      "v1_utc": "Fri, 20 May 2022 17:45:34 UTC",
+      "journal_ref": "",
+      "comments": "15 pages, 10 figures. This paper was made to be as similar to the PRD version as possible",
+      "abstract": "Ultralight axions (ULAs) are promising dark matter candidates that can have a distinct impact on the formation and evolution of structure on nonlinear scales relative to the cold, collisionless dark matter (CDM) paradigm. However, most studies of structure formation in ULA models do not include the effects of self-interactions, which are expected to arise generically. Here, we study how the tidal evolution of solitons is affected by ULA self-interaction strength and sign. Specifically, using the pseudospectral solver this http URL, we simulate the tidal disruption of self-interacting solitonic cores as they orbit a $10^{11}~M_{\\mathrm{\\odot}}$ Navarro-Frenk-White CDM host halo potential for a range of orbital parameters, assuming a fiducial ULA particle mass of $10^{-22}\\mathrm{eV}$. We find that repulsive (attractive) self-interactions significantly accelerate (decelerate) soliton tidal disruption. We also identify a degeneracy between the self-interaction strength and soliton mass that determines the efficiency of tidal disruption, such that disruption timescales are affected at the $\\sim 50\\%$ level for variations in the dimensionless ULA self-coupling from $\\lambda=-10^{-92}$ to $\\lambda=10^{-92}$.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\2205.10336_source.txt",
+        "size": 132131
+      }
+    },
+    "2612.02768": {
+      "id": "2612.02768",
+      "title": "Collective excitations of ultralight dark matter cores with attractive self-interaction in a baryonic environment",
+      "authors": [
+        "A. Chaika",
+        "K. Korshynska",
+        "L. Salasnich",
+        "A. I. Yakimenko"
+      ],
+      "versions_utc": {
+        "v1": "Tue, 1 Dec 2026 21:04:12 UTC"
+      },
+      "v1_utc": "Tue, 1 Dec 2026 21:04:12 UTC",
+      "journal_ref": "",
+      "comments": "",
+      "abstract": "Attractive self-interactions limit the mass of solitonic cores in ultralight dark matter, and baryons at galactic centers lower this limit. We compute the collective excitations of such cores by solving the Bogoliubov-de Gennes equations self-consistently with the gravitational response, for cores embedded in a static Plummer potential and in its point-mass limit, and compare the spectra with variational estimates. The breathing-mode frequency vanishes at the baryon-shifted collapse threshold. Baryons lift the zero-frequency dipole mode of an isolated core; for a point-like mass, its frequency is set by the baryonic mass and the central density of the core.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\2612.02768_source.txt",
+        "size": 63437
+      }
+    },
+    "2311.14795": {
+      "id": "2311.14795",
+      "title": "Pulsar Nulling and Vacuum Radio Emission from Axion Clouds",
+      "authors": [
+        "Andrea Caputo",
+        "Samuel J. Witte",
+        "Alexander A. Philippov",
+        "Ted Jacobson"
+      ],
+      "versions_utc": {
+        "v1": "Fri, 24 Nov 2023 19:00:00 UTC",
+        "v2": "Mon, 9 Sep 2024 14:29:27 UTC"
+      },
+      "v1_utc": "Fri, 24 Nov 2023 19:00:00 UTC",
+      "journal_ref": "",
+      "comments": "v2: Updated to match the version appearing in PRL. v1: 6 pages, 1 figure, Supplementary Material (7 pages)",
+      "abstract": "Non-relativistic axions can be efficiently produced in in the polar caps of pulsars, resulting in the formation of a dense cloud of gravitationally bound axions. Here, we investigate the interplay between such an axion cloud and the electrodynamics in the pulsar magnetosphere, focusing specifically on the dynamics in the polar caps, where the impact of the axion cloud is expected to be most pronounced. For sufficiently light axions $m_a \\lesssim 10^{-7}$ eV, we show that the axion cloud can occasionally screen the local electric field responsible for particle acceleration and pair production, inducing a periodic nulling of the pulsar&#39;s intrinsic radio emission. At larger axion masses, the small-scale fluctuations in the axion field tend to suppress the back-reaction of the axion on the electrodynamics; however, we point out that the incoherent oscillations of the axion in short-lived regions of vacuum near the neutron star surface can produce a narrow radio line, which provides a complementary source of radio emission to the plasma-resonant emission processes identified in previous work. While this work focuses on the leading order correction to pair production in the magnetosphere, we speculate that there can exist dramatic deviations in the electrodynamics of these systems when the axion back-reaction becomes non-linear.",
+      "source": {
+        "source_type": "tex",
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-6\\evidence\\round4_papers\\2311.14795_source.txt",
+        "size": 108369
+      }
+    }
+  }
+}

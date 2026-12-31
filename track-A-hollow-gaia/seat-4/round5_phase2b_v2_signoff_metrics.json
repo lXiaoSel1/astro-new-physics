@@ -1,0 +1,193 @@
+{
+  "report_sha256": "e11b3321cc7a298c489489679ebaded6ecc6dcef54783db35a6ec9cd2b130fa3",
+  "json_sha256": "886745d3aac5da7ad871acad1dfe567866016d69a584eae8ad3f01d9d7b8bef0",
+  "tot_pts": 1693,
+  "tot_nested_viol": 0,
+  "tot_missing_vecs": 0,
+  "ulens0323_max_A1_pct": 12.9961,
+  "ulens0323_max_A2_pct": 15.0,
+  "has_unclipped94": true,
+  "lake_2017_fixed": true,
+  "banned_hits": [],
+  "fc_rows": 14,
+  "fc_zero_rows": 0,
+  "fc_r2_resampled": "4/4",
+  "fc_issues": [],
+  "max_10dec_reeval_err": 6.681881534120748e-05,
+  "n_high_xi_probes": 9,
+  "n_high_xi_kills": 0,
+  "probes": [
+    {
+      "profile": "ULENS_0826_Regime1_PhotOnly",
+      "xi": 2.4,
+      "label": "0826_R1_dip_vs_dc9",
+      "thresh_ref": 9.0,
+      "a4_chi2": 124.1257,
+      "a4_dPM": 23.8342,
+      "a4_fs": 0.2058,
+      "a4_p": [
+        2399.90836,
+        -2.01084,
+        600.0,
+        -0.00619,
+        -0.01096
+      ],
+      "a2_nearest_xi": 2.4,
+      "a2_nearest_chi2": 124.1257,
+      "kill": false
+    },
+    {
+      "profile": "ULENS_0826_Regime1_PhotOnly",
+      "xi": 2.445,
+      "label": "0826_R1_past_dc25=2.430",
+      "thresh_ref": 25.0,
+      "a4_chi2": 126.7714,
+      "a4_dPM": 26.4799,
+      "a4_fs": 0.2238,
+      "a4_p": [
+        2395.8685,
+        -2.06117,
+        600.0,
+        -0.00881,
+        -0.01349
+      ],
+      "a2_nearest_xi": 2.45,
+      "a2_nearest_chi2": 127.3169,
+      "kill": false
+    },
+    {
+      "profile": "ULENS_0826_Regime1_PhotOnly",
+      "xi": 2.5,
+      "label": "0826_R1_edge_2.50",
+      "thresh_ref": 25.0,
+      "a4_chi2": 140.0185,
+      "a4_dPM": 39.727,
+      "a4_fs": 0.239,
+      "a4_p": [
+        2392.61805,
+        -2.12185,
+        579.27113,
+        -0.0113,
+        -0.01634
+      ],
+      "a2_nearest_xi": 2.5,
+      "a2_nearest_chi2": 140.0185,
+      "kill": false
+    },
+    {
+      "profile": "ULENS_0826_Regime2_Conditional",
+      "xi": 2.4,
+      "label": "0826_R2_prior_kills",
+      "thresh_ref": 25.0,
+      "a4_chi2": 175.7437,
+      "a4_dPM": 75.3584,
+      "a4_fs": 0.2063,
+      "a4_p": [
+        2399.7612,
+        -2.01086,
+        600.0,
+        -0.00621,
+        -0.01102
+      ],
+      "a2_nearest_xi": 2.4,
+      "a2_nearest_chi2": 175.7435,
+      "kill": false
+    },
+    {
+      "profile": "ULENS_0323_Regime1_Secondary_ELL",
+      "xi": 2.25,
+      "label": "0323_R1_past_dc25=2.224",
+      "thresh_ref": 25.0,
+      "a4_chi2": 78.4549,
+      "a4_dPM": 27.6391,
+      "a4_fs": 0.2952,
+      "a4_p": [
+        2943.88984,
+        -1.84037,
+        293.43604,
+        -0.00374,
+        0.09241
+      ],
+      "a2_nearest_xi": 2.25,
+      "a2_nearest_chi2": 78.4549,
+      "kill": false
+    },
+    {
+      "profile": "ULENS_0323_Regime1_Secondary_ELL",
+      "xi": 2.4,
+      "label": "0323_R1_2.40_dip_hunt",
+      "thresh_ref": 25.0,
+      "a4_chi2": 103.9991,
+      "a4_dPM": 53.1833,
+      "a4_fs": 0.351,
+      "a4_p": [
+        2942.80872,
+        -2.00927,
+        228.98682,
+        -0.00378,
+        0.12671
+      ],
+      "a2_nearest_xi": 2.4,
+      "a2_nearest_chi2": 103.9991,
+      "kill": false
+    },
+    {
+      "profile": "Anubysia_Regime1_PhotOnly",
+      "xi": 2.42,
+      "label": "Anu_R1_past_dc6=2.408",
+      "thresh_ref": 6.0,
+      "a4_chi2": 81.2374,
+      "a4_dPM": 6.2001,
+      "a4_fs": 0.2017,
+      "a4_p": [
+        2640.36046,
+        2.03154,
+        587.15441,
+        0.00583,
+        -0.01417
+      ],
+      "a2_nearest_xi": 2.4,
+      "a2_nearest_chi2": 80.4958,
+      "kill": false
+    },
+    {
+      "profile": "Anubysia_Regime1_PhotOnly",
+      "xi": 2.465,
+      "label": "Anu_R1_past_dc9=2.450",
+      "thresh_ref": 9.0,
+      "a4_chi2": 86.3587,
+      "a4_dPM": 11.3213,
+      "a4_fs": 0.2214,
+      "a4_p": [
+        2639.88644,
+        2.08206,
+        560.71452,
+        0.00653,
+        -0.01593
+      ],
+      "a2_nearest_xi": 2.45,
+      "a2_nearest_chi2": 84.0478,
+      "kill": false
+    },
+    {
+      "profile": "Anubysia_Regime2_Conditional",
+      "xi": 2.465,
+      "label": "Anu_R2_past_dc9=2.454",
+      "thresh_ref": 9.0,
+      "a4_chi2": 87.6158,
+      "a4_dPM": 10.6522,
+      "a4_fs": 0.2213,
+      "a4_p": [
+        2639.92437,
+        2.08205,
+        560.83492,
+        0.00654,
+        -0.01594
+      ],
+      "a2_nearest_xi": 2.4625,
+      "a2_nearest_chi2": 87.1974,
+      "kill": false
+    }
+  ],
+  "wall_s": 2.87
+}

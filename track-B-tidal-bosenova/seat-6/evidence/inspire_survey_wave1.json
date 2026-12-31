@@ -1,0 +1,2392 @@
+{
+  "fetched_at_utc": "2026-12-30T05:45:19.135351+00:00",
+  "source": "https://inspirehep.net/api/literature",
+  "queries": {
+    "axion_star_tidal": {
+      "query": "\"axion star\" AND tidal",
+      "total": 7,
+      "returned": 7,
+      "hits": [
+        {
+          "inspire_id": "2781622",
+          "arxiv": "2404.18099",
+          "earliest_date": "2024-04-28",
+          "created_utc": "2024-04-30T03:49:05.316507+00:00",
+          "citation_count": 9,
+          "title": "Wide binary evaporation by dark solitons: implications from the GAIA catalog",
+          "authors": [
+            "Qiu, Qiming",
+            "Gao, Yu",
+            "Tian, Hai-jun",
+            "Wang, Kechen",
+            "Wang, Zihang"
+          ],
+          "journal": "JCAP 02 (2025) 001",
+          "abstract": "An analytic calculation is given for binary star evaporation under the tidal perturbationfrom randomly distributed, spatially extended dark objects. In particular, the Milky Way's widebinary star population is susceptible to such disruption from dark matter solitons of comparableand larger sizes. We identify high-probability `halo-like' wide binaries in GAIA EDR3 withseparations larger than 0.1 parsec. Survival of the farthest-separated candidates will provide anovel gravitational probe to dark "
+        },
+        {
+          "inspire_id": "2724302",
+          "arxiv": "2311.11830",
+          "earliest_date": "2023-11-20",
+          "created_utc": "2023-11-21T03:44:29.629854+00:00",
+          "citation_count": 12,
+          "title": "Tidal Love numbers of axion stars",
+          "authors": [
+            "Chen, Jun-Ru",
+            "Huang, Long-Xing",
+            "Zhao, Li",
+            "Wang, Yong-Qiang"
+          ],
+          "journal": "Phys.Rev.D 109 (2024) 104078",
+          "abstract": "We investigate spherically symmetric axion stars with minimal coupling between a complex scalar field and gravity in a tidal environment. Tidal perturbations are treated as linear, and we calculate the tidal Love numbers for axion stars. The results show that the electric Love numbers of axion stars are positive, while the magnetic Love numbers are negative on the stable branch. The electric tidal Love numbers are much larger than the magnetic ones on the Newtonian stable branch, but only slight"
+        },
+        {
+          "inspire_id": "2662618",
+          "arxiv": "2305.15752",
+          "earliest_date": "2023-05-25",
+          "created_utc": "2023-05-26T02:50:32.529771+00:00",
+          "citation_count": 18,
+          "title": "Axion stars in MGD background",
+          "authors": [
+            "Casadio, R.",
+            "da Rocha, R."
+          ],
+          "journal": "Eur.Phys.J.C 83 (2023) 537",
+          "abstract": "The minimal geometric deformation (MGD) paradigm is here employed to survey axion stars on fluid branes. The finite value of the brane tension provides beyond-general relativity corrections to the density, compactness, radius, and asymptotic limit of the gravitational mass function of axion stars, in a MGD background. The brane tension also enhances the effective range and magnitude of the axion field coupled to gravity. MGD axion stars are compatible to mini-massive compact halo objects for alm"
+        },
+        {
+          "inspire_id": "2155831",
+          "arxiv": "2209.11700",
+          "earliest_date": "2022-09-23",
+          "created_utc": "2022-09-26T02:46:25.389173+00:00",
+          "citation_count": 4,
+          "title": "Radiation from axion star-neutron star binaries with a tilted rotation axis in the presence of plasma",
+          "authors": [
+            "Kyriazis, A."
+          ],
+          "journal": "JHEP 11 (2022) 014",
+          "abstract": "We investigate the form of the radiation emitted by an axion star-neutron star binary using a f(r) = sech(r/R) profile for the axion star. Our analysis takes into account the co-rotating plasma of the neutron star. We find that there is significant enhancement to the radiated power if the neutron star’s spin is tilted towards the plane of the axion star-neutron star orbit, compared to the case where it is perpendicular. We also examine whether the neutron star’s co-rotating plasma can play a rol"
+        },
+        {
+          "inspire_id": "2094013",
+          "arxiv": "2206.04619",
+          "earliest_date": "2022-06-09",
+          "created_utc": "2022-06-10T03:26:49.508555+00:00",
+          "citation_count": 32,
+          "title": "A self-consistent wave description of axion miniclusters and their survival in the galaxy",
+          "authors": [
+            "Dandoy, Virgile",
+            "Schwetz, Thomas",
+            "Todarello, Elisa"
+          ],
+          "journal": "JCAP 09 (2022) 081",
+          "abstract": "We present a solution of the Schrödinger-Poisson system based on the WKB ansatz for the wave function. In this way we obtain a description of a gravitationally bound clump of axion dark matter by a superposition of energy eigenstates with random phases. It can be applied to any self-consistent pair of radial density distribution and phase space density f(E) related by Eddington's formula. We adopt this as a model for axion miniclusters in our galaxy and use it to study the mass loss due to a sta"
+        },
+        {
+          "inspire_id": "1609430",
+          "arxiv": "1707.03310",
+          "earliest_date": "2017-07-11",
+          "created_utc": "2017-07-12T00:00:00+00:00",
+          "citation_count": 175,
+          "title": "Structure formation and microlensing with axion miniclusters",
+          "authors": [
+            "Fairbairn, Malcolm",
+            "Marsh, David J. E.",
+            "Quevillon, Jérémie",
+            "Rozier, Simon"
+          ],
+          "journal": "Phys.Rev.D 97 (2018) 083502",
+          "abstract": "If the symmetry breaking responsible for axion dark matter production occurs during the radiation-dominated epoch in the early Universe, then this produces large amplitude perturbations that collapse into dense objects known as axion miniclusters. The characteristic minicluster mass, M0, is set by the mass inside the horizon when axion oscillations begin. For the QCD axion M0∼10-10  M⊙, however, for an axionlike particle, M0 can approach M⊙ or higher. Using the Press-Schechter formalism we compu"
+        },
+        {
+          "inspire_id": "1410770",
+          "arxiv": "1512.06245",
+          "earliest_date": "2015-12-19",
+          "created_utc": "2015-12-22T00:00:00+00:00",
+          "citation_count": 9,
+          "title": "FRBs and dark matter axions",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "()",
+          "abstract": "We have proposed a model of a progenitor of fast radio bursts (FRBs): The FRBs are emitted by electrons in atmospheres of neutron stars when neutron stars collide with dark matter axion stars. We reexamine the model by taking account of the tidal forces of the neutron stars. The axion stars are distorted by the forces so that they become like long sticks when they are close to the neutron stars. Although the tidal forces fairly distort the axion stars, our model is still consistent with present "
+        }
+      ]
+    },
+    "boson_star_tidal_collapse": {
+      "query": "\"boson star\" AND tidal AND (collapse OR disruption OR resonance OR heating)",
+      "total": 6,
+      "returned": 6,
+      "hits": [
+        {
+          "inspire_id": "3143537",
+          "arxiv": "2604.08679",
+          "earliest_date": "2026-04-09",
+          "created_utc": "2026-04-13T04:10:38.084200+00:00",
+          "citation_count": 56,
+          "title": "Tidal Response of Compact Objects",
+          "authors": [
+            "Chakraborty, Sumanta",
+            "Pani, Paolo"
+          ],
+          "journal": "()",
+          "abstract": "The tidal response of compact objects provides a powerful probe of their internal structure and of the surrounding gravitational field. We provide a comprehensive and unified overview of tidal effects in black holes, neutron stars, and exotic compact objects, with emphasis on both static and dynamical responses to external fields, encoded in Love numbers and dissipation numbers. We discuss the vanishing of static bosonic Love numbers for black holes in vacuum General Relativity, their modificati"
+        },
+        {
+          "inspire_id": "3141811",
+          "arxiv": "2604.06312",
+          "earliest_date": "2026-04-07",
+          "created_utc": "2026-04-09T04:14:46.414113+00:00",
+          "citation_count": 10,
+          "title": "Black hole–boson star binaries: Gravitational wave signals and tidal disruption",
+          "authors": [
+            "Marks, Gareth Arturo",
+            "Staelens, Seppe J.",
+            "Sperhake, Ulrich"
+          ],
+          "journal": "Phys.Rev.D 114 (2026) 084016",
+          "abstract": "We present a detailed, fully nonlinear study of binary systems involving one black hole and one boson star, considering the effects of both a quartic self-interaction and a solitonic potential for the scalar field. First, we show the importance of using initial data for which the boson star is in an equilibrated configuration to obtain accurate gravitational waveforms and discuss methods to further improve constraint violations in the initial data. We then present a series of head-on collisions,"
+        },
+        {
+          "inspire_id": "2901213",
+          "arxiv": "2503.12263",
+          "earliest_date": "2025-03-15",
+          "created_utc": "2025-03-18T04:51:07.629334+00:00",
+          "citation_count": 681,
+          "title": "The Science of the Einstein Telescope",
+          "authors": [
+            "Abac, Adrian",
+            "Abramo, Raul",
+            "Albanesi, Simone",
+            "Albertini, Angelica",
+            "Agapito, Alessandro"
+          ],
+          "journal": "JCAP 03 (2026) 081",
+          "abstract": "Einstein Telescope (ET) is the European project for a gravitational-wave (GW) observatory of third-generation. In this paper we present a comprehensive discussion of its science objectives, providing state-of-the-art predictions for the capabilities of ET in both geometries currently under consideration, a single-site triangular configuration or two L-shaped detectors. We discuss the impact that ET will have on domains as broad and diverse as fundamental physics, cosmology, early Universe, astro"
+        },
+        {
+          "inspire_id": "1729256",
+          "arxiv": "1904.05363",
+          "earliest_date": "2019-04-10",
+          "created_utc": "2019-04-12T00:00:00+00:00",
+          "citation_count": 1333,
+          "title": "Testing the nature of dark compact objects: a status report",
+          "authors": [
+            "Cardoso, Vitor",
+            "Pani, Paolo"
+          ],
+          "journal": "Living Rev.Rel. 22 (2019) 4",
+          "abstract": "Very compact objects probe extreme gravitational fields and may be the key to understand outstanding puzzles in fundamental physics. These include the nature of dark matter, the fate of spacetime singularities, or the loss of unitarity in Hawking evaporation. The standard astrophysical description of collapsing objects tells us that massive, dark and compact objects are black holes. Any observation suggesting otherwise would be an indication of beyond-the-standard-model physics. Null results str"
+        },
+        {
+          "inspire_id": "1718590",
+          "arxiv": "1902.01723",
+          "earliest_date": "2019-02-05",
+          "created_utc": "2019-02-06T00:00:00+00:00",
+          "citation_count": 78,
+          "title": "Probing the nature of central objects in extreme-mass-ratio inspirals with gravitational waves",
+          "authors": [
+            "Datta, Sayak",
+            "Bose, Sukanta"
+          ],
+          "journal": "Phys.Rev.D 99 (2019) 084001",
+          "abstract": "We extend the work of Ryan [F. Ryan, Phys. Rev. D 52, 5707 (1995), PRVDAQ0556-282110.1103/PhysRevD.52.5707F. Ryan, Phys. Rev. D 56, 1845 (1997)PRVDAQ0556-282110.1103/PhysRevD.56.1845.] on mapping the spacetime of the central object of an extreme mass-ratio inspiral (EMRI) by using gravitational waves emitted by the system, which may be observed in future missions such as LISA. Whether the central object is a black hole or not can be probed by observing the phasing of these waves, which carry inf"
+        },
+        {
+          "inspire_id": "1341250",
+          "arxiv": "1501.06570",
+          "earliest_date": "2015",
+          "created_utc": "2015-01-28T00:00:00+00:00",
+          "citation_count": 1174,
+          "title": "Superradiance",
+          "authors": [
+            "Brito, Richard",
+            "Cardoso, Vitor",
+            "Pani, Paolo"
+          ],
+          "journal": "Lect.Notes Phys. 906 (2015) pp.1",
+          "abstract": "Superradiance is a radiation enhancement process that involves dissipative systems. With a 60 year-old history, superradiance has played a prominent role in optics, quantum mechanics and especially in relativity and astrophysics. In General Relativity, black-hole superradiance is permitted by the ergoregion, that allows for energy, charge and angular momentum extraction from the vacuum, even at the classical level. Stability of the spacetime is enforced by the event horizon, where negative energ"
+        }
+      ]
+    },
+    "bosenova_all": {
+      "query": "bosenova AND (axion OR \"boson star\" OR soliton OR \"fast radio burst\" OR tidal)",
+      "total": 11,
+      "returned": 11,
+      "hits": [
+        {
+          "inspire_id": "3110993",
+          "arxiv": null,
+          "earliest_date": "2026-01-13",
+          "created_utc": "2026-01-26T11:24:36.134527+00:00",
+          "citation_count": 0,
+          "title": "Gravitational wave signatures of dark matter environments",
+          "authors": [
+            "Machet, Ludovico"
+          ],
+          "journal": "(2026)",
+          "abstract": "Gravitational wave observations opened an exciting new window to study the gravitational Universe. Direct detections of black holes and neutron stars are revealing the dynamics of compact objects and are likely to improve our understanding of gravity in the strong-field regime. To properly interpret these signals, the potential influence of matter surrounding their source has to be evaluated. This work explores how matter effects modify the properties of gravitational wave sources, focusing on a"
+        },
+        {
+          "inspire_id": "2962460",
+          "arxiv": "2508.14535",
+          "earliest_date": "2025-08-20",
+          "created_utc": "2025-08-21T04:12:21.002205+00:00",
+          "citation_count": 6,
+          "title": "Axion star bosenova in axion miniclusters",
+          "authors": [
+            "Wang, Zihang",
+            "Gao, Yu"
+          ],
+          "journal": "Phys.Dark Univ. 52 (2026) 102290",
+          "abstract": "Axionic dark matter can form structures known as miniclusters that host an axion star at their center. The axion star feeds on the host, and the axion star mass may grow beyond its stability limit, leading to a potential bosenova. Since a dilute axion star has a stable mass limit only when self-interaction is considered, we include axion self-interaction effects in this paper, and specify the condition for bosenova in the QCD axion and temperature-independent axion-like particle parameter spaces"
+        },
+        {
+          "inspire_id": "2818752",
+          "arxiv": "2408.08349",
+          "earliest_date": "2024-08-15",
+          "created_utc": "2024-08-19T04:10:04.885453+00:00",
+          "citation_count": 47,
+          "title": "Self-interacting axion clouds around rotating black holes in binary systems",
+          "authors": [
+            "Takahashi, Takuya",
+            "Omiya, Hidetoshi",
+            "Tanaka, Takahiro"
+          ],
+          "journal": "Phys.Rev.D 110 (2024) 104038",
+          "abstract": "Superradiant instability can form clouds around rotating black holes (BHs) composed of ultralight bosonic fields, such as axions. A BH with such a cloud in a binary system exhibits rich phenomena, and gravitational waves from the BH merger provide a means to probe axions. For the first time, we study the evolution of axion clouds in a binary system during the inspiral phase, including axion self-interaction effects. When the self-interaction is significant, unlike in the negligible case, two typ"
+        },
+        {
+          "inspire_id": "2799263",
+          "arxiv": "2406.10337",
+          "earliest_date": "2024-06-14",
+          "created_utc": "2024-06-18T03:51:54.063545+00:00",
+          "citation_count": 84,
+          "title": "Getting more out of black hole superradiance: a statistically rigorous approach to ultralight boson constraints from black hole spin measurements",
+          "authors": [
+            "Hoof, Sebastian",
+            "Marsh, David J.E.",
+            "Sisk-Reynés, Júlia",
+            "Matthews, James H.",
+            "Reynolds, Christopher"
+          ],
+          "journal": "Mon.Not.Roy.Astron.Soc. 546 (2026) staf1564",
+          "abstract": "Black hole (BH) superradiance can provide strong constraints on the properties of ultralight bosons (ULBs). While most of the previous work has focused on the theoretical predictions. Here, we investigate the most suitable statistical framework to constrain ULB masses and self-interactions using BH spin measurements. We argue that a Bayesian approach based on a simple time-scales analysis provides a clear statistical interpretation, deals with limitations regarding the reproducibility of existin"
+        },
+        {
+          "inspire_id": "2776399",
+          "arxiv": "2404.07908",
+          "earliest_date": "2024-04-11",
+          "created_utc": "2024-04-12T03:49:42.336668+00:00",
+          "citation_count": 26,
+          "title": "Distributions and collision rates of ALP stars in the Milky Way",
+          "authors": [
+            "Maseizik, Dennis",
+            "Sigl, Günter"
+          ],
+          "journal": "Phys.Rev.D 110 (2024) 083015",
+          "abstract": "We apply current analytical knowledge on the characteristic mass and linear evolution of miniclusters down to redshift <math display=\"inline\"><mi>z</mi><mo>=</mo><mn>0</mn></math> to the hypothetical minicluster distribution of the Milky Way. Using the mass-radius relation and a core-halo relation for stable soliton solutions composed of axionlike particles (ALPs), we connect the galactic minicluster mass distribution to that of their ALP star cores. We consider different temperature evolutions "
+        },
+        {
+          "inspire_id": "2672901",
+          "arxiv": "2306.16468",
+          "earliest_date": "2023-06-28",
+          "created_utc": "2023-06-30T02:48:07.417581+00:00",
+          "citation_count": 30,
+          "title": "Detection of bosenovae with quantum sensors on Earth and in space",
+          "authors": [
+            "Arakawa, Jason",
+            "Eby, Joshua",
+            "Safronova, Marianna S.",
+            "Takhistov, Volodymyr",
+            "Zaheer, Muhammad H."
+          ],
+          "journal": "Phys.Rev.D 110 (2024) 075007",
+          "abstract": "In a broad class of theories, the accumulation of ultralight dark matter (ULDM) with particles of mass <math display=\"inline\"><msup><mn>10</mn><mrow><mo>-</mo><mn>22</mn></mrow></msup><mtext> </mtext><mtext> </mtext><mi>eV</mi><mo>&lt;</mo><msub><mi>m</mi><mi>ϕ</mi></msub><mo>&lt;</mo><mn>1</mn><mtext> </mtext><mtext> </mtext><mi>eV</mi></math> leads to the formation of long-lived bound states known as boson stars. When the ULDM exhibits self-interactions, prodigious bursts of energy carried by "
+        },
+        {
+          "inspire_id": "2670835",
+          "arxiv": "2306.12477",
+          "earliest_date": "2023-06-21",
+          "created_utc": "2023-06-23T02:49:47.081183+00:00",
+          "citation_count": 94,
+          "title": "A generic formation mechanism of ultralight dark matter solar halos",
+          "authors": [
+            "Budker, Dmitry",
+            "Eby, Joshua",
+            "Gorghetto, Marco",
+            "Jiang, Minyuan",
+            "Perez, Gilad"
+          ],
+          "journal": "JCAP 12 (2023) 021",
+          "abstract": "As-yet undiscovered light bosons may constitute all or part of the dark matter (DM) of our Universe, and are expected to have (weak) self-interactions. We show that the quartic self-interactions generically induce the capture of dark matter from the surrounding halo by external gravitational potentials such as those of stars, including the Sun. This leads to the subsequent formation of dark matter bound states supported by such external potentials, resembling gravitational atoms (e.g. a solar ha"
+        },
+        {
+          "inspire_id": "2593622",
+          "arxiv": "2211.13237",
+          "earliest_date": "2022-11-23",
+          "created_utc": "2022-11-28T05:42:39.762944+00:00",
+          "citation_count": 36,
+          "title": "Maximum mass of relativistic self-gravitating Bose-Einstein condensates with repulsive or attractive <math display=\"inline\"><mo stretchy=\"false\">|</mo><mi>φ</mi><msup><mo stretchy=\"false\">|</mo><mn>4</mn></msup></math> self-interaction",
+          "authors": [
+            "Chavanis, Pierre-Henri"
+          ],
+          "journal": "Phys.Rev.D 107 (2023) 103503",
+          "abstract": "We derive an approximate analytical expression of the maximum mass of relativistic self-gravitating Bose-Einstein condensates with repulsive or attractive <math display=\"inline\"><mo stretchy=\"false\">|</mo><mi>φ</mi><msup><mo stretchy=\"false\">|</mo><mn>4</mn></msup></math> self-interaction. This expression interpolates between the general relativistic maximum mass of noninteracting bosons stars, the general relativistic maximum mass of bosons stars with a repulsive self-interaction in the Thomas-"
+        },
+        {
+          "inspire_id": "1657937",
+          "arxiv": "1802.10085",
+          "earliest_date": "2018-02-27",
+          "created_utc": "2018-03-01T00:00:00+00:00",
+          "citation_count": 42,
+          "title": "Relativistic collapse of axion stars",
+          "authors": [
+            "Michel, Florent",
+            "Moss, Ian G."
+          ],
+          "journal": "Phys.Lett.B 785 (2018) 9",
+          "abstract": "We study the gravitational collapse of axion dark matter in null coordinates, assuming spherical symmetry. Compared with previous studies, we use a simpler numerical scheme which can run, for relevant parameters, in a few minutes or less on a desktop computer. We use it to accurately determine the domains of parameter space in which the axion field forms a black hole, an axion star or a relativistic Bosenova."
+        },
+        {
+          "inspire_id": "1631140",
+          "arxiv": "1710.06268",
+          "earliest_date": "2017-10-10",
+          "created_utc": "2017-10-18T00:00:00+00:00",
+          "citation_count": 144,
+          "title": "Phase transitions between dilute and dense axion stars",
+          "authors": [
+            "Chavanis, Pierre-Henri"
+          ],
+          "journal": "Phys.Rev.D 98 (2018) 023009",
+          "abstract": "We study the nature of phase transitions between dilute and dense axion stars interpreted as self-gravitating Bose-Einstein condensates. We develop a Newtonian model based on the Gross-Pitaevskii-Poisson equations for a complex scalar field with a self-interaction potential V(|ψ|2) involving an attractive |ψ|4 term and a repulsive |ψ|6 term. Using a Gaussian Ansatz for the wave function, we analytically obtain the mass-radius relation of dilute and dense axion stars for arbitrary values of the s"
+        },
+        {
+          "inspire_id": "1635197",
+          "arxiv": null,
+          "earliest_date": "2017-04-24",
+          "created_utc": "2017-11-09T00:00:00+00:00",
+          "citation_count": 0,
+          "title": "Phenomenology and Astrophysics of Gravitationally-Bound Condensates of Axion-Like Particles",
+          "authors": [
+            "Eby, Joshua Armstrong"
+          ],
+          "journal": "()",
+          "abstract": "Light, spin-0 particles are ubiquitous in theories of physics beyond the Standard Model, and many of these make good candidates for the identity of dark matter. One very well-motivated candidate of this type is the axion. Due to their small mass and adherence to Bose statistics, axions can coalesce into heavy, gravitationally-bound condensates known as boson stars, also known as axion stars (in particular). In this work, we outline our recent progress in attempts to determine the properties of a"
+        }
+      ]
+    },
+    "bosenova_periodic_repeated": {
+      "query": "bosenova AND (repeated OR periodic OR recurrent OR cyclic OR episodic OR multiple OR train)",
+      "total": 4,
+      "returned": 4,
+      "hits": [
+        {
+          "inspire_id": "2753903",
+          "arxiv": "2402.00100",
+          "earliest_date": "2024-01-31",
+          "created_utc": "2024-02-02T03:41:23.950505+00:00",
+          "citation_count": 27,
+          "title": "Diffuse Axion Background",
+          "authors": [
+            "Eby, Joshua",
+            "Takhistov, Volodymyr"
+          ],
+          "journal": "()",
+          "abstract": "Relativistic axions can be readily produced in a broad variety of transient sources, such as axion star bosenova explosions, supernovae or even evaporating primordial black holes. We develop a general framework describing the resulting persistent diffuse axion background (D$a$B) due to accumulated axions from historic transient events. We derive strong constraints on the D$a$B flux from light axions $m\\lesssim 10^{-3}\\,{\\rm eV}$ emitted from sources with energies $\\omega \\gtrsim{\\rm MeV}$ consid"
+        },
+        {
+          "inspire_id": "2692988",
+          "arxiv": null,
+          "earliest_date": "2023",
+          "created_utc": "2023-09-04T05:42:34.576900+00:00",
+          "citation_count": 0,
+          "title": "Black hole superradiance of self-interacting scalar particles",
+          "authors": [
+            "Simon, Olivier"
+          ],
+          "journal": "(2023)",
+          "abstract": "Black hole superradiance is a powerful probe of light, weakly-coupled hidden sector particles. Many candidate particles, such as axions, generically have self-interactions that can influence the evolution of the superradiant instability. As pointed out in [1] in the context of a toy model, much of the existing literature on spin-0 superradiance does not take into account the most important self- interaction-induced processes. These processes lead to energy exchange between quasi-bound levels and"
+        },
+        {
+          "inspire_id": "2176005",
+          "arxiv": "2211.01949",
+          "earliest_date": "2022-11-03",
+          "created_utc": "2022-11-04T06:57:36.247518+00:00",
+          "citation_count": 63,
+          "title": "Impact of multiple modes on the evolution of self-interacting axion condensate around rotating black holes",
+          "authors": [
+            "Omiya, Hidetoshi",
+            "Takahashi, Takuya",
+            "Tanaka, Takahiro",
+            "Yoshino, Hirotaka"
+          ],
+          "journal": "JCAP 06 (2023) 016",
+          "abstract": "Ultra-light particles, such as axions, form a macroscopic condensate around a highly spinning black hole by the superradiant instability. Due to its macroscopic nature, the condensate opens the possibility of detecting the axion through gravitational wave observations. However, the precise evolution of the condensate must be known for the actual detection. For future observation, we numerically study the influence of the self-interaction, especially interaction between different modes, on the ev"
+        },
+        {
+          "inspire_id": "1832641",
+          "arxiv": "2011.11646",
+          "earliest_date": "2020-11-23",
+          "created_utc": "2020-11-25T00:00:00+00:00",
+          "citation_count": 349,
+          "title": "Black hole superradiance of self-interacting scalar fields",
+          "authors": [
+            "Baryakhtar, Masha",
+            "Galanis, Marios",
+            "Lasenby, Robert",
+            "Simon, Olivier"
+          ],
+          "journal": "Phys.Rev.D 103 (2021) 095019",
+          "abstract": "Black hole superradiance is a powerful probe of light, weakly-coupled hidden sector particles. Many candidate particles, such as axions, generically have self-interactions that can influence the evolution of the superradiant instability. Much of the existing literature on spin-0 superradiance does not take into account the most important self-interaction-induced processes. These processes lead to energy exchange between quasi-bound levels and particle emission to infinity; for large self-couplin"
+        }
+      ]
+    },
+    "axion_star_collapse_2022_2026": {
+      "query": "\"axion star\" AND (collapse OR bosenova OR axinova) AND de >= 2022",
+      "total": 19,
+      "returned": 19,
+      "hits": [
+        {
+          "inspire_id": "3217591",
+          "arxiv": "2610.33549",
+          "earliest_date": "2026-10-16",
+          "created_utc": "2026-10-22T14:40:30.792991+00:00",
+          "citation_count": 0,
+          "title": "Catastrophe structure and stability of axion stars",
+          "authors": [
+            "Kusmartsev, Fedor V.",
+            "Beek, Joudy J. F.",
+            "Hughes, Jack C. M."
+          ],
+          "journal": "Phys.Rev.D 114 (2026) 083032",
+          "abstract": "Axion stars, which are self-gravitating Bose-Einstein condensates of QCD axions or axionlike particles, are compelling dark-matter candidates whose stability controls their cosmological and astrophysical impact. We develop a unified framework for axion-star stability that combines a nonrelativistic Schrödinger-Poisson description with catastrophe theory. Starting from the Einstein-Klein-Gordon theory with a periodic axion potential, we derive the effective equations of motion and conserved quant"
+        },
+        {
+          "inspire_id": "3150831",
+          "arxiv": "2605.00103",
+          "earliest_date": "2026-04-30",
+          "created_utc": "2026-05-04T04:05:25.815346+00:00",
+          "citation_count": 7,
+          "title": "Preinflationary QCD axion stars after moduli domination",
+          "authors": [
+            "Hardy, Edward",
+            "Sánchez González, Noelia",
+            "Stubbs, Henry",
+            "Tranchedone, Lorenzo"
+          ],
+          "journal": "Phys.Rev.D 113 (2026) 115052",
+          "abstract": "The growth of adiabatic density perturbations during an era of early matter domination induces <math display=\"inline\"><mi mathvariant=\"script\">O</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></math> fluctuations in preinflationary QCD axion dark matter across a broad, string-theory-motivated parameter space. Remarkably, at <math display=\"inline\"><mi mathvariant=\"normal\">Λ</mi><mi>CDM</mi></math> matter-radiation equality the scale of these perturbations coincides with the q"
+        },
+        {
+          "inspire_id": "3082932",
+          "arxiv": null,
+          "earliest_date": "2025-10-15",
+          "created_utc": "2025-11-14T12:28:05.059579+00:00",
+          "citation_count": 0,
+          "title": "Astrophysical Signatures from small-scale Structure of Axion Dark Matter",
+          "authors": [
+            "Maseizik, Dennis"
+          ],
+          "journal": "(2025)",
+          "abstract": "Axions are weakly interacting pseudo-scalar particles originally motivated by the Peccei-Quinn solution of the strong CP problem of QCD. In the context of cosmology, axions provide a compelling solution to explain the missing dark matter in the standard model of the universe. When the cosmic axion field is established after the inflationary epoch as assumed in this work, the resulting fluctuations in the axion matter density source the formation of compact structures. On small scales, these stru"
+        },
+        {
+          "inspire_id": "2962460",
+          "arxiv": "2508.14535",
+          "earliest_date": "2025-08-20",
+          "created_utc": "2025-08-21T04:12:21.002205+00:00",
+          "citation_count": 6,
+          "title": "Axion star bosenova in axion miniclusters",
+          "authors": [
+            "Wang, Zihang",
+            "Gao, Yu"
+          ],
+          "journal": "Phys.Dark Univ. 52 (2026) 102290",
+          "abstract": "Axionic dark matter can form structures known as miniclusters that host an axion star at their center. The axion star feeds on the host, and the axion star mass may grow beyond its stability limit, leading to a potential bosenova. Since a dilute axion star has a stable mass limit only when self-interaction is considered, we include axion self-interaction effects in this paper, and specify the condition for bosenova in the QCD axion and temperature-independent axion-like particle parameter spaces"
+        },
+        {
+          "inspire_id": "2959644",
+          "arxiv": "2508.08371",
+          "earliest_date": "2025-08-11",
+          "created_utc": "2025-08-13T04:12:42.591209+00:00",
+          "citation_count": 6,
+          "title": "Radio Killed the Axion Star: Constraining Axion Properties with Radio Telescopes",
+          "authors": [
+            "Fox, Patrick J.",
+            "Weiner, Neal",
+            "Xiao, Huangyu"
+          ],
+          "journal": "Phys.Rev.D 113 (2026) 055038",
+          "abstract": "Axion dark matter or any ultralight bosonic dark matter can go through Bose-Einstein condensation due to the large phase density, leading to the formation of axion stars or solitons in dark matter halo centers. The formation rate is enhanced in the presence of the substructures expected in the postinflationary scenario for the QCD axion or axionlike particles. An axion star will continue to grow until a critical mass is reached, after which it collapses and then explodes, with the emission of re"
+        },
+        {
+          "inspire_id": "2920058",
+          "arxiv": null,
+          "earliest_date": "2025-03-20",
+          "created_utc": "2025-05-12T15:48:54.984454+00:00",
+          "citation_count": 2,
+          "title": "Editorial: Scalar fields and the dark universe",
+          "authors": [
+            "Matos, Tonatiuh",
+            "Urena-Lopez, Luis"
+          ],
+          "journal": "Front.Astron.Space Sci. 12 (2025) 1589644",
+          "abstract": "A review of the basic results on the Bose-Einstein condensate dark matter model by Pierre-Henri Chavanis. This is a review of the Bose-Einstein condensate dark matter (BECDM) model is well-written and covers a broad range of key aspects of the theory. It provides a thorough overview of the BECDM model, including its coreenvelope structure, the role of the Gross-Pitaevskii-Poisson (GPP) equations, and its potential to address the core-cusp problem of the cold dark matter (CDM) model. The discussi"
+        },
+        {
+          "inspire_id": "2840923",
+          "arxiv": "2410.13082",
+          "earliest_date": "2024-10-16",
+          "created_utc": "2024-10-18T04:19:24.072679+00:00",
+          "citation_count": 7,
+          "title": "Detectability of accretion-induced bosenovae in the Milky Way",
+          "authors": [
+            "Maseizik, Dennis",
+            "Eby, Joshua",
+            "Seong, Hyeonseok",
+            "Sigl, Günter"
+          ],
+          "journal": "Phys.Rev.D 111 (2025) 063017",
+          "abstract": "We estimate collapse rates of axion stars in our galaxy based on the axion minicluster mass function of the Milky Way dark matter halo. We consider axionlike particles (ALP) with different temperature evolution of the axion mass, including the QCD axion with <math display=\"inline\"><msub><mi>m</mi><mi>a</mi></msub><mo>=</mo><mn>50</mn><mtext> </mtext><mtext> </mtext><mi mathvariant=\"normal\">μ</mi><mi>eV</mi></math>. Combining estimates for the present-day axion star mass function from our previou"
+        },
+        {
+          "inspire_id": "2826317",
+          "arxiv": "2409.05120",
+          "earliest_date": "2024-09-08",
+          "created_utc": "2024-09-10T04:38:43.474363+00:00",
+          "citation_count": 9,
+          "title": "Novel standard candle: Collapsing axion stars",
+          "authors": [
+            "Di, Haoran",
+            "Shao, Lijing",
+            "Yi, Zhu",
+            "Kong, Shi-Bei"
+          ],
+          "journal": "Phys.Rev.D 110 (2024) 103031",
+          "abstract": "The Hubble constant, <math display=\"inline\"><msub><mi>H</mi><mn>0</mn></msub></math>, is a crucial parameter in cosmology. However, various cosmic observations have produced differing posterior values for <math display=\"inline\"><msub><mi>H</mi><mn>0</mn></msub></math>, resulting in what is referred to as the <math display=\"inline\"><msub><mi>H</mi><mn>0</mn></msub></math> tension. To resolve this discrepancy, utilizing other cosmological probes to constrain <math display=\"inline\"><msub><mi>H</mi>"
+        },
+        {
+          "inspire_id": "2796086",
+          "arxiv": "2406.04901",
+          "earliest_date": "2024-06-07",
+          "created_utc": "2024-06-10T03:43:01.458961+00:00",
+          "citation_count": 20,
+          "title": "Exotic Compact Objects: A Recent Numerical-Relativity Perspective",
+          "authors": [
+            "Bezares, Miguel",
+            "Sanchis-Gual, Nicolas"
+          ],
+          "journal": "(2025) 619",
+          "abstract": "Beyond black holes and neutron stars, new hypothetical compact objects have been proposed as potential astrophysical entities. In general, their properties have not yet been fully explored or understood, nor has it been proven whether or not they exist in nature. They are the so-called exotic compact objects, theoretical equilibrium configurations in the strong regime of gravity that involve new exotic physical phenomena deeply related to fundamental questions of theoretical physics (e.g., the n"
+        },
+        {
+          "inspire_id": "2753903",
+          "arxiv": "2402.00100",
+          "earliest_date": "2024-01-31",
+          "created_utc": "2024-02-02T03:41:23.950505+00:00",
+          "citation_count": 27,
+          "title": "Diffuse Axion Background",
+          "authors": [
+            "Eby, Joshua",
+            "Takhistov, Volodymyr"
+          ],
+          "journal": "()",
+          "abstract": "Relativistic axions can be readily produced in a broad variety of transient sources, such as axion star bosenova explosions, supernovae or even evaporating primordial black holes. We develop a general framework describing the resulting persistent diffuse axion background (D$a$B) due to accumulated axions from historic transient events. We derive strong constraints on the D$a$B flux from light axions $m\\lesssim 10^{-3}\\,{\\rm eV}$ emitted from sources with energies $\\omega \\gtrsim{\\rm MeV}$ consid"
+        },
+        {
+          "inspire_id": "2721874",
+          "arxiv": "2311.06860",
+          "earliest_date": "2023-11-12",
+          "created_utc": "2023-11-14T12:44:44.995516+00:00",
+          "citation_count": 14,
+          "title": "Stimulated decay of collapsing axion stars and fast radio bursts",
+          "authors": [
+            "Di, Haoran"
+          ],
+          "journal": "Eur.Phys.J.C 84 (2024) 283",
+          "abstract": "The radiation mechanism of fast radio bursts (FRBs) has been extensively studied but still remains elusive. In the search for dark matter candidates, the QCD axion and axionlike particles (ALPs) have emerged as prominent possibilities. These elusive particles can aggregate into dense structures called axion stars through Bose–Einstein condensation (BEC). Such axion stars could constitute a significant portion of the mysterious dark matter in the universe. When these axion stars grow beyond a cri"
+        },
+        {
+          "inspire_id": "2718890",
+          "arxiv": "2311.01769",
+          "earliest_date": "2023-11-03",
+          "created_utc": "2023-11-06T02:39:10.172342+00:00",
+          "citation_count": 12,
+          "title": "Gravity- and temperature-driven phase transitions in a model for collapsed axionic condensates",
+          "authors": [
+            "Shukla, Sanjay",
+            "Verma, Akhilesh Kumar",
+            "Brachet, Marc E.",
+            "Pandit, Rahul"
+          ],
+          "journal": "Phys.Rev.D 109 (2024) 063009",
+          "abstract": "We show how to use the cubic-quintic Gross-Pitaevskii-Poisson equation (cq-GPPE) and the cubic-quintic stochastic Ginzburg-Landau-Poisson equation (cq-SGLPE) to investigate the gravitational collapse of a tenuous axionic gas into a collapsed axionic condensate for both zero and finite temperature <math display=\"inline\"><mi>T</mi></math>. At <math display=\"inline\"><mrow><mi>T</mi><mo>=</mo><mn>0</mn></mrow></math>, we use a Gaussian Ansatz for a spherically symmetric density to obtain parameter r"
+        },
+        {
+          "inspire_id": "2726498",
+          "arxiv": "2302.00685",
+          "earliest_date": "2023-02-01",
+          "created_utc": "2023-11-27T16:47:08.227516+00:00",
+          "citation_count": 60,
+          "title": "Recurrent axion stars collapse with dark radiation emission and their cosmological constraints",
+          "authors": [
+            "Fox, Patrick J.",
+            "Weiner, Neal",
+            "Xiao, Huangyu"
+          ],
+          "journal": "Phys.Rev.D 108 (2023) 095043",
+          "abstract": "Axionlike dark matter whose symmetry breaking occurs after the end of inflation predicts enhanced primordial density fluctuations at small scales. This leads to dense axion minihalos (or miniclusters) forming early in the history of the Universe. Condensation of axions in the minihalos leads to the formation and subsequent growth of axion stars at the cores of these halos. If, like the QCD axion, the axionlike particle has attractive self-interactions there is a maximal mass for these stars, abo"
+        },
+        {
+          "inspire_id": "2626053",
+          "arxiv": "2301.09769",
+          "earliest_date": "2023-01-23",
+          "created_utc": "2023-01-25T03:05:00.592091+00:00",
+          "citation_count": 45,
+          "title": "Soliton merger rates and enhanced axion dark matter decay",
+          "authors": [
+            "Du, Xiaolong",
+            "Marsh, David J.E.",
+            "Escudero, Miguel",
+            "Benson, Andrew",
+            "Blas, Diego"
+          ],
+          "journal": "Phys.Rev.D 109 (2024) 043019",
+          "abstract": "Solitons are observed to form in simulations of dark matter (DM) halos consisting of bosonic fields. We use the extended Press-Schechter formalism to compute the mass function of solitons, assuming various forms for the relationship between halo mass and soliton mass. We further provide a new calculation of the rate of soliton major mergers. Solitons composed of axion DM are unstable above a critical mass, and decay to either relativistic axions or photons, depending on the values of the couplin"
+        },
+        {
+          "inspire_id": "2628170",
+          "arxiv": null,
+          "earliest_date": "2023",
+          "created_utc": "2023-01-31T14:30:39.478624+00:00",
+          "citation_count": 1,
+          "title": "The maximum mass of dilute axion stars",
+          "authors": [
+            "Chavanis, Pierre-Henri"
+          ],
+          "journal": "(2023) 2149",
+          "abstract": "We consider the possibility that dark matter is made of bosons in the form of Bose-Einstein condensates. We establish the mass-radius relation M (R) of nonrelativistic selfgravitating Bose-Einstein condensates with repulsive or attractive self-interaction. If the self-interaction is repulsive there exists an equilibrium state for any value of the mass but if the self-interaction is attractive, as in the case of axions, equilibrium states exist only below a maximum mass MmaxNR=5.073MP/|λ|[P.H. Ch"
+        },
+        {
+          "inspire_id": "2593622",
+          "arxiv": "2211.13237",
+          "earliest_date": "2022-11-23",
+          "created_utc": "2022-11-28T05:42:39.762944+00:00",
+          "citation_count": 36,
+          "title": "Maximum mass of relativistic self-gravitating Bose-Einstein condensates with repulsive or attractive <math display=\"inline\"><mo stretchy=\"false\">|</mo><mi>φ</mi><msup><mo stretchy=\"false\">|</mo><mn>4</mn></msup></math> self-interaction",
+          "authors": [
+            "Chavanis, Pierre-Henri"
+          ],
+          "journal": "Phys.Rev.D 107 (2023) 103503",
+          "abstract": "We derive an approximate analytical expression of the maximum mass of relativistic self-gravitating Bose-Einstein condensates with repulsive or attractive <math display=\"inline\"><mo stretchy=\"false\">|</mo><mi>φ</mi><msup><mo stretchy=\"false\">|</mo><mn>4</mn></msup></math> self-interaction. This expression interpolates between the general relativistic maximum mass of noninteracting bosons stars, the general relativistic maximum mass of bosons stars with a repulsive self-interaction in the Thomas-"
+        },
+        {
+          "inspire_id": "2158187",
+          "arxiv": null,
+          "earliest_date": "2022-09-23",
+          "created_utc": "2022-09-29T12:04:00.765286+00:00",
+          "citation_count": 0,
+          "title": "The Axion Universe",
+          "authors": [
+            "Xiao, Huangyu"
+          ],
+          "journal": "(2022)",
+          "abstract": "The standard models of cosmology and particle physics have met enormous success. However,there are still a few big questions that remain to be answered. One of these outstanding questions is\n“what is the dark matter?”. One of the most well-motivated dark matter candidates is the axion, as it\nprovides a natural solution to another fundamental problem called the strong CP problem. Axions\ncan also be motivated by various theories in high energy physics. A Universe with axion dark\nmatter is very col"
+        },
+        {
+          "inspire_id": "2074153",
+          "arxiv": "2204.13187",
+          "earliest_date": "2022-04-27",
+          "created_utc": "2022-04-29T07:10:41.384391+00:00",
+          "citation_count": 64,
+          "title": "Structure of axion miniclusters",
+          "authors": [
+            "Ellis, David",
+            "Marsh, David J.E.",
+            "Eggemeier, Benedikt",
+            "Niemeyer, Jens",
+            "Redondo, Javier"
+          ],
+          "journal": "Phys.Rev.D 106 (2022) 103514",
+          "abstract": "The peak-patch algorithm is used to identify the densest minicluster seeds in the initial axion density field simulated from string decay. The fate of these dense seeds is found by tracking the subsequent gravitational collapse in cosmological <math display=\"inline\"><mrow><mi>N</mi></mrow></math>-body simulations. We find that miniclusters at late times are well described by Navarro-Frenk-White profiles, although for around 80% of simulated miniclusters a single power-law density profile of <mat"
+        },
+        {
+          "inspire_id": "2158237",
+          "arxiv": null,
+          "earliest_date": "2022",
+          "created_utc": "2022-09-29T13:02:32.739139+00:00",
+          "citation_count": 0,
+          "title": "The Axion Universe",
+          "authors": [
+            "Xiao, Huangyu"
+          ],
+          "journal": "()",
+          "abstract": "The standard models of cosmology and particle physics have met enormous success. However,there are still a few big questions that remain to be answered. One of these outstanding questions is “what is the dark matter?”. One of the most well-motivated dark matter candidates is the axion, as it provides a natural solution to another fundamental problem called the strong CP problem. Axions can also be motivated by various theories in high energy physics. A Universe with axion dark matter is very col"
+        }
+      ]
+    },
+    "axion_star_parametric_breathing": {
+      "query": "(\"axion star\" OR \"boson star\" OR \"bose star\") AND (\"parametric resonance\" OR \"breathing mode\" OR \"Mathieu\" OR \"Faraday\" OR \"subcritical\" OR \"sub-critical\")",
+      "total": 23,
+      "returned": 23,
+      "hits": [
+        {
+          "inspire_id": "3087471",
+          "arxiv": "2511.21826",
+          "earliest_date": "2025-11-26",
+          "created_utc": "2025-12-01T04:11:16.633349+00:00",
+          "citation_count": 1,
+          "title": "Bubble nucleation from boson star collapse",
+          "authors": [
+            "Azatov, Aleksandr",
+            "Kobayashi, Takeshi",
+            "Ramberg, Nicklas"
+          ],
+          "journal": "JHEP 03 (2026) 088",
+          "abstract": "We present a new classical mechanism for nucleation of bubbles of true vacuum. The mechanism arises when dense boson stars form in the false vacuum. As the boson stars collapse due to attractive self-interactions, the field inside the star cores is enhanced beyond the potential barrier. Subsequently the stars explode as true vacuum bubbles, and induce a cosmological phase transition. The mechanism raises the possibility that a vacuum that is stable against quantum tunneling can be vulnerable to "
+        },
+        {
+          "inspire_id": "3082932",
+          "arxiv": null,
+          "earliest_date": "2025-10-15",
+          "created_utc": "2025-11-14T12:28:05.059579+00:00",
+          "citation_count": 0,
+          "title": "Astrophysical Signatures from small-scale Structure of Axion Dark Matter",
+          "authors": [
+            "Maseizik, Dennis"
+          ],
+          "journal": "(2025)",
+          "abstract": "Axions are weakly interacting pseudo-scalar particles originally motivated by the Peccei-Quinn solution of the strong CP problem of QCD. In the context of cosmology, axions provide a compelling solution to explain the missing dark matter in the standard model of the universe. When the cosmic axion field is established after the inflationary epoch as assumed in this work, the resulting fluctuations in the axion matter density source the formation of compact structures. On small scales, these stru"
+        },
+        {
+          "inspire_id": "3071864",
+          "arxiv": null,
+          "earliest_date": "2025-09",
+          "created_utc": "2025-10-22T08:20:35.985871+00:00",
+          "citation_count": 0,
+          "title": "Multimessenger Signals from Axion Stars in Numerical Relativity",
+          "authors": [
+            "Chung-Jukko, Liina Marjatta"
+          ],
+          "journal": "(2025)",
+          "abstract": "Axion stars are self-gravitating compact objects formed of the QCD axion or axion-like particles. If the axion forms part or all of dark matter, these stars would be expected to be abundant inside dark matter halos. As a time-periodic solution of the Einstein-Klein-Gordon equations, axion stars belong to the solitonic class of oscillatons. In the regime of strong gravity, these stars are compact, relativistic objects, where the mass of the compact star goes as Ms ∼ m2 Pl/m, where m is the mass o"
+        },
+        {
+          "inspire_id": "2958262",
+          "arxiv": "2508.04784",
+          "earliest_date": "2025-08-06",
+          "created_utc": "2025-08-08T04:12:06.432854+00:00",
+          "citation_count": 4,
+          "title": "Detecting the $π$-axiverse through parametric resonance",
+          "authors": [
+            "Alexander, Stephon",
+            "Beck, Geoff",
+            "Loane, Santiago",
+            "Manton, Tucker"
+          ],
+          "journal": "()",
+          "abstract": "Axions are a leading dark matter candidate. In this work, we study the detectability of a multi-axion-like model, dubbed the $π$-axiverse, that is distinguishable from the string axiverse. The dark matter candidates are $N^2-1$ pseudo-Nambu-Goto modes (pion- and kaon-like states) stemming from spontaneous breaking of a global $SU(N)$ flavor symmetry. The low energy theory includes $N-1$ axionic couplings with additional couplings to the Standard Model photon kinetic energy, reminiscent of the st"
+        },
+        {
+          "inspire_id": "2901213",
+          "arxiv": "2503.12263",
+          "earliest_date": "2025-03-15",
+          "created_utc": "2025-03-18T04:51:07.629334+00:00",
+          "citation_count": 681,
+          "title": "The Science of the Einstein Telescope",
+          "authors": [
+            "Abac, Adrian",
+            "Abramo, Raul",
+            "Albanesi, Simone",
+            "Albertini, Angelica",
+            "Agapito, Alessandro"
+          ],
+          "journal": "JCAP 03 (2026) 081",
+          "abstract": "Einstein Telescope (ET) is the European project for a gravitational-wave (GW) observatory of third-generation. In this paper we present a comprehensive discussion of its science objectives, providing state-of-the-art predictions for the capabilities of ET in both geometries currently under consideration, a single-site triangular configuration or two L-shaped detectors. We discuss the impact that ET will have on domains as broad and diverse as fundamental physics, cosmology, early Universe, astro"
+        },
+        {
+          "inspire_id": "2765837",
+          "arxiv": "2403.03774",
+          "earliest_date": "2024-03-06",
+          "created_utc": "2024-03-07T03:46:25.492730+00:00",
+          "citation_count": 14,
+          "title": "Multimessenger signals from compact axion star mergers",
+          "authors": [
+            "Chung-Jukko, Liina",
+            "Lim, Eugene A.",
+            "Marsh, David J.E."
+          ],
+          "journal": "Phys.Rev.D 110 (2024) 063506",
+          "abstract": "Axion dark matter can form stable, self-gravitating, and coherent configurations known as axion stars, which are rendered unstable above a critical mass by the Chern-Simons coupling to electromagnetism. We study, using numerical relativity, the merger and subsequent decay of compact axion stars. We show that two subcritical stars can merge, and form a more massive, excited, and critical star, which survives for a finite period before rapidly decaying via electromagnetic radiation. We find a rich"
+        },
+        {
+          "inspire_id": "2777488",
+          "arxiv": null,
+          "earliest_date": "2024-02-26",
+          "created_utc": "2024-04-16T07:28:58.510273+00:00",
+          "citation_count": 2,
+          "title": "Glowing Axion Stars at Radio Frequencies",
+          "authors": [
+            "Sigl, Guenter",
+            "Maseizik, Dennis",
+            "Seong, Hyeonseok"
+          ],
+          "journal": "PoS COSMICWISPers (2024) 026",
+          "abstract": "Axion-like particles (ALPs) can be converted to photons either through the Primakoffeffect in an external magnetic field or through a parametric resonance if ALPs constitute part of the dark matterand form a condensate in the form of so-called axion stars.For a given ALP-photon coupling and stable ALP star configurations, the occurrence of parametric resonance requires a minimal ALP star mass - the photon critical mass.ALP stars exceeding the photon critical mass can give rise to radio line emis"
+        },
+        {
+          "inspire_id": "2757140",
+          "arxiv": "2402.06547",
+          "earliest_date": "2024-02-09",
+          "created_utc": "2024-02-12T03:42:20.457504+00:00",
+          "citation_count": 1,
+          "title": "Axion Star Explosions and the Reionization History of the Universe",
+          "authors": [
+            "Escudero, Miguel"
+          ],
+          "journal": "PoS COSMICWISPers (2024) 012",
+          "abstract": "Cosmological structure formation simulations of ultralight axion-like dark matter have shown that an axion star forms at the center of every dark matter halo in the Universe. These axion stars would then form in large numbers during the dark ages, $z \\lesssim 70$. Axion stars would represent the densest axion environments in the Universe, and as such they can trigger collective processes that cannot otherwise occur for axions in vacuum. In particular, even though the lifetime of individual sub-e"
+        },
+        {
+          "inspire_id": "2721874",
+          "arxiv": "2311.06860",
+          "earliest_date": "2023-11-12",
+          "created_utc": "2023-11-14T12:44:44.995516+00:00",
+          "citation_count": 14,
+          "title": "Stimulated decay of collapsing axion stars and fast radio bursts",
+          "authors": [
+            "Di, Haoran"
+          ],
+          "journal": "Eur.Phys.J.C 84 (2024) 283",
+          "abstract": "The radiation mechanism of fast radio bursts (FRBs) has been extensively studied but still remains elusive. In the search for dark matter candidates, the QCD axion and axionlike particles (ALPs) have emerged as prominent possibilities. These elusive particles can aggregate into dense structures called axion stars through Bose–Einstein condensation (BEC). Such axion stars could constitute a significant portion of the mysterious dark matter in the universe. When these axion stars grow beyond a cri"
+        },
+        {
+          "inspire_id": "2639085",
+          "arxiv": "2303.04066",
+          "earliest_date": "2023-03-07",
+          "created_utc": "2023-03-08T03:06:49.246379+00:00",
+          "citation_count": 17,
+          "title": "Charged boson stars revisited",
+          "authors": [
+            "López, José Damián",
+            "Alcubierre, Miguel"
+          ],
+          "journal": "Gen.Rel.Grav. 55 (2023) 72",
+          "abstract": "We consider again stationary solutions to the spherically symmetric Einstein–Maxwell–Klein–Gordon system, commonly known as “charged boson stars”, originally studied by Jetzer and Van Der Bij (Phys Lett B 227:341, 1989). We construct families of charged boson stars in the ground state, for different values of the charge parameter q, and different values of the central scalar field. Following Jetzer and Van Der Bij, one can define a critical value for the charge $q=q_c$ that corresponds to the va"
+        },
+        {
+          "inspire_id": "2634791",
+          "arxiv": "2302.10100",
+          "earliest_date": "2023-02-20",
+          "created_utc": "2023-02-21T02:59:31.480881+00:00",
+          "citation_count": 26,
+          "title": "Electromagnetic instability of compact axion stars",
+          "authors": [
+            "Chung-Jukko, Liina M.",
+            "Lim, Eugene A.",
+            "Marsh, David J.E.",
+            "Aurrekoetxea, Josu C.",
+            "de Jong, Eloy"
+          ],
+          "journal": "Phys.Rev.D 108 (2023) L061302",
+          "abstract": "If the dark matter is composed of axions, then axion stars are expected to be abundant in the Universe. We demonstrate in fully nonlinear (<math display=\"inline\"><mrow><mn>3</mn><mo>+</mo><mn>1</mn></mrow></math>) numerical relativity the instability of compact axion stars due to the electromagnetic Chern-Simons term. We show that above the critical coupling constant <math display=\"inline\"><msubsup><mi>g</mi><mrow><mi>a</mi><mi>γ</mi></mrow><mrow><mi>crit</mi></mrow></msubsup><mo>∝</mo><msubsup>"
+        },
+        {
+          "inspire_id": "2626053",
+          "arxiv": "2301.09769",
+          "earliest_date": "2023-01-23",
+          "created_utc": "2023-01-25T03:05:00.592091+00:00",
+          "citation_count": 45,
+          "title": "Soliton merger rates and enhanced axion dark matter decay",
+          "authors": [
+            "Du, Xiaolong",
+            "Marsh, David J.E.",
+            "Escudero, Miguel",
+            "Benson, Andrew",
+            "Blas, Diego"
+          ],
+          "journal": "Phys.Rev.D 109 (2024) 043019",
+          "abstract": "Solitons are observed to form in simulations of dark matter (DM) halos consisting of bosonic fields. We use the extended Press-Schechter formalism to compute the mass function of solitons, assuming various forms for the relationship between halo mass and soliton mass. We further provide a new calculation of the rate of soliton major mergers. Solitons composed of axion DM are unstable above a critical mass, and decay to either relativistic axions or photons, depending on the values of the couplin"
+        },
+        {
+          "inspire_id": "2110877",
+          "arxiv": "2207.05494",
+          "earliest_date": "2022-07-12",
+          "created_utc": "2022-07-13T03:12:42.572048+00:00",
+          "citation_count": 22,
+          "title": "Electromagnetic emission from axionic boson star collisions",
+          "authors": [
+            "Sanchis-Gual, Nicolas",
+            "Zilhão, Miguel",
+            "Cardoso, Vitor"
+          ],
+          "journal": "Phys.Rev.D 106 (2022) 064034",
+          "abstract": "We explore the dynamics of boson stars in the presence of axionic couplings through nonlinear evolutions of Einstein’s field equations. We show that, for large axionic couplings, isolated boson stars become unstable, and decay via a large burst of electromagnetic radiation, becoming less massive and more dilute. Our full nonlinear results are in good agreement with flat-space estimates for the critical couplings. We then consider head-on collisions of subcritical boson stars and study the electr"
+        },
+        {
+          "inspire_id": "2091242",
+          "arxiv": "2206.01389",
+          "earliest_date": "2022-06-03",
+          "created_utc": "2022-06-06T02:38:02.605482+00:00",
+          "citation_count": 21,
+          "title": "Critical gravitational collapse of a massive complex scalar field",
+          "authors": [
+            "Jimenez-Vazquez, Erik",
+            "Alcubierre, Miguel"
+          ],
+          "journal": "Phys.Rev.D 106 (2022) 044071",
+          "abstract": "We study the critical collapse of a massive complex scalar field coupled minimally to gravity. Taking as initial data a simple Gaussian pulse with a shape similar to the harmonic ansatz for boson stars, we obtain critical collapse of type I and II when varying the Gaussian width <math display=\"inline\"><mi>σ</mi></math>. For <math display=\"inline\"><mi>σ</mi><mo>≤</mo><mn>0.5</mn></math> we find collapse of type II with a critical exponent <math display=\"inline\"><mi>γ</mi><mo>=</mo><mn>0.38</mn><m"
+        },
+        {
+          "inspire_id": "1963048",
+          "arxiv": "2111.04088",
+          "earliest_date": "2021-11-07",
+          "created_utc": "2021-11-09T02:51:11.356195+00:00",
+          "citation_count": 2,
+          "title": "Neutrino and Axion Astronomy with Dark Matter Experiments",
+          "authors": [
+            "Takhistov, Volodymyr"
+          ],
+          "journal": "J.Phys.Conf.Ser. 2156 (2021) 012049",
+          "abstract": "Sensitive dark matter (DM) experiments can be well exploited beyond their designated targets, allowing to explore a breadth of physics topics. As we discuss, future large direct DM detection experiments constitute impressive telescopes, complementary to conventional neutrino detectors. This opens a new window into neutrino astronomy, including puzzles such as the origin of supermassive black holes and topics like supernova forecast. Furthermore, DM experiments can act as effective instruments fo"
+        },
+        {
+          "inspire_id": "1871673",
+          "arxiv": "2106.14893",
+          "earliest_date": "2021-06-28",
+          "created_utc": "2021-06-30T03:00:46.459429+00:00",
+          "citation_count": 43,
+          "title": "Probing relativistic axions from transient astrophysical sources",
+          "authors": [
+            "Eby, Joshua",
+            "Shirai, Satoshi",
+            "Stadnik, Yevgeny V.",
+            "Takhistov, Volodymyr"
+          ],
+          "journal": "Phys.Lett.B 825 (2022) 136858",
+          "abstract": "Emission of relativistic axions from transient sources, such as axion star explosions, can lead to observable signatures. We show that axion bursts from collapsing axion stars can be detectable over the wide range of axion masses <math altimg=\"si1.svg\"><msup><mrow><mn>10</mn></mrow><mrow><mo linebreak=\"badbreak\" linebreakstyle=\"after\">−</mo><mn>15</mn></mrow></msup><mspace width=\"0.2em\"/><mtext mathvariant=\"normal\">eV</mtext><mo>≲</mo><mi>m</mi><mo>≲</mo><msup><mrow><mn>10</mn></mrow><mrow><mo l"
+        },
+        {
+          "inspire_id": "1853034",
+          "arxiv": "2103.12082",
+          "earliest_date": "2021-03-22",
+          "created_utc": "2021-03-24T00:00:00+00:00",
+          "citation_count": 45,
+          "title": "Dipole radiation and beyond from axion stars in electromagnetic fields",
+          "authors": [
+            "Amin, Mustafa A.",
+            "Long, Andrew J.",
+            "Mou, Zong-Gang",
+            "Saffin, Paul"
+          ],
+          "journal": "JHEP 06 (2021) 182",
+          "abstract": "We investigate the production of photons from coherently oscillating, spatially localized clumps of axionic fields (oscillons and axion stars) in the presence of external electromagnetic fields. We delineate different qualitative behaviour of the photon luminosity in terms of an effective dimensionless coupling parameter constructed out of the axion-photon coupling, and field amplitude, oscillation frequency and radius of the axion star. For small values of this dimensionless coupling, we provid"
+        },
+        {
+          "inspire_id": "1822958",
+          "arxiv": "2010.07927",
+          "earliest_date": "2020-10-15",
+          "created_utc": "2020-10-16T00:00:00+00:00",
+          "citation_count": 23,
+          "title": "Decay of Boson Stars with Application to Glueballs and Other Real Scalars",
+          "authors": [
+            "Hertzberg, Mark P.",
+            "Rompineve, Fabrizio",
+            "Yang, Jessie"
+          ],
+          "journal": "Phys.Rev.D 103 (2021) 023536",
+          "abstract": "One of the most interesting candidates for dark matter is massive real scalar particles. A well-motivated example is from a pure Yang-Mills hidden sector, which locks up into glueballs in the early universe. The lightest glueball states are scalar particles and can act as a form of bosonic dark matter. If self-interactions are repulsive, this can potentially lead to very massive boson stars, where the inward gravitational force is balanced by the repulsive self-interaction. This can also arise f"
+        },
+        {
+          "inspire_id": "1790921",
+          "arxiv": "2004.05179",
+          "earliest_date": "2020-04-10",
+          "created_utc": "2020-04-14T00:00:00+00:00",
+          "citation_count": 90,
+          "title": "Radio-emission of axion stars",
+          "authors": [
+            "Levkov, D.G.",
+            "Panin, A.G.",
+            "Tkachev, I.I."
+          ],
+          "journal": "Phys.Rev.D 102 (2020) 023501",
+          "abstract": "We study parametric instability of compact axion dark matter structures decaying to radiophotons. Corresponding objects—Bose (axion) stars, their clusters, and clouds of diffuse axions—form abundantly in the postinflationary Peccei-Quinn scenario. We develop general description of parametric resonance incorporating finite-volume effects, backreaction, axion velocities, and their (in)coherence. With additional coarse graining, our formalism reproduces kinetic equation for virialized axions intera"
+        },
+        {
+          "inspire_id": "1341964",
+          "arxiv": "1501.07274",
+          "earliest_date": "2015-01-28",
+          "created_utc": "2015-01-30T00:00:00+00:00",
+          "citation_count": 1833,
+          "title": "Testing General Relativity with Present and Future Astrophysical Observations",
+          "authors": [
+            "Berti, Emanuele",
+            "Barausse, Enrico",
+            "Cardoso, Vitor",
+            "Gualtieri, Leonardo",
+            "Pani, Paolo"
+          ],
+          "journal": "Class.Quant.Grav. 32 (2015) 243001",
+          "abstract": "One century after its formulation, Einstein's general relativity (GR) has made remarkable predictions and turned out to be compatible with all experimental tests. Most of these tests probe the theory in the weak-field regime, and there are theoretical and experimental reasons to believe that GR should be modified when gravitational fields are strong and spacetime curvature is large. The best astrophysical laboratories to probe strong-field gravity are black holes and neutron stars, whether isola"
+        },
+        {
+          "inspire_id": "1090710",
+          "arxiv": "1202.5809",
+          "earliest_date": "2012-02",
+          "created_utc": "2012-02-27T00:00:00+00:00",
+          "citation_count": 975,
+          "title": "Dynamical boson stars",
+          "authors": [
+            "Liebling, Steven L.",
+            "Palenzuela, Carlos"
+          ],
+          "journal": "Living Rev.Rel. 26 (2023) 1",
+          "abstract": "The idea of stable, localized bundles of energy has strong appeal as a model for particles. In the 1950s, John Wheeler envisioned such bundles as smooth configurations of electromagnetic energy that he called geons, but none were found. Instead, particle-like solutions were found in the late 1960s with the addition of a scalar field, and these were given the name boson stars. Since then, boson stars find use in a wide variety of models as sources of dark matter, as black hole mimickers, in simpl"
+        },
+        {
+          "inspire_id": "759746",
+          "arxiv": "0709.0324",
+          "earliest_date": "2007-09",
+          "created_utc": "2007-09-04T00:00:00+00:00",
+          "citation_count": 25,
+          "title": "Final fate of subcritical evolutions of boson stars",
+          "authors": [
+            "Lai, Chi Wai",
+            "Choptuik, Matthew W."
+          ],
+          "journal": "()",
+          "abstract": "We present results from a study of Type I critical phenomena in the dynamics of general relativistic boson stars in spherical symmetry. The boson stars are modelled with a minimally coupled, massive complex field (with no explicit self-interaction), and are driven to the threshold of black hole formation via their gravitational interaction with an initially imploding pulse of massless scalar field. Using a distinct coordinate system, we reproduce previous results [1,2], including the scaling of "
+        },
+        {
+          "inspire_id": "661459",
+          "arxiv": "gr-qc/0410040",
+          "earliest_date": "2004-09",
+          "created_utc": "2004-10-11T00:00:00+00:00",
+          "citation_count": 28,
+          "title": "A Numerical study of boson stars",
+          "authors": [
+            "Lai, Chi-Wai"
+          ],
+          "journal": "()",
+          "abstract": "We present a numerical study of general relativistic boson stars in both spherical symmetry and axisymmetry. We consider both time-independent problems, involving the solution of equilibrium equations for rotating boson stars, and time-dependent problems, focusing on black hole critical behaviour associated with boson stars. The study of the critical phenomena that arise at the threshold of black hole formation has been a subject of intense interest among relativists and applied mathematicians o"
+        }
+      ]
+    },
+    "axion_star_frb": {
+      "query": "(\"axion star\" OR bosenova) AND (\"fast radio burst\" OR FRB)",
+      "total": 6,
+      "returned": 6,
+      "hits": [
+        {
+          "inspire_id": "2867929",
+          "arxiv": "2501.07176",
+          "earliest_date": "2025-01-13",
+          "created_utc": "2025-01-14T04:21:55.747882+00:00",
+          "citation_count": 2,
+          "title": "Constraints on extended axion structures from the lensing of fast radio bursts",
+          "authors": [
+            "Acuña, Jan Tristram",
+            "Chou, Kuan-Yen",
+            "Tseng, Po-Yan"
+          ],
+          "journal": "JCAP 04 (2025) 067",
+          "abstract": "Axions are hypothetical pseudoscalar particles that have been regarded as promising dark matter (DM) candidates. On the other hand, extended compact objects such as axion stars, which are supported by gravity and axion self interactions, may have also been formed in the early Universe and comprise part of DM. In this work, we consider the lensing of electromagnetic signals from distant sources by axion stars, as a way to constrain the properties of axion stars and fundamental axion parameters. A"
+        },
+        {
+          "inspire_id": "1860525",
+          "arxiv": "2104.11389",
+          "earliest_date": "2021-04-22",
+          "created_utc": "2021-04-26T00:00:00+00:00",
+          "citation_count": 6,
+          "title": "Spectral-temporal features of repeating ( one-off ) FRBs and Axion Star",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "Phys.Rev.D 104 (2021) 043022",
+          "abstract": "The fast radio bursts ( FRBs ) are energetic radio bursts with millisecond duration only observed at radio frequencies. The generation mechanism is still mysterious. We have proposed a generation mechanism of both repeating and one-off FRBs. They arise from the axion star collision with neutron star or magnetized accretion disk of galactic black hole. Once we accept the existence of the axions, we find that the mechanism well explain previously observed spectral-temporal features. In this paper "
+        },
+        {
+          "inspire_id": "1791160",
+          "arxiv": "2004.06486",
+          "earliest_date": "2020-04-14",
+          "created_utc": "2020-04-15T00:00:00+00:00",
+          "citation_count": 77,
+          "title": "Fast radio bursts from axion stars moving through pulsar magnetospheres",
+          "authors": [
+            "Buckley, James H.",
+            "Dev, P.S. Bhupal",
+            "Ferrer, Francesc",
+            "Huang, Fa Peng"
+          ],
+          "journal": "Phys.Rev.D 103 (2021) 043015",
+          "abstract": "We study the radio signals generated when an axion star enters the magnetosphere of a neutron star. As the axion star moves through the resonant region where the plasma-induced photon mass becomes equal to the axion mass, the axions can efficiently convert into photons, giving rise to an intense, transient radio signal. We show that a dense axion star with a mass ∼10-13  M⊙ composed of ∼10  μeV axions can account for most of the mysterious fast radio bursts."
+        },
+        {
+          "inspire_id": "1790921",
+          "arxiv": "2004.05179",
+          "earliest_date": "2020-04-10",
+          "created_utc": "2020-04-14T00:00:00+00:00",
+          "citation_count": 90,
+          "title": "Radio-emission of axion stars",
+          "authors": [
+            "Levkov, D.G.",
+            "Panin, A.G.",
+            "Tkachev, I.I."
+          ],
+          "journal": "Phys.Rev.D 102 (2020) 023501",
+          "abstract": "We study parametric instability of compact axion dark matter structures decaying to radiophotons. Corresponding objects—Bose (axion) stars, their clusters, and clouds of diffuse axions—form abundantly in the postinflationary Peccei-Quinn scenario. We develop general description of parametric resonance incorporating finite-volume effects, backreaction, axion velocities, and their (in)coherence. With additional coarse graining, our formalism reproduces kinetic equation for virialized axions intera"
+        },
+        {
+          "inspire_id": "1699029",
+          "arxiv": "1810.07270",
+          "earliest_date": "2018-10-15",
+          "created_utc": "2018-10-18T00:00:00+00:00",
+          "citation_count": 8,
+          "title": "Explanation of detailed spectral properties of fast radio bursts by the axion star model",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "PTEP 2020 (2020) 013E02",
+          "abstract": "We have proposed a generation mechanism for non-repeating (repeating) fast radio bursts (FRBs): They arise by axion star collisions with neutron stars (accretion disks of galactic black holes). The axion star, as a coherent state of axions with mass |$m_a$|⁠, generates a homogeneous electric field oscillating with frequency |$m_a/2\\pi$| under strong magnetic fields. The field makes electrons oscillate coherently and emit coherent dipole radiation (FRBs). The radiation stops when the oscillations"
+        },
+        {
+          "inspire_id": "1610258",
+          "arxiv": "1707.04827",
+          "earliest_date": "2017-07-16",
+          "created_utc": "2017-07-18T00:00:00+00:00",
+          "citation_count": 22,
+          "title": "Axion Stars and Repeating Fast Radio Bursts with Finite Bandwidths",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "()",
+          "abstract": "We have proposed a model of non repeating fast radio bursts ( FRBs ); the collisions between axion stars and neutron stars generate the bursts. In this paper, we propose a model of repeating FRBs which shows that they arise from the several collisions between magnetized accretion disk of a black hole and an axion star orbiting the black hole. There would be many axions stars condensing as dark matter in an early stage galaxy so that such collisions arises repeatedly. The radiations are emitted b"
+        }
+      ]
+    },
+    "frb_20210601A_cat2": {
+      "query": "\"20210601A\" OR (\"CHIME/FRB\" AND \"Catalog 2\") OR (\"episodic\" AND \"CHIME\" AND FRB)",
+      "total": 25,
+      "returned": 25,
+      "hits": [
+        {
+          "inspire_id": "3246310",
+          "arxiv": "2612.32251",
+          "earliest_date": "2026-12-19",
+          "created_utc": "2026-12-22T08:14:51.434640+00:00",
+          "citation_count": 0,
+          "title": "Scattering Can Mimic a Deficit of Halo Gas in Fast Radio Burst Surveys",
+          "authors": [
+            "Zhai, Dao-Hong",
+            "Wang, F.Y.",
+            "Dai, Z.G."
+          ],
+          "journal": "()",
+          "abstract": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs). Hot gas can supply most of the halo DM, while small-scale electron density fluctuations in cool clouds scatter the pulses. Where the phases overlap in projection, scattering can hide the bursts behind the largest hot gas columns. Long scattering tails in the surviving bursts help constrain cloud coverage. We analyze 1,290 CHIME/FRB Catalog 2 sightlines and 20,429 nearby galaxies. We compare coveri"
+        },
+        {
+          "inspire_id": "3239538",
+          "arxiv": "2612.10665",
+          "earliest_date": "2026-12-07",
+          "created_utc": "2026-12-09T09:02:03.840518+00:00",
+          "citation_count": 1,
+          "title": "Breaking Dark Energy Degeneracies with Fast Radio Bursts and Galaxy Clustering",
+          "authors": [
+            "Wang, Jincheng",
+            "Liu, Yang",
+            "Wang, Bao",
+            "Yu, Hongwei",
+            "Wei, Junjie"
+          ],
+          "journal": "()",
+          "abstract": "Recent measurements from the Dark Energy Spectroscopic Instrument (DESI), combined with cosmic microwave background and Type Ia supernova observations, suggest dynamical dark energy, but its physical origin remains uncertain. The phenomenological $w_0w_a$CDM model with phantom-divide crossing and coupled quintessence (CQ), in which dark energy interacts with cold dark matter, can exhibit nearly degenerate expansion histories despite their distinct effects on the growth of cosmic structure. We sh"
+        },
+        {
+          "inspire_id": "3237436",
+          "arxiv": "2612.04749",
+          "earliest_date": "2026-12-02",
+          "created_utc": "2026-12-04T08:05:51.292866+00:00",
+          "citation_count": 1,
+          "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
+          "authors": [
+            "Ouyed, Rachid"
+          ],
+          "journal": "()",
+          "abstract": "The most active repeating fast radio bursts (FRBs) show no spin period, burst energies rarely exceed 10^42 erg, and some sources lie far from star formation. We trace all three to a QCD magnetar: the hybrid star left when a massive neutron star's core converts to quark matter, up to tens of millions of years after birth. Classical magnetars get their field when the neutron star forms, in a supernova or a merger; here an isolated neutron star gains one long after its birth, when its core converts"
+        },
+        {
+          "inspire_id": "3233892",
+          "arxiv": "2611.33906",
+          "earliest_date": "2026-11-25",
+          "created_utc": "2026-11-26T07:40:51.627383+00:00",
+          "citation_count": 2,
+          "title": "Fast radio bursts track cosmic star formation history with time delay: the effect of burst fluence",
+          "authors": [
+            "Jia, X.D.",
+            "Zhai, D.H.",
+            "Hu, J.P.",
+            "Yi, S.X.",
+            "Wang, F.Y."
+          ],
+          "journal": "()",
+          "abstract": "Fast radio bursts (FRBs) are luminous millisecond-duration radio transients of extragalactic origin, yet their progenitor systems remain unidentified. The redshift evolution of the FRB event rate provides a powerful, model-independent discriminant between young progenitors and old progenitors, but recent studies have reached conflicting conclusions. In this work, we perform a forward-modeling analysis of the apparent non-repeating FRB sample from the CHIME/FRB catalogs to constrain the intrinsic"
+        },
+        {
+          "inspire_id": "3232212",
+          "arxiv": "2611.28250",
+          "earliest_date": "2026-11-20",
+          "created_utc": "2026-11-24T07:38:31.161754+00:00",
+          "citation_count": 0,
+          "title": "Fast Radio Bursts Co-detected by CHIME/FRB and DSA-110 from 400 to 1530 MHz",
+          "authors": [
+            "Ocker, S.K.",
+            "Nimmo, K.",
+            "Faber, J.",
+            "Shin, K.",
+            "Ravi, V."
+          ],
+          "journal": "()",
+          "abstract": "We present a sample of $15$ fast radio bursts (FRBs) that were co-detected by the Deep Synoptic Array (DSA-110) and the Canadian Hydrogen Intensity Mapping Experiment (CHIME) between 2022 and 2024, of which $12$ have channelized voltage data from both instruments and 9 have secure redshifts. All but one are as-yet-non-repeating. Most bursts span the entire bandwidth of each instrument (400-800 MHz for CHIME, 1280-1530 MHz for DSA-110), significantly expanding the number of FRBs known to emit acr"
+        },
+        {
+          "inspire_id": "3231310",
+          "arxiv": "2611.25797",
+          "earliest_date": "2026-11-19",
+          "created_utc": "2026-11-20T07:30:44.865339+00:00",
+          "citation_count": 0,
+          "title": "New Candidate Activity Periods from FRB 20240209A and Repeating Fast Radio Burst Sources in the Second CHIME/FRB Catalog",
+          "authors": [
+            "Pearlman, Aaron B.",
+            "Fine, Maxwell",
+            "Cook, Amanda M.",
+            "Kaspi, Victoria M.",
+            "Masui, Kiyoshi W."
+          ],
+          "journal": "()",
+          "abstract": "Repeating fast radio burst (FRB) sources with periodic activity provide important constraints on FRB models invoking neutron-star precession, rotation, or orbital modulation in binary systems. Although a few FRB sources exhibit evidence of periodic behavior, it remains unclear whether periodic activity is a common underlying feature of repeating FRBs. Using a new FRB periodicity search pipeline introduced by A. B. Pearlman et al. (2026), which is optimized for sparse event-arrival-time data from"
+        },
+        {
+          "inspire_id": "3230945",
+          "arxiv": "2611.24202",
+          "earliest_date": "2026-11-18",
+          "created_utc": "2026-11-19T14:41:43.404111+00:00",
+          "citation_count": 0,
+          "title": "A Butterfly Collector's View of Fast Radio Bursts: Repeating Sources Go Quiet within a Few Years",
+          "authors": [
+            "Yamasaki, Shotaro"
+          ],
+          "journal": "()",
+          "abstract": "How long repeating fast radio burst (FRB) sources stay active is key to their origins but poorly known as a population. We test this with unseen species estimation, a method first used to predict how many new butterfly species a further collecting trip would find. If each source keeps the same mean rate over time, the number of sources seen $k+1$ times in one window predicts how many bursts the sources seen $k$ times will emit in a later window. It assumes neither the burst rate distribution nor"
+        },
+        {
+          "inspire_id": "3227741",
+          "arxiv": "2611.15099",
+          "earliest_date": "2026-11-11",
+          "created_utc": "2026-11-13T04:21:59.069939+00:00",
+          "citation_count": 1,
+          "title": "Fast Radio Burst Population Constrained by Source-Count Growth and Burst Clustering",
+          "authors": [
+            "Yamasaki, Shotaro",
+            "Hashimoto, Tetsuya",
+            "Wada, Tomoki",
+            "Goto, Tomotsugu"
+          ],
+          "journal": "()",
+          "abstract": "Whether all fast radio burst (FRB) sources repeat, or whether some produce only a single burst, remains an open question. Using 3,950 bursts from the CHIME/FRB Catalog 2, we measure how the numbers of apparently single and repeating sources change with observing time, correcting for the declination-dependent, beam-weighted exposure and possible variations in the detection rate. Both source counts increase approximately linearly over 300--44,000~hr, as $N_{\\rm s}\\proptoΔt^{0.98\\pm0.02}$ for singl"
+        },
+        {
+          "inspire_id": "3218162",
+          "arxiv": "2610.31365",
+          "earliest_date": "2026-10-22",
+          "created_utc": "2026-10-23T04:47:54.264872+00:00",
+          "citation_count": 1,
+          "title": "FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters",
+          "authors": [
+            "Mckinven, Ryan",
+            "Cook, Amanda M.",
+            "Curtin, Alice P.",
+            "Gaensler, B.M.",
+            "Hessels, Jason W.T."
+          ],
+          "journal": "()",
+          "abstract": "Population studies of fast radio burst (FRB) repetition typically model sources using a single distribution of steady, time-averaged burst rates, yet individual sources show significant departures from this assumption. Here we present FRB 20210601A, a source discovered by the Canadian Hydrogen Intensity Mapping Experiment FRB project (CHIME/FRB) that represents the most extreme such departure yet identified. The source produced at least nine bursts within a single 106.5 s interval -- the highest"
+        },
+        {
+          "inspire_id": "3214998",
+          "arxiv": "2610.18710",
+          "earliest_date": "2026-10-13",
+          "created_utc": "2026-10-15T08:59:38.074452+00:00",
+          "citation_count": 3,
+          "title": "Evidence for Distinct One-Off and Repeating Subpopulations in CHIME/FRB Catalog 2",
+          "authors": [
+            "Sirota, Sloane",
+            "Lorimer, Duncan R."
+          ],
+          "journal": "()",
+          "abstract": "The Canadian Hydrogen Intensity Mapping Experiment (CHIME) has published its second catalog of 3,641 fast radio bursts (FRBs). While this sample includes 981 bursts from 83 repeating sources, only 2.3% of CHIME FRBs are observed to repeat. This raises the question of whether the FRB population truly consists of a single repeating population or includes a distinct subpopulation of one-off sources. We apply Simulation Based Inference (SBI), a likelihood-free machine learning framework, to model th"
+        },
+        {
+          "inspire_id": "3190014",
+          "arxiv": "2608.10358",
+          "earliest_date": "2026-08-11",
+          "created_utc": "2026-08-12T04:22:49.427321+00:00",
+          "citation_count": 3,
+          "title": "Evidence for Enhancement in the Rate of Fast Radio Bursts Toward Galaxy Clusters",
+          "authors": [
+            "Sammons, Mawson W.",
+            "Ahuja, Airene",
+            "Dobbs, Matt",
+            "Kader, Zarif",
+            "Davies-Velie, Evan"
+          ],
+          "journal": "()",
+          "abstract": "Massive galaxy clusters can introduce gravitational lensing and populations of suppressed star formation member galaxies into the line of sight, potentially changing the distribution of observable sources toward them from that of the average sky. As a result, Fast Radio Bursts (FRBs) aligned with galaxy clusters can provide a unique window into parameter spaces of the FRB population that other lines of sight do not afford. In this study, we demonstrate that the second CHIME/FRB baseband catalog "
+        },
+        {
+          "inspire_id": "3189183",
+          "arxiv": "2608.09014",
+          "earliest_date": "2026-08-10",
+          "created_utc": "2026-08-11T04:40:48.704252+00:00",
+          "citation_count": 7,
+          "title": "Locating the Missing Baryons in the Warm-hot Intergalactic Medium with Fast Radio Bursts and the Sunyaev-Zel'dovich Effect",
+          "authors": [
+            "Zhai, Dao-Hong",
+            "Wang, F.Y.",
+            "Dai, Zi-Gao",
+            "Cen, Renyue"
+          ],
+          "journal": "Astrophys.J. 1013 (2026) 176",
+          "abstract": "Traditional astronomical censuses in the late-time Universe can only account for a fraction of the baryonic matter budget. Hydrodynamical simulations predict that the missing baryons reside in the vast filamentary structures of the cosmic web as a highly diffuse, warm-hot intergalactic medium (WHIM). Observing the WHIM directly has remained a long-standing challenge due to its typical temperature. In this study, we measure the angular cross-power spectrum between the dispersion measures (DMs) of"
+        },
+        {
+          "inspire_id": "3177863",
+          "arxiv": "2607.04792",
+          "earliest_date": "2026-07-06",
+          "created_utc": "2026-07-07T04:36:24.849437+00:00",
+          "citation_count": 8,
+          "title": "Evidence for a Delayed Progenitor Population for CHIME Nonrepeating Fast Radio Bursts from a Self-consistent Forward and Backward Inference Framework",
+          "authors": [
+            "Zhang, Zi-Liang",
+            "Zhang, Bing"
+          ],
+          "journal": "Astrophys.J. 1011 (2026) 184",
+          "abstract": "Fast radio bursts (FRBs) are luminous extragalactic radio transients whose physical origins remain uncertain. Using over 1000 nonrepeating events from CHIME/FRB Catalog 2, we infer the intrinsic FRB demographics with a self-consistent framework that combines backward nonparametric inference and forward population synthesis while accounting for a probabilistic dispersion measure-redshift relation, baseband-to-catalog fluence corrections, and an injection-calibrated multidimensional selection func"
+        },
+        {
+          "inspire_id": "3177800",
+          "arxiv": "2607.04106",
+          "earliest_date": "2026-07-05",
+          "created_utc": "2026-07-07T04:32:00.604154+00:00",
+          "citation_count": 8,
+          "title": "Measuring the Angular Auto-power Spectrum of Fast Radio Burst Dispersion Measures as a Cosmological Probe and Baryon Tracer",
+          "authors": [
+            "Wang, Bao",
+            "Lu, Zhiyu",
+            "Liu, Yang",
+            "Wei, Jun-Jie",
+            "Wu, Xue-Feng"
+          ],
+          "journal": "()",
+          "abstract": "Fluctuations in the cosmic electron density are imprinted on the dispersion measures (DMs) of fast radio bursts (FRBs), making DMs a promising probe of cosmology and the spatial distribution of ionized baryons. In this work, we present the first measurement of the angular auto-power spectrum of FRB DMs, using 3455 apparently non-repeating bursts from the CHIME/FRB Catalog 2. We detect an angular correlation signal at $\\sim 2.8 σ$ significance, associated with large-scale electron-density fluctua"
+        },
+        {
+          "inspire_id": "3173108",
+          "arxiv": "2606.26334",
+          "earliest_date": "2026-06-24",
+          "created_utc": "2026-06-26T04:22:14.828381+00:00",
+          "citation_count": 13,
+          "title": "Debiasing the Observed Fast Radio Burst Population with the CHIME/FRB Selection Function",
+          "authors": [
+            "McGregor, Kyle",
+            "Hessels, Jason W.T.",
+            "Kaspi, Victoria M.",
+            "Shin, Kaitlyn",
+            "Dong, Fengqiu A."
+          ],
+          "journal": "()",
+          "abstract": "The recent release of CHIME/FRB Catalog~2 provides the largest sample to date with which to investigate the intrinsic distributions of fast radio bursts (FRBs). Leveraging an expanded campaign of 587,367 synethetic bursts injected into the live CHIME/FRB search pipeline, we perform a population analysis of the fluence, scattering timescale, pulse width, and dispersion measure distributions of Catalog~2 FRBs. We first infer the intrinsic population using a resampling-based framework that accounts"
+        },
+        {
+          "inspire_id": "3164745",
+          "arxiv": "2606.03596",
+          "earliest_date": "2026-06-02",
+          "created_utc": "2026-06-03T06:23:10.327846+00:00",
+          "citation_count": 0,
+          "title": "Multimodal Transformer Based Generic Mixture Density Network for Scattering Timescale Estimation of Fast Radio Bursts",
+          "authors": [
+            "Kharel, Bikash",
+            "Fonseca, Emmanuel",
+            "Das, Srinjoy",
+            "Ng, Mason",
+            "Scholz, Paul"
+          ],
+          "journal": "()",
+          "abstract": "The discovery rate of fast radio bursts (FRBs) continues to increase with the advent of new radio facilities and yet extracting their astrophysical parameters such as scattering timescale ($τ$) remains a significant bottleneck. Current $τ$ measurement approaches like fitting analytic template models and scattering aware de-convolution are accurate but slow, sensitive to initialization, limited by low signal to noise and often require manual supervision. These limitations inspired us to explore f"
+        },
+        {
+          "inspire_id": "3157808",
+          "arxiv": "2605.19653",
+          "earliest_date": "2026-05-19",
+          "created_utc": "2026-05-20T04:22:34.680068+00:00",
+          "citation_count": 3,
+          "title": "Evidence for Intermediate-mass Black Holes from Microlensing Signatures in CHIME/FRB Catalog 2",
+          "authors": [
+            "Zhou, Huan",
+            "Li, Zhengxiang",
+            "Shao, Cheng-Gang",
+            "Wang, Xi-Jing",
+            "Liao, Kai"
+          ],
+          "journal": "Astrophys.J.Lett. 1008 (2026) L56",
+          "abstract": "Intermediate-mass black holes (IMBHs) are the missing link in the cosmic hierarchy of black holes, bridging the gap between stellar-mass black holes and supermassive ones. They also serve as unique laboratories for testing strong-field gravity and are prime targets for future multimessenger observations. However, IMBHs are a population that has remained notoriously difficult to detect. The microlensing effect of fast radio bursts (FRBs) can serve as a clean and powerful method to probe IMBHs. In"
+        },
+        {
+          "inspire_id": "3152154",
+          "arxiv": "2605.03253",
+          "earliest_date": "2026-05-05",
+          "created_utc": "2026-05-06T04:27:50.609617+00:00",
+          "citation_count": 1,
+          "title": "Utilizing the Dispersion Measure of Fast Radio Bursts to Probe the Intergalactic Medium Turbulence",
+          "authors": [
+            "Li, Rui-Nan",
+            "Zhang, Zhao Joseph",
+            "Nagamine, Kentaro",
+            "Oku, Yuri",
+            "Wu, Qin"
+          ],
+          "journal": "Astrophys.J. 1003 (2026) 240",
+          "abstract": "Extragalactic fast radio bursts (FRBs) have emerged as powerful probes of turbulence within the intergalactic medium (IGM), a phenomenon that plays a crucial role in various cosmological and astrophysical processes. In this study, we employ the structure function analysis on the dispersion measures of over 3000 FRBs, leveraging the recently released CHIME/FRB Catalog 2 alongside previously observed sources. By comparing our results with mock datasets generated from cosmological simulations, we f"
+        },
+        {
+          "inspire_id": "3150256",
+          "arxiv": "2604.26574",
+          "earliest_date": "2026-04-29",
+          "created_utc": "2026-04-30T04:31:04.404082+00:00",
+          "citation_count": 8,
+          "title": "Cosmological Evolution of Fast Radio Bursts and Its Rapid Decline Relative to Star Formation Rate",
+          "authors": [
+            "Jia, X.D.",
+            "Gao, D.H.",
+            "Chen, J.H.",
+            "Wu, Q.",
+            "Yi, S.X."
+          ],
+          "journal": "Astrophys.J. 1003 (2026) 179",
+          "abstract": "Fast radio bursts (FRBs) are enigmatic millisecond-duration radio transients whose physical origins remain debated. To shed light on this, we analyze the CHIME/FRB Catalog 2. By using the probability distribution of the dispersion measure derived from the IllustrisTNG simulation, we compute the pseudo-redshift with 1σ error for each FRB. To derive the FRB luminosity function and event rate, we employ a nonparametric statistical method. Building upon Efron–Petrosian method, we find strong luminos"
+        },
+        {
+          "inspire_id": "3122989",
+          "arxiv": "2602.19335",
+          "earliest_date": "2026-02-22",
+          "created_utc": "2026-02-24T04:27:18.432849+00:00",
+          "citation_count": 9,
+          "title": "Probing the Maximum Energy of Fast Radio Bursts Using Thousands of Sources from the Second CHIME/FRB Catalog",
+          "authors": [
+            "Shah, Vishwangi",
+            "Hessels, Jason W.T.",
+            "Kaspi, Victoria M.",
+            "Masui, Kiyoshi W.",
+            "Sammons, Mawson W."
+          ],
+          "journal": "Astrophys.J. 1009 (2026) 155",
+          "abstract": "Quantifying the maximum energy of fast radio bursts (FRBs) can provide stringent constraints on their emission mechanisms and progenitor models. However, the most energetic bursts are rare, requiring a large sample of FRBs to detect them. In this work, we use the largest available such sample, 2998 one-off FRBs from the Second CHIME/FRB Catalog, to obtain a lower limit on the maximum energy ( E ,iso ,max , ) of FRBs, assuming isotropic energy distribution from FRB sources. In the absence of know"
+        },
+        {
+          "inspire_id": "3110489",
+          "arxiv": "2601.16048",
+          "earliest_date": "2026-01-22",
+          "created_utc": "2026-01-23T04:14:14.541653+00:00",
+          "citation_count": 11,
+          "title": "Unveiling the spectral morphological division of fast radio bursts with CHIME/FRB Catalog 2",
+          "authors": [
+            "Sun, Wan-Peng",
+            "Cao, Yin-Long",
+            "Zhang, Yong-Kun",
+            "Zhang, Ji-Guo",
+            "Liu, Xiaohui"
+          ],
+          "journal": "Sci.China Phys.Mech.Astron. 69 (2026) 109512",
+          "abstract": "Fast radio bursts (FRBs) are commonly classified into repeating and apparently nonrepeating sources, yet whether this distinction reflects intrinsically different physical populations remains uncertain. Using the Second CHIME/FRB Catalog, we apply an unsupervised machine learning framework combining uniform manifold approximation and projection (UMAP) with density-based clustering to investigate the intrinsic structure of the FRB population in a multi-dimensional parameter space. We find that FR"
+        },
+        {
+          "inspire_id": "2967639",
+          "arxiv": "2509.06721",
+          "earliest_date": "2025-09-08",
+          "created_utc": "2025-09-09T04:34:55.252876+00:00",
+          "citation_count": 14,
+          "title": "A Spatial Gap in the Sky Distribution of Fast Radio Burst Detections Coinciding with Galactic Plasma Overdensities",
+          "authors": [
+            "Patil, Swarali Shivraj",
+            "Main, Robert A.",
+            "Fonseca, Emmanuel",
+            "McGregor, Kyle",
+            "Gaensler, B.M."
+          ],
+          "journal": "Astrophys.J.Lett. 997 (2026) L5",
+          "abstract": "We analyze the positional and morphological properties of about 3600 unique fast radio burst (FRB) sources reported in the second FRB catalog generated by the Canadian Hydrogen Intensity Mapping Experiment (CHIME) telescope. We find a two-dimensional dependence of FRB detections on sky position and identify a significant absence of detections in a roughly circular region centered at Galactic coordinates (77.°7, 0.°9), spanning an area of 213.6 deg$^{2}$. This detection gap spatially coincides wi"
+        },
+        {
+          "inspire_id": "2967586",
+          "arxiv": "2509.06208",
+          "earliest_date": "2025-09-07",
+          "created_utc": "2025-09-09T04:30:13.493548+00:00",
+          "citation_count": 13,
+          "title": "Repeating versus Nonrepeating Fast Radio Bursts: A Deep Learning Approach to Morphological Characterization",
+          "authors": [
+            "Kharel, Bikash",
+            "Fonseca, Emmanuel",
+            "Brar, Charanjot",
+            "Khan, Afrokk",
+            "Mas-Ribas, Lluis"
+          ],
+          "journal": "Astrophys.J. 998 (2026) 154",
+          "abstract": "We present a deep learning approach to classify fast radio bursts (FRBs) based purely on morphology as encoded on recorded dynamic spectrum from Canadian Hydrogen Intensity Mapping Experiment (CHIME)/FRB Catalog 2. We implemented transfer learning with a pretrained ConvNext architecture, exploiting its powerful feature extraction ability. ConvNext was adapted to classify dedispersed dynamic spectra (which we treat as images) of the FRBs into one of the two subclasses, i.e., repeater and nonrepea"
+        },
+        {
+          "inspire_id": "2939529",
+          "arxiv": "2506.21753",
+          "earliest_date": "2025-06-26",
+          "created_utc": "2025-06-30T04:09:59.312570+00:00",
+          "citation_count": 4,
+          "title": "Constraining the Faint-end Slope of the Fast Radio Burst Energy Function Using CHIME/FRB Catalog-1 and Local Volume Galaxies",
+          "authors": [
+            "Bhardwaj, Mohit",
+            "Kaspi, Victoria M.",
+            "Masui, K.W.",
+            "Gaensler, B.M.",
+            "Ibik, Adaeze L."
+          ],
+          "journal": "Astrophys.J. 989 (2025) 130",
+          "abstract": "Despite hundreds of detected fast radio bursts (FRBs), the faint-end slope (γ) of their energy distribution remains poorly constrained, hindering understanding of whether bright, cosmological FRBs and faint, Galactic magnetar SGR 1935+2154-like bursts share a common origin. In this study, we constrain this faint-end slope, modeled with a Schechter-like distribution, by searching for potential associations between bursts from the CHIME/FRB Catalog-1 and galaxies in the Local Volume. We crossmatch"
+        },
+        {
+          "inspire_id": "2932607",
+          "arxiv": "2506.08932",
+          "earliest_date": "2025-06-10",
+          "created_utc": "2025-06-11T04:26:38.526541+00:00",
+          "citation_count": 44,
+          "title": "Measurement of the Dispersion-Galaxy Cross-Power Spectrum with the Second CHIME/FRB Catalog",
+          "authors": [
+            "Wang, Haochen",
+            "Masui, Kiyoshi",
+            "Andrew, Shion",
+            "Bhardwaj, Mohit",
+            "Fonseca, Emmanuel"
+          ],
+          "journal": "Phys.Rev.Lett. 137 (2026) 041001",
+          "abstract": "The dispersion of extragalactic fast radio bursts (FRBs) can serve as a powerful probe of the diffuse plasma between and surrounding galaxies, which contains most of the Universe’s baryons. By cross-correlating the dispersion of background FRBs with the locations of foreground galaxies, we can study the relative spatial distributions of plasma and galaxies on scales of 0.1 to 50 Mpc, which are strongly affected by feedback processes in galaxy formation. Here, we present the measurement of the di"
+        }
+      ]
+    },
+    "soliton_tidal_self_interacting": {
+      "query": "(soliton OR \"fuzzy dark matter\" OR \"ultralight dark matter\") AND tidal AND (\"self-interaction\" OR \"self-interacting\" OR \"Gross-Pitaevskii\" OR collapse)",
+      "total": 25,
+      "returned": 25,
+      "hits": [
+        {
+          "inspire_id": "3246410",
+          "arxiv": "2612.33216",
+          "earliest_date": "2026-12-20",
+          "created_utc": "2026-12-22T08:16:57.645734+00:00",
+          "citation_count": 0,
+          "title": "Collective modes and tidal response of a self-interacting ultralight-dark-matter core around a fixed black hole",
+          "authors": [
+            "Nigam, Manan",
+            "Rakshit, Subhendu"
+          ],
+          "journal": "()",
+          "abstract": "Contact repulsion stiffens the breathing motion of an ultralight-dark-matter core more strongly than its quadrupolar deformation. We show how a central black hole (BH), by compressing the core, can reverse the order of these two frequencies. For trial deformations of the equilibrium, the crossing occurs at $U=T$, where $U$ and $T$ are the contact and kinetic energies. Radial readjustment of the modes shifts the crossing to $U/T\\simeq 1.32$ at dimensionless coupling $κ=300$ and BH-to-core mass ra"
+        },
+        {
+          "inspire_id": "3110560",
+          "arxiv": "2601.15718",
+          "earliest_date": "2026-01-22",
+          "created_utc": "2026-01-23T04:24:28.797605+00:00",
+          "citation_count": 1,
+          "title": "Fuzzy dark matter soliton core hosting a supermassive black hole as a dense low-mass perturber in strong gravitational lensing",
+          "authors": [
+            "Oguri, Masamune",
+            "Kubo, Naoi"
+          ],
+          "journal": "JCAP 07 (2026) 088",
+          "abstract": "Recent high-resolution imaging observations of strong lenssystems reveal dense low-mass perturbers. We propose a soliton core,whose central density is boosted by a supermassive black hole(SMBH), in the fuzzy dark matter (FDM) model as an efficientperturber in strong gravitational lensing. The higher centraldensity makes it less efficient in the tidal mass loss, and leads tothe higher impact in gravitational lensing. We show that the massprofile of a ∼10$^{6}$M$_{⊙}$ perturber in JVAS B1938+666, "
+        },
+        {
+          "inspire_id": "2968124",
+          "arxiv": "2509.07808",
+          "earliest_date": "2025-09-09",
+          "created_utc": "2025-09-10T04:21:02.816486+00:00",
+          "citation_count": 12,
+          "title": "A Dense Dark Matter Core of the Subhalo in the Strong Lensing System JVAS B1938+666",
+          "authors": [
+            "Lei, Lei",
+            "Wang, Yi-Ying",
+            "Li, Qiao",
+            "Dong, Jiang",
+            "Wang, Ze-Fan"
+          ],
+          "journal": "Astrophys.J.Lett. 991 (2025) L27",
+          "abstract": "The nature of dark matter remains unknown, motivating the study of fuzzy/wave dark matter (FDM/ψDM) and self-interacting dark matter (SIDM) as alternative frameworks to address small-scale discrepancies in halo profiles inferred from observations. This study presents a nonparametric reconstruction of the mass distribution of the previously found dark subhalo in the strong lensing system JVAS B1938+666. Compared with the standard Navarro–Frenk–White profile, both SIDM and ψDM (mψ=1.32−0.31+0.22×1"
+        },
+        {
+          "inspire_id": "2966421",
+          "arxiv": "2509.02781",
+          "earliest_date": "2025-09-02",
+          "created_utc": "2025-09-04T04:35:29.196259+00:00",
+          "citation_count": 37,
+          "title": "Updated bounds on ultra-light dark matter from the tiniest galaxies",
+          "authors": [
+            "May, Simon",
+            "Dalal, Neal",
+            "Kravtsov, Andrey"
+          ],
+          "journal": "()",
+          "abstract": "The particle mass of dark matter (DM) was previously constrained using kinematics of ultra-faint dwarf galaxies to $m > 3 \\times 10^{-19}\\,\\mathrm{eV}$. This constraint, which excludes the \"fuzzy\" range of ultra-light dark matter from comprising all of the DM, relies on an estimate of the heating rate from fuzzy dark matter (FDM) wave interference using linear perturbation theory. Here, we compare the results of this perturbative calculation to full Schrödinger-Poisson simulations of the evoluti"
+        },
+        {
+          "inspire_id": "3096630",
+          "arxiv": "2512.24350",
+          "earliest_date": "2025-09",
+          "created_utc": "2026-01-01T04:22:07.673149+00:00",
+          "citation_count": 0,
+          "title": "Self-Gravitating Scalar Field Configurations, Ultra Light Dark Matter and Galactic Scale Observations",
+          "authors": [
+            "Dave, Bihag"
+          ],
+          "journal": "()",
+          "abstract": "In this thesis, we investigate the possibility that dark matter consists of ultra light spin-zero particles with mass $m \\sim 10^{-22}\\ \\text{eV}$. We focus on the role of self-interactions, assuming all other non-gravitational couplings to Standard Model particles are negligible. Such ultra light dark matter (ULDM) is expected to form stable self-gravitating scalar field configurations (solitons), whose properties depend on the particle mass and self-coupling $λ$. Using solutions of the Gross-P"
+        },
+        {
+          "inspire_id": "2961745",
+          "arxiv": "2508.11846",
+          "earliest_date": "2025-08-15",
+          "created_utc": "2025-08-19T04:16:29.720676+00:00",
+          "citation_count": 5,
+          "title": "Dark Matter and the Early Formation of Supermassive Black Holes",
+          "authors": [
+            "Imai, Andrew",
+            "Mathews, Grant J.",
+            "Tang, Guobao",
+            "Zhang, Brian"
+          ],
+          "journal": "Astrophys.J. 1005 (2026) 163",
+          "abstract": "We investigate the growth of supermassive black holes (SMBHs) at high redshift (z ≥ 10) from a combination of dark matter capture, black hole mergers, and gas accretion. It has previously been shown that SMBHs can form by z ≈ 10 via black hole mergers, Eddington-limited Bondi gas accretion, and tidal disruption events with stars within dense nuclear clusters. Here we examine the degree to which the capture of collisionless dark matter by a growing SMBH may also contribute. We first consider mode"
+        },
+        {
+          "inspire_id": "2928752",
+          "arxiv": "2506.02400",
+          "earliest_date": "2025-06-02",
+          "created_utc": "2025-06-04T08:17:22.326759+00:00",
+          "citation_count": 1,
+          "title": "Caustic fringes for wave dark matter",
+          "authors": [
+            "Eberhardt, Andrew",
+            "Hui, Lam"
+          ],
+          "journal": "Phys.Rev.D 112 (2025) 123543",
+          "abstract": "Wave dark matter is composed of particles sufficiently light that their de Broglie wavelength exceeds the average interparticle separation. A typical wave dark matter halo exhibits granular substructures due to wave interference. In this paper, we explore the wave interference effects around caustics. These are locations of formally divergent density in cold collisionless systems. Examples include splashback in galaxy clusters, and tidal shells in merging galaxies, where the pileup of dark matte"
+        },
+        {
+          "inspire_id": "2926998",
+          "arxiv": "2505.23900",
+          "earliest_date": "2025-05-29",
+          "created_utc": "2025-06-02T04:11:58.966966+00:00",
+          "citation_count": 21,
+          "title": "Superfluid dark matter",
+          "authors": [
+            "Berezhiani, Lasha",
+            "Cintia, Giordano",
+            "De Luca, Valerio",
+            "Khoury, Justin"
+          ],
+          "journal": "Phys.Rept. 1172 (2026) 2427",
+          "abstract": "The superfluid dark matter model offers an elegant solution to reconcile discrepancies between the predictions of the cold dark matter paradigm and observations on galactic scales. In this scenario, dark matter is composed of ultralight bosons with self-interactions that can undergo a superfluid phase transition in galactic environments. In this review, we explore the theoretical foundations of dark matter superfluidity, detailing the conditions required for the formation and stability of superf"
+        },
+        {
+          "inspire_id": "2874073",
+          "arxiv": "2501.17362",
+          "earliest_date": "2025-01-28",
+          "created_utc": "2025-01-30T12:05:20.051544+00:00",
+          "citation_count": 21,
+          "title": "Dark matter substructure: A lensing perspective",
+          "authors": [
+            "Gannon, Charles",
+            "Nierenberg, Anna",
+            "Benson, Andrew",
+            "Keeley, Ryan",
+            "Du, Xiaolong"
+          ],
+          "journal": "Phys.Rev.D 112 (2025) 023532",
+          "abstract": "The study of dark matter substructure through strong gravitational lensing has shown enormous promise in probing the properties of dark matter on subgalactic scales. This approach has already been used to place strong constraints on a wide range of dark matter models including self-interacting dark matter, fuzzy dark matter and warm dark matter. One major uncertainty in these studies is the strength of tidal stripping experienced by subhalos. We study theoretical predictions for the statistical "
+        },
+        {
+          "inspire_id": "2722337",
+          "arxiv": "2311.07672",
+          "earliest_date": "2023-11-13",
+          "created_utc": "2023-11-15T10:14:04.454154+00:00",
+          "citation_count": 44,
+          "title": "Dynamical friction in dark matter superfluids: The evolution of black hole binaries",
+          "authors": [
+            "Berezhiani, Lasha",
+            "Cintia, Giordano",
+            "De Luca, Valerio",
+            "Khoury, Justin"
+          ],
+          "journal": "JCAP 06 (2024) 024",
+          "abstract": "The theory of superfluid dark matter is characterized by self-interacting sub-eV particlesthat thermalize and condense to form a superfluid core in galaxies. Massive black holes at thecenter of galaxies, however, modify the dark matter distribution and result in a densityenhancement in their vicinity known as dark matter spikes. The presence of these spikes affectsthe evolution of binary systems by modifying their gravitational wave emission and inducingdynamical friction effects on the orbiting"
+        },
+        {
+          "inspire_id": "2674837",
+          "arxiv": "2307.02548",
+          "earliest_date": "2023-07-05",
+          "created_utc": "2023-07-07T02:59:22.512163+00:00",
+          "citation_count": 17,
+          "title": "Piercing of a solitonic boson star by a black hole",
+          "authors": [
+            "Zhong, Zhen",
+            "Cardoso, Vitor",
+            "Ikeda, Taishi",
+            "Zilhão, Miguel"
+          ],
+          "journal": "Phys.Rev.D 108 (2023) 084051",
+          "abstract": "Recently, the piercing of a mini boson star by a black hole was studied, with tidal capture and the discovery of a “gravitational atom” being reported [Cardoso et al., Phys. Rev. D 106, 044030 (2022).]. Building on this research, we extend the study by including a hexic solitonic potential and explore the piercing of a solitonic boson star by a black hole. Notably, the solitonic boson star can reach higher compactness, which one might expect could alter the dynamics in this context. Our findings"
+        },
+        {
+          "inspire_id": "2774397",
+          "arxiv": null,
+          "earliest_date": "2023-05",
+          "created_utc": "2024-04-05T19:11:51.073733+00:00",
+          "citation_count": 0,
+          "title": "Ultralight Axion Dark Matter with Self-Interactions",
+          "authors": [
+            "Glennon, Noah James"
+          ],
+          "journal": "()",
+          "abstract": "Our Universe is filled with an invisible substance, called dark matter, which dominates the ways in which structures like galaxies form. Ultralight axion (ULA) dark matter is a possible alternative to more common cold dark matter models. Self-interactions in ULA models are often discarded because they are constrained to be very small. However, in my research, I have found that including self-interactions in these models can have a significant impact on what we observe, even when the self-interac"
+        },
+        {
+          "inspire_id": "2639089",
+          "arxiv": "2303.04089",
+          "earliest_date": "2023-03-07",
+          "created_utc": "2023-03-08T03:08:03.360342+00:00",
+          "citation_count": 81,
+          "title": "Tidal deformability of fermion-boson stars: Neutron stars admixed with ultralight dark matter",
+          "authors": [
+            "Diedrichs, Robin Fynn",
+            "Becker, Niklas",
+            "Jockel, Cédric",
+            "Christian, Jan-Erik",
+            "Sagunski, Laura"
+          ],
+          "journal": "Phys.Rev.D 108 (2023) 064009",
+          "abstract": "In this work, we investigate the tidal deformability of a neutron star admixed with dark matter, modeled as a massive, self-interacting, complex scalar field. We derive the equations to compute the tidal deformability of the full Einstein-Hilbert-Klein-Gordon system self-consistently, and we probe the influence of the scalar field mass and self-interaction strength on the total mass and tidal properties of the combined system. We find that dark matter corelike configurations lead to more compact"
+        },
+        {
+          "inspire_id": "2616998",
+          "arxiv": "2212.10577",
+          "earliest_date": "2022-12-20",
+          "created_utc": "2022-12-22T06:05:36.391844+00:00",
+          "citation_count": 15,
+          "title": "Thermalization, fragmentation, and tidal disruption: The complex galactic dynamics of dark matter superfluidity",
+          "authors": [
+            "Berezhiani, Lasha",
+            "Cintia, Giordano",
+            "Khoury, Justin"
+          ],
+          "journal": "Phys.Rev.D 107 (2023) 123010",
+          "abstract": "The idea of self-interacting bosonic dark matter capable of exhibiting superfluidity is revisited. We show that the most interesting parameter space of the theory corresponds to fully thermalized dark matter halos. As a result the entire halo undergoes Bose-Einstein condensation due to high degeneracy. Since it is observationally preferable for the dark matter density profile to be similar to cold dark matter in the outskirts of the halo, we argue that the Jeans wavelength must be at least few t"
+        },
+        {
+          "inspire_id": "2085789",
+          "arxiv": "2205.10336",
+          "earliest_date": "2022-05-20",
+          "created_utc": "2022-05-23T02:51:15.570058+00:00",
+          "citation_count": 33,
+          "title": "Tidal disruption of solitons in self-interacting ultralight axion dark matter",
+          "authors": [
+            "Glennon, Noah",
+            "Nadler, Ethan O.",
+            "Musoke, Nathan",
+            "Banerjee, Arka",
+            "Prescod-Weinstein, Chanda"
+          ],
+          "journal": "Phys.Rev.D 105 (2022) 123540",
+          "abstract": "Ultralight axions (ULAs) are promising dark matter candidates that can have a distinct impact on the formation and evolution of structure on nonlinear scales relative to the cold, collisionless dark matter (CDM) paradigm. However, most studies of structure formation in ULA models do not include the effects of self-interactions, which are expected to arise generically. Here, we study how the tidal evolution of solitons is affected by ULA self-interaction strength and sign. Specifically, using the"
+        },
+        {
+          "inspire_id": "2082033",
+          "arxiv": null,
+          "earliest_date": "2022-05-09",
+          "created_utc": "2022-05-16T07:00:08.664775+00:00",
+          "citation_count": 5,
+          "title": "New and old probes of dark matter scenarios on galactic and sub-galactic scales",
+          "authors": [
+            "Mayer, Lucio"
+          ],
+          "journal": "J.Phys.G 49 (2022) 063001",
+          "abstract": "This review focuses on novel astrophysical probes of dark matter at galactic and sub-galactic scales. After reviewing classical tests of cold dark matter (CDM) in galaxy formation, we discuss them in light of recent results from increasingly detailed simulations and observations, and then shift our attention to more recent, less explored tests in the context of the most popular and most studied dark matter scenarios alternative to CDM. Among them, there are warm dark matter (WDM) scenarios, aris"
+        },
+        {
+          "inspire_id": "1987973",
+          "arxiv": "2112.05165",
+          "earliest_date": "2021-12-09",
+          "created_utc": "2021-12-13T02:49:39.512045+00:00",
+          "citation_count": 247,
+          "title": "Large-scale dark matter simulations",
+          "authors": [
+            "Angulo, Raul E.",
+            "Hahn, Oliver"
+          ],
+          "journal": "Liv.Rev.Comput.Astrophys. 8 (2022) 1",
+          "abstract": "We review the field of collisionless numerical simulations for the large-scale structure of the Universe. We start by providing the main set of equations solved by these simulations and their connection with General Relativity. We then recap the relevant numerical approaches: discretization of the phase-space distribution (focusing on N-body but including alternatives, e.g., Lagrangian submanifold and Schrödinger–Poisson) and the respective techniques for their time evolution and force calculati"
+        },
+        {
+          "inspire_id": "1832526",
+          "arxiv": "2011.11416",
+          "earliest_date": "2020-11-23",
+          "created_utc": "2020-11-24T00:00:00+00:00",
+          "citation_count": 94,
+          "title": "Oscillations and Random Walk of the Soliton Core in a Fuzzy Dark Matter Halo",
+          "authors": [
+            "Li, Xinyu",
+            "Hui, Lam",
+            "Yavetz, Tomer D."
+          ],
+          "journal": "Phys.Rev.D 103 (2021) 023508",
+          "abstract": "A fuzzy dark matter halo consists of a soliton core close to the center and a Navarro-Frenk-White–like density profile in the outer region. Previous investigations found that the soliton core exhibits temporal oscillations and random walk excursions around the halo center. Analyzing a set of numerical simulations, we show that both phenomena can be understood as the results of wave interference—a suitable superposition of the ground (solitonic) state and excited states in a fixed potential suffi"
+        },
+        {
+          "inspire_id": "1831375",
+          "arxiv": "2011.09510",
+          "earliest_date": "2020-11-18",
+          "created_utc": "2020-11-20T00:00:00+00:00",
+          "citation_count": 47,
+          "title": "Modifying PyUltraLight to model scalar dark matter with self-interactions",
+          "authors": [
+            "Glennon, Noah",
+            "Prescod-Weinstein, Chanda"
+          ],
+          "journal": "Phys.Rev.D 104 (2021) 083532",
+          "abstract": "We introduce a modification of the pysiultralight code that models the dynamical evolution of ultralight axionlike scalar dark matter fields. Our modified code, pysiultralight, adds a quartic, self-interaction term to reflect the one which arises naturally in axionlike particle models. Using a particle mass of <math display=\"inline\"><mrow><msup><mrow><mn>10</mn></mrow><mrow><mo>-</mo><mn>22</mn></mrow></msup><mtext> </mtext><mtext> </mtext><mi>eV</mi><mo stretchy=\"false\">/</mo><msup><mrow><mi ma"
+        },
+        {
+          "inspire_id": "1756270",
+          "arxiv": "1909.11665",
+          "earliest_date": "2019-09-25",
+          "created_utc": "2019-09-27T00:00:00+00:00",
+          "citation_count": 268,
+          "title": "Large-misalignment mechanism for the formation of compact axion structures: Signatures from the QCD axion to fuzzy dark matter",
+          "authors": [
+            "Arvanitaki, Asimina",
+            "Dimopoulos, Savas",
+            "Galanis, Marios",
+            "Lehner, Luis",
+            "Thompson, Jedidiah O."
+          ],
+          "journal": "Phys.Rev.D 101 (2020) 083014",
+          "abstract": "Axions are some of the best motivated particles beyond the Standard Model. We show how the attractive self-interactions of dark matter (DM) axions over a broad range of masses, from 10-22  eV to 107  GeV, can lead to nongravitational growth of density fluctuations and the formation of bound objects. This structure formation enhancement is driven by parametric resonance when the initial field misalignment is large, and it affects axion density perturbations on length scales of order the Hubble ho"
+        },
+        {
+          "inspire_id": "1699588",
+          "arxiv": "1810.08948",
+          "earliest_date": "2018-10-21",
+          "created_utc": "2018-10-23T00:00:00+00:00",
+          "citation_count": 91,
+          "title": "Predictive model of BEC dark matter halos with a solitonic core and an isothermal atmosphere",
+          "authors": [
+            "Chavanis, Pierre-Henri"
+          ],
+          "journal": "Phys.Rev.D 100 (2019) 083022",
+          "abstract": "We develop a model of Bose-Einstein condensate dark matter halos with a solitonic core and an isothermal atmosphere based on a generalized Gross-Pitaevskii equation [P. H. Chavanis, Eur. Phys. J. Plus 132, 248 (2017)EPJPA32190-544410.1140/epjp/i2017-11544-3]. This equation provides a heuristic coarse-grained parametrization of the ordinary Gross-Pitaevskii equation accounting for violent relaxation and gravitational cooling. It involves a cubic nonlinearity taking into account the self-interacti"
+        },
+        {
+          "inspire_id": "1693864",
+          "arxiv": "1809.04744",
+          "earliest_date": "2018-09-12",
+          "created_utc": "2018-09-14T00:00:00+00:00",
+          "citation_count": 104,
+          "title": "Heating of Milky Way disc Stars by Dark Matter Fluctuations in Cold Dark Matter and Fuzzy Dark Matter Paradigms",
+          "authors": [
+            "Church, Benjamin V.",
+            "Ostriker, Jeremiah P.",
+            "Mocz, Philip"
+          ],
+          "journal": "Mon.Not.Roy.Astron.Soc. 485 (2019) 2861",
+          "abstract": "Although highly successful on cosmological scales, cold dark matter (CDM) models predict unobserved overdense ‘cusps’ in dwarf galaxies and overestimate their formation rate. We consider an ultralight axion-like scalar boson which promises to reduce these observational discrepancies at galactic scales. The model, known as fuzzy dark matter (FDM), avoids cusps, suppresses small-scale power, and delays galaxy formation via macroscopic quantum pressure. We compare the substructure and density fluct"
+        },
+        {
+          "inspire_id": "1609430",
+          "arxiv": "1707.03310",
+          "earliest_date": "2017-07-11",
+          "created_utc": "2017-07-12T00:00:00+00:00",
+          "citation_count": 175,
+          "title": "Structure formation and microlensing with axion miniclusters",
+          "authors": [
+            "Fairbairn, Malcolm",
+            "Marsh, David J. E.",
+            "Quevillon, Jérémie",
+            "Rozier, Simon"
+          ],
+          "journal": "Phys.Rev.D 97 (2018) 083502",
+          "abstract": "If the symmetry breaking responsible for axion dark matter production occurs during the radiation-dominated epoch in the early Universe, then this produces large amplitude perturbations that collapse into dense objects known as axion miniclusters. The characteristic minicluster mass, M0, is set by the mass inside the horizon when axion oscillations begin. For the QCD axion M0∼10-10  M⊙, however, for an axionlike particle, M0 can approach M⊙ or higher. Using the Press-Schechter formalism we compu"
+        },
+        {
+          "inspire_id": "1479932",
+          "arxiv": "1608.02575",
+          "earliest_date": "2016-08-08",
+          "created_utc": "2016-08-09T00:00:00+00:00",
+          "citation_count": 105,
+          "title": "Substructure of fuzzy dark matter haloes",
+          "authors": [
+            "Du, Xiaolong",
+            "Behrens, Christoph",
+            "Niemeyer, Jens C."
+          ],
+          "journal": "Mon.Not.Roy.Astron.Soc. 465 (2017) 941",
+          "abstract": "We derive the halo mass function (HMF) for fuzzy dark matter (FDM) by solving the excursion set problem explicitly with a mass-dependent barrier function, which has not been done before. We find that compared to the naive approach of the Sheth–Tormen HMF for FDM, our approach has a higher cutoff mass and the cutoff mass changes less strongly with redshifts. Using merger trees constructed with a modified version of the Lacey & Cole formalism that accounts for suppressed small-scale power and the "
+        },
+        {
+          "inspire_id": "1347170",
+          "arxiv": "1503.00799",
+          "earliest_date": "2015-03-02",
+          "created_utc": "2015-03-04T00:00:00+00:00",
+          "citation_count": 4,
+          "title": "SFDM: A new formation mechanism of tidal debris",
+          "authors": [
+            "Robles, Victor H.",
+            "Martinez-Medina, L.A.",
+            "Matos, T."
+          ],
+          "journal": "()",
+          "abstract": "Recent observations of tidal debris around galaxies have revealed that the structural properties of the spheroidal components of tidally disturbed galaxies are similar to those found in non-interacting early-type galaxies(ETGs), likely due to minor merging events that do not strongly affect the bulge region or to major mergers that happened a long time ago. We show that independently of merger events, tidal features like shells or rings can also arise if the the dark matter is an ultra light sca"
+        }
+      ]
+    },
+    "tidal_collapse_subcritical_bec": {
+      "query": "(\"tidal collapse\" OR \"tidal compression\" OR \"tidal resonance\" OR \"tidal excitation\") AND (\"boson star\" OR \"axion star\" OR soliton OR condensate OR bosenova)",
+      "total": 1,
+      "returned": 1,
+      "hits": [
+        {
+          "inspire_id": "3247354",
+          "arxiv": "2612.37626",
+          "earliest_date": "2026-12-22",
+          "created_utc": "2026-12-23T10:00:53.762869+00:00",
+          "citation_count": 0,
+          "title": "Detectable gravity modes in coalescing subsolar neutron stars",
+          "authors": [
+            "Gittins, Fabian",
+            "De Luca, Valerio",
+            "Del Grosso, Loris",
+            "Berti, Emanuele"
+          ],
+          "journal": "()",
+          "abstract": "Although nuclear theory permits relativistic stars to hold masses of $\\approx 0.1 M_\\odot$, there have been no confident measurements of subsolar neutron stars. Since gravitational waves are a natural messenger for compact objects, the LIGO-Virgo-KAGRA Collaboration successively performs targeted searches for subsolar binary mergers, so far only yielding tantalizing sub-threshold candidates. We identify a significant feature in the gravitational radiation from inspiralling subsolar neutron-star "
+        }
+      ]
+    },
+    "axion_star_eccentric_binary": {
+      "query": "(\"axion star\" OR \"boson star\") AND eccentric AND (tidal OR collapse OR burst OR resonance)",
+      "total": 1,
+      "returned": 1,
+      "hits": [
+        {
+          "inspire_id": "2901213",
+          "arxiv": "2503.12263",
+          "earliest_date": "2025-03-15",
+          "created_utc": "2025-03-18T04:51:07.629334+00:00",
+          "citation_count": 681,
+          "title": "The Science of the Einstein Telescope",
+          "authors": [
+            "Abac, Adrian",
+            "Abramo, Raul",
+            "Albanesi, Simone",
+            "Albertini, Angelica",
+            "Agapito, Alessandro"
+          ],
+          "journal": "JCAP 03 (2026) 081",
+          "abstract": "Einstein Telescope (ET) is the European project for a gravitational-wave (GW) observatory of third-generation. In this paper we present a comprehensive discussion of its science objectives, providing state-of-the-art predictions for the capabilities of ET in both geometries currently under consideration, a single-site triangular configuration or two L-shaped detectors. We discuss the impact that ET will have on domains as broad and diverse as fundamental physics, cosmology, early Universe, astro"
+        }
+      ]
+    },
+    "axinova_all": {
+      "query": "axinova OR \"axion star explosion\"",
+      "total": 4,
+      "returned": 4,
+      "hits": [
+        {
+          "inspire_id": "2959644",
+          "arxiv": "2508.08371",
+          "earliest_date": "2025-08-11",
+          "created_utc": "2025-08-13T04:12:42.591209+00:00",
+          "citation_count": 6,
+          "title": "Radio Killed the Axion Star: Constraining Axion Properties with Radio Telescopes",
+          "authors": [
+            "Fox, Patrick J.",
+            "Weiner, Neal",
+            "Xiao, Huangyu"
+          ],
+          "journal": "Phys.Rev.D 113 (2026) 055038",
+          "abstract": "Axion dark matter or any ultralight bosonic dark matter can go through Bose-Einstein condensation due to the large phase density, leading to the formation of axion stars or solitons in dark matter halo centers. The formation rate is enhanced in the presence of the substructures expected in the postinflationary scenario for the QCD axion or axionlike particles. An axion star will continue to grow until a critical mass is reached, after which it collapses and then explodes, with the emission of re"
+        },
+        {
+          "inspire_id": "2714801",
+          "arxiv": "2310.17704",
+          "earliest_date": "2023-10-26",
+          "created_utc": "2023-10-30T02:36:09.308055+00:00",
+          "citation_count": 5,
+          "title": "Effects of finite material size on axion-magnon conversion",
+          "authors": [
+            "Chigusa, So",
+            "Ito, Asuka",
+            "Nakayama, Kazunori",
+            "Takhistov, Volodymyr"
+          ],
+          "journal": "JHEP 01 (2024) 185",
+          "abstract": "Magnetic materials are particularly favorable targets for detecting axions interacting with electrons because the collective excitation of electron spins, the magnon, can be excited through the axion-magnon conversion process. It is often assumed that only the zero-momentum uniformly precessing magnetostatic (Kittel) mode of the magnon is excited. This is justified if the de Broglie wavelength of the axion is much longer than the size of the target magnetic material. However, if the de Broglie w"
+        },
+        {
+          "inspire_id": "2666903",
+          "arxiv": "2306.03925",
+          "earliest_date": "2023-06-06",
+          "created_utc": "2023-06-08T02:57:37.055590+00:00",
+          "citation_count": 25,
+          "title": "Uncovering axionlike particles in supernova gamma-ray spectra",
+          "authors": [
+            "Calore, Francesca",
+            "Carenza, Pierluca",
+            "Eckner, Christopher",
+            "Giannotti, Maurizio",
+            "Lucente, Giuseppe"
+          ],
+          "journal": "Phys.Rev.D 109 (2024) 043010",
+          "abstract": "A future Galactic supernova (SN) explosion can lead to a gamma-ray signal induced by ultralight axionlike particles (ALPs) thermally produced in the SN core and converted into high-energy photons in the Galactic magnetic field. The detection of such a signal is in the reach of the Large Area Telescope aboard the Fermi Gamma-Ray Space Telescope. The observation of gamma-ray emission from a future SN has a sensitivity to <math display=\"inline\"><mrow><msub><mrow><mi>g</mi></mrow><mrow><mi>a</mi><mi"
+        },
+        {
+          "inspire_id": "2635097",
+          "arxiv": "2302.10206",
+          "earliest_date": "2023-02-20",
+          "created_utc": "2023-02-22T02:59:17.614561+00:00",
+          "citation_count": 70,
+          "title": "Axion star explosions: A new source for axion indirect detection",
+          "authors": [
+            "Escudero, Miguel",
+            "Pooni, Charis Kaur",
+            "Fairbairn, Malcolm",
+            "Blas, Diego",
+            "Du, Xiaolong"
+          ],
+          "journal": "Phys.Rev.D 109 (2024) 043018",
+          "abstract": "If dark matter is composed of axions, then axion stars form in the cores of dark matter halos. These stars are unstable above a critical mass, decaying to radio photons that heat the intergalactic medium, offering a new channel for axion indirect detection. We recently provided the first accurate calculation of the axion decay rate due to axion star mergers. In this work we show how existing data concerning the CMB optical depth leads to strong constraints on the axion photon coupling in the mas"
+        }
+      ]
+    },
+    "bosenova_superradiance_repeated": {
+      "query": "bosenova AND superradiance AND (repeated OR periodic OR collapse OR burst)",
+      "total": 13,
+      "returned": 13,
+      "hits": [
+        {
+          "inspire_id": "2811685",
+          "arxiv": "2407.18991",
+          "earliest_date": "2024-07-25",
+          "created_utc": "2024-07-30T04:25:02.537213+00:00",
+          "citation_count": 6,
+          "title": "Searching for string bosenovas with gravitational wave detectors",
+          "authors": [
+            "Brzeminski, Dawid",
+            "Hook, Anson",
+            "Huang, Junwu",
+            "Ristow, Clayton"
+          ],
+          "journal": "JHEP 01 (2025) 007",
+          "abstract": "We study the phenomenology of a string bosenova explosion in vector superradiance clouds around spinning black holes, focusing on the observable consequences in gravitational wave detectors and accelerometers. During the superradiance growth of a dark photon cloud — which occurs for dark photon masses $ {m}_{A^{\\prime }}\\sim {10}^{-14}-{10}^{-11}\\textrm{eV} $ around stellar-mass black holes ($ {m}_{A^{\\prime }}\\sim {10}^{-23}-{10}^{-16}\\textrm{eV} $ for supermassive black holes) — the dark elect"
+        },
+        {
+          "inspire_id": "2799263",
+          "arxiv": "2406.10337",
+          "earliest_date": "2024-06-14",
+          "created_utc": "2024-06-18T03:51:54.063545+00:00",
+          "citation_count": 84,
+          "title": "Getting more out of black hole superradiance: a statistically rigorous approach to ultralight boson constraints from black hole spin measurements",
+          "authors": [
+            "Hoof, Sebastian",
+            "Marsh, David J.E.",
+            "Sisk-Reynés, Júlia",
+            "Matthews, James H.",
+            "Reynolds, Christopher"
+          ],
+          "journal": "Mon.Not.Roy.Astron.Soc. 546 (2026) staf1564",
+          "abstract": "Black hole (BH) superradiance can provide strong constraints on the properties of ultralight bosons (ULBs). While most of the previous work has focused on the theoretical predictions. Here, we investigate the most suitable statistical framework to constrain ULB masses and self-interactions using BH spin measurements. We argue that a Bayesian approach based on a simple time-scales analysis provides a clear statistical interpretation, deals with limitations regarding the reproducibility of existin"
+        },
+        {
+          "inspire_id": "2757561",
+          "arxiv": "2402.06736",
+          "earliest_date": "2024-02-09",
+          "created_utc": "2024-02-13T03:43:27.053133+00:00",
+          "citation_count": 15,
+          "title": "Bosenovae with quadratically-coupled scalars in quantum sensing experiments",
+          "authors": [
+            "Arakawa, Jason",
+            "Zaheer, Muhammad H.",
+            "Eby, Joshua",
+            "Takhistov, Volodymyr",
+            "Safronova, Marianna S."
+          ],
+          "journal": "JHEP 08 (2024) 222",
+          "abstract": "Ultralight dark matter (ULDM) particles of mass m$_{ϕ}$ ≲ 1 eV can form boson stars in DM halos. Collapse of boson stars leads to explosive bosenova emission of copious relativistic ULDM particles. In this work, we analyze the sensitivity of terrestrial and space-based experiments to detect such relativistic scalar ULDM particles interacting through quadratic couplings with Standard Model constituents, including electrons, photons, and gluons. We highlight key differences with searches for linea"
+        },
+        {
+          "inspire_id": "2672901",
+          "arxiv": "2306.16468",
+          "earliest_date": "2023-06-28",
+          "created_utc": "2023-06-30T02:48:07.417581+00:00",
+          "citation_count": 30,
+          "title": "Detection of bosenovae with quantum sensors on Earth and in space",
+          "authors": [
+            "Arakawa, Jason",
+            "Eby, Joshua",
+            "Safronova, Marianna S.",
+            "Takhistov, Volodymyr",
+            "Zaheer, Muhammad H."
+          ],
+          "journal": "Phys.Rev.D 110 (2024) 075007",
+          "abstract": "In a broad class of theories, the accumulation of ultralight dark matter (ULDM) with particles of mass <math display=\"inline\"><msup><mn>10</mn><mrow><mo>-</mo><mn>22</mn></mrow></msup><mtext> </mtext><mtext> </mtext><mi>eV</mi><mo>&lt;</mo><msub><mi>m</mi><mi>ϕ</mi></msub><mo>&lt;</mo><mn>1</mn><mtext> </mtext><mtext> </mtext><mi>eV</mi></math> leads to the formation of long-lived bound states known as boson stars. When the ULDM exhibits self-interactions, prodigious bursts of energy carried by "
+        },
+        {
+          "inspire_id": "2711041",
+          "arxiv": null,
+          "earliest_date": "2023-03-23",
+          "created_utc": "2023-10-16T13:41:42.896836+00:00",
+          "citation_count": 0,
+          "title": "Evolution of self-interacting axion around rotating black holes",
+          "authors": [
+            "Omiya, Hidetoshi"
+          ],
+          "journal": "()",
+          "abstract": "Axions are one of the most motivated particles beyond the standard model. One of the\nmotivations to consider axions is the string theory, which predicts a plentitude of axions in our universe, which is called the axiverse scenario. The axions from the string\ntheory can have mass in various ranges. In particular, when the axion has a mass with\nits Compton wavelength comparable to the size of rotating black holes, the macroscopic\ncondensate of the axion will spontaneously form by the energy and an"
+        },
+        {
+          "inspire_id": "2692988",
+          "arxiv": null,
+          "earliest_date": "2023",
+          "created_utc": "2023-09-04T05:42:34.576900+00:00",
+          "citation_count": 0,
+          "title": "Black hole superradiance of self-interacting scalar particles",
+          "authors": [
+            "Simon, Olivier"
+          ],
+          "journal": "(2023)",
+          "abstract": "Black hole superradiance is a powerful probe of light, weakly-coupled hidden sector particles. Many candidate particles, such as axions, generically have self-interactions that can influence the evolution of the superradiant instability. As pointed out in [1] in the context of a toy model, much of the existing literature on spin-0 superradiance does not take into account the most important self- interaction-induced processes. These processes lead to energy exchange between quasi-bound levels and"
+        },
+        {
+          "inspire_id": "1871673",
+          "arxiv": "2106.14893",
+          "earliest_date": "2021-06-28",
+          "created_utc": "2021-06-30T03:00:46.459429+00:00",
+          "citation_count": 43,
+          "title": "Probing relativistic axions from transient astrophysical sources",
+          "authors": [
+            "Eby, Joshua",
+            "Shirai, Satoshi",
+            "Stadnik, Yevgeny V.",
+            "Takhistov, Volodymyr"
+          ],
+          "journal": "Phys.Lett.B 825 (2022) 136858",
+          "abstract": "Emission of relativistic axions from transient sources, such as axion star explosions, can lead to observable signatures. We show that axion bursts from collapsing axion stars can be detectable over the wide range of axion masses <math altimg=\"si1.svg\"><msup><mrow><mn>10</mn></mrow><mrow><mo linebreak=\"badbreak\" linebreakstyle=\"after\">−</mo><mn>15</mn></mrow></msup><mspace width=\"0.2em\"/><mtext mathvariant=\"normal\">eV</mtext><mo>≲</mo><mi>m</mi><mo>≲</mo><msup><mrow><mn>10</mn></mrow><mrow><mo l"
+        },
+        {
+          "inspire_id": "1832641",
+          "arxiv": "2011.11646",
+          "earliest_date": "2020-11-23",
+          "created_utc": "2020-11-25T00:00:00+00:00",
+          "citation_count": 349,
+          "title": "Black hole superradiance of self-interacting scalar fields",
+          "authors": [
+            "Baryakhtar, Masha",
+            "Galanis, Marios",
+            "Lasenby, Robert",
+            "Simon, Olivier"
+          ],
+          "journal": "Phys.Rev.D 103 (2021) 095019",
+          "abstract": "Black hole superradiance is a powerful probe of light, weakly-coupled hidden sector particles. Many candidate particles, such as axions, generically have self-interactions that can influence the evolution of the superradiant instability. Much of the existing literature on spin-0 superradiance does not take into account the most important self-interaction-induced processes. These processes lead to energy exchange between quasi-bound levels and particle emission to infinity; for large self-couplin"
+        },
+        {
+          "inspire_id": "1366001",
+          "arxiv": "1505.00714",
+          "earliest_date": "2015-05-04",
+          "created_utc": "2015-05-05T00:00:00+00:00",
+          "citation_count": 125,
+          "title": "The bosenova and axiverse",
+          "authors": [
+            "Yoshino, Hirotaka",
+            "Kodama, Hideo"
+          ],
+          "journal": "Class.Quant.Grav. 32 (2015) 214001",
+          "abstract": "We report some new interesting features of the dynamics of a string axion field (i.e., a (pseudo-)scalar field with tiny mass with sine-Gordon-type self-interaction) around a rotating black hole in three respects. First, we revisit the calculation of the growth rate of superradiant instability, and show that in some cases, overtone modes have larger growth rates than the fundamental mode with the same angular quantum numbers when the black hole is rapidly rotating. Next, we study the dynamical e"
+        },
+        {
+          "inspire_id": "1205234",
+          "arxiv": "1212.0551",
+          "earliest_date": "2012-12",
+          "created_utc": "2012-12-04T00:00:00+00:00",
+          "citation_count": 281,
+          "title": "Superradiant instabilities in astrophysical systems",
+          "authors": [
+            "Witek, Helvi",
+            "Cardoso, Vitor",
+            "Ishibashi, Akihiro",
+            "Sperhake, Ulrich"
+          ],
+          "journal": "Phys.Rev.D 87 (2013) 043513",
+          "abstract": "Light bosonic degrees of freedom have become a serious candidate for dark matter, which seems to pervade our entire Universe. The evolution of these fields around curved spacetimes is poorly understood but is expected to display interesting effects. In particular, the interaction of light bosonic fields with supermassive black holes, key players in most galaxies, could provide colorful examples of superradiance and nonlinear bosenovalike collapse. In turn, the observation of spinning black holes"
+        },
+        {
+          "inspire_id": "1094563",
+          "arxiv": "1203.5070",
+          "earliest_date": "2012-03",
+          "created_utc": "2012-03-22T00:00:00+00:00",
+          "citation_count": 230,
+          "title": "Bosenova collapse of axion cloud around a rotating black hole",
+          "authors": [
+            "Yoshino, Hirotaka",
+            "Kodama, Hideo"
+          ],
+          "journal": "Prog.Theor.Phys. 128 (2012) 153",
+          "abstract": "Motivated by possible existence of stringy axions with ultralight mass, we study the behavior of an axion field around a rapidly rotating black hole (BH) obeying the sine-Gordon equation by numerical simulations. Due to superradiant instability, the axion field extracts the rotational energy of the BH and the nonlinear self-interaction becomes important as the field grows larger. We present clear numerical evidences that the nonlinear effect leads to a collapse of the axion cloud and a subsequen"
+        },
+        {
+          "inspire_id": "1094595",
+          "arxiv": "1203.4681",
+          "earliest_date": "2012-03",
+          "created_utc": "2012-03-21T00:00:00+00:00",
+          "citation_count": 25,
+          "title": "Self-organized criticality in boson clouds around black holes",
+          "authors": [
+            "Mocanu, Gabriela",
+            "Grumiller, Daniel"
+          ],
+          "journal": "Phys.Rev.D 85 (2012) 105022",
+          "abstract": "Boson clouds around black holes exhibit interesting physical phenomena through the Penrose process of superradiance, leading to black hole spin-down. Axionic clouds are of particular interest, since the axion Compton wavelength could be comparable to the Schwarzschild radius, leading to the formation of \"gravitational atoms\" with a black hole nucleus. These clouds collapse under certain conditions, leading to a \"Bosenova\". We model the dynamics of such unstable boson clouds by a simple cellular "
+        },
+        {
+          "inspire_id": "1499363",
+          "arxiv": null,
+          "earliest_date": "2012",
+          "created_utc": "2016-11-21T00:00:00+00:00",
+          "citation_count": 0,
+          "title": "Bosenova collapse of axion cloud around a rotating black hole",
+          "authors": [
+            "Yoshino, Hirotaka",
+            "Kodama, Hideo"
+          ],
+          "journal": "() 88",
+          "abstract": "Motivated by possible existence of stringy axions of ultralight mass, we studynumerically the behavior of axion field around a rotating black hole (BH). Dueto the superradiant instability, the axion field grows extracting the rotationalenergy of the BH. The nonlinear self-interaction becomes important as the fieldvalue gets large, and our result suggests that the nonlinear effect leads to anexplosive phenomena, which is analogous to the bosenova observed in experimentsof Bose-Einstein condensate"
+        }
+      ]
+    },
+    "axion_star_neutron_star_tidal": {
+      "query": "\"axion star\" AND (\"neutron star\" OR magnetar OR pulsar) AND (tidal OR disruption OR repeating OR FRB)",
+      "total": 7,
+      "returned": 7,
+      "hits": [
+        {
+          "inspire_id": "2662618",
+          "arxiv": "2305.15752",
+          "earliest_date": "2023-05-25",
+          "created_utc": "2023-05-26T02:50:32.529771+00:00",
+          "citation_count": 18,
+          "title": "Axion stars in MGD background",
+          "authors": [
+            "Casadio, R.",
+            "da Rocha, R."
+          ],
+          "journal": "Eur.Phys.J.C 83 (2023) 537",
+          "abstract": "The minimal geometric deformation (MGD) paradigm is here employed to survey axion stars on fluid branes. The finite value of the brane tension provides beyond-general relativity corrections to the density, compactness, radius, and asymptotic limit of the gravitational mass function of axion stars, in a MGD background. The brane tension also enhances the effective range and magnitude of the axion field coupled to gravity. MGD axion stars are compatible to mini-massive compact halo objects for alm"
+        },
+        {
+          "inspire_id": "2155831",
+          "arxiv": "2209.11700",
+          "earliest_date": "2022-09-23",
+          "created_utc": "2022-09-26T02:46:25.389173+00:00",
+          "citation_count": 4,
+          "title": "Radiation from axion star-neutron star binaries with a tilted rotation axis in the presence of plasma",
+          "authors": [
+            "Kyriazis, A."
+          ],
+          "journal": "JHEP 11 (2022) 014",
+          "abstract": "We investigate the form of the radiation emitted by an axion star-neutron star binary using a f(r) = sech(r/R) profile for the axion star. Our analysis takes into account the co-rotating plasma of the neutron star. We find that there is significant enhancement to the radiated power if the neutron star’s spin is tilted towards the plane of the axion star-neutron star orbit, compared to the case where it is perpendicular. We also examine whether the neutron star’s co-rotating plasma can play a rol"
+        },
+        {
+          "inspire_id": "1860525",
+          "arxiv": "2104.11389",
+          "earliest_date": "2021-04-22",
+          "created_utc": "2021-04-26T00:00:00+00:00",
+          "citation_count": 6,
+          "title": "Spectral-temporal features of repeating ( one-off ) FRBs and Axion Star",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "Phys.Rev.D 104 (2021) 043022",
+          "abstract": "The fast radio bursts ( FRBs ) are energetic radio bursts with millisecond duration only observed at radio frequencies. The generation mechanism is still mysterious. We have proposed a generation mechanism of both repeating and one-off FRBs. They arise from the axion star collision with neutron star or magnetized accretion disk of galactic black hole. Once we accept the existence of the axions, we find that the mechanism well explain previously observed spectral-temporal features. In this paper "
+        },
+        {
+          "inspire_id": "1791160",
+          "arxiv": "2004.06486",
+          "earliest_date": "2020-04-14",
+          "created_utc": "2020-04-15T00:00:00+00:00",
+          "citation_count": 77,
+          "title": "Fast radio bursts from axion stars moving through pulsar magnetospheres",
+          "authors": [
+            "Buckley, James H.",
+            "Dev, P.S. Bhupal",
+            "Ferrer, Francesc",
+            "Huang, Fa Peng"
+          ],
+          "journal": "Phys.Rev.D 103 (2021) 043015",
+          "abstract": "We study the radio signals generated when an axion star enters the magnetosphere of a neutron star. As the axion star moves through the resonant region where the plasma-induced photon mass becomes equal to the axion mass, the axions can efficiently convert into photons, giving rise to an intense, transient radio signal. We show that a dense axion star with a mass ∼10-13  M⊙ composed of ∼10  μeV axions can account for most of the mysterious fast radio bursts."
+        },
+        {
+          "inspire_id": "1699029",
+          "arxiv": "1810.07270",
+          "earliest_date": "2018-10-15",
+          "created_utc": "2018-10-18T00:00:00+00:00",
+          "citation_count": 8,
+          "title": "Explanation of detailed spectral properties of fast radio bursts by the axion star model",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "PTEP 2020 (2020) 013E02",
+          "abstract": "We have proposed a generation mechanism for non-repeating (repeating) fast radio bursts (FRBs): They arise by axion star collisions with neutron stars (accretion disks of galactic black holes). The axion star, as a coherent state of axions with mass |$m_a$|⁠, generates a homogeneous electric field oscillating with frequency |$m_a/2\\pi$| under strong magnetic fields. The field makes electrons oscillate coherently and emit coherent dipole radiation (FRBs). The radiation stops when the oscillations"
+        },
+        {
+          "inspire_id": "1610258",
+          "arxiv": "1707.04827",
+          "earliest_date": "2017-07-16",
+          "created_utc": "2017-07-18T00:00:00+00:00",
+          "citation_count": 22,
+          "title": "Axion Stars and Repeating Fast Radio Bursts with Finite Bandwidths",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "()",
+          "abstract": "We have proposed a model of non repeating fast radio bursts ( FRBs ); the collisions between axion stars and neutron stars generate the bursts. In this paper, we propose a model of repeating FRBs which shows that they arise from the several collisions between magnetized accretion disk of a black hole and an axion star orbiting the black hole. There would be many axions stars condensing as dark matter in an early stage galaxy so that such collisions arises repeatedly. The radiations are emitted b"
+        },
+        {
+          "inspire_id": "1410770",
+          "arxiv": "1512.06245",
+          "earliest_date": "2015-12-19",
+          "created_utc": "2015-12-22T00:00:00+00:00",
+          "citation_count": 9,
+          "title": "FRBs and dark matter axions",
+          "authors": [
+            "Iwazaki, Aiichi"
+          ],
+          "journal": "()",
+          "abstract": "We have proposed a model of a progenitor of fast radio bursts (FRBs): The FRBs are emitted by electrons in atmospheres of neutron stars when neutron stars collide with dark matter axion stars. We reexamine the model by taking account of the tidal forces of the neutron stars. The axion stars are distorted by the forces so that they become like long sticks when they are close to the neutron stars. Although the tidal forces fairly distort the axion stars, our model is still consistent with present "
+        }
+      ]
+    }
+  }
+}

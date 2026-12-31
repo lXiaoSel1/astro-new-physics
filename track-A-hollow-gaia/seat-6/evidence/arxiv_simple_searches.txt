@@ -1,0 +1,24 @@
+﻿
+[gaia_dr4_boson] q="Gaia DR4" boson | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_dr4_pbh] q="Gaia DR4" primordial | TOTAL=5 | IDS(5): 2612.35515, 2612.28167, 2612.06266, 2609.01377, 2308.12330
+[gaia_dr4_dm] q="Gaia DR4" "dark matter" | TOTAL=13 | IDS(13): 2612.35461, 2612.31722, 2612.26826, 2612.24486, 2612.18714, 2612.15636, 2612.13680, 2611.33660, 2611.25039, 2608.05297, 2607.20725, 2308.12330, 2301.00822
+[gaia_dr4_mirror] q="Gaia DR4" mirror | TOTAL=3 | IDS(3): 2612.11155, 2612.10883, 2609.10705
+[gaia_dr4_qball] q="Gaia DR4" Q-ball | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_dr4_exotic] q="Gaia DR4" exotic | TOTAL=1 | IDS(1): 2403.12146
+[qshell_lens] q="Q-shell" lensing | TOTAL=0_OR_PARSE | IDS(0): 
+[qshell_micro] q="Q-shell" microlensing | TOTAL=0_OR_PARSE | IDS(0): 
+[qshells_astro] q="Q-shells" gravitational | TOTAL=4 | IDS(4): 2305.07915, 2006.03424, 1812.08363, 1310.3632
+[hollow_boson] q="hollow boson" | TOTAL=0_OR_PARSE | IDS(0): 
+[hollow_lens_ml] q=hollow microlensing | TOTAL=0_OR_PARSE | IDS(0): 
+[shell_lens_ml] q="spherical shell" microlensing | TOTAL=1 | IDS(1): astro-ph/9807141
+[astro_ml_boson] q="astrometric microlensing" "boson star" | TOTAL=2 | IDS(2): 2511.21823, 2511.00104
+[astro_ml_qball] q="astrometric microlensing" Q-ball | TOTAL=1 | IDS(1): 2511.21823
+[astro_ml_edo] q="astrometric microlensing" "extended dark" | TOTAL=1 | IDS(1): 2511.21823
+[gaia_bh_boson] q="Gaia BH1" "boson star" | TOTAL=1 | IDS(1): 2504.09521
+[gaia_bh3_boson] q="Gaia BH3" "boson star" | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh_mirror] q="Gaia BH1" "mirror star" | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh_darkstar] q="Gaia BH1" "dark star" | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh_qball] q="Gaia BH1" Q-ball | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh_proca] q="Gaia BH1" Proca | TOTAL=0_OR_PARSE | IDS(0): 
+[mirror_star_gaia] q="mirror star" Gaia | TOTAL=1 | IDS(1): 2112.05766
+[mirror_star_ml] q="mirror star" microlensing | TOTAL=3 | IDS(3): astro-ph/0507153, astro-ph/0001362, astro-ph/9902085

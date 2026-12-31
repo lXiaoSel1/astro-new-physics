@@ -1,0 +1,259 @@
+{
+  "fetched_at_utc": "2026-12-30T05:49:24.570182+00:00",
+  "raw_checks": {
+    "2408.08349": {
+      "status": "ok",
+      "url": "https://arxiv.org/html/2408.08349",
+      "text_len": 94370,
+      "matches": {
+        "bosenova": {
+          "count": 30,
+          "snippets": [
+            "ssion and absorption III.3.2 Indirect emission IV Evolution equations V Phenomenology V.1 Lifetime of the BH spin V.2 Tidal disruption and dephasing of GWs V.3 Bosenova VI Conclusion Acknowledgements A Calculation of the flux B Perturbation theory v.s. two-mode approximation C Criterion for dynamical instability References License: CC BY 4.0 arXiv:2408.08349v3 [gr-q",
+            " signatures of axion self-interaction are imprinted in the modification of the GW phase. Furthermore, we find the possibility of a dynamical instability called bosenova during the binary inspiral phase. I Introduction The development of gravitational wave (GW) astronomy provides a novel means to explore the light sector of particle physics. In particular, axions or ",
+            "n the clouds are disrupted and how the orbital motion is affected. In addition, the self-interaction can lead to a more striking explosive phenomenon known as “bosenova”. This occurs due to the attractive nature of the self-interaction when the amplitude of the cloud exceeds a certain threshold [ 14 , 68 , 69 ] . While the growth of the cloud saturates in general be",
+            "a certain threshold [ 14 , 68 , 69 ] . While the growth of the cloud saturates in general before reaching the threshold for isolated BH cases [ 66 , 67 ] , the bosenova may occur in binary systems. This is because the secondary cloud is more easily affected by the tidal interaction, leading to earlier disruption than the primary cloud, which suppresses energy transf"
+          ]
+        },
+        "tidal": {
+          "count": 67,
+          "snippets": [
+            " Reading mode Colour theme Abstract I Introduction II Axion Clouds III Self-interacting axion clouds in binary systems III.1 Setup III.2 Self-interaction III.3 Tidal interaction III.3.1 Axion emission and absorption III.3.2 Indirect emission IV Evolution equations V Phenomenology V.1 Lifetime of the BH spin V.2 Tidal disruption and dephasing of GWs V.3 Bosenova V",
+            " III.3 Tidal interaction III.3.1 Axion emission and absorption III.3.2 Indirect emission IV Evolution equations V Phenomenology V.1 Lifetime of the BH spin V.2 Tidal disruption and dephasing of GWs V.3 Bosenova VI Conclusion Acknowledgements A Calculation of the flux B Perturbation theory v.s. two-mode approximation C Criterion for dynamical instability Reference",
+            "ypes of clouds coexist through mode coupling. We examine the evolution of the system considering the effects of dissipation caused by both self-interaction and tidal interaction. For tidal interaction, in addition to the processes of emission to infinity and absorption by the BH, indirect emission via transitions (both resonant and off-resonant) is also considere",
+            "through mode coupling. We examine the evolution of the system considering the effects of dissipation caused by both self-interaction and tidal interaction. For tidal interaction, in addition to the processes of emission to infinity and absorption by the BH, indirect emission via transitions (both resonant and off-resonant) is also considered as a second-order per"
+          ]
+        },
+        "instability": {
+          "count": 14,
+          "snippets": [
+            "hasing of GWs V.3 Bosenova VI Conclusion Acknowledgements A Calculation of the flux B Perturbation theory v.s. two-mode approximation C Criterion for dynamical instability References License: CC BY 4.0 arXiv:2408.08349v3 [gr-qc] 09 Dec 2024 Self-interacting axion clouds around rotating black holes in binary systems Preprint: RUP-24-12 Takuya Takahashi Email: ttakahashi",
+            "al Physics and Qunatum Information , Yukawa Institute for Theoretical Physics , Kyoto University , Kyoto 606-8502 , Japan August 24, 2026 Abstract Superradiant instability can form clouds around rotating black holes (BHs) composed of ultralight bosonic fields, such as axions. A BH with such a cloud in a binary system exhibits rich phenomena, and gravitational waves (GW",
+            "emonstrate that the signatures of axion self-interaction are imprinted in the modification of the GW phase. Furthermore, we find the possibility of a dynamical instability called bosenova during the binary inspiral phase. I Introduction The development of gravitational wave (GW) astronomy provides a novel means to explore the light sector of particle physics. In partic",
+            "s axions in the so-called string axiverse scenario [ 9 , 10 , 11 ] . A bosonic field with a mass around a rotating black hole (BH) can trigger the superradiant instability that extracts energy and angular momentum from the BH [ 12 , 13 ] . This effect is most pronounced when the Compton wavelength of the field is comparable to the BH size. For astrophysical BHs, this c"
+          ]
+        },
+        "binary": {
+          "count": 38,
+          "snippets": [
+            " Self-interacting axion clouds around rotating black holes in binary systems Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstrac",
+            "TML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract I Introduction II Axion Clouds III Self-interacting axion clouds in binary systems III.1 Setup III.2 Self-interaction III.3 Tidal interaction III.3.1 Axion emission and absorption III.3.2 Indirect emission IV Evolution equations V Phenomenology V.1 Lifetime of the BH spin V",
+            "ion for dynamical instability References License: CC BY 4.0 arXiv:2408.08349v3 [gr-qc] 09 Dec 2024 Self-interacting axion clouds around rotating black holes in binary systems Preprint: RUP-24-12 Takuya Takahashi Email: ttakahashi1@rikkyo.ac.jp Affiliation: Department of Physics , Rikkyo University , Toshima , Tokyo 171-8501 , Japan Hidetoshi Omiya Email: omiya@tap",
+            "t Superradiant instability can form clouds around rotating black holes (BHs) composed of ultralight bosonic fields, such as axions. A BH with such a cloud in a binary system exhibits rich phenomena, and gravitational waves (GWs) from the BH merger provide a means to probe axions. For the first time, we study the evolution of axion clouds in a binary system during "
+          ]
+        },
+        "collapse": {
+          "count": 2,
+          "snippets": [
+            " though. V.3 Bosenova One of the most interesting phenomena caused by the self-interaction to axion clouds would be the dynamical instability called “bosenova” collapse, which is an explosion (or implosion) that occurs when the amplitude of the cloud exceeds a certain threshold. In App. C , we summarize the analysis of the potential stability of the axion cloud and ",
+            "ss, corresponding to a small decay constant, can cause large modifications to the phase evolution of GWs. Finally, we have explored the possibility of bosenova collapse during the inspiral phase. Our findings indicate the existence of a parameter space where the mass of the primary cloud exceeds the threshold value within the adiabatic treatment. In addition, the in"
+          ]
+        }
+      }
+    },
+    "2612.33216": {
+      "status": "ok",
+      "url": "https://arxiv.org/html/2612.33216",
+      "text_len": 145267,
+      "matches": {
+        "attractive": {
+          "count": 1,
+          "snippets": [
+            "ka et al. [ 34 ] have recently obtained self-consistent BdG spectra in Plummer and point-mass potentials, including repulsive examples alongside their study of attractive collapse. Their rigid-displacement pinning law, reduced-mass correction and linear recoil result agree with our independent derivation; that work does not address the crossing between the two fundame"
+          ]
+        },
+        "collapse": {
+          "count": 1,
+          "snippets": [
+            " 34 ] have recently obtained self-consistent BdG spectra in Plummer and point-mass potentials, including repulsive examples alongside their study of attractive collapse. Their rigid-displacement pinning law, reduced-mass correction and linear recoil result agree with our independent derivation; that work does not address the crossing between the two fundamentals, it"
+          ]
+        },
+        "bosenova": {
+          "count": 0,
+          "snippets": []
+        },
+        "breathing": {
+          "count": 45,
+          "snippets": [
+            " of a black hole III Restoring forces and collective-mode frequencies III.1 Density stiffness and flow inertia III.2 Trial motions and restoring energies III.3 Breathing: the cost of raising the density III.4 Quadrupole: the cost of changing shape IV Black-hole-induced dipole pinning IV.1 Allowing the density to readjust IV.2 If the black hole is allowed to move V Wh",
+            "le: the cost of changing shape IV Black-hole-induced dipole pinning IV.1 Allowing the density to readjust IV.2 If the black hole is allowed to move V Where the breathing and quadrupole frequencies cross VI How a gravitational tide probes the oscillations VI.1 The potential experienced by an interior tracer VII Core size and collective spectrum VIII Astrophysical scal",
+            " results References Supplementary Material 1 Equilibrium and radial perturbations 2 Mode normalization and variational excess 3 Dipole pinning and relaxation 4 Breathing–quadrupole crossing and parameter response 4.1 Validation with an enlarged radial trial space 5 Tidal response and interior gravitational field 6 Collective and exterior single-particle motion 7 Nume",
+            "n Affiliation: Department of Physics, Indian Institute of Technology Indore, Simrol, Indore 453552, India December 2026 Abstract Contact repulsion stiffens the breathing motion of an ultralight-dark-matter core more strongly than its quadrupolar deformation. We show how a central black hole (BH), by compressing the core, can reverse the order of these two frequencies"
+          ]
+        },
+        "quadrupol": {
+          "count": 67,
+          "snippets": [
+            "ive-mode frequencies III.1 Density stiffness and flow inertia III.2 Trial motions and restoring energies III.3 Breathing: the cost of raising the density III.4 Quadrupole: the cost of changing shape IV Black-hole-induced dipole pinning IV.1 Allowing the density to readjust IV.2 If the black hole is allowed to move V Where the breathing and quadrupole frequencies cros",
+            "f changing shape IV Black-hole-induced dipole pinning IV.1 Allowing the density to readjust IV.2 If the black hole is allowed to move V Where the breathing and quadrupole frequencies cross VI How a gravitational tide probes the oscillations VI.1 The potential experienced by an interior tracer VII Core size and collective spectrum VIII Astrophysical scales and gravita",
+            "eferences Supplementary Material 1 Equilibrium and radial perturbations 2 Mode normalization and variational excess 3 Dipole pinning and relaxation 4 Breathing–quadrupole crossing and parameter response 4.1 Validation with an enlarged radial trial space 5 Tidal response and interior gravitational field 6 Collective and exterior single-particle motion 7 Numerical impl",
+            "e, Simrol, Indore 453552, India December 2026 Abstract Contact repulsion stiffens the breathing motion of an ultralight-dark-matter core more strongly than its quadrupolar deformation. We show how a central black hole (BH), by compressing the core, can reverse the order of these two frequencies. For trial deformations of the equilibrium, the crossing occurs at U = T "
+          ]
+        },
+        "tidal": {
+          "count": 27,
+          "snippets": [
+            " Collective modes and tidal response of a self-interactingultralight-dark-matter core around a fixed black hole Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: S",
+            " variational excess 3 Dipole pinning and relaxation 4 Breathing–quadrupole crossing and parameter response 4.1 Validation with an enlarged radial trial space 5 Tidal response and interior gravitational field 6 Collective and exterior single-particle motion 7 Numerical implementation and convergence 8 Frequencies and the crossing boundary 9 Response of the spectru",
+            "ence 8 Frequencies and the crossing boundary 9 Response of the spectrum to the parameters 10 Matched profiles and direct BdG comparison 11 Checks of the static tidal calculation 12 Additional convergence and limiting-regime checks 13 Parameter sensitivity and scope of the spectrum 14 Published benchmarks References License: arXiv.org perpetual non-exclusive licen",
+            "pectrum 14 Published benchmarks References License: arXiv.org perpetual non-exclusive license arXiv:2612.33216v1 [astro-ph.CO] 20 Dec 2026 Collective modes and tidal response of a self-interacting ultralight-dark-matter core around a fixed black hole Manan Nigam Email: manannigam07@gmail.com Affiliation: Department of Physics, Indian Institute of Technology Indor"
+          ]
+        },
+        "repuls": {
+          "count": 43,
+          "snippets": [
+            "ubmit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract I Introduction II A self-repulsive core in the gravitational field of a black hole III Restoring forces and collective-mode frequencies III.1 Density stiffness and flow inertia III.2 Trial motions and restoring energies III.3 Breat",
+            "and applicability B Numerical validation of the collective spectrum C Limiting regimes and comparison with earlier work C.1 The strong-pinning spectrum C.2 The repulsive bulk limit C.3 Exterior single-particle states C.4 Comparison with published results References Supplementary Material 1 Equilibrium and radial perturbations 2 Mode normalization and variational e",
+            "mail: rakshit@iiti.ac.in Affiliation: Department of Physics, Indian Institute of Technology Indore, Simrol, Indore 453552, India December 2026 Abstract Contact repulsion stiffens the breathing motion of an ultralight-dark-matter core more strongly than its quadrupolar deformation. We show how a central black hole (BH), by compressing the core, can reverse the orde",
+            " the core is supported against gravitational contraction by quantum pressure arising from wave dispersion, the tendency of a localized wave packet to spread. A repulsive contact interaction offers another source of support. Though this interaction may be extraordinarily weak at the particle level, its mean-field energy is enhanced by the large occupation of the co"
+          ]
+        }
+      }
+    },
+    "2610.33549": {
+      "status": "error",
+      "url": "https://arxiv.org/html/2610.33549",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "2610.31365": {
+      "status": "ok",
+      "url": "https://arxiv.org/html/2610.31365",
+      "text_len": 160569,
+      "matches": {
+        "20210601A": {
+          "count": 93,
+          "snippets": [
+            " FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters Skip to main content Report GitHub Issue × Title: Content selection saved. Des",
+            "s III Results III.1 Sky Position III.2 Burst Properties III.3 Repetition &amp; Periodicity Search III.4 Counterpart Search IV Discussion IV.1 Comparison of FRB 20210601A to other CHIME/FRB Repeaters IV.2 Peak Activity and Implications for Energy Budget IV.3 Interpretation and Analogs IV.4 Poisson Limits on Episodically Active Repeater Population IV.4.1 Forecasting CH",
+            "owledgements References A Supplemental Figures &amp; Tables License: arXiv.org perpetual non-exclusive license arXiv:2610.31365v1 [astro-ph.HE] 22 Oct 2026 FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters Ryan Mckinven Email: ryan.mckinven@mcgill.ca Affiliation: Department of Physic",
+            " using a single distribution of steady, time-averaged burst rates, yet individual sources show significant departures from this assumption. Here we present FRB 20210601A, a source discovered by the Canadian Hydrogen Intensity Mapping Experiment FRB project (CHIME/FRB) that represents the most extreme such departure yet identified. The source produced at least nine bu"
+          ]
+        },
+        "106.5": {
+          "count": 28,
+          "snippets": [
+            "ing Experiment FRB project (CHIME/FRB) that represents the most extreme such departure yet identified. The source produced at least nine bursts within a single 106.5 s interval – the highest instantaneous burst rate yet reported from a repeating FRB source at ≳ 2 \\gtrsim 2 Jy ms fluences – yet remained otherwise undetected despite ∼ 320 \\sim 320 hr of exposure sp",
+            "constrain this scenario and to forecast future detections. II Observations On 2021 June 1, CHIME/FRB detected a series of nine bursts from FRB 20210601A within 106.5 s, all above the real-time detection threshold of S/N ≥ 8.5 \\geq 8.5 . Throughout this work, we define a burst as a single real-time intensity trigger, regardless of internal sub-structure (e.g., mul",
+            " be significant. III.3 Repetition &amp; Periodicity Search The temporal behavior of FRB 20210601A is strikingly clustered: nine bursts detected within a single 106.5 s interval are bracketed by extended intervals of apparent quiescence across multi-year baselines, with no bursts detected in any preceding or subsequent transits. Although the global activity of FRB",
+            " no bursts detected in any preceding or subsequent transits. Although the global activity of FRB 20210601A strongly suggests non-stationary behavior, the local 106.5 s active interval shows repetition behavior consistent with a Poisson process. We tested this by comparing the observed waiting-time distribution to 5000 Monte-Carlo realizations of a homogeneous Poi"
+          ]
+        },
+        "period": {
+          "count": 41,
+          "snippets": [
+            "oad PDF Contents Reading mode Colour theme Abstract I Introduction II Observations III Results III.1 Sky Position III.2 Burst Properties III.3 Repetition &amp; Periodicity Search III.4 Counterpart Search IV Discussion IV.1 Comparison of FRB 20210601A to other CHIME/FRB Repeaters IV.2 Peak Activity and Implications for Energy Budget IV.3 Interpretation and Analogs ",
+            "tion rates, bi-modal waiting-time distributions [ 87 , 64 , 27 , 119 , 121 , 111 , e.g.,] , abrupt changes in activity [ 63 , 113 , e.g., FRB 20201124A;] , and periodic or quasi-periodic activity windows [ 16 , 94 , 27 , 97 , e.g., FRB 20180916B, FRB 20121102A;] . A broader search for periodicity across the CHIME/FRB repeater sample is also underway (Pearlman et a",
+            "al waiting-time distributions [ 87 , 64 , 27 , 119 , 121 , 111 , e.g.,] , abrupt changes in activity [ 63 , 113 , e.g., FRB 20201124A;] , and periodic or quasi-periodic activity windows [ 16 , 94 , 27 , 97 , e.g., FRB 20180916B, FRB 20121102A;] . A broader search for periodicity across the CHIME/FRB repeater sample is also underway (Pearlman et al. 2026, in prep.)",
+            "113 , e.g., FRB 20201124A;] , and periodic or quasi-periodic activity windows [ 16 , 94 , 27 , 97 , e.g., FRB 20180916B, FRB 20121102A;] . A broader search for periodicity across the CHIME/FRB repeater sample is also underway (Pearlman et al. 2026, in prep.). Strongly episodic activity confined to brief, rare intervals may therefore be underrepresented in time-ave"
+          ]
+        },
+        "wait": {
+          "count": 55,
+          "snippets": [
+            " increasingly demonstrate departures from stationarity including clustered burst activity or “burst storms” [ 84 , e.g.,] , evolving repetition rates, bi-modal waiting-time distributions [ 87 , 64 , 27 , 119 , 121 , 111 , e.g.,] , abrupt changes in activity [ 63 , 113 , e.g., FRB 20201124A;] , and periodic or quasi-periodic activity windows [ 16 , 94 , 27 , 97 ,",
+            "ensitivity loss from this gradual beam drift is comparable to that experienced by other CHIME/FRB sources, many of which nonetheless exhibit repeat bursts with waiting times of days to weeks between active transits. As such, the absence of subsequent bursts since 1 June 2021 cannot be attributed to this gradual decline in either exposure or sensitivity. III Resu",
+            "on-stationary behavior, the local 106.5 s active interval shows repetition behavior consistent with a Poisson process. We tested this by comparing the observed waiting-time distribution to 5000 Monte-Carlo realizations of a homogeneous Poisson process with the same mean rate of ⟨ λ ⟩ \\langle\\lambda\\rangle = 0.075 bursts s -1 . This rate is estimated as ( N − 1 )",
+            "han N / Δ ​ T N/\\Delta T , since Δ ​ T ≈ 106.5 \\Delta T\\approx 106.5 s is itself defined by the span between the first and last burst and therefore contains no waiting-time information beyond these eight intervals. The observed distribution is statistically consistent with a Poisson process (Monte-Carlo KS test, p − value = 0.31 \\rm{p-value=0.31} ). We tested ho"
+          ]
+        },
+        "magnetar": {
+          "count": 28,
+          "snippets": [
+            "oach of Zhang et al. [120] , we estimate the isotropic energy released during this episode and compare it to the dipolar magnetic energy reservoir of a typical magnetar, E mag ∼ 1.7 × 10 47 E_{\\rm{mag}}\\sim 1.7\\times 10^{47} erg, assuming a surface dipole field strength of B = 10 15 B=10^{15} G and a neutron star radius of R = 10 6 R=10^{6} cm. Using the DM-derived ",
+            "-star subset of LPTs likely requires an additional energy reservoir that is suspected to originate from the source’s magnetic field, placing them closer to the magnetar regime. Notwithstanding the large luminosity gap between LPTs and FRBs, this class is relevant to FRB 20210601A in a different sense: LPTs demonstrate that neutron stars can sustain coherent radio em",
+            "ble, and the noise level in neighboring beams can be substantially higher than the peak flux density of the burst itself, precluding any meaningful comparison. Magnetar scenarios: The April 2020 radio burst from SGR 1935+2154 [ 19 , 10 ] demonstrated that magnetars can emit FRB-like coherent radio bursts, establishing a direct physical link between magnetars and the",
+            "sity of the burst itself, precluding any meaningful comparison. Magnetar scenarios: The April 2020 radio burst from SGR 1935+2154 [ 19 , 10 ] demonstrated that magnetars can emit FRB-like coherent radio bursts, establishing a direct physical link between magnetars and the FRB phenomenon. SGR 1935+2154 subsequently emitted additional, weaker (but still highly luminou"
+          ]
+        },
+        "axion": {
+          "count": 0,
+          "snippets": []
+        },
+        "dark matter": {
+          "count": 0,
+          "snippets": []
+        },
+        "cluster": {
+          "count": 37,
+          "snippets": [
+            " FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Des",
+            "pplemental Figures &amp; Tables License: arXiv.org perpetual non-exclusive license arXiv:2610.31365v1 [astro-ph.HE] 22 Oct 2026 FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters Ryan Mckinven Email: ryan.mckinven@mcgill.ca Affiliation: Department of Physics, McGill University, 3600",
+            "xposure window of the survey [ 47 , e.g.,] . Detailed studies of individual repeaters, however, increasingly demonstrate departures from stationarity including clustered burst activity or “burst storms” [ 84 , e.g.,] , evolving repetition rates, bi-modal waiting-time distributions [ 87 , 64 , 27 , 119 , 121 , 111 , e.g.,] , abrupt changes in activity [ 63 , 113 , e",
+            "sts could be detected through side-lobes and therefore not be automatically associated with FRB 20210601A by the real-time pipeline or the offline DBSCAN-based clustering algorithm [see 23 , 21 , for details] . No additional bursts were identified from this search. We also searched for an increased incidence of sub-threshold events with 7.5 ≤ S / N &lt; 8.5 7.5\\leq"
+          ]
+        },
+        "sub-burst": {
+          "count": 5,
+          "snippets": [
+            "ces provide a uniquely informative window into FRB physics, enabling targeted follow-up and long-term monitoring that have revealed key phenomenology including sub-burst frequency drifts [ 51 , e.g.,] , extreme and time-variable Faraday rotation measures [ 78 , e.g.,] , and diverse host galaxy environments [ 14 , 102 , 71 , e.g.,] . However, the vast majority of dete",
+            "ovides measurements of burst properties such as the burst’s S/N, the dispersion measure (DM), as well as time-of-arrival (TOA) and temporal width of individual sub-bursts and parameters characterizing their spectra. Sub-burst spectra are fit with a well-known model that characterizes the frequency dependent spectral energy distribution as a modified power-law, F k = ",
+            "t’s S/N, the dispersion measure (DM), as well as time-of-arrival (TOA) and temporal width of individual sub-bursts and parameters characterizing their spectra. Sub-burst spectra are fit with a well-known model that characterizes the frequency dependent spectral energy distribution as a modified power-law, F k = ( ν k ν r ) γ + β ​ ln ⁡ ( ν k / ν r ) , F_{k}=\\left(\\fr",
+            " displaying wide burst envelopes that generally span multiple sub-components and band-limited spectra with complex time–frequency structure, including apparent sub-burst drifting in several events (e.g., FRB 20210601G, FRB 20210601J in Figure A.4 ). Burst durations, although generally large, are not anomalous relative to other CHIME/FRB repeaters. Meanwhile, the sour"
+          ]
+        },
+        "frequency": {
+          "count": 29,
+          "snippets": [
+            "e a uniquely informative window into FRB physics, enabling targeted follow-up and long-term monitoring that have revealed key phenomenology including sub-burst frequency drifts [ 51 , e.g.,] , extreme and time-variable Faraday rotation measures [ 78 , e.g.,] , and diverse host galaxy environments [ 14 , 102 , 71 , e.g.,] . However, the vast majority of detected FRBs ",
+            "1B). Bursts are ordered by arrival time with the TNS name and best-fit dispersion measure (DM, in pc cm -3 ) displayed in the upper right corner of each panel. Frequency and time axes are displayed at 3.125 MHz and 0.983 ms resolutions, respectively. Blue shaded regions mark the burst duration (time series) and apparent emission bandwidth (spectrum); frequency and ti",
+            "ayed at 3.125 MHz and 0.983 ms resolutions, respectively. Blue shaded regions mark the burst duration (time series) and apparent emission bandwidth (spectrum); frequency and time averaged profiles use only data within these regions and are accompanied by model fits [See 15 , for details] . The predicted beam response is displayed in a separate panel in orange for eac",
+            "d temporal width of individual sub-bursts and parameters characterizing their spectra. Sub-burst spectra are fit with a well-known model that characterizes the frequency dependent spectral energy distribution as a modified power-law, F k = ( ν k ν r ) γ + β ​ ln ⁡ ( ν k / ν r ) , F_{k}=\\left(\\frac{\\nu_{k}}{\\nu_{r}}\\right)^{\\gamma+\\beta\\ln(\\nu_{k}/\\nu_{r})}\\ , (1) suc"
+          ]
+        }
+      }
+    },
+    "2604.06312": {
+      "status": "ok",
+      "url": "https://arxiv.org/html/2604.06312",
+      "text_len": 112103,
+      "matches": {
+        "collapse": {
+          "count": 11,
+          "snippets": [
+            " during the merger. BH-BS mergers have also been simulated as part of an exploration of BS-BS collisions involving unstable stars; here one or both BSs may pre-collapse to BHs prior to merger [ 55 ] . An alternative scenario of reduced complexity concerns the so-called “dark” BS binaries, where the BSs couple exclusively through their gravitational interaction [ 25 ",
+            "t we note in passing that unstable BS models can play important roles in theoretical investigations, as for example by serving as the critical solutions in the collapse of massive complex scalar fields [ 60 , 63 ] . Our focus on stable BSs naturally implies some restrictions on the range of compactness available for a given potential; cf. Fig. 11 in Ref. [ 74 ] . In",
+            "atter at large radii may be significantly less important for understanding their dynamics than that in the bulk. For instance, Ref. [ 60 ] studies the critical collapse of mini BS solutions perturbed by a massless real scalar field, finding that the critical solution is well-described by a BS on the unstable branch. Due to the formation of “haloes” of scalar matter,",
+            "ce unphysical artefacts into the extracted GW signal. For compact BSs close to a perturbatively unstable branch, this effect can drive an unphysical pre-merger collapse into a BH. The simple remedy proposed in Ref. [ 61 ] can be straightforwardly adapted to the case of BS-BH binaries. One only has to prepare the spatial metric using the modified superposition, γ i ​"
+          ]
+        },
+        "bosenova": {
+          "count": 0,
+          "snippets": []
+        },
+        "disruption": {
+          "count": 21,
+          "snippets": [
+            " Black Hole-Boson Star Binaries: Gravitational Wave Signals and Tidal Disruption Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Downlo",
+            "C Convergence and Error Analysis License: CC BY 4.0 arXiv:2604.06312v2 [gr-qc] 05 Oct 2026 Black Hole-Boson Star Binaries: Gravitational Wave Signals and Tidal Disruption Gareth Arturo Marks Email: gam54@cam.ac.uk Affiliation: DAMTP, Centre for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, UK Seppe J. Staelens Email: ss3033@cam.a",
+            " chosen. In addition to this, we present a preliminary study of inspiral configurations, showing that an appropriate scalar self-interaction can suppress tidal disruption. We comment throughout on implications for attempts to build model-agnostic waveform template banks for exotic compact objects. I Introduction Since the first detection of gravitational waves (GWs) f",
+            "preliminary results for BS-BH inspirals, which, to the best of our knowledge, are new to the literature. These suggest that, contrary to the NS case, the tidal disruption of BSs by BHs depends significantly on details of the matter model, and may serve as a formation mechanism for rotating gravitational-atom configurations of a BH surrounded by a co-rotating scalar cl"
+          ]
+        },
+        "tidal": {
+          "count": 29,
+          "snippets": [
+            " Black Hole-Boson Star Binaries: Gravitational Wave Signals and Tidal Disruption Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abst",
+            "tates C Convergence and Error Analysis License: CC BY 4.0 arXiv:2604.06312v2 [gr-qc] 05 Oct 2026 Black Hole-Boson Star Binaries: Gravitational Wave Signals and Tidal Disruption Gareth Arturo Marks Email: gam54@cam.ac.uk Affiliation: DAMTP, Centre for Mathematical Sciences, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, UK Seppe J. Staelens Email: s",
+            "ential chosen. In addition to this, we present a preliminary study of inspiral configurations, showing that an appropriate scalar self-interaction can suppress tidal disruption. We comment throughout on implications for attempts to build model-agnostic waveform template banks for exotic compact objects. I Introduction Since the first detection of gravitational wa",
+            " some preliminary results for BS-BH inspirals, which, to the best of our knowledge, are new to the literature. These suggest that, contrary to the NS case, the tidal disruption of BSs by BHs depends significantly on details of the matter model, and may serve as a formation mechanism for rotating gravitational-atom configurations of a BH surrounded by a co-rotatin"
+          ]
+        },
+        "eccentric": {
+          "count": 1,
+          "snippets": [
+            "ernal Links: 2112.10567 , Document Cited by: §II.3 , §II.3 . [88] M. Radia, U. Sperhake, E. Berti, and R. Croft (2021) Anomalies in the gravitational recoil of eccentric black-hole mergers with unequal mass ratios . Physical Review D 103 ( 10 ). External Links: ISSN 2470-0029 , Link , Document Cited by: Appendix C , §V . [89] M. J. Rees (1988) Tidal disruption of sta"
+          ]
+        },
+        "oscillation": {
+          "count": 11,
+          "snippets": [
+            "n the mass M BS M_{\\mathrm{BS}} (or, equivalently, Noether charge N N ) [ 58 ] . Such extrema generically correspond to zero-frequency modes in the BS’s radial-oscillation spectrum [ 57 , 97 ] . The existence of these modes therefore provides a necessary, albeit not sufficient, condition for a transition between stable and unstable branches of a BS family. More specifi",
+            "ative to the equilibrium configuration while the scalar field profile remains the same, effectively preparing the BS in a perturbed state. The resulting radial oscillations of the BSs are often long-lived [ 100 , 69 , 73 ] , thereby remain relevant throughout the inspiral process, and can introduce unphysical artefacts into the extracted GW signal. For compact BSs clos",
+            "coordinates of the BS center. By restoring the volume element corresponding to an equilibrium configuration at the BS center, this greatly reduces the spurious oscillations that otherwise plague BS evolutions. We will refer to initial data prepared according to this method as metric-corrected . R BH R_{\\mathrm{BH}} BH ∼ γ i ​ j TP \\sim\\gamma_{ij}^{\\mathrm{TP}} R BS R_{",
+            "m{BH}} surrounding the BH inevitably introduces some residual constraint violation; this region is intentionally kept away from the BS to avoid exciting radial oscillations as much as possible. While these initial data are not fully constraint solved, the constraint violations surrounding the BS are significantly reduced relative to plain superposition. By time evolvin"
+          ]
+        }
+      }
+    }
+  }
+}

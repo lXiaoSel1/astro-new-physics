@@ -1,0 +1,3834 @@
+{
+  "metadata": {
+    "seat": "N2-3 (Wild-Brain)",
+    "wave": "Wave 2.5 (RFC-8259 Cleanup N2-G8; strictly additive; all wave1_* & wave2_* untouched)",
+    "utc_timestamp": "2026-12-31T00:57:22.574081+00:00",
+    "runtime_seconds": 94.07,
+    "hardware_mode": "CPU-only (OMP=MKL=OPENBLAS=NUMEXPR=2, ZERO GPU)",
+    "rfc8259_strict_allow_nan_false": true,
+    "unblinded_inputs_read": [
+      "seat-1/wave1_data_and_tools_report.md",
+      "seat-2/wave1_auger_theory.md",
+      "seat-4/wave1_blind_redteam.md"
+    ]
+  },
+  "module_w2_1_relativistic_kerr_confrontation": {
+    "c1_rydberg_corona_kerr_boundary": [
+      {
+        "a_star": 0.5,
+        "alpha": 0.05,
+        "Ek_C1_Kerr_bohr": 0.014110464891975302,
+        "eps_322_pinch_linear": 0.14186921046881154,
+        "eps_322_pinch_NL_BdG": 0.12973725335040015,
+        "eps_322_pinch_with_eps211_0p03": 0.14934771361798305,
+        "eps_max_SR_322": 0.01000657936963296,
+        "margin_ratio_pinch_over_cap": 12.965195053977661,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.1,
+        "Ek_C1_Kerr_bohr": 0.014759297839506191,
+        "eps_322_pinch_linear": 0.14839269631403754,
+        "eps_322_pinch_NL_BdG": 0.13570288277085776,
+        "eps_322_pinch_with_eps211_0p03": 0.15587119946320904,
+        "eps_max_SR_322": 0.015104421808140629,
+        "margin_ratio_pinch_over_cap": 8.98431495720808,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.15,
+        "Ek_C1_Kerr_bohr": 0.015811545138888883,
+        "eps_322_pinch_linear": 0.15897218428443452,
+        "eps_322_pinch_NL_BdG": 0.14537766496353546,
+        "eps_322_pinch_with_eps211_0p03": 0.16645068743360603,
+        "eps_max_SR_322": 0.015521626748816953,
+        "margin_ratio_pinch_over_cap": 9.366135864246061,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.2,
+        "Ek_C1_Kerr_bohr": 0.017243364197530878,
+        "eps_322_pinch_linear": 0.1733679565668388,
+        "eps_322_pinch_NL_BdG": 0.15854238160363784,
+        "eps_322_pinch_with_eps211_0p03": 0.1808464597160103,
+        "eps_max_SR_322": 0.011618532021048312,
+        "margin_ratio_pinch_over_cap": 13.645646568466654,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.25,
+        "Ek_C1_Kerr_bohr": 0.019030912422839524,
+        "eps_322_pinch_linear": 0.19134029534808517,
+        "eps_322_pinch_NL_BdG": 0.17497781436636814,
+        "eps_322_pinch_with_eps211_0p03": 0.19881879849725667,
+        "eps_max_SR_322": 0.003860877695553197,
+        "margin_ratio_pinch_over_cap": 45.320734859822295,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.3,
+        "Ek_C1_Kerr_bohr": 0.021150347222222254,
+        "eps_322_pinch_linear": 0.2126494828150092,
+        "eps_322_pinch_NL_BdG": 0.1944647449269302,
+        "eps_322_pinch_with_eps211_0p03": 0.2201279859641807,
+        "eps_max_SR_322": 0.0,
+        "margin_ratio_pinch_over_cap": null,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.35,
+        "Ek_C1_Kerr_bohr": 0.02357782600308643,
+        "eps_322_pinch_linear": 0.23705580115444586,
+        "eps_322_pinch_NL_BdG": 0.21678395496052738,
+        "eps_322_pinch_with_eps211_0p03": 0.24453430430361736,
+        "eps_max_SR_322": 0.0,
+        "margin_ratio_pinch_over_cap": null,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.4,
+        "Ek_C1_Kerr_bohr": 0.026289506172839497,
+        "eps_322_pinch_linear": 0.2643195325532309,
+        "eps_322_pinch_NL_BdG": 0.24171622614236377,
+        "eps_322_pinch_with_eps211_0p03": 0.27179803570240235,
+        "eps_max_SR_322": 0.0,
+        "margin_ratio_pinch_over_cap": null,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.05,
+        "Ek_C1_Kerr_bohr": 0.01410887538580248,
+        "eps_322_pinch_linear": 0.14185322928126742,
+        "eps_322_pinch_NL_BdG": 0.1297226387954139,
+        "eps_322_pinch_with_eps211_0p03": 0.14933173243043893,
+        "eps_max_SR_322": 0.01500657936810127,
+        "margin_ratio_pinch_over_cap": 8.64438428061486,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.1,
+        "Ek_C1_Kerr_bohr": 0.014746581790123475,
+        "eps_322_pinch_linear": 0.14826484681368307,
+        "eps_322_pinch_NL_BdG": 0.1355859663309664,
+        "eps_322_pinch_with_eps211_0p03": 0.15574334996285458,
+        "eps_max_SR_322": 0.025104421616431893,
+        "margin_ratio_pinch_over_cap": 5.4008799088292765,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.15,
+        "Ek_C1_Kerr_bohr": 0.015768628472222213,
+        "eps_322_pinch_linear": 0.15854069222073813,
+        "eps_322_pinch_NL_BdG": 0.14498307197890212,
+        "eps_322_pinch_with_eps211_0p03": 0.16601919536990964,
+        "eps_max_SR_322": 0.03052162359281516,
+        "margin_ratio_pinch_over_cap": 4.750175610350931,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.2,
+        "Ek_C1_Kerr_bohr": 0.017141635802469135,
+        "eps_322_pinch_linear": 0.1723451605640029,
+        "eps_322_pinch_NL_BdG": 0.15760705008450693,
+        "eps_322_pinch_with_eps211_0p03": 0.1798236637131744,
+        "eps_max_SR_322": 0.031618509567682716,
+        "margin_ratio_pinch_over_cap": 4.984645141072592,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.25,
+        "Ek_C1_Kerr_bohr": 0.018832224151234575,
+        "eps_322_pinch_linear": 0.18934264690504643,
+        "eps_322_pinch_NL_BdG": 0.17315099499306566,
+        "eps_322_pinch_with_eps211_0p03": 0.19682115005421794,
+        "eps_max_SR_322": 0.028860777442937795,
+        "margin_ratio_pinch_over_cap": 5.9995263584084615,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.3,
+        "Ek_C1_Kerr_bohr": 0.02080701388888892,
+        "eps_322_pinch_linear": 0.2091975463054385,
+        "eps_322_pinch_NL_BdG": 0.19130800104986376,
+        "eps_322_pinch_with_eps211_0p03": 0.21667604945461,
+        "eps_max_SR_322": 0.022787077017324603,
+        "margin_ratio_pinch_over_cap": 8.395460326237355,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.35,
+        "Ek_C1_Kerr_bohr": 0.02303262538580246,
+        "eps_322_pinch_linear": 0.23157425382674773,
+        "eps_322_pinch_NL_BdG": 0.2117711626001856,
+        "eps_322_pinch_with_eps211_0p03": 0.23905275697591924,
+        "eps_max_SR_322": 0.013974892210100733,
+        "margin_ratio_pinch_over_cap": 15.15368844470387,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.4,
+        "Ek_C1_Kerr_bohr": 0.025475679012345667,
+        "eps_322_pinch_linear": 0.2561371645305447,
+        "eps_322_pinch_NL_BdG": 0.23423357398931735,
+        "eps_322_pinch_with_eps211_0p03": 0.2636156676797162,
+        "eps_max_SR_322": 0.003008262827452346,
+        "margin_ratio_pinch_over_cap": 77.86340071478607,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.05,
+        "Ek_C1_Kerr_bohr": 0.01410728587962963,
+        "eps_322_pinch_linear": 0.141837248093723,
+        "eps_322_pinch_NL_BdG": 0.12970802424042738,
+        "eps_322_pinch_with_eps211_0p03": 0.1493157512428945,
+        "eps_max_SR_322": 0.020006579366569587,
+        "margin_ratio_pinch_over_cap": 6.4832684220454855,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.1,
+        "Ek_C1_Kerr_bohr": 0.014733865740740773,
+        "eps_322_pinch_linear": 0.14813699731332874,
+        "eps_322_pinch_NL_BdG": 0.1354690498910752,
+        "eps_322_pinch_with_eps211_0p03": 0.15561550046250025,
+        "eps_max_SR_322": 0.03510442142472317,
+        "margin_ratio_pinch_over_cap": 3.859030982224584,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.15,
+        "Ek_C1_Kerr_bohr": 0.01572571180555557,
+        "eps_322_pinch_linear": 0.15810920015704205,
+        "eps_322_pinch_NL_BdG": 0.14458847899426905,
+        "eps_322_pinch_with_eps211_0p03": 0.16558770330621356,
+        "eps_max_SR_322": 0.045521620436813445,
+        "margin_ratio_pinch_over_cap": 3.1762594917939255,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.2,
+        "Ek_C1_Kerr_bohr": 0.01703990740740742,
+        "eps_322_pinch_linear": 0.17132236456116726,
+        "eps_322_pinch_NL_BdG": 0.15667171856537626,
+        "eps_322_pinch_with_eps211_0p03": 0.17880086771033876,
+        "eps_max_SR_322": 0.05161848711432049,
+        "margin_ratio_pinch_over_cap": 3.035186176967804,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.25,
+        "Ek_C1_Kerr_bohr": 0.018633535879629654,
+        "eps_322_pinch_linear": 0.187344998462008,
+        "eps_322_pinch_NL_BdG": 0.17132417561976349,
+        "eps_322_pinch_with_eps211_0p03": 0.1948235016111795,
+        "eps_max_SR_322": 0.05386067719039344,
+        "margin_ratio_pinch_over_cap": 3.1808767463904215,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.3,
+        "Ek_C1_Kerr_bohr": 0.020463680555555572,
+        "eps_322_pinch_linear": 0.20574560979586762,
+        "eps_322_pinch_NL_BdG": 0.18815125717279715,
+        "eps_322_pinch_with_eps211_0p03": 0.21322411294503912,
+        "eps_max_SR_322": 0.05278674523667715,
+        "margin_ratio_pinch_over_cap": 3.5643655680832995,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.35,
+        "Ek_C1_Kerr_bohr": 0.02248742476851852,
+        "eps_322_pinch_linear": 0.2260927064990499,
+        "eps_322_pinch_NL_BdG": 0.20675837023984406,
+        "eps_322_pinch_with_eps211_0p03": 0.2335712096482214,
+        "eps_max_SR_322": 0.048974002640477424,
+        "margin_ratio_pinch_over_cap": 4.221798486794635,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.4,
+        "Ek_C1_Kerr_bohr": 0.02466185185185185,
+        "eps_322_pinch_linear": 0.24795479650785868,
+        "eps_322_pinch_NL_BdG": 0.22675092183627107,
+        "eps_322_pinch_with_eps211_0p03": 0.2554332996570302,
+        "eps_max_SR_322": 0.043006224897764844,
+        "margin_ratio_pinch_over_cap": 5.272513976181527,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.05,
+        "Ek_C1_Kerr_bohr": 0.014106888503086432,
+        "eps_322_pinch_linear": 0.14183325279683703,
+        "eps_322_pinch_NL_BdG": 0.12970437060168089,
+        "eps_322_pinch_with_eps211_0p03": 0.14931175594600854,
+        "eps_max_SR_322": 0.021256579366186662,
+        "margin_ratio_pinch_over_cap": 6.101845850513684,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.1,
+        "Ek_C1_Kerr_bohr": 0.014730686728395087,
+        "eps_322_pinch_linear": 0.14810503493824004,
+        "eps_322_pinch_NL_BdG": 0.13543982078110228,
+        "eps_322_pinch_with_eps211_0p03": 0.15558353808741154,
+        "eps_max_SR_322": 0.03760442137679598,
+        "margin_ratio_pinch_over_cap": 3.601699369975579,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.15,
+        "Ek_C1_Kerr_bohr": 0.015714982638888902,
+        "eps_322_pinch_linear": 0.15800132714111795,
+        "eps_322_pinch_NL_BdG": 0.1444898307481107,
+        "eps_322_pinch_with_eps211_0p03": 0.16547983029028945,
+        "eps_max_SR_322": 0.04927161964781302,
+        "margin_ratio_pinch_over_cap": 2.932516360957987,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.2,
+        "Ek_C1_Kerr_bohr": 0.01701447530864196,
+        "eps_322_pinch_linear": 0.17106666556045805,
+        "eps_322_pinch_NL_BdG": 0.1564378856855933,
+        "eps_322_pinch_with_eps211_0p03": 0.17854516870962955,
+        "eps_max_SR_322": 0.05661848150098046,
+        "margin_ratio_pinch_over_cap": 2.763018038251066,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.25,
+        "Ek_C1_Kerr_bohr": 0.0185838638117284,
+        "eps_322_pinch_linear": 0.18684558635124815,
+        "eps_322_pinch_NL_BdG": 0.1708674707764377,
+        "eps_322_pinch_with_eps211_0p03": 0.19432408950041966,
+        "eps_max_SR_322": 0.060110652127268446,
+        "margin_ratio_pinch_over_cap": 2.842548944813823,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.3,
+        "Ek_C1_Kerr_bohr": 0.02037784722222226,
+        "eps_322_pinch_linear": 0.20488262566847515,
+        "eps_322_pinch_NL_BdG": 0.18736207120353074,
+        "eps_322_pinch_with_eps211_0p03": 0.21236112881764665,
+        "eps_max_SR_322": 0.06028666229164602,
+        "margin_ratio_pinch_over_cap": 3.1078527833758294,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.35,
+        "Ek_C1_Kerr_bohr": 0.02235112461419754,
+        "eps_322_pinch_linear": 0.2247223196671255,
+        "eps_322_pinch_NL_BdG": 0.20550517214975875,
+        "eps_322_pinch_with_eps211_0p03": 0.232200822816297,
+        "eps_max_SR_322": 0.057723780249096544,
+        "margin_ratio_pinch_over_cap": 3.560147503558123,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.4,
+        "Ek_C1_Kerr_bohr": 0.024458395061728394,
+        "eps_322_pinch_linear": 0.24590920450218715,
+        "eps_322_pinch_NL_BdG": 0.22488025879800946,
+        "eps_322_pinch_with_eps211_0p03": 0.25338770765135865,
+        "eps_max_SR_322": 0.05300571542129449,
+        "margin_ratio_pinch_over_cap": 4.242566240463687,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.05,
+        "Ek_C1_Kerr_bohr": 0.014106570601851859,
+        "eps_322_pinch_linear": 0.14183005655932812,
+        "eps_322_pinch_NL_BdG": 0.12970144769068354,
+        "eps_322_pinch_with_eps211_0p03": 0.14930855970849963,
+        "eps_max_SR_322": 0.022256579365880325,
+        "margin_ratio_pinch_over_cap": 5.827555329078009,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.1,
+        "Ek_C1_Kerr_bohr": 0.014728143518518519,
+        "eps_322_pinch_linear": 0.1480794650381689,
+        "eps_322_pinch_NL_BdG": 0.1354164374931238,
+        "eps_322_pinch_with_eps211_0p03": 0.1555579681873404,
+        "eps_max_SR_322": 0.03960442133845424,
+        "margin_ratio_pinch_over_cap": 3.419225251036305,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.15,
+        "Ek_C1_Kerr_bohr": 0.01570639930555555,
+        "eps_322_pinch_linear": 0.15791502872837848,
+        "eps_322_pinch_NL_BdG": 0.14441091215118385,
+        "eps_322_pinch_with_eps211_0p03": 0.16539353187755,
+        "eps_max_SR_322": 0.052271619016612696,
+        "margin_ratio_pinch_over_cap": 2.762702110016679,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.2,
+        "Ek_C1_Kerr_bohr": 0.016994129629629637,
+        "eps_322_pinch_linear": 0.1708621063598911,
+        "eps_322_pinch_NL_BdG": 0.15625081938176733,
+        "eps_322_pinch_with_eps211_0p03": 0.1783406095090626,
+        "eps_max_SR_322": 0.060618477010308584,
+        "margin_ratio_pinch_over_cap": 2.5776104430204643,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.25,
+        "Ek_C1_Kerr_bohr": 0.01854412615740743,
+        "eps_322_pinch_linear": 0.1864460566626406,
+        "eps_322_pinch_NL_BdG": 0.17050210690177742,
+        "eps_322_pinch_with_eps211_0p03": 0.19392455981181211,
+        "eps_max_SR_322": 0.06511063207677165,
+        "margin_ratio_pinch_over_cap": 2.6186523070569976,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.3,
+        "Ek_C1_Kerr_bohr": 0.020309180555555584,
+        "eps_322_pinch_linear": 0.20419223836656092,
+        "eps_322_pinch_NL_BdG": 0.18673072242811736,
+        "eps_322_pinch_with_eps211_0p03": 0.21167074151573242,
+        "eps_max_SR_322": 0.06628659593565879,
+        "margin_ratio_pinch_over_cap": 2.817020843993375,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.35,
+        "Ek_C1_Kerr_bohr": 0.022242084490740735,
+        "eps_322_pinch_linear": 0.22362601020158576,
+        "eps_322_pinch_NL_BdG": 0.20450261367769026,
+        "eps_322_pinch_with_eps211_0p03": 0.23110451335075727,
+        "eps_max_SR_322": 0.06472360233628704,
+        "margin_ratio_pinch_over_cap": 3.1596296605239576,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.4,
+        "Ek_C1_Kerr_bohr": 0.024295629629629625,
+        "eps_322_pinch_linear": 0.2442727308976499,
+        "eps_322_pinch_NL_BdG": 0.22338372836740017,
+        "eps_322_pinch_with_eps211_0p03": 0.25175123404682137,
+        "eps_max_SR_322": 0.06100530784183227,
+        "margin_ratio_pinch_over_cap": 3.6617097146131035,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.05,
+        "Ek_C1_Kerr_bohr": 0.01410650702160493,
+        "eps_322_pinch_linear": 0.14182941731182622,
+        "eps_322_pinch_NL_BdG": 0.12970086310848397,
+        "eps_322_pinch_with_eps211_0p03": 0.14930792046099772,
+        "eps_max_SR_322": 0.02245657936581906,
+        "margin_ratio_pinch_over_cap": 5.775628647428841,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.1,
+        "Ek_C1_Kerr_bohr": 0.01472763487654323,
+        "eps_322_pinch_linear": 0.14807435105815492,
+        "eps_322_pinch_NL_BdG": 0.1354117608355283,
+        "eps_322_pinch_with_eps211_0p03": 0.15555285420732642,
+        "eps_max_SR_322": 0.04000442133078589,
+        "margin_ratio_pinch_over_cap": 3.3849198746269713,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.15,
+        "Ek_C1_Kerr_bohr": 0.015704682638888898,
+        "eps_322_pinch_linear": 0.15789776904583078,
+        "eps_322_pinch_NL_BdG": 0.14439512843179866,
+        "eps_322_pinch_with_eps211_0p03": 0.16537627219500228,
+        "eps_max_SR_322": 0.052871618890372625,
+        "margin_ratio_pinch_over_cap": 2.7310517714843705,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.2,
+        "Ek_C1_Kerr_bohr": 0.016990060493827175,
+        "eps_322_pinch_linear": 0.17082119451977776,
+        "eps_322_pinch_NL_BdG": 0.15621340612100218,
+        "eps_322_pinch_with_eps211_0p03": 0.17829969766894926,
+        "eps_max_SR_322": 0.06141847611217423,
+        "margin_ratio_pinch_over_cap": 2.543426929637512,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.25,
+        "Ek_C1_Kerr_bohr": 0.01853617862654322,
+        "eps_322_pinch_linear": 0.18636615072491894,
+        "eps_322_pinch_NL_BdG": 0.1704290341268452,
+        "eps_322_pinch_with_eps211_0p03": 0.19384465387409044,
+        "eps_max_SR_322": 0.06611062806667264,
+        "margin_ratio_pinch_over_cap": 2.5779369991004675,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.3,
+        "Ek_C1_Kerr_bohr": 0.020295447222222235,
+        "eps_322_pinch_linear": 0.20405416090617792,
+        "eps_322_pinch_NL_BdG": 0.18660445267303455,
+        "eps_322_pinch_with_eps211_0p03": 0.21153266405534946,
+        "eps_max_SR_322": 0.06748658266446536,
+        "margin_ratio_pinch_over_cap": 2.765060035723071,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.35,
+        "Ek_C1_Kerr_bohr": 0.022220276466049377,
+        "eps_322_pinch_linear": 0.22340674830847784,
+        "eps_322_pinch_NL_BdG": 0.2043021019832766,
+        "eps_322_pinch_with_eps211_0p03": 0.23088525145764935,
+        "eps_max_SR_322": 0.06612356675375665,
+        "margin_ratio_pinch_over_cap": 3.0897017812740675,
+        "reachable_by_isolated_Kerr_SR": false
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.4,
+        "Ek_C1_Kerr_bohr": 0.024263076543209874,
+        "eps_322_pinch_linear": 0.24394543617674247,
+        "eps_322_pinch_NL_BdG": 0.22308442228127834,
+        "eps_322_pinch_with_eps211_0p03": 0.25142393932591395,
+        "eps_max_SR_322": 0.06260522632612264,
+        "margin_ratio_pinch_over_cap": 3.5633514224385796,
+        "reachable_by_isolated_Kerr_SR": false
+      }
+    ],
+    "c1_quartic_shift_per_eta_eps322": 5.13613279e-05,
+    "krein_433_n2_parameters": {
+      "6": {
+        "V_dir": -0.005084466282339996,
+        "V_tot_recoil": 0.008765655386466913,
+        "H_n4": -0.027461547811422127,
+        "F_dir_n4": -0.0031068708399224878,
+        "F_rec_n4": 0.003693514644397228,
+        "ddet_deps433": -0.03302825400233894
+      },
+      "7": {
+        "V_dir": -0.0036372186989832673,
+        "V_tot_recoil": 0.003480355753849128,
+        "H_n4": -0.020088861001165918,
+        "F_dir_n4": -0.0015103582214778864,
+        "F_rec_n4": 0.001433433056633272,
+        "ddet_deps433": -0.03973737184327579
+      },
+      "8": {
+        "V_dir": -0.002781691283943113,
+        "V_tot_recoil": 0.0017669311250818047,
+        "H_n4": -0.01536662262164811,
+        "F_dir_n4": -0.0008700923916110506,
+        "F_rec_n4": 0.000726039014110045,
+        "ddet_deps433": -0.04439248201013721
+      },
+      "9": {
+        "V_dir": -0.0022251443323777795,
+        "V_tot_recoil": 0.0010325767034542461,
+        "H_n4": -0.012144749334500157,
+        "F_dir_n4": -0.0005546007424030915,
+        "F_rec_n4": 0.00042634592690503375,
+        "ddet_deps433": -0.047630153859288114
+      },
+      "10": {
+        "V_dir": -0.0018376706894065384,
+        "V_tot_recoil": 0.0006617223355519874,
+        "H_n4": -0.01,
+        "F_dir_n4": -0.00029160000000000004,
+        "F_rec_n4": 0.00027498267823667706,
+        "ddet_deps433": -0.049886540687523004
+      },
+      "11": {
+        "V_dir": -0.0015541563867954647,
+        "V_tot_recoil": 0.00045282356497833466,
+        "H_n4": -0.008264462809917356,
+        "F_dir_n4": -0.00021908339594290012,
+        "F_rec_n4": 0.0001892219807757659,
+        "ddet_deps433": -0.051608833784201835
+      },
+      "12": {
+        "V_dir": -0.0013387317008759305,
+        "V_tot_recoil": 0.00032554988833431866,
+        "H_n4": -0.006944444444444444,
+        "F_dir_n4": -0.00016875,
+        "F_rec_n4": 0.00013652941561304033,
+        "ddet_deps433": -0.052926492980454924
+      }
+    },
+    "krein_433_kerr_activation_thresholds": {
+      "n2_9_alpha_onset_a0p99": 0.30879999999999996,
+      "n2_10_alpha_onset_a0p99": 0.5385,
+      "n2_11_alpha_onset_a0p99": 0.7003999999999999,
+      "n2_12_alpha_onset_a0p99": 0.8416999999999999
+    },
+    "krein_433_kerr_survival_map": [
+      {
+        "a_star": 0.5,
+        "alpha": 0.05,
+        "eps_max_SR_433": 0.00722354197828193,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.003285087048891508,
+            "eps_res": 0.08266996272043084,
+            "eps_tongue_lo": 0.0703473635995167,
+            "eps_tongue_hi": 0.10022641157634046,
+            "Gamma_HH_bohr": 0.0005754417608490888,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.000892714786697741,
+            "eps_res": 0.02010959392840179,
+            "eps_tongue_lo": 0.018626807457901812,
+            "eps_tongue_hi": 0.021848872819053785,
+            "Gamma_HH_bohr": 7.106453484969841e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.15,
+        "eps_max_SR_433": 0.015105862818632338,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0034823055994825623,
+            "eps_res": 0.08763301239993367,
+            "eps_tongue_lo": 0.07457063223152449,
+            "eps_tongue_hi": 0.10624345384275413,
+            "Gamma_HH_bohr": 0.0006099881178664823,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0010837045336526529,
+            "eps_res": 0.02441189328871462,
+            "eps_tongue_lo": 0.022611875584892582,
+            "eps_tongue_hi": 0.02652327807495554,
+            "Gamma_HH_bohr": 8.626826814801097e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.25,
+        "eps_max_SR_433": 0.014690159878674927,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.003860437400436137,
+            "eps_res": 0.09714878517033546,
+            "eps_tongue_lo": 0.08266800526740707,
+            "eps_tongue_hi": 0.11778007157873287,
+            "Gamma_HH_bohr": 0.0006762246668940597,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0014496246553182268,
+            "eps_res": 0.03265473318178513,
+            "eps_tongue_lo": 0.03024692739852902,
+            "eps_tongue_hi": 0.03547904123619774,
+            "Gamma_HH_bohr": 0.00011539732888027548,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.3,
+        "eps_max_SR_433": 0.01163999689461962,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004112028824072142,
+            "eps_res": 0.1034801405661649,
+            "eps_tongue_lo": 0.08805562303632258,
+            "eps_tongue_hi": 0.12545600381405322,
+            "Gamma_HH_bohr": 0.0007202954052571372,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0016929468548487082,
+            "eps_res": 0.038135890993031586,
+            "eps_tongue_lo": 0.03532393052250888,
+            "eps_tongue_hi": 0.04143426441700737,
+            "Gamma_HH_bohr": 0.00013476698555662872,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 3.457961309523503e-05,
+            "eps_res": 0.0007260025486668008,
+            "eps_tongue_lo": 0.00069583256443122,
+            "eps_tongue_hi": 0.000758907335716467,
+            "Gamma_HH_bohr": 1.4993066368034922e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.35,
+        "eps_max_SR_433": 0.006881341388547081,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004402468225426746,
+            "eps_res": 0.11078911415656986,
+            "eps_tongue_lo": 0.0942751374256331,
+            "eps_tongue_hi": 0.13431716899625898,
+            "Gamma_HH_bohr": 0.0007711710618373317,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.001973717545874328,
+            "eps_res": 0.0444606261353808,
+            "eps_tongue_lo": 0.041182309569754355,
+            "eps_tongue_hi": 0.04830602593697609,
+            "Gamma_HH_bohr": 0.0001571177283184598,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0003087533549335107,
+            "eps_res": 0.006482308577999738,
+            "eps_tongue_lo": 0.00621292777766018,
+            "eps_tongue_hi": 0.0067761077991471,
+            "Gamma_HH_bohr": 1.3386961644488304e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.4,
+        "eps_max_SR_433": 0.0005731042619585051,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004729628826209231,
+            "eps_res": 0.1190221850821662,
+            "eps_tongue_lo": 0.10128100527514645,
+            "eps_tongue_hi": 0.14429868015184694,
+            "Gamma_HH_bohr": 0.000828479093372826,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002289842027667535,
+            "eps_res": 0.051581752674802916,
+            "eps_tongue_lo": 0.04777835787413264,
+            "eps_tongue_hi": 0.056043058750377496,
+            "Gamma_HH_bohr": 0.0001822828085747618,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0006173385209136094,
+            "eps_res": 0.012961086011550335,
+            "eps_tongue_lo": 0.012422471152191287,
+            "eps_tongue_hi": 0.01354852441094114,
+            "Gamma_HH_bohr": 2.676663093398718e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.45,
+        "eps_max_SR_433": 0.0,
+        "is_433_superradiant": false,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005091383848128949,
+            "eps_res": 0.1281258324835716,
+            "eps_tongue_lo": 0.1090276834246721,
+            "eps_tongue_hi": 0.15533565030731605,
+            "Gamma_HH_bohr": 0.0008918469566018158,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0026392255995008537,
+            "eps_res": 0.059452084677269805,
+            "eps_tongue_lo": 0.05506836876951249,
+            "eps_tongue_hi": 0.06459409581148708,
+            "Gamma_HH_bohr": 0.00021009547773453413,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0009582597897376394,
+            "eps_res": 0.02011876326430917,
+            "eps_tongue_lo": 0.019282701777144664,
+            "eps_tongue_hi": 0.021030610780726867,
+            "Gamma_HH_bohr": 4.1548332498073504e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.5,
+        "eps_max_SR_433": 0.0,
+        "is_433_superradiant": false,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005485606512895215,
+            "eps_res": 0.13804653550140278,
+            "eps_tongue_lo": 0.1174696287140186,
+            "eps_tongue_hi": 0.16736319248916415,
+            "Gamma_HH_bohr": 0.0009609021082624903,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0030197735606467685,
+            "eps_res": 0.06802443620875244,
+            "eps_tongue_lo": 0.06300863558976184,
+            "eps_tongue_hi": 0.07390787007457933,
+            "Gamma_HH_bohr": 0.0002403889872067728,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0013294418401076681,
+            "eps_res": 0.027911768751265966,
+            "eps_tongue_lo": 0.02675185874163961,
+            "eps_tongue_hi": 0.02917682051813166,
+            "Gamma_HH_bohr": 5.76420843295189e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00012128045083774006,
+            "eps_res": 0.0024311256937499617,
+            "eps_tongue_lo": 0.002368296924679921,
+            "eps_tongue_hi": 0.0024973788902737074,
+            "Gamma_HH_bohr": 3.21746034417734e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.55,
+        "eps_max_SR_433": 0.0,
+        "is_433_superradiant": false,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005910170042217342,
+            "eps_res": 0.14873077327627643,
+            "eps_tongue_lo": 0.12656129798299454,
+            "eps_tongue_hi": 0.18031641972388895,
+            "Gamma_HH_bohr": 0.0010352720050930376,
+            "horizon_damping_thr_bohr": 1.7400896762609164e-13,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 5949532482.2432
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.003429391210377754,
+            "eps_res": 0.07725162133522154,
+            "eps_tongue_lo": 0.07155545166874842,
+            "eps_tongue_hi": 0.08393311449392851,
+            "Gamma_HH_bohr": 0.0002729965884004731,
+            "horizon_damping_thr_bohr": 1.5879922077144326e-13,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 1719130528.9425316
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0017288093507257553,
+            "eps_res": 0.036296530887410285,
+            "eps_tongue_lo": 0.034788181134795274,
+            "eps_tongue_hi": 0.03794160723278273,
+            "Gamma_HH_bohr": 7.495790442109466e-05,
+            "horizon_damping_thr_bohr": 1.4278362821831684e-13,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 524975484.6296781
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.0005134802593143853,
+            "eps_res": 0.010292961833747885,
+            "eps_tongue_lo": 0.01002695579228247,
+            "eps_tongue_hi": 0.010573466303317632,
+            "Gamma_HH_bohr": 1.3622165488750234e-05,
+            "horizon_damping_thr_bohr": 1.2796259246192365e-13,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 106454278.7596588
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.5,
+        "alpha": 0.6,
+        "eps_max_SR_433": 0.0,
+        "is_433_superradiant": false,
+        "tongues": [
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0038659838479662735,
+            "eps_res": 0.08708645412264762,
+            "eps_tongue_lo": 0.08066511034033974,
+            "eps_tongue_hi": 0.0946185620238086,
+            "Gamma_HH_bohr": 0.0003077515327246295,
+            "horizon_damping_thr_bohr": 1.5555809750781606e-12,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 197837038.1581495
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0021542870002939475,
+            "eps_res": 0.045229478087731416,
+            "eps_tongue_lo": 0.04334990804573054,
+            "eps_tongue_hi": 0.04727942453430702,
+            "Gamma_HH_bohr": 9.340581076557153e-05,
+            "horizon_damping_thr_bohr": 1.3882087198347984e-12,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 67285134.74305733
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.0009311787698412736,
+            "eps_res": 0.018665931872766002,
+            "eps_tongue_lo": 0.018183539075829955,
+            "eps_tongue_hi": 0.019174617069851664,
+            "Gamma_HH_bohr": 2.4703328068202e-05,
+            "horizon_damping_thr_bohr": 1.2376057193532768e-12,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 19960580.079664607
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 11,
+            "det0_Kerr_bohr": 2.7509696690532735e-05,
+            "eps_res": 0.0005330424013369941,
+            "eps_tongue_lo": 0.0005238497308104555,
+            "eps_tongue_hi": 0.0005425634660426113,
+            "Gamma_HH_bohr": 4.827483209160598e-07,
+            "horizon_damping_thr_bohr": 1.1066290572279346e-12,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": false,
+              "finite_margin": 436233.18741089874
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.05,
+        "eps_max_SR_433": 0.010556875311460769,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.00328494526367213,
+            "eps_res": 0.08266639466313866,
+            "eps_tongue_lo": 0.0703443273888373,
+            "eps_tongue_hi": 0.10022208577810703,
+            "Gamma_HH_bohr": 0.000575416924631635,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0008925751399825755,
+            "eps_res": 0.020106448199466574,
+            "eps_tongue_lo": 0.01862389368015972,
+            "eps_tongue_hi": 0.02184545501600547,
+            "Gamma_HH_bohr": 7.1053418276965e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.15,
+        "eps_max_SR_433": 0.025105862489614793,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0034784773985593372,
+            "eps_res": 0.08753667485304396,
+            "eps_tongue_lo": 0.07448865454318014,
+            "eps_tongue_hi": 0.10612665729045043,
+            "Gamma_HH_bohr": 0.0006093175399952237,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0010799340723431292,
+            "eps_res": 0.024326958607462448,
+            "eps_tongue_lo": 0.02253320358585495,
+            "eps_tongue_hi": 0.026430997392649737,
+            "Gamma_HH_bohr": 8.596812068420424e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.25,
+        "eps_max_SR_433": 0.0313568153957679,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.003842714248013782,
+            "eps_res": 0.09670277800880865,
+            "eps_tongue_lo": 0.08228847893247913,
+            "eps_tongue_hi": 0.11723934679954855,
+            "Gamma_HH_bohr": 0.0006731201397123043,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0014321688159222735,
+            "eps_res": 0.0322615170648767,
+            "eps_tongue_lo": 0.02988270518076198,
+            "eps_tongue_hi": 0.0350518158551521,
+            "Gamma_HH_bohr": 0.00011400775728857685,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.3,
+        "eps_max_SR_433": 0.031639958354166116,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004081403216686324,
+            "eps_res": 0.10270944019104686,
+            "eps_tongue_lo": 0.08739980152956733,
+            "eps_tongue_hi": 0.12452163139562304,
+            "Gamma_HH_bohr": 0.0007149307822870657,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0016627831643725097,
+            "eps_res": 0.037456413543014024,
+            "eps_tongue_lo": 0.034694554530207616,
+            "eps_tongue_hi": 0.04069601895856073,
+            "Gamma_HH_bohr": 0.00013236580584617422,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 4.694986405045717e-06,
+            "eps_res": 9.857172451963793e-05,
+            "eps_tongue_lo": 9.447544774995904e-05,
+            "eps_tongue_hi": 0.00010303931435164778,
+            "Gamma_HH_bohr": 2.0356573271657562e-07,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.35,
+        "eps_max_SR_433": 0.030214566021531022,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0043538358951798264,
+            "eps_res": 0.10956527050534084,
+            "eps_tongue_lo": 0.09323371716259127,
+            "eps_tongue_hi": 0.13283342020217784,
+            "Gamma_HH_bohr": 0.0007626522392505983,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0019258187225718523,
+            "eps_res": 0.043381641110584526,
+            "eps_tongue_lo": 0.04018288380420202,
+            "eps_tongue_hi": 0.04713371949138736,
+            "Gamma_HH_bohr": 0.00015330474387084038,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.00026129767458752187,
+            "eps_res": 0.005485971667432847,
+            "eps_tongue_lo": 0.005257994948856266,
+            "eps_tongue_hi": 0.005734613672628103,
+            "Gamma_HH_bohr": 1.1329373079202407e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.4,
+        "eps_max_SR_433": 0.02723950716392609,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004657034793887321,
+            "eps_res": 0.11719533974855378,
+            "eps_tongue_lo": 0.09972646540728279,
+            "eps_tongue_hi": 0.14208387145630963,
+            "Gamma_HH_bohr": 0.0008157629500363652,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0022183429095017637,
+            "eps_res": 0.0499711394599472,
+            "eps_tongue_lo": 0.04628650367015996,
+            "eps_tongue_hi": 0.05429314358961589,
+            "Gamma_HH_bohr": 0.00017659112333516855,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.000546500887277636,
+            "eps_res": 0.011473842576535487,
+            "eps_tongue_lo": 0.01099703206079929,
+            "eps_tongue_hi": 0.01199387428622521,
+            "Gamma_HH_bohr": 2.3695245087263976e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.45,
+        "eps_max_SR_433": 0.02288335945820315,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004988022423201843,
+            "eps_res": 0.12552471871754894,
+            "eps_tongue_lo": 0.10681428583937379,
+            "eps_tongue_hi": 0.15218214339511513,
+            "Gamma_HH_bohr": 0.0008737413540778297,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.00253742314414372,
+            "eps_res": 0.05715884828346135,
+            "eps_tongue_lo": 0.0529442247954965,
+            "eps_tongue_hi": 0.06210251738923057,
+            "Gamma_HH_bohr": 0.00020199149621175308,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0008573991746582835,
+            "eps_res": 0.01800118423281319,
+            "eps_tongue_lo": 0.017253121508346073,
+            "eps_tongue_hi": 0.018817056208621327,
+            "Gamma_HH_bohr": 3.717520694678159e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.5,
+        "eps_max_SR_433": 0.01731982608637489,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005343821293516456,
+            "eps_res": 0.13447847820919032,
+            "eps_tongue_lo": 0.11443341803459676,
+            "eps_tongue_hi": 0.16303739425569197,
+            "Gamma_HH_bohr": 0.0009360658908084602,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002880126845479218,
+            "eps_res": 0.06487870727348674,
+            "eps_tongue_lo": 0.06009485784762713,
+            "eps_tongue_hi": 0.07049006702621614,
+            "Gamma_HH_bohr": 0.00022927241447319,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0011910870869123787,
+            "eps_res": 0.025006996417251987,
+            "eps_tongue_lo": 0.023967798016264034,
+            "eps_tongue_hi": 0.026140394493295225,
+            "Gamma_HH_bohr": 5.16432838476364e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.55,
+        "eps_max_SR_433": 0.01072343273909887,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005721453915224207,
+            "eps_res": 0.14398168902034145,
+            "eps_tongue_lo": 0.12252010156868391,
+            "eps_tongue_hi": 0.17455878227513727,
+            "Gamma_HH_bohr": 0.0010022149996617223,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.003243521432489736,
+            "eps_res": 0.0730646561223827,
+            "eps_tongue_lo": 0.06767721349396695,
+            "eps_tongue_hi": 0.0793840186365569,
+            "Gamma_HH_bohr": 0.0002582004300920737,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0015446591742228153,
+            "eps_res": 0.03243027891083747,
+            "eps_tongue_lo": 0.031082596309320185,
+            "eps_tongue_hi": 0.03390012419372523,
+            "Gamma_HH_bohr": 6.697350097970863e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00033042961337081175,
+            "eps_res": 0.00662362250051655,
+            "eps_tongue_lo": 0.00645244498815594,
+            "eps_tongue_hi": 0.006804129894418069,
+            "Gamma_HH_bohr": 8.765997901713012e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.7,
+        "alpha": 0.6,
+        "eps_max_SR_433": 0.003265659199401072,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.003624674324156741,
+            "eps_res": 0.08165063452250837,
+            "eps_tongue_lo": 0.07563010240193084,
+            "eps_tongue_hi": 0.08871259835623686,
+            "Gamma_HH_bohr": 0.00028854209504099794,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0019152099867724816,
+            "eps_res": 0.040210031494555126,
+            "eps_tongue_lo": 0.038539051112281425,
+            "eps_tongue_hi": 0.04203248036338953,
+            "Gamma_HH_bohr": 8.303988353287829e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.0006935292460317419,
+            "eps_res": 0.013902131446151742,
+            "eps_tongue_lo": 0.013542851871073772,
+            "eps_tongue_hi": 0.014280993242219604,
+            "Gamma_HH_bohr": 1.8398701779396516e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.05,
+        "eps_max_SR_433": 0.013890208644639608,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.003284803478452754,
+            "eps_res": 0.08266282660584652,
+            "eps_tongue_lo": 0.07034129117815793,
+            "eps_tongue_hi": 0.10021775997987364,
+            "Gamma_HH_bohr": 0.0005753920884141814,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.00089243549326741,
+            "eps_res": 0.020103302470531353,
+            "eps_tongue_lo": 0.01862097990241763,
+            "eps_tongue_hi": 0.02184203721295716,
+            "Gamma_HH_bohr": 7.104230170423157e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.15,
+        "eps_max_SR_433": 0.035105862160597245,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0034746491976361104,
+            "eps_res": 0.08744033730615422,
+            "eps_tongue_lo": 0.07440667685483573,
+            "eps_tongue_hi": 0.10600986073814667,
+            "Gamma_HH_bohr": 0.0006086469621239648,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0010761636110336054,
+            "eps_res": 0.024242023926210277,
+            "eps_tongue_lo": 0.022454531586817313,
+            "eps_tongue_hi": 0.026338716710343935,
+            "Gamma_HH_bohr": 8.56679732203975e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.25,
+        "eps_max_SR_433": 0.048023470912861695,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.003824991095591441,
+            "eps_res": 0.09625677084728218,
+            "eps_tongue_lo": 0.08190895259755147,
+            "eps_tongue_hi": 0.11669862202036463,
+            "Gamma_HH_bohr": 0.0006700156125305511,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.001414712976526334,
+            "eps_res": 0.03186830094796859,
+            "eps_tongue_lo": 0.02951848296299523,
+            "eps_tongue_hi": 0.034624590474106806,
+            "Gamma_HH_bohr": 0.00011261818569687937,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.3,
+        "eps_max_SR_433": 0.0516399198137225,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004050777609300527,
+            "eps_res": 0.10193873981592932,
+            "eps_tongue_lo": 0.08674398002281253,
+            "eps_tongue_hi": 0.1235872589771935,
+            "Gamma_HH_bohr": 0.0007095661593169977,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0016326194738963337,
+            "eps_res": 0.03677693609299697,
+            "eps_tongue_lo": 0.03406517853790683,
+            "eps_tongue_hi": 0.039957773500114646,
+            "Gamma_HH_bohr": 0.00012996462613572152,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.35,
+        "eps_max_SR_433": 0.053547790654596666,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004305203564932922,
+            "eps_res": 0.10834142685411222,
+            "eps_tongue_lo": 0.09219229689954979,
+            "eps_tongue_hi": 0.1313496714080972,
+            "Gamma_HH_bohr": 0.0007541334166638678,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.001877919899269392,
+            "eps_res": 0.042302656085788606,
+            "eps_tongue_lo": 0.03918345803865001,
+            "eps_tongue_hi": 0.04596141304579902,
+            "Gamma_HH_bohr": 0.00014949175942322222,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.00021384199424154607,
+            "eps_res": 0.004489634756866229,
+            "eps_tongue_lo": 0.004303062120052614,
+            "eps_tongue_hi": 0.004693119546109391,
+            "Gamma_HH_bohr": 9.271784513917072e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.4,
+        "eps_max_SR_433": 0.05390591006639598,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004584440761565391,
+            "eps_res": 0.11536849441494086,
+            "eps_tongue_lo": 0.09817192553941868,
+            "eps_tongue_hi": 0.1398690627607717,
+            "Gamma_HH_bohr": 0.0008030468066999009,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002146843791335973,
+            "eps_res": 0.04836052624509106,
+            "eps_tongue_lo": 0.04479464946618689,
+            "eps_tongue_hi": 0.05254322842885382,
+            "Gamma_HH_bohr": 0.00017089943809557378,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.00047566325364164184,
+            "eps_res": 0.009986599141520202,
+            "eps_tongue_lo": 0.009571592969406875,
+            "eps_tongue_hi": 0.010439224161508824,
+            "Gamma_HH_bohr": 2.062385924053987e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.45,
+        "eps_max_SR_433": 0.05288278963319823,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004884660998274724,
+            "eps_res": 0.12292360495152596,
+            "eps_tongue_lo": 0.10460088825407517,
+            "eps_tongue_hi": 0.14902863648291378,
+            "Gamma_HH_bohr": 0.0008556357515538411,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0024356206887865724,
+            "eps_res": 0.05486561188965258,
+            "eps_tongue_lo": 0.05082008082148022,
+            "eps_tongue_hi": 0.05961093896697372,
+            "Gamma_HH_bohr": 0.00019388751468897095,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0007565385595789138,
+            "eps_res": 0.015883605201316917,
+            "eps_tongue_lo": 0.015223541239547202,
+            "eps_tongue_hi": 0.016603501636515482,
+            "Gamma_HH_bohr": 3.280208139548908e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.5,
+        "eps_max_SR_433": 0.05065203745390965,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005202036074137698,
+            "eps_res": 0.13091042091697785,
+            "eps_tongue_lo": 0.11139720735517494,
+            "eps_tongue_hi": 0.15871159602221982,
+            "Gamma_HH_bohr": 0.0009112296733544303,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0027404801303116694,
+            "eps_res": 0.061732978338221084,
+            "eps_tongue_lo": 0.05718108010549245,
+            "eps_tongue_hi": 0.06707226397785299,
+            "Gamma_HH_bohr": 0.0002181558417396073,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0010527323337170894,
+            "eps_res": 0.022102224083238003,
+            "eps_tongue_lo": 0.02118373729088846,
+            "eps_tongue_hi": 0.02310396846845879,
+            "Gamma_HH_bohr": 4.564448336575389e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.55,
+        "eps_max_SR_433": 0.04738805201608287,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005532737788231084,
+            "eps_res": 0.13923260476440677,
+            "eps_tongue_lo": 0.11847890515437355,
+            "eps_tongue_hi": 0.16880114482638595,
+            "Gamma_HH_bohr": 0.0009691579942304093,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.003057651654601732,
+            "eps_res": 0.0688776909095442,
+            "eps_tongue_lo": 0.06379897531918576,
+            "eps_tongue_hi": 0.07483492277918563,
+            "Gamma_HH_bohr": 0.00024340427178367544,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.00136050899771989,
+            "eps_res": 0.028564026934264963,
+            "eps_tongue_lo": 0.027377011483845397,
+            "eps_tongue_hi": 0.02985864115466804,
+            "Gamma_HH_bohr": 5.8989097538323224e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00014737896742725212,
+            "eps_res": 0.002954283167285494,
+            "eps_tongue_lo": 0.002877934184029682,
+            "eps_tongue_hi": 0.003034793485518793,
+            "Gamma_HH_bohr": 3.909830314676159e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.9,
+        "alpha": 0.6,
+        "eps_max_SR_433": 0.04326215343839321,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005872937939631636,
+            "eps_res": 0.14779381894692245,
+            "eps_tongue_lo": 0.12576400396332618,
+            "eps_tongue_hi": 0.17918048634310788,
+            "Gamma_HH_bohr": 0.0010287501363105158,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0033833648003472223,
+            "eps_res": 0.07621481492236945,
+            "eps_tongue_lo": 0.07059509446352222,
+            "eps_tongue_hi": 0.08280663468866548,
+            "Gamma_HH_bohr": 0.00026933265735736754,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0016761329732510296,
+            "eps_res": 0.035190584901379135,
+            "eps_tongue_lo": 0.0337281941788326,
+            "eps_tongue_hi": 0.03678553619247235,
+            "Gamma_HH_bohr": 7.267395630018567e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00045587972222222405,
+            "eps_res": 0.00913833101953776,
+            "eps_tongue_lo": 0.008902164666317859,
+            "eps_tongue_hi": 0.00938736941458783,
+            "Gamma_HH_bohr": 1.20940754905914e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.05,
+        "eps_max_SR_433": 0.014723541977934318,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0032847680321479097,
+            "eps_res": 0.08266193459152348,
+            "eps_tongue_lo": 0.07034053212548808,
+            "eps_tongue_hi": 0.10021667853031528,
+            "Gamma_HH_bohr": 0.000575385879359818,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0008924005815886173,
+            "eps_res": 0.02010251603829752,
+            "eps_tongue_lo": 0.01862025145798208,
+            "eps_tongue_hi": 0.02184118276219505,
+            "Gamma_HH_bohr": 7.103952256104811e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.15,
+        "eps_max_SR_433": 0.03760586207834286,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0034736921474053037,
+            "eps_res": 0.08741625291943178,
+            "eps_tongue_lo": 0.07438618243274964,
+            "eps_tongue_hi": 0.10598066160007073,
+            "Gamma_HH_bohr": 0.0006084793176561501,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0010752209957062258,
+            "eps_res": 0.024220790255897264,
+            "eps_tongue_lo": 0.022434863587057933,
+            "eps_tongue_hi": 0.026315646539767514,
+            "Gamma_HH_bohr": 8.559293635444593e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.25,
+        "eps_max_SR_433": 0.05219013479213526,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0038205603074858447,
+            "eps_res": 0.0961452690569003,
+            "eps_tongue_lo": 0.08181407101381934,
+            "eps_tongue_hi": 0.11656344082556833,
+            "Gamma_HH_bohr": 0.000669239480735111,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0014103490166773366,
+            "eps_res": 0.03176999691874127,
+            "eps_tongue_lo": 0.02942742740855328,
+            "eps_tongue_hi": 0.03451778412884518,
+            "Gamma_HH_bohr": 0.00011227079279895398,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.3,
+        "eps_max_SR_433": 0.05663991017861313,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004043121207454061,
+            "eps_res": 0.10174606472214953,
+            "eps_tongue_lo": 0.08658002464612348,
+            "eps_tongue_hi": 0.1233536658725856,
+            "Gamma_HH_bohr": 0.0007082250035744779,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0016250785512772741,
+            "eps_res": 0.036607066730492355,
+            "eps_tongue_lo": 0.03390783453983131,
+            "eps_tongue_hi": 0.03977321213550274,
+            "Gamma_HH_bohr": 0.00012936433120810711,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.35,
+        "eps_max_SR_433": 0.05938109681287581,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004293045482371192,
+            "eps_res": 0.10803546594130496,
+            "eps_tongue_lo": 0.09193194183378935,
+            "eps_tongue_hi": 0.1309787342095769,
+            "Gamma_HH_bohr": 0.0007520037110171845,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0018659451934437722,
+            "eps_res": 0.04203290982958952,
+            "eps_tongue_lo": 0.03893360159726191,
+            "eps_tongue_hi": 0.04566833643440182,
+            "Gamma_HH_bohr": 0.00014853851331131734,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.00020197807415504865,
+            "eps_res": 0.004240550529224502,
+            "eps_tongue_lo": 0.004064328912851632,
+            "eps_tongue_hi": 0.0044327460144796375,
+            "Gamma_HH_bohr": 8.75738737259559e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.4,
+        "eps_max_SR_433": 0.06057251079209193,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004566292253484913,
+            "eps_res": 0.11491178308153774,
+            "eps_tongue_lo": 0.09778329057245276,
+            "eps_tongue_hi": 0.13931536058688737,
+            "Gamma_HH_bohr": 0.0007998677708657855,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0021289690117945303,
+            "eps_res": 0.047957872941377135,
+            "eps_tongue_lo": 0.04442168591519372,
+            "eps_tongue_hi": 0.05210574963866342,
+            "Gamma_HH_bohr": 0.00016947651678567548,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0004579538452326483,
+            "eps_res": 0.009614788282766486,
+            "eps_tongue_lo": 0.009215233196558871,
+            "eps_tongue_hi": 0.010050561630329836,
+            "Gamma_HH_bohr": 1.985601277885906e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.45,
+        "eps_max_SR_433": 0.06038264717733183,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004858820642042952,
+            "eps_res": 0.12227332651002039,
+            "eps_tongue_lo": 0.10404753885775067,
+            "eps_tongue_hi": 0.14824025975486368,
+            "Gamma_HH_bohr": 0.0008511093509228452,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002410170074947293,
+            "eps_res": 0.05429230279120056,
+            "eps_tongue_lo": 0.05028904482797631,
+            "eps_tongue_hi": 0.05898804436140968,
+            "Gamma_HH_bohr": 0.00019186151930827603,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.000731323405809078,
+            "eps_res": 0.01535421044344299,
+            "eps_tongue_lo": 0.01471614617234762,
+            "eps_tongue_hi": 0.01605011299348917,
+            "Gamma_HH_bohr": 3.170880000766624e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.5,
+        "eps_max_SR_433": 0.05898509029737046,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0051665897692930035,
+            "eps_res": 0.1300184065939246,
+            "eps_tongue_lo": 0.11063815468531937,
+            "eps_tongue_hi": 0.15763014646385162,
+            "Gamma_HH_bohr": 0.0009050206189909219,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0027055684515197766,
+            "eps_res": 0.060946546104404545,
+            "eps_tongue_lo": 0.056452635669958666,
+            "eps_tongue_hi": 0.06621781321576206,
+            "Gamma_HH_bohr": 0.0002153766985562112,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0010181436454182614,
+            "eps_res": 0.02137603099973439,
+            "eps_tongue_lo": 0.020487722109544453,
+            "eps_tongue_hi": 0.02234486196224956,
+            "Gamma_HH_bohr": 4.414478324528302e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.55,
+        "eps_max_SR_433": 0.056554206840914244,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005485558756482803,
+            "eps_res": 0.1380453337004231,
+            "eps_tongue_lo": 0.11746860605079595,
+            "eps_tongue_hi": 0.16736173546419814,
+            "Gamma_HH_bohr": 0.000960893742872581,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0030111842101297297,
+            "eps_res": 0.06783094960633454,
+            "eps_tongue_lo": 0.06282941577549044,
+            "eps_tongue_hi": 0.07369764881484277,
+            "Gamma_HH_bohr": 0.00023970523220657577,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0013144714535941581,
+            "eps_res": 0.027597463940121823,
+            "eps_tongue_lo": 0.026450615277476684,
+            "eps_tongue_hi": 0.02884827039490373,
+            "Gamma_HH_bohr": 5.6992996677976843e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00010161630594136221,
+            "eps_res": 0.00203694833397773,
+            "eps_tongue_lo": 0.0019843064829981175,
+            "eps_tongue_hi": 0.0020924593832939743,
+            "Gamma_HH_bohr": 2.6957884179169457e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.95,
+        "alpha": 0.6,
+        "eps_max_SR_433": 0.05326127701566749,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005811686724860021,
+            "eps_res": 0.14625241819668688,
+            "eps_tongue_lo": 0.12445236094981614,
+            "eps_tongue_hi": 0.17731174150624815,
+            "Gamma_HH_bohr": 0.0010180208903703763,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0033230374193948496,
+            "eps_res": 0.07485586002233487,
+            "eps_tongue_lo": 0.06933634247892022,
+            "eps_tongue_hi": 0.08133014377177279,
+            "Gamma_HH_bohr": 0.00026453029793646046,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0016163637198706718,
+            "eps_res": 0.03393572325308525,
+            "eps_tongue_lo": 0.03252547994547049,
+            "eps_tongue_hi": 0.03547380014974317,
+            "Gamma_HH_bohr": 7.008247449201275e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00039646734126984936,
+            "eps_res": 0.00794738091288436,
+            "eps_tongue_lo": 0.007741992865128975,
+            "eps_tongue_hi": 0.008163963457679984,
+            "Gamma_HH_bohr": 1.051791891839025e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.05,
+        "eps_max_SR_433": 0.015390208644570086,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.00328473967510403,
+            "eps_res": 0.08266122098006493,
+            "eps_tongue_lo": 0.07033992488335211,
+            "eps_tongue_hi": 0.10021581337066847,
+            "Gamma_HH_bohr": 0.0005753809121163265,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0008923726522455811,
+            "eps_res": 0.020101886892510405,
+            "eps_tongue_lo": 0.018619668702433596,
+            "eps_tongue_hi": 0.02184049920158531,
+            "Gamma_HH_bohr": 7.103729924650119e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.15,
+        "eps_max_SR_433": 0.03960586201253935,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0034729265072206555,
+            "eps_res": 0.08739698541005377,
+            "eps_tongue_lo": 0.0743697868950807,
+            "eps_tongue_hi": 0.1059573022896099,
+            "Gamma_HH_bohr": 0.0006083452020818978,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0010744669034443172,
+            "eps_res": 0.024203803319646743,
+            "eps_tongue_lo": 0.022419129187250326,
+            "eps_tongue_hi": 0.02629719040330626,
+            "Gamma_HH_bohr": 8.553290686168428e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.25,
+        "eps_max_SR_433": 0.05552346589555416,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0038170156770013855,
+            "eps_res": 0.09605606762459523,
+            "eps_tongue_lo": 0.081738165746834,
+            "eps_tongue_hi": 0.11645529586973181,
+            "Gamma_HH_bohr": 0.0006686185752987619,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0014068578487981577,
+            "eps_res": 0.03169135369535986,
+            "eps_tongue_lo": 0.029354582965000122,
+            "eps_tongue_hi": 0.03443233905263634,
+            "Gamma_HH_bohr": 0.0001119928784806152,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.3,
+        "eps_max_SR_433": 0.0606399024705261,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004036996085976902,
+            "eps_res": 0.10159192464712603,
+            "eps_tongue_lo": 0.08644886034477252,
+            "eps_tongue_hi": 0.1231667913888997,
+            "Gamma_HH_bohr": 0.0007071520789804643,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0016190458131820386,
+            "eps_res": 0.03647117124048894,
+            "eps_tongue_lo": 0.03378195934137115,
+            "eps_tongue_hi": 0.03962556304381352,
+            "Gamma_HH_bohr": 0.00012888409526601655,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.35,
+        "eps_max_SR_433": 0.06404774173950285,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0042833190163218075,
+            "eps_res": 0.10779069721105913,
+            "eps_tongue_lo": 0.09172365778118097,
+            "eps_tongue_hi": 0.13068198445076065,
+            "Gamma_HH_bohr": 0.0007502999464998377,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0018563654287832784,
+            "eps_res": 0.0418171128246303,
+            "eps_tongue_lo": 0.038733716444151474,
+            "eps_tongue_hi": 0.0454338751452841,
+            "Gamma_HH_bohr": 0.00014777591642179357,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0001924869380858507,
+            "eps_res": 0.00404128314711112,
+            "eps_tongue_lo": 0.0038733423470908453,
+            "eps_tongue_hi": 0.004224447189175834,
+            "Gamma_HH_bohr": 8.345869659538402e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.4,
+        "eps_max_SR_433": 0.0659057913726713,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004551773447020518,
+            "eps_res": 0.11454641401481493,
+            "eps_tongue_lo": 0.09747238259887975,
+            "eps_tongue_hi": 0.1388723988477795,
+            "Gamma_HH_bohr": 0.000797324542198491,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002114669188161363,
+            "eps_res": 0.047635750298405694,
+            "eps_tongue_lo": 0.044123315074398914,
+            "eps_tongue_hi": 0.051755766606510774,
+            "Gamma_HH_bohr": 0.00016833817973775577,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0004437863185054406,
+            "eps_res": 0.009317339595763243,
+            "eps_tongue_lo": 0.008930145378280211,
+            "eps_tongue_hi": 0.009739631605386366,
+            "Gamma_HH_bohr": 1.9241735609513855e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.45,
+        "eps_max_SR_433": 0.06638253321274958,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004838148357057518,
+            "eps_res": 0.12175310375681554,
+            "eps_tongue_lo": 0.10360485934069073,
+            "eps_tongue_hi": 0.14760955837242312,
+            "Gamma_HH_bohr": 0.0008474882304180457,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0023898095838758536,
+            "eps_res": 0.053833655512438586,
+            "eps_tongue_lo": 0.04986421603317285,
+            "eps_tongue_hi": 0.05848972867695808,
+            "Gamma_HH_bohr": 0.00019024072300371882,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0007111512827931944,
+            "eps_res": 0.014930694637143532,
+            "eps_tongue_lo": 0.01431023011858765,
+            "eps_tongue_hi": 0.015607402079067788,
+            "Gamma_HH_bohr": 3.083417489740732e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.5,
+        "eps_max_SR_433": 0.06565153257259332,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005138232725417247,
+            "eps_res": 0.129304795135482,
+            "eps_tongue_lo": 0.1100309125494349,
+            "eps_tongue_hi": 0.15676498681715703,
+            "Gamma_HH_bohr": 0.000900053375500115,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0026776391084862607,
+            "eps_res": 0.06031740031735127,
+            "eps_tongue_lo": 0.055869880121531594,
+            "eps_tongue_hi": 0.06553425260608928,
+            "Gamma_HH_bohr": 0.00021315338400949418,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0009904726947791986,
+            "eps_res": 0.020795076532931493,
+            "eps_tongue_lo": 0.01993090996446924,
+            "eps_tongue_hi": 0.021737576757282166,
+            "Gamma_HH_bohr": 4.294502314890631e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.55,
+        "eps_max_SR_433": 0.06388713070238788,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005447815531084175,
+            "eps_res": 0.13709551684923607,
+            "eps_tongue_lo": 0.1166603667679338,
+            "eps_tongue_hi": 0.16621020797444774,
+            "Gamma_HH_bohr": 0.0009542823417863178,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002974010254552125,
+            "eps_res": 0.06699355656376675,
+            "eps_tongue_lo": 0.062053768140534114,
+            "eps_tongue_hi": 0.07278782964336843,
+            "Gamma_HH_bohr": 0.00023674600054489583,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0012776414182935686,
+            "eps_res": 0.02682421354480723,
+            "eps_tongue_lo": 0.025709498312381635,
+            "eps_tongue_hi": 0.028039973787092193,
+            "Gamma_HH_bohr": 5.539611598969958e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 6.500617675264577e-05,
+            "eps_res": 0.001303080467331428,
+            "eps_tongue_lo": 0.001269404322172778,
+            "eps_tongue_hi": 0.0013385921015140261,
+            "Gamma_HH_bohr": 1.7245549005094554e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.99,
+        "alpha": 0.6,
+        "eps_max_SR_433": 0.06126057588253448,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005762685753042717,
+            "eps_res": 0.14501929759649812,
+            "eps_tongue_lo": 0.12340304653900784,
+            "eps_tongue_hi": 0.17581674563676,
+            "Gamma_HH_bohr": 0.0010094374936182625,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0032747755146329376,
+            "eps_res": 0.0737686961023069,
+            "eps_tongue_lo": 0.06832934089123832,
+            "eps_tongue_hi": 0.08014895103825832,
+            "Gamma_HH_bohr": 0.00026068841039973375,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0015685483171663742,
+            "eps_res": 0.0329318339344499,
+            "eps_tongue_lo": 0.03156330855878058,
+            "eps_tongue_hi": 0.034424411315559574,
+            "Gamma_HH_bohr": 6.800928904547391e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00034893743650793885,
+            "eps_res": 0.006994620827561425,
+            "eps_tongue_lo": 0.006813855424177657,
+            "eps_tongue_hi": 0.007185238692153487,
+            "Gamma_HH_bohr": 9.256993660629041e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.05,
+        "eps_max_SR_433": 0.015523541977897239,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0032847340036952603,
+            "eps_res": 0.08266107825777337,
+            "eps_tongue_lo": 0.07033980343492505,
+            "eps_tongue_hi": 0.1002156403387393,
+            "Gamma_HH_bohr": 0.0005753799186676293,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0008923670663769801,
+            "eps_res": 0.020101761063353124,
+            "eps_tongue_lo": 0.018619552151324027,
+            "eps_tongue_hi": 0.021840362489463513,
+            "Gamma_HH_bohr": 7.10368545835923e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.15,
+        "eps_max_SR_433": 0.04000586199937865,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.0034727733791837263,
+            "eps_res": 0.08739313190817817,
+            "eps_tongue_lo": 0.07436650778754691,
+            "eps_tongue_hi": 0.10595263042751774,
+            "Gamma_HH_bohr": 0.0006083183789670475,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0010743160849919359,
+            "eps_res": 0.024200405932396647,
+            "eps_tongue_lo": 0.022415982307288813,
+            "eps_tongue_hi": 0.026293499176014017,
+            "Gamma_HH_bohr": 8.552090096313198e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.25,
+        "eps_max_SR_433": 0.05619013211623795,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.003816306750904481,
+            "eps_res": 0.0960382273381339,
+            "eps_tongue_lo": 0.08172298469343667,
+            "eps_tongue_hi": 0.11643366687856414,
+            "Gamma_HH_bohr": 0.0006684943942114899,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0014061596152223094,
+            "eps_res": 0.03167562505068329,
+            "eps_tongue_lo": 0.029340014076289226,
+            "eps_tongue_hi": 0.03441525003739427,
+            "Gamma_HH_bohr": 0.00011193729561694644,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.3,
+        "eps_max_SR_433": 0.06143990092890873,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004035771061681475,
+            "eps_res": 0.10156109663212146,
+            "eps_tongue_lo": 0.08642262748450243,
+            "eps_tongue_hi": 0.12312941649216266,
+            "Gamma_HH_bohr": 0.0007069374940616625,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0016178392655629963,
+            "eps_res": 0.03644399214248836,
+            "eps_tongue_lo": 0.033756784301679214,
+            "eps_tongue_hi": 0.039596033225475794,
+            "Gamma_HH_bohr": 0.00012878804807759883,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.35,
+        "eps_max_SR_433": 0.06498107072482863,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004281373723111924,
+            "eps_res": 0.10774174346500981,
+            "eps_tongue_lo": 0.09168200097065915,
+            "eps_tongue_hi": 0.13062263449899722,
+            "Gamma_HH_bohr": 0.0007499591935963671,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.001854449475851172,
+            "eps_res": 0.04177395342363828,
+            "eps_tongue_lo": 0.03869373941352923,
+            "eps_tongue_hi": 0.045386982887460375,
+            "Gamma_HH_bohr": 0.00014762339704388818,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.00019058871087200384,
+            "eps_res": 0.00400142967068829,
+            "eps_tongue_lo": 0.0038351450339385415,
+            "eps_tongue_hi": 0.004182787424114914,
+            "Gamma_HH_bohr": 8.26356611692665e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.4,
+        "eps_max_SR_433": 0.06697244748878958,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004548869685727647,
+            "eps_res": 0.11447334020147057,
+            "eps_tongue_lo": 0.09741020100416531,
+            "eps_tongue_hi": 0.13878380649995817,
+            "Gamma_HH_bohr": 0.0007968158964650336,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.002111809223434737,
+            "eps_res": 0.04757132576981157,
+            "eps_tongue_lo": 0.044063640906240105,
+            "eps_tongue_hi": 0.051685770000080435,
+            "Gamma_HH_bohr": 0.00016811051232817241,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0004409528131600069,
+            "eps_res": 0.009257849858362758,
+            "eps_tongue_lo": 0.008873127814624635,
+            "eps_tongue_hi": 0.009677445600397842,
+            "Gamma_HH_bohr": 1.9118880175645153e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.45,
+        "eps_max_SR_433": 0.06758251041984495,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.004834013900060436,
+            "eps_res": 0.12164905920617469,
+            "eps_tongue_lo": 0.10351632343727886,
+            "eps_tongue_hi": 0.14748341809593515,
+            "Gamma_HH_bohr": 0.0008467640063170867,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0023857374856615706,
+            "eps_res": 0.0537419260566863,
+            "eps_tongue_lo": 0.04977925027421226,
+            "eps_tongue_hi": 0.05839006554006787,
+            "Gamma_HH_bohr": 0.00018991656374280774,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0007071168581900215,
+            "eps_res": 0.01484599147588372,
+            "eps_tongue_lo": 0.014229046907835732,
+            "eps_tongue_hi": 0.015518859896183596,
+            "Gamma_HH_bohr": 3.06592498753557e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.5,
+        "eps_max_SR_433": 0.06698482102768633,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005132561316642104,
+            "eps_res": 0.1291620728437937,
+            "eps_tongue_lo": 0.10990946412225819,
+            "eps_tongue_hi": 0.15659195488781838,
+            "Gamma_HH_bohr": 0.0008990599268019552,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0026720532398795665,
+            "eps_res": 0.060191571159940824,
+            "eps_tongue_lo": 0.055753329011846375,
+            "eps_tongue_hi": 0.06539754048415494,
+            "Gamma_HH_bohr": 0.0002127087211001515,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.000984938504651394,
+            "eps_res": 0.020678885639571078,
+            "eps_tongue_lo": 0.019819547535454354,
+            "eps_tongue_hi": 0.021616119716288858,
+            "Gamma_HH_bohr": 4.2705071129631304e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.55,
+        "eps_max_SR_433": 0.06535371547485423,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005440266886004451,
+            "eps_res": 0.13690555347899871,
+            "eps_tongue_lo": 0.11649871891136142,
+            "eps_tongue_hi": 0.16597990247649774,
+            "Gamma_HH_bohr": 0.0009529600615690654,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0029665754634366076,
+            "eps_res": 0.06682607795525328,
+            "eps_tongue_lo": 0.061898638613542924,
+            "eps_tongue_hi": 0.07260586580907365,
+            "Gamma_HH_bohr": 0.00023615415421256012,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.001270275411233454,
+            "eps_res": 0.026669563465744377,
+            "eps_tongue_lo": 0.025561274919362692,
+            "eps_tongue_hi": 0.02787831446552996,
+            "Gamma_HH_bohr": 5.507673985204426e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 5.768415091490526e-05,
+            "eps_res": 0.0011563068940022233,
+            "eps_tongue_lo": 0.0011264238900077642,
+            "eps_tongue_hi": 0.0011878186451580936,
+            "Gamma_HH_bohr": 1.530308197028031e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      },
+      {
+        "a_star": 0.998,
+        "alpha": 0.6,
+        "eps_max_SR_433": 0.06286043565644632,
+        "is_433_superradiant": true,
+        "tongues": [
+          {
+            "n2": 7,
+            "det0_Kerr_bohr": 0.005752885558679253,
+            "eps_res": 0.1447726734764603,
+            "eps_tongue_lo": 0.12319318365684612,
+            "eps_tongue_hi": 0.1755177464628623,
+            "Gamma_HH_bohr": 0.0010077208142678393,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 8,
+            "det0_Kerr_bohr": 0.0032651231336805527,
+            "eps_res": 0.07355126331830125,
+            "eps_tongue_lo": 0.06812794057370189,
+            "eps_tongue_hi": 0.07991271249155536,
+            "Gamma_HH_bohr": 0.0002599200328923882,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": false
+          },
+          {
+            "n2": 9,
+            "det0_Kerr_bohr": 0.0015589852366255123,
+            "eps_res": 0.03273105607072278,
+            "eps_tongue_lo": 0.03137087428144255,
+            "eps_tongue_hi": 0.0342145335487228,
+            "Gamma_HH_bohr": 6.759465195616605e-05,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          },
+          {
+            "n2": 10,
+            "det0_Kerr_bohr": 0.00033943145555555363,
+            "eps_res": 0.0068040688104967755,
+            "eps_tongue_lo": 0.006628227935987332,
+            "eps_tongue_hi": 0.006989493739048123,
+            "Gamma_HH_bohr": 9.004808609076717e-06,
+            "horizon_damping_thr_bohr": 0.0,
+            "damping_safety_factor": {
+              "is_superradiant_unbounded": true,
+              "finite_margin": null
+            },
+            "reachable_below_eps_max": true
+          }
+        ]
+      }
+    ]
+  },
+  "module_w2_2_gapD_reconciliation": {
+    "rel_bound_wavefunction_contraction_audit": [
+      {
+        "alpha": 0.1,
+        "C_A2_rec_hyd_source_SchwGF": 0.12276495483672253,
+        "C_A2_rec_rel_source_SchwGF": 0.1271501704013633,
+        "source_contraction_boost_on_A2": 1.0357204185060234,
+        "source_contraction_boost_squared_on_Ksat": 1.0727167853102921,
+        "total_rel_A2_factor_vs_NR": 1.9026586817662592
+      },
+      {
+        "alpha": 0.15,
+        "C_A2_rec_hyd_source_SchwGF": 0.17705758830144172,
+        "C_A2_rec_rel_source_SchwGF": 0.1919810681644041,
+        "source_contraction_boost_on_A2": 1.0842860224525088,
+        "source_contraction_boost_squared_on_Ksat": 1.1756761784858825,
+        "total_rel_A2_factor_vs_NR": 2.8727798391833455
+      },
+      {
+        "alpha": 0.2,
+        "C_A2_rec_hyd_source_SchwGF": 0.16319082260163362,
+        "C_A2_rec_rel_source_SchwGF": 0.1893866362847544,
+        "source_contraction_boost_on_A2": 1.1605225910716046,
+        "source_contraction_boost_squared_on_Ksat": 1.3468126843875508,
+        "total_rel_A2_factor_vs_NR": 2.833957096559528
+      }
+    ],
+    "gapD_multiplicative_reconciliation_table": [
+      {
+        "alpha": 0.05,
+        "a_sat_211": 0.19801980198019803,
+        "r_plus_sat": 1.9801980198019802,
+        "c_SG_LO_NR_recoil_rp2": 2.3773061922600096,
+        "F_KerrGF_A2_at_asat": 1.2209452362438382,
+        "F_KerrGF_A2_at_asat_squared": 1.4907072699065218,
+        "F_KerrGF_A2_at_a0p90_squared": 1.7006077071740564,
+        "F_source_contraction_A2_est": 1.0093651136058344,
+        "F_source_contraction_squared": 1.0188179325645188,
+        "F_C1_rel_widening_boost": 1.032959649541489,
+        "spin_rp_ratio_squared": 0.9802960494069208,
+        "c_SG_reconciled_at_asat_true_rp": 3.6560715049426746,
+        "c_SG_reconciled_at_asat_rp2_conv": 3.7295585421920228,
+        "c_SG_reconciled_at_a0p90_rp2_conv": 4.254702535667054,
+        "ratio_to_2p375_at_asat_true_rp": 1.5379051789147085,
+        "ratio_to_2p375_at_a0p90_rp2": 1.789715834468205
+      },
+      {
+        "alpha": 0.1,
+        "a_sat_211": 0.38461538461538464,
+        "r_plus_sat": 1.9230769230769231,
+        "c_SG_LO_NR_recoil_rp2": 2.3773061922600096,
+        "F_KerrGF_A2_at_asat": 1.8816887718995312,
+        "F_KerrGF_A2_at_asat_squared": 3.540752634292766,
+        "F_KerrGF_A2_at_a0p90_squared": 5.420839341003067,
+        "F_source_contraction_A2_est": 1.0357204185060234,
+        "F_source_contraction_squared": 1.0727167853102921,
+        "F_C1_rel_widening_boost": 1.1364275424318027,
+        "spin_rp_ratio_squared": 0.9245562130177515,
+        "c_SG_reconciled_at_asat_true_rp": 9.487261185824977,
+        "c_SG_reconciled_at_asat_rp2_conv": 10.261421698588292,
+        "c_SG_reconciled_at_a0p90_rp2_conv": 15.710083189542164,
+        "ratio_to_2p375_at_asat_true_rp": 3.9907611466766166,
+        "ratio_to_2p375_at_a0p90_rp2": 6.608354969456929
+      },
+      {
+        "alpha": 0.15,
+        "a_sat_211": 0.5504587155963302,
+        "r_plus_sat": 1.834862385321101,
+        "c_SG_LO_NR_recoil_rp2": 2.3773061922600096,
+        "F_KerrGF_A2_at_asat": 2.960754996147531,
+        "F_KerrGF_A2_at_asat_squared": 8.766070147212565,
+        "F_KerrGF_A2_at_a0p90_squared": 16.360558627355406,
+        "F_source_contraction_A2_est": 1.0842860224525088,
+        "F_source_contraction_squared": 1.1756761784858825,
+        "F_C1_rel_widening_boost": 1.3251438814133445,
+        "spin_rp_ratio_squared": 0.8416799932665602,
+        "c_SG_reconciled_at_asat_true_rp": 27.32673980238896,
+        "c_SG_reconciled_at_asat_rp2_conv": 32.46689955921832,
+        "c_SG_reconciled_at_a0p90_rp2_conv": 60.59461135568878,
+        "ratio_to_2p375_at_asat_true_rp": 11.494833897021286,
+        "ratio_to_2p375_at_a0p90_rp2": 25.48877025305853
+      },
+      {
+        "alpha": 0.2,
+        "a_sat_211": 0.689655172413793,
+        "r_plus_sat": 1.7241379310344829,
+        "c_SG_LO_NR_recoil_rp2": 2.3773061922600096,
+        "F_KerrGF_A2_at_asat": 3.090594660183924,
+        "F_KerrGF_A2_at_asat_squared": 9.551775353557383,
+        "F_KerrGF_A2_at_a0p90_squared": 15.336246459758964,
+        "F_source_contraction_A2_est": 1.1605225910716046,
+        "F_source_contraction_squared": 1.3468126843875508,
+        "F_C1_rel_widening_boost": 1.6273571510291276,
+        "spin_rp_ratio_squared": 0.7431629013079668,
+        "c_SG_reconciled_at_asat_true_rp": 36.98650691607723,
+        "c_SG_reconciled_at_asat_rp2_conv": 49.769043706273514,
+        "c_SG_reconciled_at_a0p90_rp2_conv": 79.90873864738248,
+        "ratio_to_2p375_at_asat_true_rp": 15.558158657263936,
+        "ratio_to_2p375_at_a0p90_rp2": 33.61314537754871
+      },
+      {
+        "alpha": 0.25,
+        "a_sat_211": 0.8,
+        "r_plus_sat": 1.5999999999999999,
+        "c_SG_LO_NR_recoil_rp2": 2.3773061922600096,
+        "F_KerrGF_A2_at_asat": 1.9923147897757028,
+        "F_KerrGF_A2_at_asat_squared": 3.9693182215590026,
+        "F_KerrGF_A2_at_a0p90_squared": 5.0526449676506795,
+        "F_source_contraction_A2_est": 1.234127840145858,
+        "F_source_contraction_squared": 1.5230715258230803,
+        "F_C1_rel_widening_boost": 2.0921498168078134,
+        "spin_rp_ratio_squared": 0.6399999999999999,
+        "c_SG_reconciled_at_asat_true_rp": 19.24394438332458,
+        "c_SG_reconciled_at_asat_rp2_conv": 30.068663098944665,
+        "c_SG_reconciled_at_a0p90_rp2_conv": 38.275157296709594,
+        "ratio_to_2p375_at_asat_true_rp": 8.094853092958182,
+        "ratio_to_2p375_at_a0p90_rp2": 16.10022193242299
+      }
+    ],
+    "overtone_ladder_sum_n3_to_inf_ratio": 1.6231,
+    "overtone_competitive_exclusion_at_pure_gravity": true,
+    "multi_overtone_transparency_window_sweep": [
+      {
+        "fa_over_alpha_MPl": 0.037667,
+        "fa_over_alpha_Mpl_reduced": 0.18883433444105177,
+        "K_sat_2level_322_only": 996.1895241676259,
+        "K_sat_multi_322_422_522": 996.1895241676198,
+        "y_eq_322_422_522": [
+          4202.461215851817,
+          5.724328157241185e-14,
+          2.883632032785354e-14
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.045,
+        "fa_over_alpha_Mpl_reduced": 0.22559654471679003,
+        "K_sat_2level_322_only": 0.08627991219081879,
+        "K_sat_multi_322_422_522": 0.27813899753458077,
+        "y_eq_322_422_522": [
+          1.5761571389409916e-10,
+          14.526085036419529,
+          2.6230360305062227e-10
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.049,
+        "fa_over_alpha_Mpl_reduced": 0.24564957091383804,
+        "K_sat_2level_322_only": 5.940360729620172e-05,
+        "K_sat_multi_322_422_522": 0.02605722180021808,
+        "y_eq_322_422_522": [
+          1.1778187642604473e-09,
+          6.28916680985133,
+          1.0867881925139842e-09
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.050097,
+        "fa_over_alpha_Mpl_reduced": 0.25114911334837847,
+        "K_sat_2level_322_only": 0.0,
+        "K_sat_multi_322_422_522": 0.009157159165455862,
+        "y_eq_322_422_522": [
+          2.8198541808780393e-09,
+          4.127255022127653,
+          2.0476138855227053e-09
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.051,
+        "fa_over_alpha_Mpl_reduced": 0.255676084012362,
+        "K_sat_2level_322_only": 1.7393172216791017e-05,
+        "K_sat_multi_322_422_522": 0.002843714247972247,
+        "y_eq_322_422_522": [
+          1.870071501281901e-08,
+          2.500406019977279,
+          0.0005321816560065289
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.0518,
+        "fa_over_alpha_Mpl_reduced": 0.25968668925177163,
+        "K_sat_2level_322_only": 0.00018657249919758589,
+        "K_sat_multi_322_422_522": 0.0022871313257194774,
+        "y_eq_322_422_522": [
+          4.66823983770637e-10,
+          3.646170046835778e-06,
+          2.8770377358015784
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.052,
+        "fa_over_alpha_Mpl_reduced": 0.260689340561624,
+        "K_sat_2level_322_only": 0.00027947233088160755,
+        "K_sat_multi_322_422_522": 0.0012214226527329016,
+        "y_eq_322_422_522": [
+          2.4007332530301773e-08,
+          0.01792355806384077,
+          1.759256314307299
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.0525,
+        "fa_over_alpha_Mpl_reduced": 0.263195968836255,
+        "K_sat_2level_322_only": 0.0006440398035984842,
+        "K_sat_multi_322_422_522": 0.0007165068435828721,
+        "y_eq_322_422_522": [
+          0.19935347319974744,
+          0.45562503576068264,
+          2.70567237095272e-05
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.053511,
+        "fa_over_alpha_Mpl_reduced": 0.2682643712075589,
+        "K_sat_2level_322_only": 0.002167751343952478,
+        "K_sat_multi_322_422_522": 0.0021676481214428778,
+        "y_eq_322_422_522": [
+          0.35427469053445126,
+          0.19181943946918328,
+          1.3557970646526774e-08
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.055,
+        "fa_over_alpha_Mpl_reduced": 0.27572911020941004,
+        "K_sat_2level_322_only": 0.0070788483584629065,
+        "K_sat_multi_322_422_522": 0.007495873286127625,
+        "y_eq_322_422_522": [
+          0.6043243455293867,
+          1.4581572652944743,
+          2.384871870010608e-09
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.06,
+        "fa_over_alpha_Mpl_reduced": 0.30079539295572,
+        "K_sat_2level_322_only": 0.054359283602680344,
+        "K_sat_multi_322_422_522": 0.49623083019976827,
+        "y_eq_322_422_522": [
+          9.56625340117484e-11,
+          106.12667926212805,
+          2.0758549233225626e-10
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.065906,
+        "fa_over_alpha_Mpl_reduced": 0.33040368613566146,
+        "K_sat_2level_322_only": 0.16629909008137392,
+        "K_sat_multi_322_422_522": 140.19590088370836,
+        "y_eq_322_422_522": [
+          0.0,
+          10808.788896221866,
+          5.809604903947198e-12
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 0.08,
+        "fa_over_alpha_Mpl_reduced": 0.40106052394096003,
+        "K_sat_2level_322_only": 0.5350425578884377,
+        "K_sat_multi_322_422_522": 57.07138993620956,
+        "y_eq_322_422_522": [
+          1.38202999074853e-12,
+          253.0300485917001,
+          3532.100620797012
+        ]
+      },
+      {
+        "fa_over_alpha_MPl": 100.0,
+        "fa_over_alpha_Mpl_reduced": 501.32565492620006,
+        "K_sat_2level_322_only": 2.375323282251301,
+        "K_sat_multi_322_422_522": 2.3753232822453008,
+        "y_eq_322_422_522": [
+          5.924007965121693,
+          2.179066479811918e-10,
+          6.982752022917791e-10
+        ]
+      }
+    ]
+  },
+  "module_w2_3_coherent_vs_markovian_ode": {
+    "regime_A_211_cascade_coherent_vs_markovian": {
+      "alpha": 0.2,
+      "a_star": 0.69,
+      "T_bohr": 600000.0,
+      "eps_init": [
+        0.065,
+        0.0015,
+        0.0003,
+        0.0001
+      ],
+      "eps_end_coherent": [
+        0.025052106900242906,
+        0.011322136520491988,
+        0.0003601597404993389,
+        0.00011054929852974551
+      ],
+      "eps_end_markovian": [
+        0.025032096759043887,
+        0.011480347707147048,
+        0.0003625191827637055,
+        0.00011084605426208483
+      ],
+      "rel_diff_eps211_end": 0.0007993793485073966
+    },
+    "regime_B1_433_n9_alpha0p40": {
+      "case": "433_Kerr_n2_9_alpha0p40",
+      "alpha": 0.4,
+      "a_star": 0.99,
+      "n2": 9,
+      "det0_Kerr_bohr": 0.0004437863185054406,
+      "V_tot_recoil": 0.0010325767034542461,
+      "slope_verified": -0.04762999585000179,
+      "eps_res": 0.009317339595763243,
+      "Gamma_HH_peak_bohr": 1.9241735609513855e-05,
+      "Gamma_433_SR_astro_bohr": 9.7644065527226e-14,
+      "Gamma_322_astro_bohr": 1.482773780254535e-09,
+      "coherent_ODE": {
+        "eps_433_end": 0.008652572769681918,
+        "eps_322_peak": 0.0003008205325826243,
+        "eps_n2_peak": 0.001660555104873936,
+        "eps_n2_end": 0.0015908912257758415,
+        "max_433_deficiency_vs_markov": 0.3033704309487551
+      },
+      "markovian_phase_avg_ODE": {
+        "gamma_Lorentzian_fixed_det0": 1.0416949508571583e-05,
+        "eps_433_end": 0.012420622313615034,
+        "eps_322_peak": 1e-08,
+        "eps_n2_peak": 1.0132282337670291e-08,
+        "eps_n2_end": 1.0132282337670291e-08
+      },
+      "daughter_amplification_coherent_over_markovian": 163887.56743386862
+    },
+    "regime_B2_433_n8_alpha0p15": {
+      "case": "433_Kerr_n2_8_alpha0p15",
+      "alpha": 0.15,
+      "a_star": 0.99,
+      "n2": 8,
+      "det0_Kerr_bohr": 0.0010744669034443172,
+      "V_tot_recoil": 0.0017669311250818047,
+      "slope_verified": -0.044392324000850886,
+      "eps_res": 0.024203803319646743,
+      "Gamma_HH_peak_bohr": 8.553290686168428e-05,
+      "Gamma_433_SR_astro_bohr": 1e-18,
+      "Gamma_322_astro_bohr": 6.372646473864306e-13,
+      "coherent_ODE": {
+        "eps_433_end": 0.02099512671582002,
+        "eps_322_peak": 0.0008144330786661185,
+        "eps_n2_peak": 0.004770317534838513,
+        "eps_n2_end": 0.004692212919910454,
+        "max_433_deficiency_vs_markov": 0.34929602838433965
+      },
+      "markovian_phase_avg_ODE": {
+        "gamma_Lorentzian_fixed_det0": 2.3130481254618205e-05,
+        "eps_433_end": 0.03226525060803046,
+        "eps_322_peak": 1e-08,
+        "eps_n2_peak": 1.0454001791332502e-08,
+        "eps_n2_end": 1.0454001791332502e-08
+      },
+      "daughter_amplification_coherent_over_markovian": 456314.97201326507
+    }
+  }
+}

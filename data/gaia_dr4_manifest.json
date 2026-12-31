@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "BhTwoBodyOrbit",
+    "key": "Gaia/gdr4/Performance_verification/BhTwoBodyOrbit/_MD5SUM.txt",
+    "file": "d:\\AIForMath\\projects\\astro-new-physics\\data\\gaiadr4_BhTwoBodyOrbit__MD5SUM.txt",
+    "bytes": 64,
+    "sha256": "efc3085fb8d2996d183174f4c70cafb352ff314cce474086b207a028ee61512e"
+  },
+  {
+    "tag": "BhTwoBodyOrbit",
+    "key": "Gaia/gdr4/Performance_verification/BhTwoBodyOrbit/_data_file_sizes.txt",
+    "file": "d:\\AIForMath\\projects\\astro-new-physics\\data\\gaiadr4_BhTwoBodyOrbit__data_file_sizes.txt",
+    "bytes": 37,
+    "sha256": "2e8390d66d439ece3c589536d431d04235a926dcc1b7df0115844818e77c35c3"
+  },
+  {
+    "tag": "BhTwoBodyOrbit",
+    "key": "Gaia/gdr4/Performance_verification/BhTwoBodyOrbit/data/BhTwoBodyOrbit.parquet",
+    "file": "d:\\AIForMath\\projects\\astro-new-physics\\data\\gaiadr4_BhTwoBodyOrbit_BhTwoBodyOrbit.parquet",
+    "bytes": 108214,
+    "sha256": "48366622b3a75e12bd3ffa5a73100979369f42510db8a19038eefd1c104bd0f6"
+  }
+]

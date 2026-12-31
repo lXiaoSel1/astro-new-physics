@@ -1,0 +1,12 @@
+Seat N3-3 (Wild-Brain) — Wave-3 Standalone SPARC x GALEX Rebuild Cryptographic Receipt
+UTC Timestamp: 2026-12-31T04:01:55Z
+Standalone Attestation: 100% standalone raw data/ only; ZERO imports from seat-1/2/4/5/6; seat-6/ strictly unread.
+Immutability Attestation: ALL 17/17 prior files (4 wave1 + 5 wave2 + 4 wave2b + 4 wave2d) verified SHA-256 unchanged.
+Hardware Attestation: CPU-only (OMP=MKL=OPENBLAS=NUMEXPR_NUM_THREADS=2), RAM < 2 GB, ZERO GPU.
+JSON Validation: Strict RFC-8259 PASS (allow_nan=False). Report 100% programmatically rendered from JSON.
+Hype-Word Scan: TOTAL_HYPE_HITS=0 across all wave3_* files.
+
+Exact 64-Hex SHA-256 Fingerprints:
+  wave3_sparc_galex_rebuild.py: 1374d17aebce86a06801f4f6ea9061446188aa0aee0f1ee05119645671c12c80 (90751 bytes)
+  wave3_sparc_galex_results.json: 6813e158ba9f48ef051f33a0b7500efce13abd2089f7d82c816d7c5e572685cc (78165 bytes)
+  wave3_sparc_galex_report.md: 53242eb445f58bfcd5f105f061f5942bbf32acd56b5e367f4012138b24915f75 (19019 bytes)

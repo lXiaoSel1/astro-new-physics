@@ -1,0 +1,18 @@
+Seat A3 (BLIND Internal Wild-Brain) - Wave 1 Blind Receipt
+Track: track-A-hollow-gaia
+Timestamp_UTC: 2026-12-30T05:52:17Z
+Blindness_Attestation: Zero reads of seat-1, seat-2, seat-4, seat-5, or seat-6. Only MASTER_CHARTER.md was read.
+Hardware_Compliance: CPU-only, <=2 threads (OMP/MKL/OPENBLAS/NUMEXPR=2), no GPU used.
+
+File: d:\AIForMath\projects\astro-new-physics\track-A-hollow-gaia\seat-3\blind_wildbrain.md
+Bytes: 34162
+SHA256: 4235a7bd2749cc8b38a52360ff27d7eeaf814439123488d20f870060da2b9c2b
+
+File: d:\AIForMath\projects\astro-new-physics\track-A-hollow-gaia\seat-3\verify_wildbrain.py
+Bytes: 18717
+SHA256: 8402944e8f770e81893c5ab82884a99250481c6dea9fbbbce2a0eb6f07babc98
+
+File: d:\AIForMath\projects\astro-new-physics\track-A-hollow-gaia\seat-3\verify_deep_checks.py
+Bytes: 17207
+SHA256: ea34924dbe91b338f9292add1bfc83ba6b86abf50bc7e373ee5ae2807a76d439
+

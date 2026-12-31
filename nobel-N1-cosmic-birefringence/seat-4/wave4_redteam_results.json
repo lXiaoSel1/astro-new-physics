@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "seat": "N1-4 (Red Team Adversary)",
+    "wave": 4,
+    "mission": "Close Codex Round 2 Blocker #7 (remove hardcoded observational pass booleans; reclassify strictly as synthetic existence constructions) and standardize complex coherence orientation H_ij = E[P_i^* P_j] across all seats.",
+    "runtime_sec": 0.183,
+    "hardware": "CPU-only, OMP/MKL/OPENBLAS/NUMEXPR_NUM_THREADS=2",
+    "json_standard": "RFC-8259 strict (allow_nan=False)",
+    "report_generation": "Programmatically rendered directly from this JSON payload (zero manual transcription)."
+  },
+  "W4_1_standardized_CE1B_CE2E": {
+    "runtime_sec": 0.106,
+    "orientation_standard": {
+      "definition": "H_ij = E[P_i^* P_j] = (EE_ij + BB_ij) + i * (EB_ij - EB_ji), aligned identically with Seat N1-3 and Seat N1-5.",
+      "exact_conjugacy_check_vs_wave3_rad": 0.0,
+      "signed_true_Phi_143_217_353_at_ell51_deg": -0.000622,
+      "max_abs_true_Phi_143_217_353_deg": 0.033607
+    },
+    "CE_1B_WilsonLoop_Standardized_Real8FieldWishart": {
+      "n_bins": 23,
+      "ell_range": [
+        51,
+        491
+      ],
+      "n_wishart_draws_per_bin": 4000,
+      "noiseless_8x8_sky_min_eigenvalue_over_all_23_bins": -8.956913810568477e-16,
+      "noiseless_8x8_strictly_PSD": true,
+      "median_real8_wishart_sigma_Phi_deg": 0.4241,
+      "median_analytic_sigma_Phi_deg": 0.4187,
+      "stacked_SNR_real8_wishart": 0.178682,
+      "stacked_SNR_analytic_first_order": 0.178794,
+      "max_per_bin_rel_diff_wishart_vs_analytic_pct": 2.272
+    },
+    "CE_1B_Synthetic_Diagnostics_ell81": {
+      "classification": "SYNTHETIC EXISTENCE CONSTRUCTION satisfying selected physical diagnostics",
+      "observational_compatibility_status": "OPEN \u2014 neither certified nor ruled out against full multi-observable Planck 2018 XI / Clark et al. (2021) mask- and scale-dependent EE, BB, TE, TB, EB, and decorrelation constraints.",
+      "decay_factor_at_ell81": 1.308663,
+      "zero_twist_baseline_decorr_BB_pct": 0.08005,
+      "twist_induced_increment_pp": 0.001197,
+      "quadratic_scaling_ratio_full_over_half": 4.0033,
+      "twist_scan_rows": [
+        {
+          "dtheta_0_deg": 0.0,
+          "dtheta_eff_at_ell_deg": 0.0,
+          "E_over_B": 2.0,
+          "r_TE": 0.36,
+          "r_TB": 0.0,
+          "psi_TB_deg": 0.0,
+          "psi_EB_353_deg": 0.0,
+          "psi_EB_143_deg": 0.0,
+          "R_BB_217_353": 0.9991995,
+          "R_EE_217_353": 0.9991995,
+          "decorr_BB_217_353_pct": 0.08005,
+          "decorr_EE_217_353_pct": 0.08005,
+          "C_E2B2_tot_over_C_E1E1": 0.0,
+          "min_eig_12x12_TEB_matrix": -4.7129279492513455e-17
+        },
+        {
+          "dtheta_0_deg": -0.575,
+          "dtheta_eff_at_ell_deg": -0.752481,
+          "E_over_B": 1.999822,
+          "r_TE": 0.359995,
+          "r_TB": -0.003856,
+          "psi_TB_deg": -0.217,
+          "psi_EB_353_deg": -0.217,
+          "psi_EB_143_deg": -0.29499,
+          "R_BB_217_353": 0.99919651,
+          "R_EE_217_353": 0.99919849,
+          "decorr_BB_217_353_pct": 0.080349,
+          "decorr_EE_217_353_pct": 0.080151,
+          "C_E2B2_tot_over_C_E1E1": -0.002371,
+          "min_eig_12x12_TEB_matrix": -7.85633593607234e-15
+        },
+        {
+          "dtheta_0_deg": -1.15,
+          "dtheta_eff_at_ell_deg": -1.504963,
+          "E_over_B": 1.999288,
+          "r_TE": 0.359979,
+          "r_TB": -0.007711,
+          "psi_TB_deg": -0.43396,
+          "psi_EB_353_deg": -0.43396,
+          "psi_EB_143_deg": -0.58995,
+          "R_BB_217_353": 0.99918753,
+          "R_EE_217_353": 0.99919545,
+          "decorr_BB_217_353_pct": 0.081247,
+          "decorr_EE_217_353_pct": 0.080455,
+          "C_E2B2_tot_over_C_E1E1": -0.004736,
+          "min_eig_12x12_TEB_matrix": -1.149564865401974e-15
+        }
+      ],
+      "headline_diagnostics_at_m1p15deg": {
+        "E_over_B": 1.999288,
+        "r_TE": 0.359979,
+        "r_TB": -0.007711,
+        "psi_TB_deg": -0.43396,
+        "psi_EB_353_deg": -0.43396,
+        "psi_EB_143_deg": -0.58995,
+        "R_BB_217_353": 0.99918753,
+        "R_EE_217_353": 0.99919545,
+        "decorr_BB_217_353_pct": 0.081247,
+        "C_E2B2_tot_over_C_E1E1": -0.004736,
+        "min_eig_12x12_TEB_matrix": -1.149564865401974e-15
+      }
+    },
+    "CE_2E_Synthetic_Diagnostics_ell81": {
+      "classification": "SYNTHETIC EXISTENCE CONSTRUCTION satisfying selected physical diagnostics",
+      "observational_compatibility_status": "OPEN \u2014 neither certified nor ruled out against full multi-observable Planck 2018 XI / Clark et al. (2021) mask- and scale-dependent EE, BB, TE, TB, EB, and decorrelation constraints.",
+      "trigonometric_moments": {
+        "avg_cos2_psi": 0.974979,
+        "avg_sin2_psi": 0.0049,
+        "avg_cos4_psi": 0.904225,
+        "avg_sin4_psi": -0.00755
+      },
+      "code_approximation_diagnostics": {
+        "E_over_B": 2.0,
+        "r_TE": 0.350992,
+        "r_TB": 0.002495,
+        "psi_TB_deg": 0.14399,
+        "psi_EB_deg": -0.10815,
+        "R_BB_217_353": 1.0,
+        "R_EE_217_353": 1.0,
+        "min_eig_3x3_TEB_matrix": 0.49998
+      },
+      "exact_rigid_mixture_diagnostics": {
+        "E_over_B": 1.862902,
+        "r_TE": 0.355271,
+        "r_TB": 0.002437,
+        "psi_TB_deg": 0.14399,
+        "psi_EB_deg": -0.1196,
+        "R_BB_217_353": 1.0,
+        "R_EE_217_353": 1.0,
+        "intrinsic_E_over_B_restoring_obs_2p0": 2.167765,
+        "min_eig_3x3_TEB_matrix": 0.523921
+      },
+      "published_reference_context_only": {
+        "note": "Contextual literature values only \u2014 NOT an automated pass/fail acceptance region, as Planck 2018 XI and Clark et al. (2021) values depend on mask, multipole bin, and foreground selection.",
+        "Planck2018XI_all_region_r_TE": "0.357 +/- 0.003 (arXiv:1801.04945, p. 7)",
+        "Planck2018XI_E_over_B_typical": "~2.0 (intermediate/high-lat regions)",
+        "TB_angle_context": "CE-1B yields psi_TB = -0.43396 deg and CE-2E yields psi_TB = +0.14399 deg at ell=81; these are reported as explicit synthetic diagnostic values without claiming inclusion in any universal single-bin acceptance box."
+      }
+    }
+  },
+  "W4_2_standardized_CE_W2_3_and_CE_W2_7_analytic": {
+    "CE_W2_3_Standardized_K4": {
+      "orientation": "H_ij = E[P_i^* P_j] = R0 + i * (EB_ij - EB_ji)",
+      "ell": 151.0,
+      "lambda_X13_over_X12": -0.408787,
+      "max_ImH_over_ReH": 0.001163,
+      "min_eig_H3_Hermitian": 4.804844384590684e-09,
+      "H3_strictly_PSD": true,
+      "Phi_100_143_217_deg": -0.003907,
+      "Phi_100_143_353_deg": -0.010212,
+      "Phi_100_217_353_deg": -0.006305,
+      "Phi_143_217_353_deg": 0.0,
+      "K4_cycle_identity_residual_deg": 1.214306433183765e-17
+    },
+    "CE_W2_7_Exact_Analytic_vs_MC": {
+      "analytic_unit_variance_lognormal_scale_mixture": {
+        "s_0.00": {
+          "exact_analytic_gt3sigma_pct": 0.27,
+          "exact_analytic_gt4sigma_pct": 0.0063,
+          "ratio_gt3sigma_to_gaussian": 1.0
+        },
+        "s_0.65": {
+          "exact_analytic_gt3sigma_pct": 1.8089,
+          "exact_analytic_gt4sigma_pct": 0.7302,
+          "ratio_gt3sigma_to_gaussian": 6.7
+        },
+        "s_0.80": {
+          "exact_analytic_gt3sigma_pct": 1.927,
+          "exact_analytic_gt4sigma_pct": 0.9013,
+          "ratio_gt3sigma_to_gaussian": 7.138
+        }
+      },
+      "wave3_4000MC_unit_variance_s0p80_pct": 1.875,
+      "wave3_600MC_unadjusted_mild_filamentary": [
+        45,
+        79
+      ],
+      "wave3_600MC_cov_aware_mild_filamentary": [
+        10,
+        10
+      ],
+      "scope_classification": "1D scalar one-step scoring demonstration only \u2014 NOT a full multi-parameter HiLLiPoP H3 coverage proof."
+    }
+  },
+  "W4_3_formal_synthetic_classification_register": [
+    {
+      "id": "CE-1B",
+      "classification": "Synthetic existence construction (selected diagnostics; observational compatibility OPEN)",
+      "key_quantitative_result": "2-cloud helical twist (beta_true=0): E/B=1.9993, r_TE=0.3600, r_TB=-0.00771, psi_TB=-0.4340 deg, R_BB(217,353)=0.999188 (1-R_BB=0.0812%, twist increment 0.001197 pp); standardized real 8-field Wishart Phi SNR=0.178682 sigma vs analytic 0.178794 sigma.",
+      "observational_scope": "OPEN \u2014 neither certified nor ruled out against multi-mask Planck 2018 XI / Eskilt (2026) likelihoods."
+    },
+    {
+      "id": "CE-2E",
+      "classification": "Synthetic existence construction (selected diagnostics; observational compatibility OPEN)",
+      "key_quantitative_result": "Skewed bimodal filament + ACT roll (beta_true=0): exact rigid mixture E/B=1.8629 (intrinsic E/B=2.1678 restores 2.0000), r_TE=0.3553, r_TB=+0.00244, psi_TB=+0.1440 deg, psi_EB=-0.1196 deg, R_BB=1.000000.",
+      "observational_scope": "OPEN \u2014 synthetic existence construction under stated sky model; NOT a re-execution of Eskilt (2026)."
+    },
+    {
+      "id": "CE-W2-1",
+      "classification": "Synthetic existence construction (exact symmetric single-SED closure null)",
+      "key_quantitative_result": "Rank-1 skewed filament (CE-2E) yields exact Phi_ijk = 0 identically.",
+      "observational_scope": "OPEN \u2014 algebraic closure blind spot consistent with restricted Wilson-loop null theorem."
+    },
+    {
+      "id": "CE-W2-2",
+      "classification": "Synthetic existence construction (exact uncorrelated two-cloud closure null)",
+      "key_quantitative_result": "Uncorrelated 2-cloud dust (1-R_BB = 0.946%) yields exact Phi_ijk = 0 identically.",
+      "observational_scope": "OPEN \u2014 algebraic closure blind spot; demonstrates symmetric decorrelation escapes Phi_ijk."
+    },
+    {
+      "id": "CE-W2-3",
+      "classification": "Synthetic existence construction (exact single-triangle cancellation in K_4)",
+      "key_quantitative_result": "3-cloud twisted dust (H3 strictly PSD, min eig=4.805e-09): lambda=-0.408787, Phi_(143,217,353)=0.0 deg, Phi_(100,217,353)=-0.006305 deg.",
+      "observational_scope": "OPEN \u2014 mathematical counterexample to single-triangle sufficiency."
+    },
+    {
+      "id": "CE-W2-4",
+      "classification": "Synthetic parametric leakage construction",
+      "key_quantitative_result": "0.5% / 1.0% flat spin-2 E->B leakage passes acoustic filter at +0.143 deg / +0.286 deg.",
+      "observational_scope": "OPEN \u2014 detector-level instrumental attribution not established."
+    },
+    {
+      "id": "CE-W2-5",
+      "classification": "Synthetic noisy-rank stress test",
+      "key_quantitative_result": "Continuous 25-component 3D-twisted dust: noiseless recovery succeeds; noisy rank recovery degrades.",
+      "observational_scope": "OPEN \u2014 synthetic stress test of low-rank foreground manifold assumptions."
+    },
+    {
+      "id": "CE-W2-6",
+      "classification": "Synthetic anchor-breaking existence construction",
+      "key_quantitative_result": "Chiral synchrotron (psi_sync=-0.30 deg) or high-lat RM=30 rad/m^2 breaks parity-even sync anchor.",
+      "observational_scope": "OPEN \u2014 motivates retirement of unrestricted Theorems 3B/3C."
+    },
+    {
+      "id": "CE-W2-7",
+      "classification": "1D scalar synthetic heavy-tail & non-PD debiasing demonstration",
+      "key_quantitative_result": "Low-SNR non-PD 51/600 & 197/600; covariance-aware >3sigma drops to 10/600 (1.67%) in both NG branches; unit-variance s=0.80 exact analytic tail = 1.927% (4,000-MC = 1.875%).",
+      "observational_scope": "Scalar 1D demonstration ONLY \u2014 NOT full multi-parameter HiLLiPoP H3 coverage."
+    },
+    {
+      "id": "CE-W2-8",
+      "classification": "Real native NSIDE=512 PySM2 diagnostic + hypothetical parametric LoLLiPoP injection",
+      "key_quantitative_result": "Native NSIDE=512 PySM2 N/S ratio retired (+25.17 -> -26.76); stable Delta D_NS^EB in [+0.05535, +0.07687] uK_RJ^2; spatial-SED drift +0.620737 deg; hypothetical 2%/5% 5-deg shell -> +0.1046/+0.2616 deg [2,15], +0.1682/+0.4204 deg [2,30].",
+      "observational_scope": "Shell residual fraction (1%-5%) is strictly hypothetical \u2014 NOT an observational Local Bubble identification."
+    }
+  ],
+  "W4_4_real_data_continuity_from_wave3": {
+    "ACT_raw_peff1_BIC_crossing": 0.152598,
+    "ACT_raw_peff1_B10_0p30_rho0p50": 3.9665,
+    "LoLLiPoP_full_rank": 399,
+    "LoLLiPoP_EB_rank": 299,
+    "LoLLiPoP_EB_min_eig": 5.282384971327988e-11,
+    "LoLLiPoP_WishartSchur_T": 2.8471,
+    "LoLLiPoP_WishartSchur_p": 0.00535,
+    "PySM2_diff_min": 0.05534872,
+    "PySM2_diff_max": 0.07687061,
+    "PySM2_spatial_drift_2_15": 0.620737
+  },
+  "frozen_wave1_to_wave3_preservation": {
+    "wave1_blind_redteam.md": {
+      "sha256": "1343b235f4acc73276a50af9b3b75ade1ecd6c98dc759d110068b50f1ba0ebca",
+      "matches_frozen_receipt": true
+    },
+    "wave1_redteam_counterexamples.py": {
+      "sha256": "b9d7c1df8e91b7436214eee3d2f3a162c5c710cd57a9800713109597aa189356",
+      "matches_frozen_receipt": true
+    },
+    "wave1_redteam_results.json": {
+      "sha256": "db47086399a4fcfb5746f4aca7d0ef60beb09d52c9d9241cff6f9a93b4fe16a1",
+      "matches_frozen_receipt": true
+    },
+    "wave2_redteam_real_attack.py": {
+      "sha256": "d8ac93226e5f5ecb0c0e04f9aa3d8591e42a25172936bfab11a88c557bb50538",
+      "matches_frozen_receipt": true
+    },
+    "wave2_redteam_report.md": {
+      "sha256": "f869b571ab50c912c9658530409cceef059101babd1b77427b2aee9d4f6696ff",
+      "matches_frozen_receipt": true
+    },
+    "wave2_redteam_results.json": {
+      "sha256": "77325d65d154c1a494d76ac0dfadbb2dab0ed68b96b21c933ace5815f22abbf3",
+      "matches_frozen_receipt": true
+    },
+    "wave3_redteam_closeout.py": {
+      "sha256": "dc696e6f6c61f95db60cd2718a3125c68f9ebf788c72e8e3894f7d365e9c19aa",
+      "matches_frozen_receipt": true
+    },
+    "wave3_redteam_results.json": {
+      "sha256": "e11ca7ac6bbe4d02acc804234c2b0cc503fca3aadca684537d2bb65eccca7c50",
+      "matches_frozen_receipt": true
+    },
+    "wave3_redteam_report.md": {
+      "sha256": "78ce48d18c497524b4f1ddb7f2a6f5cac13f7af870482120e7ba6f0decd82477",
+      "matches_frozen_receipt": true
+    }
+  }
+}

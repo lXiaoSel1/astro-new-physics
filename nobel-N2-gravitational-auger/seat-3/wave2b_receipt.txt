@@ -1,0 +1,18 @@
+Seat N2-3 (Wild-Brain) — Wave 2.5 RFC-8259 Cleanup (N2-G8) Cryptographic Receipt
+UTC Timestamp: 2026-12-31T00:57:22Z
+Hardware Attestation: CPU-only (OMP=MKL=OPENBLAS=NUMEXPR=2, ZERO GPU, RAM < 2 GB).
+RFC-8259 Audit: PASS (allow_nan=False + json.loads(parse_constant=reject) + 0 NaN/Infinity tokens).
+Hype-Word Audit: PASS (0 hits across wave2b_report.md, wave2b_results.json, and prose).
+Wave 2.5 Deliverable SHA-256 Fingerprints (64-hex):
+  6feb553dcd9ba20d4f1329e6297cee80216253dd7efeb808fb79658772d2de43  wave2b_report.md  (9694 bytes)
+  ac16095f315bfcceb1b3397182ec4bc84b749a4cd1bb935eb043b0500eedcf7f  wave2b_relativistic_krein_and_gapD.py  (64852 bytes)
+  ab70d2bb4342d3762eb875ba94a530af859cde9789af8a09eeac8506c5e02e40  wave2b_results.json  (140973 bytes)
+Preserved Wave 1 & Wave 2 Integrity Re-Verification (100% untouched):
+  d7126cd2c9c2b8a2d4e28641dcb8709521922ce79af201b970a0f48c2e89097c  wave1_blind_wildbrain.md  (35118 bytes)
+  e7d0857d1b1a7e3c09ad82833840599def27b7326c5e0c633d52b138b0897422  wave1_blind_wildbrain.py  (45311 bytes)
+  5359ecb08fc0b1b7e20d2389fac82a02ff375626eff658b95de21596f50327b4  wave1_wildbrain_results.json  (28025 bytes)
+  86f45cc7168659cfb9397a7b9bdd263f9e2b0bc59f3995745879d83ff3f30bfe  wave1_receipt.txt  (753 bytes)
+  13b05a213bc2b1e3a16c1586f69b60d6e530c01543e5a7d342c92dc44a30e4af  wave2_report.md  (27076 bytes)
+  5fbf41d3a477ba2bf4c309c4406d2d6f3c5c5275be513eaffe9fc6428f4225de  wave2_relativistic_krein_and_gapD.py  (49783 bytes)
+  1a1d6d115c93cfe47fb9ccd6423174d616a4433ccc16e18e1e361d2b7b500afa  wave2_results.json  (124705 bytes)
+  165a4d6c977d026974664ca4cc1bd748df03091347ab659af7132819806de369  wave2_receipt.txt  (932 bytes)

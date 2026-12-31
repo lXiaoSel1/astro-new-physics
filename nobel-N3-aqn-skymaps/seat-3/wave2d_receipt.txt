@@ -1,0 +1,11 @@
+Seat N3-3 (Wild-Brain) — Wave-2D Surgical Closeout Cryptographic Receipt
+UTC Timestamp: 2026-12-31T00:39:32Z
+Isolation Attestation: N3-6 (seat-6/) strictly unread; ALL 13/13 prior files (4 wave1_* + 5 wave2_* + 4 wave2b_*) verified SHA-256 unchanged.
+Hardware Attestation: CPU-only (OMP=MKL=OPENBLAS=NUMEXPR_NUM_THREADS=2), RAM < 2 GB, ZERO GPU.
+JSON Validation: Strict RFC-8259 PASS (allow_nan=False, zero NaN/Infinity). Report 100% programmatically rendered from JSON.
+Hype-Word Scan: TOTAL_HYPE_HITS=0 across all wave2d_* files.
+
+Exact 64-Hex SHA-256 Fingerprints:
+  wave2d_jackknife_coverage.py: 7aeaaa65701b592c41cad5b969ddd297ca40152a0e75aa05c910fb3e3ef1cc8b (50728 bytes)
+  wave2d_results.json: ef5bbb8b17505e445f3fae69bb1c76b7962cc13764afd0999e50ad23bde56310 (24624 bytes)
+  wave2d_report.md: 4768430e6ef9d32b35808a9a15005c49ef76f74cb2374c67ee41e8894aa74053 (9829 bytes)

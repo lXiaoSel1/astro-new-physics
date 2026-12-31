@@ -1,0 +1,31 @@
+You are an independent, ruthless, read-only external referee (Physical Review D / JCAP standard) performing the **Round 2 Re-Audit** of **Topic N1 (Cosmic Birefringence — Wave 3 Surgical Closeout)** after your Round 1 audit (`synthesis/codex_audit_N1_gpt63_astra_max_20261230.md`, which scored Wave 2 at `62 / 100` — Reject & Resubmit — and issued 8 Priority-1 blockers `P1.1–P1.8` plus `§3.8`).
+
+Workspace root: `d:\AIForMath\projects\astro-new-physics\nobel-N1-cosmic-birefringence\`
+
+### Primary Wave 3 Files to Audit Directly on Disk (Read-Only)
+1. Fresh Wave 3 Submission Dossier:
+   `nobel-N1-cosmic-birefringence/synthesis/N1_WAVE3_CODEX_SUBMISSION_DOSSIER.md`
+2. Your Prior Round 1 Audit (to verify every single `P1.1–P1.8` and `§3.8` point directly!):
+   `synthesis/codex_audit_N1_gpt63_astra_max_20261230.md`
+3. Seat-by-Seat Wave 3 Deliverables & Machine-Readable JSONs:
+   - `nobel-N1-cosmic-birefringence/data/manifest.json` (`v1.2`, `584/584` files) and `seat-1/wave3_repro_and_acl_fix.md`
+   - `nobel-N1-cosmic-birefringence/seat-2/wave3_closeout.py`, `wave3_closeout_results.json`, `wave3_closeout_report.md`, `wave3_common_spec.json`, `wave3_common_spec_arrays.npz`
+   - `nobel-N1-cosmic-birefringence/seat-3/wave3_closeout_report.md`, `wave3_closeout_results.json`
+   - `nobel-N1-cosmic-birefringence/seat-4/wave3_redteam_report.md`, `wave3_redteam_results.json`
+   - `nobel-N1-cosmic-birefringence/seat-5/wave3_verify.py`, `wave3_verification_report.md`, `wave3_verification_results.json`
+   - `nobel-N1-cosmic-birefringence/seat-6/wave3_final_gate_audit.md`, `spotcheck_wave3_clopper.json`
+
+### Required Independent Verification Tasks (Zero Trust — Run Python Read-Only Checks!)
+1. **Verify `P1.8` Directly in Your Read-Only Sandbox:** Confirm whether you can NOW read all previously `PermissionError`-blocked tar-extracted FITS files (`dr6_data.fits`, `dl_PR4_v4.2_*.fits`, `clcov_lolEB_NPIPE.fits`, `pysm2_dust_*_ns512.fits`) directly in Python without any ACL errors!
+2. **Audit Every Single Round 1 Priority-1 Blocker (`P1.1–P1.8` + `§3.8`) Binary `CLOSED / PARTIALLY CLOSED / OPEN`:**
+   - `P1.1`: Did the narrowed title *"Identifiability and Covariance Sensitivity of Isotropic Polarization Rotation in Public ACT and Planck Spectra"* cleanly retire all overclaimed parent-tension / external hardcoded / cross-estimator transfer / arbitrary `k_Hartlap=1.17` claims, credit `Louis+ (2503.14452, p. 17)`, and reconcile `N1-2` (`p_eff`-calibrated `B_10 = 3.81`, crossing `0.1387`) vs `N1-4` (`raw p_eff=1` `B_10 = 3.9665`, crossing `0.1526`) cleanly?
+   - `P1.2`: Independently verify repaired Theorems `2.1` ($\sqrt{2}$ orthonormal scaling), `2.2` (asymptotic-only + $X\sim\mathcal{N}((\mu,0)^\top, I_2)$ counterexample), `3.2` ($\mathbf{F}=\mathbf{1}$ relative-angle identifiability), `1` ($\mathbb{E}[CD^*]=0$ & real-product $\pi$), and `2A` (explicit 5D $\mathcal{S}_5$ + $g(x)=x^2$ leak `-0.022887°`). Try to break any repaired theorem!
+   - `P1.3`: Inspect `seat-2/wave3_closeout.py` and `wave3_closeout_results.json` to verify the `11,000`-fit (`N_MC=500`) end-to-end coverage runs are real, unbugged, and honestly report both well-identified primary regimes (`93–97%`) AND weakly-identified Prior-Free `H2/H3` failure regimes (`4.0–5.6%` non-PD, `79.2–86.7%` 95% coverage) with exact Clopper-Pearson CIs.
+   - `P1.4`: Independently verify `seat-2/wave3_common_spec_arrays.npz` against raw HiLLiPoP FITS and confirm the `Seat 2` (`1.577×/2.308×/2.559×`) vs `Seat 5` (`2.484×/5.313×/6.535×`) factor-of-2 reconciliation to `< 1e-6`.
+   - `P1.5`: Independently check `N1-3`'s standardized sign (`Im H_ij = EB_ij - EB_ji`), fixed `100A×100B` odd/even split (`-3.365σ / -2.781σ`), Eskilt `S_5` (`+0.29043° ± 0.07137°`, `+4.070σ`), and `N_MC=2,000` correlated null sims retiring Šidák.
+   - `P1.6`: Independently verify LoLLiPoP `897×897` rank `399` vs full-rank `299×299` EB subblock ($\lambda_{\min} = 5.28\times 10^{-11}$), exact Wishart pivot `T = 2.8471` (`df=101, p=0.00535`), consistent `[2,30]` pairs, and `1,000-MC` Wishart test.
+   - `P1.7`: Independently verify `N1-4`'s real 8-field Wishart `CE-1B`, patched `CE-2E` (`2.1678`), synced `CE-W2-3`, unconfounded `CE-W2-7`, native `NSIDE=512` PySM2 (`CE-W2-8`), and explicit `8/8` `CE-W2-1..8` assertion inside `N1-5` (`§3.8`).
+3. **Final Referee Judgment (Zero Future-Credit):**
+   - Give an honest numeric score **`XX / 100`** (compared explicitly against Round 1's `62 / 100`) and journal decision (**Accept / Minor Revision / Major Revision / Reject & Resubmit** for *Physical Review D* / *JCAP* under the narrowed title).
+   - List any remaining localized polish items (if any) separately from true publication blockers.
+   - Keep your report thorough, quantitative, and completely unvarnished.

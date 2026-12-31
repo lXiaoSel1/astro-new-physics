@@ -1,0 +1,13 @@
+﻿
+=== QUERY [gaia_dr4_microlensing]: "Gaia DR4" microlensing | TOTAL=13 ===
+  IDS (13): 2612.45019, 2612.44364, 2612.11908, 2612.06217, 2612.04044, 2612.02659, 2611.40017, 2611.31057, 2611.24561, 2610.07152, 2609.10705, 2608.24998, 2601.15969
+=== QUERY [gaia_dr4_bh]: "Gaia DR4" "black hole" | TOTAL=68 ===
+  IDS (50): 2612.47072, 2612.44274, 2612.41385, 2612.41350, 2612.41239, 2612.39784, 2612.37682, 2612.33854, 2612.33435, 2612.33098, 2612.30798, 2612.29369, 2612.27324, 2612.25759, 2612.25090, 2612.23196, 2612.22381, 2612.21534, 2612.21116, 2612.19351, 2612.16140, 2612.15890, 2612.15148, 2612.13669, 2612.12623, 2612.11908, 2612.11420, 2612.10168, 2612.10109, 2612.09953, 2612.09854, 2612.09223, 2612.09075, 2612.07721, 2612.06390, 2612.06217, 2612.05617, 2612.04725, 2612.04724, 2612.04307, 2612.04279, 2612.04044, 2612.02782, 2612.02630, 2611.36976, 2611.08282, 2610.34715, 2610.18601, 2610.07152, 2609.35999
+=== QUERY [gaia_dr4_dm_exotic]: "Gaia DR4" ("dark matter" OR "boson star" OR "primordial black hole" OR "mirror star" OR "Q-ball" OR "Q-shell" OR "soliton") | TOTAL=UNKNOWN ===
+  IDS (0): 
+=== QUERY [astro_ml_boson_qball]: "astrometric microlensing" ("boson star" OR "Q-ball" OR "Q-shell" OR "extended" OR "soliton" OR "minihalo" OR "axion") | TOTAL=UNKNOWN ===
+  IDS (0): 
+=== QUERY [qshell_lensing]: "Q-shell" (lensing OR microlensing OR astrometric OR shadow OR Gaia OR binary) | TOTAL=16 ===
+  IDS (16): 2608.28005, 2602.15276, 2311.13076, 2305.07915, 2201.09239, 2112.12539, 2107.10280, 2107.09831, 2105.02893, 2103.05877, 2006.03424, 1812.08363, 1704.01132, 1310.3632, 0909.2505, 0812.3284
+=== QUERY [hollow_boson_lensing]: ("hollow boson" OR "boson shell" OR "hollow sphere" OR "thin shell") (microlensing OR "astrometric microlensing" OR "gravitational lensing") | TOTAL=UNKNOWN ===
+  IDS (0): 

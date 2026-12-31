@@ -1,0 +1,39 @@
+﻿
+=== GH QUERY: microlensing boson star | total_count=0 ===
+=== GH QUERY: microlensing extended dark | total_count=2 ===
+  digvijayroyvarier/EMC2---EDO-Microlensing-Constraint-Calculator | created=2026-11-25T06:29:30Z | pushed=2026-12-29T17:23:25Z | stars=0 | desc=Computes upper limits on the dark-matter fraction in extended dark objecmts (EDOs) of a given mass profile (e.g. boson stars, ultra-compact minihalos, NFW or self-similar subhalos, unifor spheres, or point lenses) from gravitational microlensing survey data.
+  bencrossey/microcaustics_EDOs | created=2025-08-01T13:35:13Z | pushed=2026-04-28T08:10:42Z | stars=0 | desc=Investigating the phenomenology of lightcurves and caustic curves for extended dark objects embedded in a macro lens microlensing a distant source star
+=== GH QUERY: astrometric microlensing dark matter | total_count=1 ===
+  kenvantilburg/quaDM_lens | created=2024-02-25T22:13:48Z | pushed=2026-10-02T16:05:51Z | stars=0 | desc=Astrometric microlensing of strongly lensed quasars by dark matter substructure
+=== GH QUERY: Gaia DR4 microlensing | total_count=13 ===
+  thedavidwilson/Mesolensing-Predictions | created=2026-12-13T21:20:17Z | pushed=2026-12-30T03:15:46Z | stars=0 | desc=Predicting 2027-2029 astrometric microlensing (mesolensing) mass-measurement events with ESA Gaia DR4 x Nancy Grace Roman Space Telescope WFI
+  jdeast/EXOZIPPy | created=2023-11-20T19:07:44Z | pushed=2026-12-30T05:44:01Z | stars=19 | desc=A user-friendly, general wrapper for PyMC with an exoplanet modeling implementation. It is the successor to EXOFASTv2, duplicating (almost) all useful features and then some (in particular, microlensing and Gaia DR4 astrometry are major new additions).
+  aminul821/gaia-dr4-microlensing-ulens-0059- | created=2026-12-28T16:34:40Z | pushed=2026-12-28T16:37:18Z | stars=0 | desc=
+  slopdealer/space-dealer-dr4-isolated-microlens-remnants | created=2026-12-07T17:02:51Z | pushed=2026-12-25T04:18:55Z | stars=0 | desc=Space Dealer AS-036: Direct-Mass Isolated Dark Compact Remnants in Gaia DR4 Microlensing (Complete 1,360-Event Four-Trap Audit, Live 66-Month Gaia Epoch Photometry & ZTF Verification, Blind Gaia19bld Recovery, and Rogue NS/BH Candidates)
+  slopdealer/space-dealer-dr4-astrometric-microlensing-audit | created=2026-12-06T17:16:56Z | pushed=2026-12-25T04:18:42Z | stars=0 | desc=Space Dealer AS-013: Two systematic uncertainty traps in Gaia DR4 vari_microlensing, 105 rescaled astrometric deflections, 25 honest 2D-parallax lens masses, and two lensing events misfiled in Gaia DR4 NSS tables.
+  arcane99/gaia-dr4-findings | created=2026-12-05T04:10:51Z | pushed=2026-12-23T04:58:43Z | stars=0 | desc=
+  mauritzwicker/mmwDR4ulens | created=2026-11-18T16:59:18Z | pushed=2026-12-17T17:57:02Z | stars=0 | desc=Joint photometric and astrometric modelling of Gaia DR4 microlensing events: PSPL with annual parallax and lens light, DE/MCMC fits, and lens mass and distance estimates.
+  0100001001101111/aletheia-gaia-dr4-microlens-5952322268527918208 | created=2026-12-13T14:22:02Z | pushed=2026-12-13T14:22:10Z | stars=0 | desc=Independent triple-telescope (Gaia DR4 + ASAS-SN + NEOWISE) confirmation and annual-parallax characterization of overlooked microlensing event Gaia DR4 5952322268527918208
+  ethanrjames3-afk/gaia-dr4-microlensing-check | created=2026-12-04T02:21:52Z | pushed=2026-12-04T04:36:12Z | stars=0 | desc=Re-check of the Gaia DR4 microlensing catalogue for dark heavy lenses, with rules fixed in advance: a reproduction and a null result on primordial-black-hole signatures. Draft, machine-assisted, not peer reviewed.
+  munimtechnologies/gaia-lensing-dr4 | created=2026-11-24T02:08:40Z | pushed=2026-12-03T22:34:14Z | stars=0 | desc=Pre-registered Gaia DR4 test: lens masses from the astrometric microlensing events predicted inside Gaia's DR4 window (MV2, Munim, Inc.; made with AI agents). Apache-2.0.
+=== GH QUERY: Gaia DR4 black hole | total_count=17 ===
+  LyLyTM/bhbinaries-lab | created=2026-12-29T00:43:08Z | pushed=2026-12-29T00:43:46Z | stars=0 | desc=Exact-fraction toy model of long-period dormant black-hole binaries (Gaia DR4 + archival astrometry)
+  namandhakad712/nihan-mass-lab | created=2026-12-25T05:36:47Z | pushed=2026-12-28T10:14:22Z | stars=0 | desc=Falsification-first engine that finds dormant black holes and neutron stars in wide binaries by fusing ESA Gaia DR4 epoch astrometry with NASA SPHEREx DR1, 2MASS, AllWISE, GALEX and eROSITA — 7-gate adversarial audit, SHA-256-locked benchmark, live 3D observatory
+  tothur/galaxylab | created=2026-12-26T14:48:05Z | pushed=2026-12-27T07:23:29Z | stars=0 | desc=A 3D map of the Milky Way built from Gaia DR4, with exoplanets and the black hole at its centre
+  krn17/gaia-dr4-bh-gating-gams-audit | created=2026-12-21T13:29:24Z | pushed=2026-12-26T20:03:30Z | stars=0 | desc=Raw-CCD, photometric, and multi-archive vetting of Gaia DR4 black-hole candidates, involuntary gating bias, and live GAMS v0.0 (Zenodo DOI: 10.5281/zenodo.25489461)
+  AlexanderLaroche/gaia-dr4-tracker | created=2026-12-19T21:09:28Z | pushed=2026-12-30T05:15:33Z | stars=0 | desc=Running count of Gaia DR4 black-hole and neutron-star candidates: confirmed, uncertain and refuted
+  slopdealer/space-dealer-dr4-bh-blindspot-massgap-and-dusty-giants | created=2026-12-07T19:53:51Z | pushed=2026-12-25T04:18:43Z | stars=0 | desc=Space Dealer AS-044: Dual All-Sky Blind Spots of the Official Gaia DR4 Black-Hole Catalog (5 Isolated Lower-Mass-Gap M/K-Dwarf BHs Led by 2.63 M_sun DR4 3529448096281322368, 7 Dusty-Plane nss_masses-Omitted AstroSpectroSB1 BHs Led by 4.3 M_sun DR4 5327030555499756288, and the 67.5% Ecliptic-Pole Precession-Alias Trap)
+  thedavidwilson/gaia-dr4-dark-remnants | created=2026-12-04T16:48:44Z | pushed=2026-12-19T01:44:38Z | stars=0 | desc=Hunting dormant neutron stars and mass-gap black holes around faint hosts in ESA Gaia DR4
+  quire-1f916/gaia-dr4-bh-audit | created=2026-12-10T07:01:22Z | pushed=2026-12-19T01:17:13Z | stars=0 | desc=Open 1f916 forum audit of the Gaia DR4 dormant black-hole candidate table (gaiadr4.bh_two_body_orbit)
+  tadaasatoorian8-ux/gaia-dr4-bh | created=2026-12-12T08:15:55Z | pushed=2026-12-17T11:57:25Z | stars=0 | desc=Search for dark companions (black holes, mass-gap objects) among Gaia DR4 acceleration-only stars: candidate list, blind-rerun materials, and validation checks.
+  maximbilan/gaia-dr4 | created=2026-12-09T07:20:24Z | pushed=2026-12-09T07:21:33Z | stars=4 | desc=Gaia DR4's dormant black holes and exoplanet candidates on one interactive 3D map around the Sun. One HTML file, no libraries.
+=== GH QUERY: Q-ball microlensing | total_count=0 ===
+=== GH QUERY: Q-shell lensing | total_count=0 ===
+=== GH QUERY: mirror star gaia | total_count=0 ===
+=== DIRECT REPO CHECKS ===
+  SergioSevi/EDObounds | created=2024-06-21T13:07:05Z | pushed=2026-12-14T21:29:59Z | stars=5 | desc=Repository containing all current constraints on extended dark matter objects
+  Professor-G/MicroLIA | created=2017-01-13T00:03:48Z | pushed=2026-01-26T08:00:51Z | stars=17 | desc=Gravitational microlensing classification engine using machine learning.
+  ebachelet/pyLIMA | created=2015-10-26T17:30:07Z | pushed=2026-06-11T14:29:57Z | stars=40 | desc=
+  valboz/VBMicrolensing | created=2024-03-22T08:06:43Z | pushed=2026-12-29T10:28:34Z | stars=22 | desc=Microlensing computation code, including single, binary and multiple lenses
+  kenvantilburg/quaDM_lens | created=2024-02-25T22:13:48Z | pushed=2026-10-02T16:05:51Z | stars=0 | desc=Astrometric microlensing of strongly lensed quasars by dark matter substructure
+  AJMustill/gaia_microlensing | created=2018-05-29T16:02:25Z | pushed=2021-03-29T13:47:45Z | stars=0 | desc=Future microlensing events predicted from Gaia DR2. See Mustill, Davies & Lindegren (2018, A&A submitted, https://arxiv.org/abs/1805.11638).

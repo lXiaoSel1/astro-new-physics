@@ -1,0 +1,3783 @@
+{
+  "schema_version": "3.0",
+  "as_of": "2026-12-31",
+  "scoring_rubric_definition": "五项各 1–5 分，按总分、数学深度、数据可用性降序，题号升序。排序只比较已有四项交付约定且未与团队项目重叠的方向。",
+  "problems": [
+    {
+      "problem_id": "M1-01a",
+      "title_en": "The cosmological constant and radiative stability of vacuum energy",
+      "title_zh": "宇宙学常数与真空能的辐射稳定性",
+      "domain_en": "Cosmology & Quantum Field Theory in Curved Spacetime",
+      "domain_zh": "宇宙学与弯曲时空量子场论",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "How can the small gravitating vacuum energy remain stable across radiative corrections and effective-theory thresholds while accounting for cosmic acceleration?",
+      "precise_statement_zh": "怎样在低能有效场论匹配和量子修正下维持很小的引力真空能，同时解释观测到的加速膨胀？",
+      "why_millennium_grade_zh": "不同质量阈值可改变有效真空能，问题在于对量子修正的敏感性。",
+      "latest_2024_2026_progress_zh": "2503.14738v3 与 2503.14743v2 从膨胀史限制晚期模型，为真空能理论提供观测背景。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2503.14738v3",
+          "base_id": "2503.14738",
+          "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+          "first_author": " DESI Collaboration",
+          "published_utc": "2025-03-18T21:14:12Z",
+          "updated_utc": "2025-10-09T16:45:28Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.14743v2",
+          "base_id": "2503.14743",
+          "title": "Extended Dark Energy analysis using DESI DR2 BAO measurements",
+          "first_author": "K. Lodha",
+          "published_utc": "2025-03-18T21:14:17Z",
+          "updated_utc": "2025-04-03T13:50:59Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2606.20794v3",
+          "base_id": "2606.20794",
+          "title": "Constraints on Horndeski gravity with phantom crossing",
+          "first_author": "Krishna Naidoo",
+          "published_utc": "2026-06-18T18:00:01Z",
+          "updated_utc": "2026-10-26T14:53:30Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "指定场内容、重整化条件及可检验的保护机制，计算跨阈值修正后仍需的调节量。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。指定场内容、重整化条件及可检验的保护机制，计算跨阈值修正后仍需的调节量。",
+      "zero_hype_caveat_zh": "数量级估算依赖截断和比较标尺。拟合时变暗能量无法单独解释真空能稳定性。",
+      "v1_source_id": "M1-01",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01b",
+        "M1-14"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 2,
+        "falsifiability": 2,
+        "novelty_headroom": 2,
+        "raw_score_25": 12
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。指定场内容、重整化条件及可检验的保护机制，计算跨阈值修正后仍需的调节量。"
+    },
+    {
+      "problem_id": "M1-01b",
+      "title_en": "Evolving dark energy and supernova recalibration",
+      "title_zh": "时变暗能量与超新星重定标",
+      "domain_en": "Cosmology & Quantum Field Theory in Curved Spacetime",
+      "domain_zh": "宇宙学与弯曲时空量子场论",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Do jointly calibrated supernova, BAO and CMB distances require evolving dark energy or crossing w=−1?",
+      "precise_statement_zh": "在超新星重定标、BAO 和 CMB 的一致统计模型下，晚期膨胀是否要求时变暗能量或跨越 w=−1？",
+      "why_millennium_grade_zh": "距离积分使膨胀史、光度定标与暗能量参数互相简并。",
+      "latest_2024_2026_progress_zh": "2503.14738v3 给出 DESI DR2 的模型比较。2511.07517v3 中 DES-Dovekie 重定标将相关联合分析的偏好从 4.2σ 降至 3.2σ，贝叶斯模型偏好约 5∶1。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2503.14738v3",
+          "base_id": "2503.14738",
+          "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+          "first_author": " DESI Collaboration",
+          "published_utc": "2025-03-18T21:14:12Z",
+          "updated_utc": "2025-10-09T16:45:28Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2511.07517v3",
+          "base_id": "2511.07517",
+          "title": "The Dark Energy Survey Supernova Program: A Reanalysis Of Cosmology Results And Evidence For Evolving Dark Energy With An Updated Type Ia Supernova Calibration",
+          "first_author": "B. Popovic",
+          "published_utc": "2025-11-10T19:00:01Z",
+          "updated_utc": "2026-03-27T10:44:06Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.14743v2",
+          "base_id": "2503.14743",
+          "title": "Extended Dark Energy analysis using DESI DR2 BAO measurements",
+          "first_author": "K. Lodha",
+          "published_utc": "2025-03-18T21:14:17Z",
+          "updated_utc": "2025-04-03T13:50:59Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2504.15222v2",
+          "base_id": "2504.15222",
+          "title": "Did DESI DR2 truly reveal dynamical dark energy?",
+          "first_author": "Deng Wang",
+          "published_utc": "2025-04-21T16:50:54Z",
+          "updated_utc": "2025-11-20T07:43:31Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "重建定标协方差，改变超新星族群演化、背景参数化和先验，评估偏好是否稳定。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。重建定标协方差，改变超新星族群演化、背景参数化和先验，评估偏好是否稳定。",
+      "zero_hype_caveat_zh": "显著性与贝叶斯赔率不能直接互换。背景演化拟合不自动给出稳定的微观理论。",
+      "v1_source_id": "M1-01",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01a",
+        "M1-02",
+        "M1-08",
+        "M1-14"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 5,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 2,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。重建定标协方差，改变超新星族群演化、背景参数化和先验，评估偏好是否稳定。"
+    },
+    {
+      "problem_id": "M1-02",
+      "title_en": "The Hubble tension and early and late distance scales",
+      "title_zh": "哈勃常数与早晚宇宙距离标尺",
+      "domain_en": "Observational & Theoretical Physical Cosmology",
+      "domain_zh": "观测与理论物理宇宙学",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Can sound-horizon and local distance estimates of H₀ be reconciled after propagating shared zero points and calibration errors?",
+      "precise_statement_zh": "在统一零点和共享系统误差下，早期声视界与局域距离阶梯对 H₀ 的估计能否相容？",
+      "why_millennium_grade_zh": "距离标尺和早期宇宙模型在不同数据组合中承担不同作用。",
+      "latest_2024_2026_progress_zh": "2408.06153v3 的 CCHP 单用 TRGB、24 颗定标超新星得 70.39±1.22（统计）±1.33（系统）±0.70（超新星散布），JWST TRGB/JAGB 距离平均、11 颗定标超新星得 69.02(+1.69/−1.63)。2607.24443v2 的 H0DN 基线为 73.264±0.806，其比较口径为 6.85σ。2610.14781v2 用 DES-Dovekie 物质密度先验得 71.1(+2.4/−2.3)，精度 3.3%，加入 SLACS 与 SL2S 后为 3.0%。单位均为 km/s/Mpc。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2408.06153v3",
+          "base_id": "2408.06153",
+          "title": "Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes",
+          "first_author": "Wendy L. Freedman",
+          "published_utc": "2024-08-12T13:48:33Z",
+          "updated_utc": "2025-03-17T18:25:04Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2607.24443v2",
+          "base_id": "2607.24443",
+          "title": "Updated 1.1% Precision Values of the Hubble Constant with Corrected Pantheon+ and Dark Energy Survey (DES)-DOVEKIE Type Ia Supernovae",
+          "first_author": "Shouvik Roy Choudhury",
+          "published_utc": "2026-07-27T13:50:20Z",
+          "updated_utc": "2026-09-15T18:15:17Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.14781v2",
+          "base_id": "2610.14781",
+          "title": "TDCOSMO 2026: A 3% measurement of the Hubble constant from strong lensing and stellar kinematics",
+          "first_author": " TDCOSMO Collaboration",
+          "published_utc": "2026-10-10T10:10:16Z",
+          "updated_utc": "2026-10-29T00:21:15Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2509.01667v1",
+          "base_id": "2509.01667",
+          "title": "The Perfect Host: JWST Cepheid Observations in a Background-Free SN Ia Host Confirm No Bias in Hubble-Constant Measurements",
+          "first_author": "Adam G. Riess",
+          "published_utc": "2025-09-01T18:00:01Z",
+          "updated_utc": "2025-09-01T18:00:01Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.38373v1",
+          "base_id": "2611.38373",
+          "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+          "first_author": "Asantha Cooray",
+          "published_utc": "2026-11-27T23:47:42Z",
+          "updated_utc": "2026-11-27T23:47:42Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "2509.01667v1 对 NGC 3447 的检验限制了拥挤偏差的解释能力。须量化宿主选择、透镜质量片简并和共享标尺。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。2509.01667v1 对 NGC 3447 的检验限制了拥挤偏差的解释能力。须量化宿主选择、透镜质量片简并和共享标尺。",
+      "zero_hype_caveat_zh": "2611.38373v1 在无 SH0ES 且 H₀ 固定为 71 时，两类早期暗能量模型相对 ΛCDM 最优点的 Δχ² 分别为 +16.2 与 −8.7，不能用单个实例判定整类理论。",
+      "v1_source_id": "M1-02",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01b",
+        "M1-03"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。2509.01667v1 对 NGC 3447 的检验限制了拥挤偏差的解释能力。须量化宿主选择、透镜质量片简并和共享标尺。"
+    },
+    {
+      "problem_id": "M1-03",
+      "title_en": "Late-time structure growth and cross-probe consistency of S₈",
+      "title_zh": "晚期结构增长与 S₈ 的跨探针一致性",
+      "domain_en": "Large-Scale Structure, Weak Lensing & Nonlinear Astrophysics",
+      "domain_zh": "大尺度结构、弱引力透镜与非线性天体物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Compare one-dimensional S₈ projections and full-parameter consistency separately for KiDS and DES. Test whether calibration, baryonic feedback and intrinsic alignments can explain the inferred growth differences.",
+      "precise_statement_zh": "在相同宇宙学模型下，分开比较弱透镜 S₈ 一维投影、全参数差异及不同探针组合，检验增长压低能否由校准与反馈解释。",
+      "why_millennium_grade_zh": "初始涨落到晚期结构的演化同时受引力和物质分布影响。",
+      "latest_2024_2026_progress_zh": "KiDS-Legacy 2503.19441v2 得 S₈=0.815(+0.016/−0.021)，距 Planck 0.73σ。另一次二阶与三阶剪切联合分析 2606.12389v1 得 0.806(+0.025/−0.023)。DES Y6 2601.14559v3 在平坦 ΛCDM 下，三探针 S₈=0.789±0.012，与联合 CMB 的一维差异为 2.6σ，全参数差异为 1.8σ。DES 四探针 S₈=0.794(+0.009/−0.012)，全参数差异为 2.8σ。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2503.19441v2",
+          "base_id": "2503.19441",
+          "title": "KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey",
+          "first_author": "Angus H. Wright",
+          "published_utc": "2025-03-25T08:30:40Z",
+          "updated_utc": "2025-10-21T16:24:56Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2606.12389v1",
+          "base_id": "2606.12389",
+          "title": "KiDS-Legacy: Joint analysis of second- and third-order cosmic shear",
+          "first_author": "L. Linke",
+          "published_utc": "2026-06-10T17:52:36Z",
+          "updated_utc": "2026-06-10T17:52:36Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2601.14559v3",
+          "base_id": "2601.14559",
+          "title": "Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing",
+          "first_author": " DES Collaboration",
+          "published_utc": "2026-01-21T00:58:35Z",
+          "updated_utc": "2026-11-20T14:47:23Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.14452v2",
+          "base_id": "2503.14452",
+          "title": "The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and $Λ$CDM Parameters",
+          "first_author": "Thibaut Louis",
+          "published_utc": "2025-03-18T17:30:16Z",
+          "updated_utc": "2025-06-24T16:02:02Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2509.08365v2",
+          "base_id": "2509.08365",
+          "title": "Matter power spectrum reconstruction with KiDS-Legacy: Improved internal $Λ$CDM consistency and preference for strong baryonic feedback",
+          "first_author": "Jeger C. Broxterman",
+          "published_utc": "2025-09-10T08:02:59Z",
+          "updated_utc": "2025-10-08T14:42:10Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "统一天区、尺度切割、内禀指向、重子反馈和测光红移模型，估计共享样本协方差。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。统一天区、尺度切割、内禀指向、重子反馈和测光红移模型，估计共享样本协方差。",
+      "zero_hype_caveat_zh": "KiDS 的参照为 Planck，DES 比较使用联合 CMB。不同维度、参照和样本的显著性不可合成区间。",
+      "v1_source_id": "M1-03",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-04",
+        "M1-14"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": null,
+      "highlight_order": 3,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。统一天区、尺度切割、内禀指向、重子反馈和测光红移模型，估计共享样本协方差。"
+    },
+    {
+      "problem_id": "M1-04",
+      "title_en": "Dark matter and the structure of small halos",
+      "title_zh": "暗物质本性与小尺度暗晕结构",
+      "domain_en": "Astroparticle Physics & Galactic Dynamics",
+      "domain_zh": "天体粒子物理与星系动力学",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Which microscopic or macroscopic dark-matter models jointly satisfy direct-detection, lensing and small-scale structure constraints?",
+      "precise_statement_zh": "哪些暗物质微观或宏观模型能同时解释直接探测、引力透镜和小尺度结构约束？",
+      "why_millennium_grade_zh": "相近的暗晕密度分布可以来自不同粒子物理与重子演化过程。",
+      "latest_2024_2026_progress_zh": "2410.17036v3 给出 LZ 直接探测限制。2610.37751v2 利用强透镜星系的高红移紫外光度函数约束早期小尺度结构。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2410.17036v3",
+          "base_id": "2410.17036",
+          "title": "Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment",
+          "first_author": "J. Aalbers",
+          "published_utc": "2024-10-22T14:07:18Z",
+          "updated_utc": "2025-07-01T14:32:43Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.37751v2",
+          "base_id": "2610.37751",
+          "title": "A GLIMPSE of Dark Matter: JWST Constraints on Early Structure Formation",
+          "first_author": "Julian B. Muñoz",
+          "published_utc": "2026-10-27T18:00:00Z",
+          "updated_utc": "2026-12-17T11:05:45Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.10748v2",
+          "base_id": "2503.10748",
+          "title": "SIDM Concerto: Compilation and Data Release of Self-interacting Dark Matter Zoom-in Simulations",
+          "first_author": "Ethan O. Nadler",
+          "published_utc": "2025-03-13T18:00:00Z",
+          "updated_utc": "2025-09-29T17:39:17Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2406.05736v4",
+          "base_id": "2406.05736",
+          "title": "The History of Primordial Black Holes",
+          "first_author": "Bernard J. Carr",
+          "published_utc": "2024-06-09T11:08:41Z",
+          "updated_utc": "2025-05-07T22:10:16Z",
+          "year": 2024,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "联合建模低质量暗晕占据率、透镜放大、反馈与自相互作用。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。联合建模低质量暗晕占据率、透镜放大、反馈与自相互作用。",
+      "zero_hype_caveat_zh": "模拟与形态观测的一致性受光度函数及反馈模型影响，无法唯一识别暗物质本性。",
+      "v1_source_id": "M1-04",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-03",
+        "M2-12",
+        "M4-01"
+      ],
+      "our_track_overlap": "N3 研究宏观暗物质及白矮星。微引力透镜和轴子致密态还与早期项目共享方法。",
+      "overlaps_active_N1_N4": true,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 4,
+        "raw_score_25": 20
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "N3",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。联合建模低质量暗晕占据率、透镜放大、反馈与自相互作用。"
+    },
+    {
+      "problem_id": "M1-05",
+      "title_en": "Cosmic birefringence and polarization calibration",
+      "title_zh": "宇宙双折射与偏振定标",
+      "domain_en": "CMB Polarization, Fundamental Symmetries & Large-Scale Structure",
+      "domain_zh": "CMB 偏振、基本对称性与大尺度结构",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Can cosmological polarization rotation be identified separately from angle-calibration errors, dust and other parity-odd correlations?",
+      "precise_statement_zh": "如何把 CMB 偏振中的宇宙旋转与仪器角度误差、尘埃前景和其他宇称奇相关区分？",
+      "why_millennium_grade_zh": "宇宙旋转与仪器绝对角偏差可产生相似的 EB、TB 相关。",
+      "latest_2024_2026_progress_zh": "ACT 2509.13654v2 报告 0.215°±0.074°（2.9σ）。Eskilt 等 2608.06480v1 联合分析得 0.277°±0.057°（4.8σ），尘埃稳健性检验为 3.5σ。2612.13768v1 用 ACT 定标 Planck 得 0.05°±0.12°，分别用 ACT 90 GHz 与 150 GHz 传递定标时相差 2.6σ。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2509.13654v2",
+          "base_id": "2509.13654",
+          "title": "Cosmic Birefringence from the Atacama Cosmology Telescope Data Release 6",
+          "first_author": "P. Diego-Palazuelos",
+          "published_utc": "2025-09-17T02:59:36Z",
+          "updated_utc": "2026-04-14T13:07:43Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.06480v1",
+          "base_id": "2608.06480",
+          "title": "Cosmic birefringence from a joint analysis of ACT and Planck",
+          "first_author": "Johannes R. Eskilt",
+          "published_utc": "2026-08-06T18:18:46Z",
+          "updated_utc": "2026-08-06T18:18:46Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.13768v1",
+          "base_id": "2612.13768",
+          "title": "Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB",
+          "first_author": "Anto I. Lonappan",
+          "published_utc": "2026-12-02T00:41:37Z",
+          "updated_utc": "2026-12-02T00:41:37Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "用独立定标和共同天空模拟量化误差相关、前景建模和区间覆盖率。",
+      "attack_feasibility_theory_public_data": "HIGH_THEORY_OR_PUBLIC_DATA — N1 已处理角度校准与前景，仍需独立覆盖率检验。",
+      "zero_hype_caveat_zh": "频段差异不能直接确认宇宙旋转，也不能替代团队 N1 的覆盖率实测。",
+      "v1_source_id": "M1-05",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-07"
+      ],
+      "our_track_overlap": "N1 已负责双折射定标与覆盖率，沿用该项目。",
+      "overlaps_active_N1_N4": true,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 5,
+        "single_gpu": 4,
+        "falsifiability": 5,
+        "novelty_headroom": 4,
+        "raw_score_25": 22
+      },
+      "high_exec_spec": {
+        "deliverable": "用注入分解频段角度误差、共同天空与尘埃前景对旋转区间的影响。",
+        "public_data": "Planck PR4 与 ACT DR6 偏振产品，绝对定标先验须注明来源。",
+        "competitors": "2509.13654v2、2608.06480v1、2612.13768v1。",
+        "failure_criterion": "若共同角度偏置可吸收全部旋转信号且模拟不能排除该退化，仅报告可辨识组合。"
+      },
+      "highlight_order": null,
+      "track": "N1",
+      "priority_stage": "",
+      "score_reason": "N1 已处理角度校准与前景，仍需独立覆盖率检验。"
+    },
+    {
+      "problem_id": "M1-06",
+      "title_en": "The baryon asymmetry and observational probes of leptogenesis",
+      "title_zh": "重子不对称的起源与轻子生成探针",
+      "domain_en": "Early-Universe Astroparticle Physics & Fundamental Symmetries",
+      "domain_zh": "早期宇宙天体粒子物理与基本对称性",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Which out-of-equilibrium mechanisms generate the baryon asymmetry and predict independently testable observables?",
+      "precise_statement_zh": "哪些早期宇宙非平衡机制能生成观测到的重子不对称并给出独立检验？",
+      "why_millennium_grade_zh": "粒子数破坏、CP 破坏及偏离热平衡的具体实现决定可观测遗迹。",
+      "latest_2024_2026_progress_zh": "2506.15772v1 预测右手中微子衰变相关引力波谱。2511.01779v2 与 2505.01820v2 分别探讨宇宙弦或相变背景与轻子生成的联系。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2506.15772v1",
+          "base_id": "2506.15772",
+          "title": "Observing Leptogenesis in Action with Gravitational Waves",
+          "first_author": "Hitoshi Murayama",
+          "published_utc": "2025-06-18T18:00:01Z",
+          "updated_utc": "2025-06-18T18:00:01Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2511.01779v2",
+          "base_id": "2511.01779",
+          "title": "Gravitational Wave Spectral Shapes as a probe of Long Lived Right-handed Neutrinos, Leptogenesis and Dark Matter: Global versus Local B-L Cosmic Strings",
+          "first_author": "Satyabrata Datta",
+          "published_utc": "2025-11-03T17:36:08Z",
+          "updated_utc": "2026-02-05T13:56:57Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2505.01820v2",
+          "base_id": "2505.01820",
+          "title": "Probing low scale leptogenesis through gravitational wave",
+          "first_author": "Anirban Biswas",
+          "published_utc": "2025-05-03T13:52:17Z",
+          "updated_utc": "2026-03-17T07:58:41Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2509.13098v2",
+          "base_id": "2509.13098",
+          "title": "Cogenesis of baryon and lepton number asymmetries matching the EMPRESS Data",
+          "first_author": "Kyu Jung Bae",
+          "published_utc": "2025-09-16T13:55:27Z",
+          "updated_utc": "2026-07-03T02:57:29Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "找出引力波谱、轻核丰度和中微子参数之间不受自由参数调节支配的共同预言。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。找出引力波谱、轻核丰度和中微子参数之间不受自由参数调节支配的共同预言。",
+      "zero_hype_caveat_zh": "这些是候选信号预测，尚无据此识别轻子生成的直接探测。",
+      "v1_source_id": "M1-06",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-07",
+        "M1-08"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 1,
+        "single_gpu": 2,
+        "falsifiability": 2,
+        "novelty_headroom": 3,
+        "raw_score_25": 12
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。找出引力波谱、轻核丰度和中微子参数之间不受自由参数调节支配的共同预言。"
+    },
+    {
+      "problem_id": "M1-07",
+      "title_en": "Primordial perturbations, the tensor-to-scalar ratio and non-Gaussianity",
+      "title_zh": "原初扰动、张标比与非高斯性",
+      "domain_en": "Early-Universe Cosmology & High-Energy Theory",
+      "domain_zh": "早期宇宙宇宙学与高能理论",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Which early-universe dynamics generated the initial fluctuations, and how can tensor power, tilt and non-Gaussianity discriminate models?",
+      "precise_statement_zh": "原初扰动来自哪类动力学？如何用张标比、谱倾斜和非高斯性区分暴胀与替代理论？",
+      "why_millennium_grade_zh": "多类早期动力学可产生相近的标量功率谱。",
+      "latest_2024_2026_progress_zh": "2503.14454v2 分析 ACT DR6 等数据。联合约束 r<0.038 附近的上限主要由 BK18 的 B 模数据驱动。2512.15833v1 给出未来望远镜灵敏度预报。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2503.14454v2",
+          "base_id": "2503.14454",
+          "title": "The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models",
+          "first_author": "Erminia Calabrese",
+          "published_utc": "2025-03-18T17:30:26Z",
+          "updated_utc": "2025-06-24T17:02:01Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2512.15833v1",
+          "base_id": "2512.15833",
+          "title": "The Simons Observatory: forecasted constraints on primordial gravitational waves with the expanded array of Small Aperture Telescopes",
+          "first_author": " The Simons Observatory Collaboration",
+          "published_utc": "2025-12-17T18:08:20Z",
+          "updated_utc": "2025-12-17T18:08:20Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.21030v3",
+          "base_id": "2503.21030",
+          "title": "ACT, SPT, and chaotic inflation",
+          "first_author": "Renata Kallosh",
+          "published_utc": "2025-03-25T17:50:34Z",
+          "updated_utc": "2025-09-08T17:30:15Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2612.31351v1",
+          "base_id": "2612.31351",
+          "title": "Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations",
+          "first_author": "Santiago Agui Salcedo",
+          "published_utc": "2026-12-18T18:55:27Z",
+          "updated_utc": "2026-12-18T18:55:27Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "控制尘埃、同步辐射和残余透镜 B 模，分别评估再加热与参数化选择。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。控制尘埃、同步辐射和残余透镜 B 模，分别评估再加热与参数化选择。",
+      "zero_hype_caveat_zh": "张标比上限依赖数据组合和参数假设。未来灵敏度不构成当前探测。",
+      "v1_source_id": "M1-07",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-05",
+        "M1-06"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 2,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 2,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。控制尘埃、同步辐射和残余透镜 B 模，分别评估再加热与参数化选择。"
+    },
+    {
+      "problem_id": "M1-08",
+      "title_en": "Cosmological bounds on the neutrino mass sum and oscillation constraints",
+      "title_zh": "中微子质量和的宇宙学边界与振荡约束",
+      "domain_en": "Cosmological Neutrino Physics & Fundamental Astroparticle Physics",
+      "domain_zh": "宇宙学中微子物理与基本天体粒子物理",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "For the neutrino mass sum, compare physical posterior bounds, frequentist coverage at the boundary and an extended effective-density fit against oscillation constraints under multiple cosmologies.",
+      "precise_statement_zh": "在平坦 ΛCDM 及可替代背景下，分别评估中微子质量和的物理上限、边界置信区间及有效密度延拓与振荡数据的一致性。",
+      "why_millennium_grade_zh": "中微子自由流、膨胀史和透镜振幅在宇宙学推断中存在简并。",
+      "latest_2024_2026_progress_zh": "DESI DR2 BAO+CMB 采用 ΛCDM 和三个质量简并的中微子，2503.14744v3 的非负贝叶斯 95% 上限为 0.0642 eV，Feldman–Cousins 95% 上限为 0.053 eV。允许负有效密度的另一分析给出 −0.101(+0.047/−0.056) eV，相对正常排序振荡下限约 0.059 eV 的张力约为 3σ。上述主基线不含 DR1 全谱形。在 w₀wₐCDM 下贝叶斯上限放宽至 0.163 eV。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2503.14744v3",
+          "base_id": "2503.14744",
+          "title": "Constraints on Neutrino Physics from DESI DR2 BAO and DR1 Full Shape",
+          "first_author": "W. Elbers",
+          "published_utc": "2025-03-18T21:14:18Z",
+          "updated_utc": "2025-10-07T13:00:34Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.14738v3",
+          "base_id": "2503.14738",
+          "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+          "first_author": " DESI Collaboration",
+          "published_utc": "2025-03-18T21:14:12Z",
+          "updated_utc": "2025-10-09T16:45:28Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2605.21456v1",
+          "base_id": "2605.21456",
+          "title": "Negative neutrino mass or negative dark energy?",
+          "first_author": "Cihad Kıbrıs",
+          "published_utc": "2026-05-20T17:46:56Z",
+          "updated_utc": "2026-05-20T17:46:56Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2610.26654v1",
+          "base_id": "2610.26654",
+          "title": "Neutrino self-interactions in light of DESI and CMB-SPA",
+          "first_author": "Hernán E. Noriega",
+          "published_utc": "2026-10-19T16:12:54Z",
+          "updated_utc": "2026-10-19T16:12:54Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2611.41018v1",
+          "base_id": "2611.41018",
+          "title": "Testing Negative Effective Neutrino Mass Cosmologies with 21 cm Observations",
+          "first_author": "YiCheng Dai",
+          "published_utc": "2026-11-30T12:16:51Z",
+          "updated_utc": "2026-11-30T12:16:51Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "用覆盖率模拟分离参数边界、先验体积、透镜振幅和背景模型的影响，再比较质量排序。",
+      "attack_feasibility_theory_public_data": "HIGH_THEORY_OR_PUBLIC_DATA — 有条件预研。边界覆盖率可模拟，现有统计方法竞争充分。",
+      "zero_hype_caveat_zh": "0.053 小于 0.059 本身不能推出 3σ。负有效参数不表示存在负静质量粒子，也不独立判定中微子本性。",
+      "v1_source_id": "M1-08",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01b",
+        "M1-06",
+        "M1-14"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 20
+      },
+      "high_exec_spec": {
+        "deliverable": "分别构建非负质量与有效参数延拓的覆盖率曲线，比较 Feldman–Cousins 基线，预设背景与透镜参数网格。",
+        "public_data": "DESI DR2 BAO 与 Planck、ACT 公开似然。须校验版本和共同天空假设。",
+        "competitors": "2503.14744v3 与 2503.14738v3。",
+        "failure_criterion": "若仅重复既有区间，或预设网格中既未改善覆盖也无新增理论边界，停止方法创新主张。"
+      },
+      "highlight_order": 10,
+      "track": "",
+      "priority_stage": "有条件预研",
+      "score_reason": "边界覆盖率可模拟，现有统计方法竞争充分。"
+    },
+    {
+      "problem_id": "M1-09",
+      "title_en": "Identifiability of cosmic dipoles and tests of the cosmic rest frame",
+      "title_zh": "宇宙偶极的可辨识性与静止参考系检验",
+      "domain_en": "Foundations of Cosmology & Large-Scale Isotropy",
+      "domain_zh": "宇宙学基础与大尺度各向同性检验",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Under incomplete sky coverage and calibration uncertainty, identify when number counts and redshifts jointly constrain peculiar velocity after marginalizing over selection and clustering.",
+      "precise_statement_zh": "在不完整天区、选源和定标误差下，确定计数偶极与红移偶极对运动速度的共同可辨识条件，分开检验运动学、结构聚类与巡天系统差。",
+      "why_millennium_grade_zh": "偶极探针测量不同的响应量。运动、聚类、前景和巡天深度都能产生方向依赖。",
+      "latest_2024_2026_progress_zh": "Wu 2608.30914v2 在 DESI DR1 高红移类星体中测得红移偶极速度 357.95(+55.05/−48.47) km/s，与 CMB 的 369.82±0.11 km/s 相容。计数估计对天区泄漏敏感。Williams 2612.35505v1 自由方向最大似然给出 Quaia、CatWISE 分别 3.0σ、3.1σ，贝叶斯约 1–3σ，固定 CMB 方向后两种方法约 1–2σ。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2608.30914v2",
+          "base_id": "2608.30914",
+          "title": "Measuring peculiar velocity and tomographic redshift dipole with DESI DR1 catalogs",
+          "first_author": "Yi-Wen Wu",
+          "published_utc": "2026-08-31T14:57:30Z",
+          "updated_utc": "2026-09-02T09:53:31Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.35505v1",
+          "base_id": "2612.35505",
+          "title": "Cosmic isotropy and the dipole in the distribution of Quaia quasars",
+          "first_author": "Abby E. Williams",
+          "published_utc": "2026-12-21T18:57:51Z",
+          "updated_utc": "2026-12-21T18:57:51Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2509.20651v1",
+          "base_id": "2509.20651",
+          "title": "Cosmic Multipoles in Galaxy Surveys II: Comparing Different Methods in Assessing the Cosmic Dipole",
+          "first_author": "Vasudev Mittal",
+          "published_utc": "2025-09-25T01:17:03Z",
+          "updated_utc": "2025-09-25T01:17:03Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2510.23769v2",
+          "base_id": "2510.23769",
+          "title": "Clustering properties of the CatWISE2020 quasar catalogue and their impact on the cosmic dipole anomaly",
+          "first_author": "Sebastian von Hausegger",
+          "published_utc": "2025-10-27T18:58:29Z",
+          "updated_utc": "2026-01-27T20:11:31Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2602.05070v1",
+          "base_id": "2602.05070",
+          "title": "Wising up to CatWISE: using simulation-based inference to interpret the ecliptic bias and confirm the cosmic dipole excess",
+          "first_author": "Oliver T. Oayda",
+          "published_utc": "2026-02-04T21:45:25Z",
+          "updated_utc": "2026-02-04T21:45:25Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2602.05700v3",
+          "base_id": "2602.05700",
+          "title": "The kinematic cosmic dipole beyond Ellis and Baldwin",
+          "first_author": "Albert Bonnefous",
+          "published_utc": "2026-02-05T14:26:17Z",
+          "updated_utc": "2026-04-27T09:45:19Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2610.35207v1",
+          "base_id": "2610.35207",
+          "title": "Cracking into RACS - I. Measuring the cosmic dipole in the RACS-low3 and RACS-mid1 radio surveys with simulation-based inference",
+          "first_author": "Oliver T. Oayda",
+          "published_utc": "2026-10-26T10:56:59Z",
+          "updated_utc": "2026-10-26T10:56:59Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "若 λⱼ(n)=Sⱼ(n)(1+d·n)，在正性范围内可用 S′ⱼ=Sⱼ(1+d·n)/(1+d′·n) 吸收 d 的变化。须给出能限制该变换的外部定标、跨巡天协方差、红移响应及投影后秩条件。",
+      "attack_feasibility_theory_public_data": "HIGH_THEORY_OR_PUBLIC_DATA — 优先做理论预研。自由选择函数存在精确退化，独立定标及共享样本限制实测，已有估计器比较。",
+      "zero_hype_caveat_zh": "该退化推导只涉及简化计数模型。显著性依赖选择函数与方向处理。红移趋势本身无法唯一指认超视界物理。",
+      "v1_source_id": "M1-09",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01b"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 4,
+        "single_gpu": 5,
+        "falsifiability": 4,
+        "novelty_headroom": 4,
+        "raw_score_25": 22
+      },
+      "high_exec_spec": {
+        "deliverable": "投影选择模板，推导可估计子空间和误差下界，分开模拟计数与红移响应并估计共享样本协方差。",
+        "public_data": "DESI DR1、Quaia 与 CatWISE2020 公开星表。另核共同天区、流量标定与掩膜。",
+        "competitors": "2608.30914v2、2612.35505v1、2509.20651v1、2510.23769v2 与 2602.05070v1。",
+        "failure_criterion": "若允许的定标误差使目标方向落入干扰空间，报告不可辨识方向，暂停用计数超额推断新物理。"
+      },
+      "highlight_order": 7,
+      "track": "",
+      "priority_stage": "优先做理论预研",
+      "score_reason": "自由选择函数存在精确退化，独立定标及共享样本限制实测，已有估计器比较。"
+    },
+    {
+      "problem_id": "M1-10",
+      "title_en": "Gravitational collapse, black hole stability and weak cosmic censorship",
+      "title_zh": "引力塌缩终态、黑洞稳定性与弱宇宙监督",
+      "domain_en": "Mathematical General Relativity & Relativistic Astrophysics",
+      "domain_zh": "数学广义相对论与相对论天体物理",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "Separate subextremal vacuum Kerr perturbations from nonlinear Kerr–Newman stability, extremal dynamics, smooth uniqueness, weak cosmic censorship and generic final states.",
+      "precise_statement_zh": "区分亚极端真空 Kerr 小扰动稳定性、Kerr–Newman 非线性稳定性、极端动力学、光滑唯一性、弱宇宙监督及大扰动终态问题。",
+      "why_millennium_grade_zh": "小扰动定理的初值空间、对称性、荷和极端极限决定其可推广范围。",
+      "latest_2024_2026_progress_zh": "Hintz 2606.28253v2 与 Szeftel 2609.40068v2 分别在特定渐近展开与余项控制、另一套初值衰减条件下报告全亚极端真空小扰动结果。2608.23325v2 处理轴对称稳态渐近平坦真空多视界排除，2612.34877v1 控制有限渐近区域。2610.35836v1 的非轴对称特征拼接要求目标极端 Kerr 质量充分大。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2606.28253v2",
+          "base_id": "2606.28253",
+          "title": "Nonlinear stability of subextremal Kerr black holes",
+          "first_author": "Peter Hintz",
+          "published_utc": "2026-06-26T16:39:00Z",
+          "updated_utc": "2026-08-03T19:56:33Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.40068v2",
+          "base_id": "2609.40068",
+          "title": "Kerr stability in the full subextremal range",
+          "first_author": "Jérémie Szeftel",
+          "published_utc": "2026-09-30T16:22:55Z",
+          "updated_utc": "2026-11-05T22:05:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.23325v2",
+          "base_id": "2608.23325",
+          "title": "Kerr Black Hole Uniqueness",
+          "first_author": "Qing Han",
+          "published_utc": "2026-08-24T14:39:10Z",
+          "updated_utc": "2026-09-09T14:40:52Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.34877v1",
+          "base_id": "2612.34877",
+          "title": "Nonlinear stability of Kerr-Newman: the asymptotic region",
+          "first_author": "Allen Juntao Fang",
+          "published_utc": "2026-12-21T14:22:57Z",
+          "updated_utc": "2026-12-21T14:22:57Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.35836v1",
+          "base_id": "2610.35836",
+          "title": "Characteristic gluing to extremal Kerr horizons and the third law of black hole thermodynamics in vacuum",
+          "first_author": "Stefan Czimek",
+          "published_utc": "2026-10-26T17:52:47Z",
+          "updated_utc": "2026-10-26T17:52:47Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "分别证明带电耦合演化、极端阈值及不依赖轴对称性的全局结论，核对各证明初值范数与适用区域。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。分别证明带电耦合演化、极端阈值及不依赖轴对称性的全局结论，核对各证明初值范数与适用区域。",
+      "zero_hype_caveat_zh": "拼接是特定数据构造。预印本证明声明、一般初值演化与独立数学验收须分别处理。",
+      "v1_source_id": "M1-10",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-11",
+        "M1-12"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 1,
+        "falsifiability": 3,
+        "novelty_headroom": 2,
+        "raw_score_25": 12
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。分别证明带电耦合演化、极端阈值及不依赖轴对称性的全局结论，核对各证明初值范数与适用区域。"
+    },
+    {
+      "problem_id": "M1-11",
+      "title_en": "Strong cosmic censorship, Cauchy horizons and spacetime singularities",
+      "title_zh": "强宇宙监督、柯西视界正则性与时空奇点",
+      "domain_en": "Mathematical General Relativity & Spacetime Singularities",
+      "domain_zh": "数学广义相对论与时空奇点理论",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "Distinguish continuous metric extension for specified interior data from generic weak inextendibility, linear criteria for charged de Sitter holes and nonlinear BKL dynamics.",
+      "precise_statement_zh": "区分特定内部初值下的 C⁰ 度规延拓、泛型初值的弱解不可延拓、近极端带电德西特黑洞的线性判据和真空 BKL 奇点问题。",
+      "why_millennium_grade_zh": "决定论取决于初值类、解的正则性及允许的延拓方式。",
+      "latest_2024_2026_progress_zh": "Dafermos–Luk 1710.01722v1 在其内部数据条件下证明跨部分柯西视界的 C⁰ 延拓。将其用于一般外部初值须证明对应外部衰减和内外连接假设。2611.09606v2 研究 Kerr–Newman–dS 耦合线性准正则模。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "1710.01722v1",
+          "base_id": "1710.01722",
+          "title": "The interior of dynamical vacuum black holes I: The $C^0$-stability of the Kerr Cauchy horizon",
+          "first_author": "Mihalis Dafermos",
+          "published_utc": "2017-10-04T17:54:05Z",
+          "updated_utc": "2017-10-04T17:54:05Z",
+          "year": 2017,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.09606v2",
+          "base_id": "2611.09606",
+          "title": "Quasinormal modes of Kerr-Newman-de Sitter black holes: Linear stability and strong cosmic censorship conjecture",
+          "first_author": "Subhodeep Sarkar",
+          "published_utc": "2026-11-06T15:31:23Z",
+          "updated_utc": "2026-12-02T19:01:58Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2404.03724v1",
+          "base_id": "2404.03724",
+          "title": "Strong Cosmic Censorship in Kerr-Newman-de Sitter",
+          "first_author": "Alex Davey",
+          "published_utc": "2024-04-04T18:00:03Z",
+          "updated_utc": "2024-04-04T18:00:03Z",
+          "year": 2024,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2612.34109v1",
+          "base_id": "2612.34109",
+          "title": "Counting BKL bounces in vacuum Gowdy spacetimes",
+          "first_author": "Daliang Zhao",
+          "published_utc": "2026-12-21T06:20:11Z",
+          "updated_utc": "2026-12-21T06:20:11Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2611.41791v1",
+          "base_id": "2611.41791",
+          "title": "A veiled BKL singularity and its holographic probes",
+          "first_author": "Sean A. Hartnoll",
+          "published_utc": "2026-11-30T18:19:00Z",
+          "updated_utc": "2026-11-30T18:19:00Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。",
+      "zero_hype_caveat_zh": "C⁰ 可延拓不推出 H¹_loc 弱解延拓。线性谱隙数值不能直接构成一般非线性反例。",
+      "v1_source_id": "M1-11",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-10",
+        "M1-12"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 2,
+        "raw_score_25": 13
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。"
+    },
+    {
+      "problem_id": "M1-12",
+      "title_en": "Black hole information reconstruction and observational limits on echoes",
+      "title_zh": "黑洞信息重构与视界回声的观测限制",
+      "domain_en": "Quantum Gravity, Relativistic Astrophysics & Gravitational-Wave Spectroscopy",
+      "domain_zh": "量子引力、相对论天体物理与引力波光谱学",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "Can a unitary microscopic description of evaporation in four-dimensional asymptotically flat spacetime account for interior reconstruction?",
+      "precise_statement_zh": "在四维渐近平坦时空中，能否构造幺正黑洞蒸发的微观描述并说明内部信息如何重构？",
+      "why_millennium_grade_zh": "半经典视界局域性与量子信息守恒之间的关系制约引力理论。",
+      "latest_2024_2026_progress_zh": "2611.32438v1 研究旋转黑洞的纠缠岛和 Page 曲线。2509.08054v1 以引力波检验面积律与 Kerr 性质。2611.41157v1 讨论视界反作用下的回声探测窗口。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2509.08054v1",
+          "base_id": "2509.08054",
+          "title": "GW250114: testing Hawking's area law and the Kerr nature of black holes",
+          "first_author": " The LIGO Scientific Collaboration",
+          "published_utc": "2025-09-09T18:00:07Z",
+          "updated_utc": "2025-09-09T18:00:07Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.41157v1",
+          "base_id": "2611.41157",
+          "title": "The window that survives: detectability of gravitational-wave echoes after horizon backreaction",
+          "first_author": "Jahed Abedi",
+          "published_utc": "2026-11-30T13:25:12Z",
+          "updated_utc": "2026-11-30T13:25:12Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2510.01001v3",
+          "base_id": "2510.01001",
+          "title": "GW250114 reveals black hole horizon signatures",
+          "first_author": "Neil Lu",
+          "published_utc": "2025-10-01T15:08:26Z",
+          "updated_utc": "2026-05-23T19:39:03Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2611.32438v1",
+          "base_id": "2611.32438",
+          "title": "Entanglement island and Page curve for one-sided rotating Kerr black holes",
+          "first_author": "Soumen Pari",
+          "published_utc": "2026-11-24T11:37:03Z",
+          "updated_utc": "2026-11-24T11:37:03Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.31399v1",
+          "base_id": "2611.31399",
+          "title": "Quantum black hole evaporation from thin shell collapse: a complete effective picture",
+          "first_author": "Michał Bobula",
+          "published_utc": "2026-11-23T19:01:31Z",
+          "updated_utc": "2026-11-23T19:01:31Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "连接受控模型中的熵计算、算符重构与真实四维散射描述。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。连接受控模型中的熵计算、算符重构与真实四维散射描述。",
+      "zero_hype_caveat_zh": "回声依赖特定反射面和传播模型，未检出不能裁定信息悖论。",
+      "v1_source_id": "M1-12",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-10",
+        "M1-11"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 1,
+        "falsifiability": 2,
+        "novelty_headroom": 2,
+        "raw_score_25": 11
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。连接受控模型中的熵计算、算符重构与真实四维散射描述。"
+    },
+    {
+      "problem_id": "M1-13",
+      "title_en": "The origin of the nanohertz gravitational-wave background",
+      "title_zh": "纳赫兹引力波背景的物理起源",
+      "domain_en": "Gravitational-Wave Astrophysics, Supermassive Black Holes & Early-Universe Cosmology",
+      "domain_zh": "引力波天体物理、超大质量黑洞与早期宇宙宇宙学",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "What fractions of the nanohertz gravitational-wave background arise from massive binaries and early-universe sources?",
+      "precise_statement_zh": "纳赫兹随机引力波背景中，超大质量双黑洞和早期宇宙信号各占多少？",
+      "why_millennium_grade_zh": "有限脉冲星计时基线使不同物理源的谱形可能相近。",
+      "latest_2024_2026_progress_zh": "2306.16213v1 报告脉冲星计时阵列结果。2508.16534v2 对 114 个候选对象进行靶向搜索，未得到足以指认持续波源的证据。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2306.16213v1",
+          "base_id": "2306.16213",
+          "title": "The NANOGrav 15-year Data Set: Evidence for a Gravitational-Wave Background",
+          "first_author": "Gabriella Agazie",
+          "published_utc": "2023-06-28T13:51:01Z",
+          "updated_utc": "2023-06-28T13:51:01Z",
+          "year": 2023,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2508.16534v2",
+          "base_id": "2508.16534",
+          "title": "The NANOGrav 15 yr Data Set: Targeted Searches for Supermassive Black Hole Binaries",
+          "first_author": "Nikita Agarwal",
+          "published_utc": "2025-08-22T16:56:37Z",
+          "updated_utc": "2026-01-13T21:39:02Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.28739v1",
+          "base_id": "2610.28739",
+          "title": "Prior volume effect inflates the gravitational-wave background in pulsar timing arrays",
+          "first_author": "Biwei Dai",
+          "published_utc": "2026-10-20T18:00:05Z",
+          "updated_utc": "2026-10-20T18:00:05Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2603.13643v3",
+          "base_id": "2603.13643",
+          "title": "Pulsar timing arrays: the emerging gravitational-wave landscape",
+          "first_author": "C. M. F. Mingarelli",
+          "published_utc": "2026-03-13T22:54:18Z",
+          "updated_utc": "2026-11-16T11:29:07Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "联合拟合谱形、各向异性、单源及星系环境模型，量化红噪声和振幅先验敏感性。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。联合拟合谱形、各向异性、单源及星系环境模型，量化红噪声和振幅先验敏感性。",
+      "zero_hype_caveat_zh": "特定目标的零结果不能排除整个双黑洞种群。",
+      "v1_source_id": "M1-13",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-07",
+        "M2-13"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。联合拟合谱形、各向异性、单源及星系环境模型，量化红噪声和振幅先验敏感性。"
+    },
+    {
+      "problem_id": "M1-14",
+      "title_en": "Cosmological gravity, local screening and gravitational-wave propagation",
+      "title_zh": "宇宙尺度引力、局域屏蔽与引力波传播",
+      "domain_en": "Modified Gravity, Cosmology & Gravitational-Wave Propagation",
+      "domain_zh": "修改引力、宇宙学与引力波传播",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "Can a theory of infrared gravity satisfy cosmological growth, local screening and gravitational-wave propagation constraints simultaneously?",
+      "precise_statement_zh": "如何同时检验宇宙尺度引力、局域屏蔽机制及引力波传播的一致性？",
+      "why_millennium_grade_zh": "膨胀史与光偏折受不同引力响应控制。",
+      "latest_2024_2026_progress_zh": "2602.03110v2 讨论弱透镜及 CMB 透镜组合中的光偏折偏离，显著性取决于背景模型及透镜振幅 A_L 的处理。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2602.03110v2",
+          "base_id": "2602.03110",
+          "title": "Evidence for deviation in gravitational light deflection from general relativity at cosmological scales with KiDS-Legacy and CMB lensing",
+          "first_author": "Guo-Hong Du",
+          "published_utc": "2026-02-03T05:11:50Z",
+          "updated_utc": "2026-04-28T09:37:14Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2512.03139v2",
+          "base_id": "2512.03139",
+          "title": "Cosmology after Phantom Crossing by Horndeski Gravity",
+          "first_author": "Eric V. Linder",
+          "published_utc": "2025-12-02T19:00:01Z",
+          "updated_utc": "2025-12-08T17:14:58Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2512.11039v2",
+          "base_id": "2512.11039",
+          "title": "KiDS-Legacy: Constraints on Horndeski gravity from weak lensing combined with galaxy clustering and cosmic microwave background anisotropies",
+          "first_author": "Benjamin Stölzner",
+          "published_utc": "2025-12-11T19:00:23Z",
+          "updated_utc": "2026-03-24T12:04:03Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2605.04154v2",
+          "base_id": "2605.04154",
+          "title": "A Master Equation for Screening in Luminal Horndeski Gravity",
+          "first_author": "Sergi Sirera",
+          "published_utc": "2026-05-05T18:00:07Z",
+          "updated_utc": "2026-09-09T15:55:53Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2606.20794v3",
+          "base_id": "2606.20794",
+          "title": "Constraints on Horndeski gravity with phantom crossing",
+          "first_author": "Krishna Naidoo",
+          "published_utc": "2026-06-18T18:00:01Z",
+          "updated_utc": "2026-10-26T14:53:30Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "构造从理论作用量到结构增长、光偏折和局域实验的自洽映射。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。构造从理论作用量到结构增长、光偏折和局域实验的自洽映射。",
+      "zero_hype_caveat_zh": "现象参数的偏离不能单独确立引力定律变化。",
+      "v1_source_id": "M1-14",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01a",
+        "M1-01b",
+        "M1-03",
+        "M4-01"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 3,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 2,
+        "raw_score_25": 15
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。构造从理论作用量到结构增长、光偏折和局域实验的自洽映射。"
+    },
+    {
+      "problem_id": "M2-01",
+      "title_en": "Dense matter and the neutron star mass–radius relation",
+      "title_zh": "高密物态方程与中子星质量半径关系",
+      "domain_en": "Compact Objects & Dense QCD Matter",
+      "domain_zh": "致密天体与高密 QCD 物质",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Constrain the cold dense-matter equation of state, the maximum nonrotating neutron-star mass, and sound-speed structure, testing whether multimessenger data distinguish hadronic matter from a quark transition.",
+      "precise_statement_zh": "确定冷高密核物质状态方程、最大静态中子星质量及声速结构，检验强子—夸克相变能否由多信使数据辨识。",
+      "why_millennium_grade_zh": "该问题连接有限密度强相互作用与中子星质量、半径和并合信号。",
+      "latest_2024_2026_progress_zh": "PSR J0437−4715 的 2610.41846v1 在含脉冲非热成分的模型中得半径 11.35(+0.40/−0.39) km，与 2512.08790v1 的模型范围并存。PSR J0614−3329 的 2609.00965v1 得 9.88–12.77 km。GWTC-6.0 种群构成应引 2612.23189v1。2612.22365v1 显示夸克压力常数 c₀ 的影响依赖五个取值及匹配准则。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2610.41846v1",
+          "base_id": "2610.41846",
+          "title": "A multi-wavelength view of PSR J0437-4715 with NICER and other missions: Radius measurements from far-ultraviolet to hard X-ray pulse profile modeling",
+          "first_author": "Pierre Stammler",
+          "published_utc": "2026-10-30T15:01:07Z",
+          "updated_utc": "2026-10-30T15:01:07Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2512.08790v1",
+          "base_id": "2512.08790",
+          "title": "The Radius of PSR J0437-4715 from NICER Data",
+          "first_author": "M. C. Miller",
+          "published_utc": "2025-12-09T16:40:15Z",
+          "updated_utc": "2025-12-09T16:40:15Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.00965v1",
+          "base_id": "2609.00965",
+          "title": "The Radius of the Neutron Star PSR J0614-3329 from NICER Data",
+          "first_author": "M. C. Miller",
+          "published_utc": "2026-09-01T09:20:54Z",
+          "updated_utc": "2026-09-01T09:20:54Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.23189v1",
+          "base_id": "2612.23189",
+          "title": "GWTC-6.0: Population Properties of Merging Compact Binaries",
+          "first_author": " The LIGO Scientific Collaboration",
+          "published_utc": "2026-12-14T19:07:25Z",
+          "updated_utc": "2026-12-14T19:07:25Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.22365v1",
+          "base_id": "2612.22365",
+          "title": "Sensitivity of neutron-star bulk properties and the dense matter in their cores to the N$^3$LO coefficient $c_0$ of the cold quark-matter pressure",
+          "first_author": "Shao-Peng Tang",
+          "published_utc": "2026-12-14T14:38:08Z",
+          "updated_utc": "2026-12-14T14:38:08Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2506.14883v2",
+          "base_id": "2506.14883",
+          "title": "A NICER view of the 1.4 solar-mass edge-on pulsar PSR J0614-3329",
+          "first_author": "Lucien Mauviard",
+          "published_utc": "2025-06-17T18:00:05Z",
+          "updated_utc": "2025-12-10T17:11:25Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "中等密度区的微观计算、热点及背景模型、并合后高频信号仍不足以唯一确定核心成分。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。中等密度区的微观计算、热点及背景模型、并合后高频信号仍不足以唯一确定核心成分。",
+      "zero_hype_caveat_zh": "不同半径分析均含模型假设，不能把差异简单归于是否加入非热成分。c₀ 扫描不能当成普适声速定理，也不能宣布已发现夸克核。",
+      "v1_source_id": "M2-01",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-02",
+        "M2-10"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 3,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。中等密度区的微观计算、热点及背景模型、并合后高频信号仍不足以唯一确定核心成分。"
+    },
+    {
+      "problem_id": "M2-02",
+      "title_en": "Core collapse, fast flavor conversion and supernova explosions",
+      "title_zh": "核塌缩、快味转换与超新星爆发",
+      "domain_en": "Core-Collapse Supernovae & Neutrino Astrophysics",
+      "domain_zh": "核塌缩超新星与中微子天体物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Build testable coupled models of progenitor structure, neutrino flavor conversion, shock revival, explosion outcomes, black-hole formation, and compact-remnant populations.",
+      "precise_statement_zh": "建立可检验的前身星结构、中微子味转换与激波复苏联合模型，预测爆发、黑洞形成和致密残骸分布。",
+      "why_millennium_grade_zh": "爆发机制决定核合成、致密天体出生率以及可观测的中微子和引力波信号。",
+      "latest_2024_2026_progress_zh": "2501.15256v2 用三维超新星模拟及唯象味转换展示模型依赖的爆发能量变化。2503.04896v2 将 Fornax 与 Box3D 耦合，但整体超新星计算为一维和二维，局部味转换可使激波内净加热暂变约 10%。2608.28358v1 的 35%–50% 非径向动能增幅仅来自 24.5 M☉ 前身星的三维、角平均和一维对照。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2501.15256v2",
+          "base_id": "2501.15256",
+          "title": "Three-dimensional core-collapse supernova models with phenomenological treatment of neutrino flavor conversions",
+          "first_author": "Kanji Mori",
+          "published_utc": "2025-01-25T16:04:00Z",
+          "updated_utc": "2025-03-04T05:03:37Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.04896v2",
+          "base_id": "2503.04896",
+          "title": "The Effect of the Fast-Flavor Instability on Core-Collapse Supernova Models",
+          "first_author": "Tianshu Wang",
+          "published_utc": "2025-03-06T19:00:03Z",
+          "updated_utc": "2025-05-13T04:37:57Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.28358v1",
+          "base_id": "2608.28358",
+          "title": "Three-dimensional Core-Collapse Supernova Simulations: From shell burning to shock revival",
+          "first_author": "Haakon Andresen",
+          "published_utc": "2026-08-28T14:09:54Z",
+          "updated_utc": "2026-08-28T14:09:54Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.18198v2",
+          "base_id": "2608.18198",
+          "title": "Comparison of the Neutron Star Birth Function from Core-Collapse Supernova Simulations with Observations",
+          "first_author": "Waly M Z Karim",
+          "published_utc": "2026-08-18T18:00:00Z",
+          "updated_utc": "2026-11-12T17:44:49Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2612.24772v1",
+          "base_id": "2612.24772",
+          "title": "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
+          "first_author": "Yudai Suwa",
+          "published_utc": "2026-12-15T16:11:14Z",
+          "updated_utc": "2026-12-15T16:11:14Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需在足够多的前身星、输运处方和磁场条件下检验味转换反馈，建立可推广的残骸质量预测。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需在足够多的前身星、输运处方和磁场条件下检验味转换反馈，建立可推广的残骸质量预测。",
+      "zero_hype_caveat_zh": "约 10% 加热改变与 35%–50% 动能差属于不同模拟和条件。现有模型未自洽覆盖完整中微子量子动力学相空间，不能推出普适助爆或抑爆。",
+      "v1_source_id": "M2-02",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-01",
+        "M2-03"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 2,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需在足够多的前身星、输运处方和磁场条件下检验味转换反馈，建立可推广的残骸质量预测。"
+    },
+    {
+      "problem_id": "M2-03",
+      "title_en": "The astrophysical sources of rapid neutron capture",
+      "title_zh": "重元素的快中子俘获过程与天体来源",
+      "domain_en": "Nuclear Astrophysics & Explosive Transients",
+      "domain_zh": "核天体物理与高能暂现源",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Compare heavy-element yields at a common mass-number threshold, occurrence rates and delay distributions for giant flares, compact mergers and collapsars.",
+      "precise_statement_zh": "在相同质量数阈值下比较磁星巨耀斑、致密双星并合和塌缩星的重核产额、事件率及延迟时间，检验早期 r 过程富集来源。",
+      "why_millennium_grade_zh": "单次抛射质量、核合成比例及早期星系的事件频率共同决定化学富集。",
+      "latest_2024_2026_progress_zh": "2501.09181v3 由 SGR 1806−20 延迟 MeV 辐射推断约 10⁻⁶ M☉ 的 r 过程物质。Pitik 2611.07022v1 §V.3 的同口径对照是文献 [72] Patel 2501.17253v2 的解析抛射与核合成模型。模拟总抛射质量为 10⁻¹⁰ 至 5×10⁻⁸ M☉，A≥90 重核至多 3.5×10⁻¹¹ M☉，相对解析模型的重核产额低 3–4 个数量级。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2501.09181v3",
+          "base_id": "2501.09181",
+          "title": "Direct evidence for r-process nucleosynthesis in delayed MeV emission from the SGR 1806-20 magnetar giant flare",
+          "first_author": "Anirudh Patel",
+          "published_utc": "2025-01-15T22:16:55Z",
+          "updated_utc": "2025-04-29T21:38:36Z",
+          "year": 2025,
+          "role": "延迟 MeV 辐射解释，Pitik 文献 [71]"
+        },
+        {
+          "arxiv_id": "2611.07022v1",
+          "base_id": "2611.07022",
+          "title": "General-relativistic neutrino-radiation hydrodynamics of crust ejection in magnetar giant flares",
+          "first_author": "Tetyana Pitik",
+          "published_utc": "2026-11-04T19:00:06Z",
+          "updated_utc": "2026-11-04T19:00:06Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2501.17253v2",
+          "base_id": "2501.17253",
+          "title": "r-Process Nucleosynthesis and Radioactively Powered Transients from Magnetar Giant Flares",
+          "first_author": "Anirudh Patel",
+          "published_utc": "2025-01-28T19:22:06Z",
+          "updated_utc": "2025-07-01T19:41:22Z",
+          "year": 2025,
+          "role": "解析模型的重核产额，Pitik 文献 [72]"
+        },
+        {
+          "arxiv_id": "2610.31758v1",
+          "base_id": "2610.31758",
+          "title": "Collapsars Are Not Heavy $r$-Process Factories",
+          "first_author": "Ore Gottlieb",
+          "published_utc": "2026-10-22T18:00:04Z",
+          "updated_utc": "2026-10-22T18:00:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.21788v1",
+          "base_id": "2611.21788",
+          "title": "Neutron-Rich Disks, Nickel-Rich Ejecta: Can Direct-Horizon Collapsars Explain Early $r$-Process Enrichment?",
+          "first_author": "Danat Issa",
+          "published_utc": "2026-11-16T19:10:04Z",
+          "updated_utc": "2026-11-16T19:10:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2607.00433v2",
+          "base_id": "2607.00433",
+          "title": "Heavy-element dust as an explanation for the late-time kilonova spectra",
+          "first_author": "Nanae Domoto",
+          "published_utc": "2026-07-01T04:43:50Z",
+          "updated_utc": "2026-11-10T09:36:54Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "分别测量热力学历程、种子核生成及电子丰度对几何和磁场的依赖。2610.31758v1 与 2611.21788v1 涉及塌缩星产额，2607.00433v2 涉及晚期千新星尘埃解释。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。分别测量热力学历程、种子核生成及电子丰度对几何和磁场的依赖。2610.31758v1 与 2611.21788v1 涉及塌缩星产额，2607.00433v2 涉及晚期千新星尘埃解释。",
+      "zero_hype_caveat_zh": "一维球对称、能量注入和磁场处理限制了外推。不能用观测推断总量除以模拟重核上限来重算该差距，也不能据此排除全部磁星事件。",
+      "v1_source_id": "M2-03",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-02",
+        "M2-11"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 3,
+        "single_gpu": 2,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 15
+      },
+      "high_exec_spec": null,
+      "highlight_order": 4,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。分别测量热力学历程、种子核生成及电子丰度对几何和磁场的依赖。2610.31758v1 与 2611.21788v1 涉及塌缩星产额，2607.00433v2 涉及晚期千新星尘埃解释。"
+    },
+    {
+      "problem_id": "M2-04",
+      "title_en": "Fast radio burst repetition statistics and coherent emission",
+      "title_zh": "快速射电暴的重复性与相干辐射机制",
+      "domain_en": "Relativistic Transients & Coherent Plasma Radiation",
+      "domain_zh": "相对论暂现源与相干等离子体辐射",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Explain FRB spectra and polarization with coherent-emission and propagation models, and test whether finite exposures distinguish true one-off sources from very low repetition rates.",
+      "precise_statement_zh": "用相干辐射和传播模型解释快速射电暴的谱与偏振，并在有限曝光下区分一次性源和极低重复率源。",
+      "why_millennium_grade_zh": "同一观测集合同时约束极端等离子体辐射和源种群统计。",
+      "latest_2024_2026_progress_zh": "2601.09399v1 的 CHIME 第二目录收录 4,539 次爆发、3,641 个源，其中 83 个已知重复源贡献 981 次。2610.18710v2 比较八种种群模型，所考察的模型族偏好含一次性子群。2506.19006v1 的个别源未发现重复，其结论受曝光限制。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2601.09399v1",
+          "base_id": "2601.09399",
+          "title": "The Second CHIME/FRB Catalog of Fast Radio Bursts",
+          "first_author": "The CHIME/FRB Collaboration",
+          "published_utc": "2026-01-14T11:43:05Z",
+          "updated_utc": "2026-01-14T11:43:05Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.18710v2",
+          "base_id": "2610.18710",
+          "title": "Evidence for Distinct One-Off and Repeating Subpopulations in CHIME/FRB Catalog 2",
+          "first_author": "Sloane Sirota",
+          "published_utc": "2026-10-13T16:54:53Z",
+          "updated_utc": "2026-12-13T19:39:41Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2506.19006v1",
+          "base_id": "2506.19006",
+          "title": "FRB 20250316A: A Brilliant and Nearby One-Off Fast Radio Burst Localized to 13 parsec Precision",
+          "first_author": "The CHIME/FRB Collaboration",
+          "published_utc": "2025-06-23T18:03:38Z",
+          "updated_utc": "2025-06-23T18:03:38Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2504.07449v2",
+          "base_id": "2504.07449",
+          "title": "Polarization Angle Orthogonal Jumps in Fast Radio Bursts",
+          "first_author": "Yuanhong Qu",
+          "published_utc": "2025-04-10T04:48:50Z",
+          "updated_utc": "2025-12-02T16:45:28Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2606.25035v2",
+          "base_id": "2606.25035",
+          "title": "The kinetic-energy bottleneck in Fast Radio Burst models",
+          "first_author": "Paz Beniamini",
+          "published_utc": "2026-06-23T18:00:08Z",
+          "updated_utc": "2026-11-09T17:39:18Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "在非泊松等待时间、曝光不均和灵敏度变化下，给出单种群与混合种群可辨识的条件。",
+      "attack_feasibility_theory_public_data": "HIGH_THEORY_OR_PUBLIC_DATA — 优先做统计预研。有限曝光限制低率尾部区分。目录公开，等待时间和检测效率仍需联合验证。",
+      "zero_hype_caveat_zh": "模型比较的偏好尚未证明物理上存在绝对不重复的源类。有限曝光的未检出只能约束重复率。",
+      "v1_source_id": "M2-04",
+      "non_arxiv_refs": [
+        "NONARXIV-CHIME-CAT2-WEB"
+      ],
+      "cross_dependencies": [
+        "M2-09",
+        "M2-11"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 4,
+        "single_gpu": 5,
+        "falsifiability": 4,
+        "novelty_headroom": 4,
+        "raw_score_25": 21
+      },
+      "high_exec_spec": {
+        "deliverable": "比较含零点概率质量与仅含低率尾部的模型，推导泊松与聚类等待时间下的辨识边界并做留出预测。",
+        "public_data": "CHIME 第二目录及曝光图。按源和爆发分组，核实多分量记录。",
+        "competitors": "2601.09399v1、2610.18710v2 的八模型及单源限制 2506.19006v1。",
+        "failure_criterion": "若连续模型可在曝光误差内逼近全部可观测分布且留出预测无区分力，仅报告上限和追加曝光需求。"
+      },
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "优先做统计预研",
+      "score_reason": "有限曝光限制低率尾部区分。目录公开，等待时间和检测效率仍需联合验证。"
+    },
+    {
+      "problem_id": "M2-05",
+      "title_en": "Sources and composition of ultra-high-energy cosmic rays",
+      "title_zh": "超高能宇宙线的源区与核成分",
+      "domain_en": "High-Energy Astroparticle Physics & Extreme Accelerators",
+      "domain_zh": "高能天体粒子物理与极端加速器",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Jointly infer arrival directions, nuclear composition, and air-shower response of ultrahigh-energy cosmic rays to constrain extreme accelerators.",
+      "precise_statement_zh": "联合回溯超高能宇宙线方向、核成分和大气簇射响应，约束极端粒子加速源。",
+      "why_millennium_grade_zh": "单事例的巨大能量将天体加速极限与超高能强子相互作用联系起来。",
+      "latest_2024_2026_progress_zh": "2311.14231v1 报告 Amaterasu 事件。2312.13273v2 的溯源区和最大距离依赖核种、能量及银河磁场假设。2611.14038v2 分析固定刚度下的源区成分需求。2612.36949v1 指出新强子模型仍未消除模拟地面信号亏损，Xmax 绝对标尺继续主导成分系统误差。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2311.14231v1",
+          "base_id": "2311.14231",
+          "title": "An extremely energetic cosmic ray observed by a surface detector array",
+          "first_author": " Telescope Array Collaboration",
+          "published_utc": "2023-11-24T00:00:00Z",
+          "updated_utc": "2023-11-24T00:00:00Z",
+          "year": 2023,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2312.13273v2",
+          "base_id": "2312.13273",
+          "title": "Where Did the Amaterasu Particle Come From?",
+          "first_author": "Michael Unger",
+          "published_utc": "2023-12-20T18:52:53Z",
+          "updated_utc": "2024-02-07T11:01:43Z",
+          "year": 2023,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.14038v2",
+          "base_id": "2611.14038",
+          "title": "Ultra-high-energy cosmic rays require metal-rich sources",
+          "first_author": "E. Podlesnyi",
+          "published_utc": "2026-11-10T13:05:49Z",
+          "updated_utc": "2026-11-16T15:48:08Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.36949v1",
+          "base_id": "2612.36949",
+          "title": "Measurements of Ultra-high-energy Cosmic-ray Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling",
+          "first_author": "Jakub Vícha",
+          "published_utc": "2026-12-22T12:47:33Z",
+          "updated_utc": "2026-12-22T12:47:33Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2406.03174v2",
+          "base_id": "2406.03174",
+          "title": "The Amaterasu particle: constraining the superheavy dark matter origin of UHECRs",
+          "first_author": "Prantik Sarmah",
+          "published_utc": "2024-06-05T12:06:06Z",
+          "updated_utc": "2025-04-17T12:06:32Z",
+          "year": 2024,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "缺少逐事例可靠核荷数、三维磁场和源区成分的联合约束，方向回溯仍有宽广不确定区。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。缺少逐事例可靠核荷数、三维磁场和源区成分的联合约束，方向回溯仍有宽广不确定区。",
+      "zero_hype_caveat_zh": "局域空洞来向不能单独证明新物理或排除邻近暂现源。溯源距离和天区面积必须连同核种、能标及磁场模型报告。",
+      "v1_source_id": "M2-05",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-06",
+        "M3-02",
+        "M3-05"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 2,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 13
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。缺少逐事例可靠核荷数、三维磁场和源区成分的联合约束，方向回溯仍有宽广不确定区。"
+    },
+    {
+      "problem_id": "M2-06",
+      "title_en": "The origin of ultrahigh-energy neutrinos and KM3-230213A",
+      "title_zh": "超高能中微子起源与 KM3-230213A",
+      "domain_en": "Ultra-High-Energy Neutrino Astrophysics & Multi-Messenger Physics",
+      "domain_zh": "超高能中微子天体物理与多信使物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Distinguish the inferred energy of KM3-230213A, the joint ultrahigh-energy diffuse-flux test and lower-energy directional searches when comparing source populations.",
+      "precise_statement_zh": "区分 KM3-230213A 的单事例能量推断、超高能漫射通量检验及同方向较低能段搜索，约束可能的源种群。",
+      "why_millennium_grade_zh": "单事例的能谱、时间窗与曝光假设会改变源机制的似然。",
+      "latest_2024_2026_progress_zh": "KM3NeT 在 E⁻² 假设下给出入射能量模拟中位数约 220 PeV，中心 90% 范围 72 PeV–2.6 EeV。2502.01963v2 在包括 IceCube 12.6 年数据的联合曝光拟合中给出约 2.9σ。2609.10931v1 的 15 年档案定向搜索覆盖 GeV–PeV，三种档案时间假设及另一路实时搜索未给出显著对应信号。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2502.01963v2",
+          "base_id": "2502.01963",
+          "title": "Search for Extremely-High-Energy Neutrinos and First Constraints on the Ultrahigh-Energy Cosmic-Ray Proton Fraction with IceCube",
+          "first_author": " IceCube Collaboration",
+          "published_utc": "2025-02-04T03:22:05Z",
+          "updated_utc": "2025-07-09T06:09:04Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.10931v1",
+          "base_id": "2609.10931",
+          "title": "IceCube neutrino point-source searches in the direction of the KM3NeT ultra-high-energy event",
+          "first_author": "R. Abbasi",
+          "published_utc": "2026-09-10T00:36:30Z",
+          "updated_utc": "2026-09-10T00:36:30Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2502.08173v1",
+          "base_id": "2502.08173",
+          "title": "The ultra-high-energy event KM3-230213A within the global neutrino landscape",
+          "first_author": " KM3NeT Collaboration",
+          "published_utc": "2025-02-12T07:27:40Z",
+          "updated_utc": "2025-02-12T07:27:40Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2502.12986v1",
+          "base_id": "2502.12986",
+          "title": "KM3-230213A: An Ultra-High Energy Neutrino from a Year-Long Astrophysical Transient",
+          "first_author": "Andrii Neronov",
+          "published_utc": "2025-02-18T16:09:04Z",
+          "updated_utc": "2025-02-18T16:09:04Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2610.40053v1",
+          "base_id": "2610.40053",
+          "title": "KM3-230213A: The Highest-Energy Cosmic Neutrino",
+          "first_author": "Carla Distefano",
+          "published_utc": "2026-10-29T13:46:14Z",
+          "updated_utc": "2026-10-29T13:46:14Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需要分能区纳入有效面积、方向误差、背景与暂现窗口。定向分析底层数据须按原文说明申请。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需要分能区纳入有效面积、方向误差、背景与暂现窗口。定向分析底层数据须按原文说明申请。",
+      "zero_hype_caveat_zh": "低能段定向零结果不能与漫射检验合并报告统一显著性，单事例尚不足以确定宇宙生或其他起源。",
+      "v1_source_id": "M2-06",
+      "non_arxiv_refs": [
+        "NONARXIV-KM3NET-NATURE-2025"
+      ],
+      "cross_dependencies": [
+        "M2-05"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 2,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需要分能区纳入有效面积、方向误差、背景与暂现窗口。定向分析底层数据须按原文说明申请。"
+    },
+    {
+      "problem_id": "M2-07",
+      "title_en": "Early black hole seeds and mass inference for JWST little red dots",
+      "title_zh": "早期黑洞种子与 JWST 小红点的质量推断",
+      "domain_en": "High-Redshift Black Holes & Galaxy-BH Co-evolution",
+      "domain_zh": "高红移超大质量黑洞与星系协同演化",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Compare line profiles and continuum-based mass estimates on cross-matched sources with usable wavelength coverage. Separately test seed growth at z>10.",
+      "precise_statement_zh": "在逐对象匹配且波段可用的样本中比较黑洞质量估计，另行检验红移超过 10 的黑洞种子与早期增长模型。",
+      "why_millennium_grade_zh": "黑洞质量函数、包层辐射转移和样本选择共同决定种子质量推断。",
+      "latest_2024_2026_progress_zh": "2503.16595v4 用电子散射模型估计约 10⁵–10⁷ M☉。2609.09274v1 用 117 个对象的叠加连续谱拟合伪光球，估计约 10⁴–10⁵ M☉。2610.37564v1 在 7<z<9.5 从 21,770 条 PRISM 光谱筛出 20 个宽 Hβ 源，维里估计为 4.2×10⁶–2.1×10⁸ M☉。EMBER 2611.00195v1 将 CW-LRD-z10 的红移更新为 z_spec=10.361(+0.003/−0.002)，其物理分类仍待验证。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2503.16595v4",
+          "base_id": "2503.16595",
+          "title": "Little red dots as young supermassive black holes in dense ionized cocoons",
+          "first_author": "V. Rusakov",
+          "published_utc": "2025-03-20T18:00:00Z",
+          "updated_utc": "2026-02-02T21:44:10Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.09274v1",
+          "base_id": "2609.09274",
+          "title": "Overmassive No More: The Case for Little Red Dots Hosting Black Hole Seeds as Massive as Single Supermassive Stars",
+          "first_author": "Wendy Q. Sun",
+          "published_utc": "2026-09-08T18:00:01Z",
+          "updated_utc": "2026-09-08T18:00:01Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.37564v1",
+          "base_id": "2610.37564",
+          "title": "Little Red Dots with Broad H$β$ Lines Reveal the Black Hole Mass Function at 7<z<9.5",
+          "first_author": "Anthony J. Taylor",
+          "published_utc": "2026-10-27T17:10:04Z",
+          "updated_utc": "2026-10-27T17:10:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.00195v1",
+          "base_id": "2611.00195",
+          "title": "EMBER: A Little Red Dot Candidate at $z_{\\rm spec}=10.36$ in the Seed Black Hole Era",
+          "first_author": "Takumi S. Tanaka",
+          "published_utc": "2026-10-30T18:00:01Z",
+          "updated_utc": "2026-10-30T18:00:01Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2508.00057v2",
+          "base_id": "2508.00057",
+          "title": "Discovery of a Little Red Dot candidate at $z\\gtrsim10$ in COSMOS-Web based on MIRI-NIRCam selection",
+          "first_author": "Takumi S. Tanaka",
+          "published_utc": "2025-07-31T18:00:01Z",
+          "updated_utc": "2025-10-21T01:41:42Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "先交叉匹配对象及光谱，验证信噪比、分辨率和响应函数。NIRSpec 标称 0.6–5.3 μm，在 z=10.361 时 Hβ、Hα 分别约 5.52、7.46 μm，须另选较低红移样本或补充其他仪器数据。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 先清点共同光谱。可用对象数、谱线覆盖和分辨率限制推断。连续谱与线翼已有竞争模型。",
+      "zero_hype_caveat_zh": "各研究的样本交集尚未量化，不能假定统计独立。伪光球连续谱估计与展宽法须分开。不同样本的质量范围不能解释成同一对象的偏差。",
+      "v1_source_id": "M2-07",
+      "non_arxiv_refs": [
+        "NONARXIV-JWST-NIRSPEC"
+      ],
+      "cross_dependencies": [
+        "M1-13",
+        "M4-02"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 3,
+        "single_gpu": 4,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": {
+        "deliverable": "建立交叉表，限定可测红移窗。对维里、散射与混合线型做注入恢复，独立检验伪光球连续谱。",
+        "public_data": "JADES、UNCOVER、RUBIES 的 JWST 光谱和仪器响应。单列需 MIRI 等补充数据的对象。",
+        "competitors": "2503.16595v4、2609.09274v1、2610.37564v1、2611.00195v1。",
+        "failure_criterion": "若缺乏共同样本或交换合理先验即可逆转排序，暂缓质量判决。"
+      },
+      "highlight_order": 5,
+      "track": "",
+      "priority_stage": "先清点共同光谱",
+      "score_reason": "可用对象数、谱线覆盖和分辨率限制推断。连续谱与线翼已有竞争模型。"
+    },
+    {
+      "problem_id": "M2-08",
+      "title_en": "Black hole jet launching, composition and radiation",
+      "title_zh": "黑洞喷流的启动机制、成分与辐射",
+      "domain_en": "Black Hole Magnetospheres & Relativistic Jets",
+      "domain_zh": "黑洞磁层与相对论喷流物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Separate the contributions of black-hole spin, disk winds, and magnetic flux to jet power while constraining jet plasma composition and base structure.",
+      "precise_statement_zh": "分离黑洞自旋、盘风与磁场对喷流功率的贡献，测量等离子体成分和喷流基部结构。",
+      "why_millennium_grade_zh": "喷流启动将强引力、磁流体和无碰撞等离子体过程连接到可观测尺度。",
+      "latest_2024_2026_progress_zh": "EHT 的 2509.24593v1 测得 M87* 不对称亮发射环直径 43.9±0.6 μas 并发现偏振形态多历元变化。2512.08970v1 在有限中间基线下拟合约 60 mJy 的延展高斯分量，将其视为喷流基部流量上限。2601.00394v2 仅在 MAD 模型族中边缘排斥极低自旋。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2509.24593v1",
+          "base_id": "2509.24593",
+          "title": "Horizon-scale variability of M87* from 2017--2021 EHT observations",
+          "first_author": " The Event Horizon Telescope Collaboration",
+          "published_utc": "2025-09-29T10:57:20Z",
+          "updated_utc": "2025-09-29T10:57:20Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2512.08970v1",
+          "base_id": "2512.08970",
+          "title": "Probing jet base emission of M87* with the 2021 Event Horizon Telescope observations",
+          "first_author": " Saurabh",
+          "published_utc": "2025-12-02T03:15:31Z",
+          "updated_utc": "2025-12-02T03:15:31Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2601.00394v2",
+          "base_id": "2601.00394",
+          "title": "Ring Asymmetry and Spin in M87*",
+          "first_author": "Vadim Bernshteyn",
+          "published_utc": "2026-01-01T17:15:06Z",
+          "updated_utc": "2026-04-01T18:03:10Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2109.15115v3",
+          "base_id": "2109.15115",
+          "title": "Black hole flares: ejection of accreted magnetic flux through 3D plasmoid-mediated reconnection",
+          "first_author": "Bart Ripperda",
+          "published_utc": "2021-09-30T13:30:08Z",
+          "updated_utc": "2022-02-07T00:28:27Z",
+          "year": 2021,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2606.05307v1",
+          "base_id": "2606.05307",
+          "title": "Constraining the jet base emission of M87* with past and future Event Horizon Telescope observations",
+          "first_author": "Noemi La Bella",
+          "published_utc": "2026-06-03T18:01:05Z",
+          "updated_utc": "2026-06-03T18:01:05Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "须联合偏振、基线覆盖、电子温度及成对粒子模型，区分内部磁场变化和外部法拉第屏。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。须联合偏振、基线覆盖、电子温度及成对粒子模型，区分内部磁场变化和外部法拉第屏。",
+      "zero_hype_caveat_zh": "亮发射环直径不能直接当作事件视界直径。约 60 mJy 的模型分量没有确定喷流基部形态，极低自旋限制依赖 MAD 先验。",
+      "v1_source_id": "M2-08",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-05",
+        "M3-07"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 3,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。须联合偏振、基线覆盖、电子温度及成对粒子模型，区分内部磁场变化和外部法拉第屏。"
+    },
+    {
+      "problem_id": "M2-09",
+      "title_en": "Coherent radio emission from pulsars and magnetars",
+      "title_zh": "脉冲星与磁星的相干射电辐射",
+      "domain_en": "Pulsar Magnetospheres & QED Plasma Electrodynamics",
+      "domain_zh": "脉冲星磁层与 QED 等离子体电动力学",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Connect local relativistic-plasma emission to global magnetospheric propagation to explain pulsar and magnetar radio spectra, polarization, and source regions.",
+      "precise_statement_zh": "从局域相对论等离子体辐射与全局磁层传播，解释脉冲星和磁星射电谱、偏振及源区差异。",
+      "why_millennium_grade_zh": "高亮温相干射电信号检验成对放电、波模生成与磁层传播。",
+      "latest_2024_2026_progress_zh": "2001.02236v2、2409.15409v1 分别研究极冠放电辐射及多维粒子模拟。2509.13419v2 采用间断伽辽金方法求解相对论 Vlasov 方程，提出磁星扭曲闭合磁通束内持续双流不稳定性。局域模拟结合全局模型解释延伸至约 100 GHz 的射电谱。2612.17835v1 的偏振样本提示多个发射区。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2001.02236v2",
+          "base_id": "2001.02236",
+          "title": "Origin of Pulsar Radio Emission",
+          "first_author": "Alexander Philippov",
+          "published_utc": "2020-01-07T19:00:02Z",
+          "updated_utc": "2020-06-25T18:05:42Z",
+          "year": 2020,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2409.15409v1",
+          "base_id": "2409.15409",
+          "title": "Coherence of Multi-Dimensional Pair Production Discharges in Polar Caps of Pulsars",
+          "first_author": "Alexander Chernoglazov",
+          "published_utc": "2024-09-23T18:00:00Z",
+          "updated_utc": "2024-09-23T18:00:00Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2509.13419v2",
+          "base_id": "2509.13419",
+          "title": "Origin of Pulsed Radio Emission from Magnetars",
+          "first_author": "Shuzhe Zeng",
+          "published_utc": "2025-09-16T18:00:21Z",
+          "updated_utc": "2025-12-16T22:54:22Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.17835v1",
+          "base_id": "2612.17835",
+          "title": "Two distinct mechanisms for radio pulsar emission: observational evidence from Murriyang and MeerKAT",
+          "first_author": "Małgorzata Curyło",
+          "published_utc": "2026-12-11T01:24:55Z",
+          "updated_utc": "2026-12-11T01:24:55Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.21920v1",
+          "base_id": "2608.21920",
+          "title": "Pair Discharges and Radio Emission from Pulsar Magnetospheres",
+          "first_author": "Joonas Nättilä",
+          "published_utc": "2026-08-22T11:21:16Z",
+          "updated_utc": "2026-08-22T11:21:16Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需在真实尺度分离下共同预测普通脉冲星与射电磁星的波模、频谱和偏振。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需在真实尺度分离下共同预测普通脉冲星与射电磁星的波模、频谱和偏振。",
+      "zero_hype_caveat_zh": "2509.13419v2 是 Vlasov 数值计算，不能称为 PIC。其对象是特定磁星磁通束，不能直接推广到全部普通脉冲星。",
+      "v1_source_id": "M2-09",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-04",
+        "M2-11"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 2,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需在真实尺度分离下共同预测普通脉冲星与射电磁星的波模、频谱和偏振。"
+    },
+    {
+      "problem_id": "M2-10",
+      "title_en": "Neutron star glitches and superfluid vortex dynamics",
+      "title_zh": "中子星自转突变与超流涡旋动力学",
+      "domain_en": "Neutron Star Interiors & Macroscopic Quantum Hydrodynamics",
+      "domain_zh": "中子星内部物理与宏观量子流体力学",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Link pinning, unpinning, and angular-momentum transfer of neutron-star superfluid vortices to glitch amplitudes, rise times, and recoveries.",
+      "precise_statement_zh": "连接中子星超流涡旋的钉扎、解钉与角动量传输，解释自转突变幅度、上升和恢复时标。",
+      "why_millennium_grade_zh": "自转突变为致密星内部超流的非平衡动力学提供观测窗口。",
+      "latest_2024_2026_progress_zh": "2406.09219v1 对 35 颗脉冲星的 157 次大突变进行贝叶斯计时分析。2607.20398v1 用 Barnes–Hut 近似计算至 10⁵ 根涡旋，研究非均匀钉扎与陷阱。2610.04481v1 和 2612.02115v1 提供不同的二维雪崩与连续介质模型。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2406.09219v1",
+          "base_id": "2406.09219",
+          "title": "Measuring glitch recoveries and braking indices with Bayesian model selection",
+          "first_author": "Yang Liu",
+          "published_utc": "2024-06-13T15:20:04Z",
+          "updated_utc": "2024-06-13T15:20:04Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2607.20398v1",
+          "base_id": "2607.20398",
+          "title": "Pulsar glitches in the presence of vortex traps",
+          "first_author": "Anantharaman Sekharipuram Viswanathan",
+          "published_utc": "2026-07-22T17:34:53Z",
+          "updated_utc": "2026-07-22T17:34:53Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.04481v1",
+          "base_id": "2610.04481",
+          "title": "A Vortex Avalanche Model for Pulsar Glitches",
+          "first_author": "M. Ali Alpar",
+          "published_utc": "2026-10-03T12:32:24Z",
+          "updated_utc": "2026-10-03T12:32:24Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.02115v1",
+          "base_id": "2612.02115",
+          "title": "Superfluid hydrodynamic model for glitches in neutron star crusts",
+          "first_author": "Charlie Perkins",
+          "published_utc": "2026-12-01T16:02:38Z",
+          "updated_utc": "2026-12-01T16:02:38Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2407.18810v2",
+          "base_id": "2407.18810",
+          "title": "Superfluid Spin-up: 3D Simulations of Post-Glitch Dynamics in Neutron Star Cores",
+          "first_author": "J. R. Fuentes",
+          "published_utc": "2024-07-26T15:20:39Z",
+          "updated_utc": "2024-09-04T18:14:04Z",
+          "year": 2024,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需量化小规模涡旋模型向真实星体的尺度外推，以及壳层、外核和磁通管的角动量分配。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需量化小规模涡旋模型向真实星体的尺度外推，以及壳层、外核和磁通管的角动量分配。",
+      "zero_hype_caveat_zh": "10⁵ 只是 2607.20398v1 这项模拟的规模，不能称为全领域上限。已再现部分统计特征并不等于预测特定突变的发生时间。",
+      "v1_source_id": "M2-10",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-01"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 3,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 4,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需量化小规模涡旋模型向真实星体的尺度外推，以及壳层、外核和磁通管的角动量分配。"
+    },
+    {
+      "problem_id": "M2-11",
+      "title_en": "Magnetar polarization and vacuum birefringence",
+      "title_zh": "磁星强场偏振与真空双折射",
+      "domain_en": "Magnetars & Strong-Field Quantum Electrodynamics",
+      "domain_zh": "磁星与强场量子电动力学",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Use phase- and energy-resolved polarization with surface and magnetospheric models to test vacuum birefringence in strong magnetic fields and study giant-flare triggering.",
+      "precise_statement_zh": "结合相位与能量分辨偏振、表面和磁层模型，检验强磁场真空双折射并研究磁星巨耀斑触发。",
+      "why_millennium_grade_zh": "10¹⁴–10¹⁵ G 约为临界磁场 4.4×10¹³ G 的 2.3–23 倍。辐射转移、表面状态与磁场几何均会影响测得的偏振。",
+      "latest_2024_2026_progress_zh": "对 1E 1547.0−5408，2509.19446v5 报告 2 keV 相位平均偏振约 65%，特定相位 2–3 keV 接近 80%。2601.15452v3 对同次 IXPE 数据得 2–6 keV 综合偏振 47.7±2.9%，小热点几何模型使磁层真空双折射解释不唯一，并讨论大气真空共振的可能贡献。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2509.19446v5",
+          "base_id": "2509.19446",
+          "title": "Vacuum birefringence and the polarized X-ray emission from a radio magnetar",
+          "first_author": "Rachael E. Stewart",
+          "published_utc": "2025-09-23T18:01:21Z",
+          "updated_utc": "2026-08-17T21:41:09Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2601.15452v3",
+          "base_id": "2601.15452",
+          "title": "The long quest for vacuum birefringence in magnetars: 1E 1547.0-5408 and the elusive smoking gun",
+          "first_author": "Roberto Taverna",
+          "published_utc": "2026-01-21T20:35:49Z",
+          "updated_utc": "2026-04-06T21:24:31Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2605.02541v3",
+          "base_id": "2605.02541",
+          "title": "Detectability of Magnetar-Induced Vacuum Birefringence with IXPE and eXTP",
+          "first_author": "Fayez Abu-Ajamieh",
+          "published_utc": "2026-05-04T12:45:13Z",
+          "updated_utc": "2026-10-30T19:42:28Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2610.33865v2",
+          "base_id": "2610.33865",
+          "title": "Magnetoelastic avalanches in magnetar crusts with plastic islands",
+          "first_author": "Arthur G. Suvorov",
+          "published_utc": "2026-10-24T19:19:31Z",
+          "updated_utc": "2026-12-28T05:35:08Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "应在共同的相位、能段及仪器响应下比较磁化大气、小热点和磁层传播模型，并对耀斑动力学另设检验。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。应在共同的相位、能段及仪器响应下比较磁化大气、小热点和磁层传播模型，并对耀斑动力学另设检验。",
+      "zero_hype_caveat_zh": "不同能段和相位的偏振值不能互相抵消。90 度角翻转或硬 X 射线偏振只是可能的判别观测，并非验证真空双折射的唯一必要条件。",
+      "v1_source_id": "M2-11",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-03",
+        "M2-04",
+        "M2-09"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 3,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。应在共同的相位、能段及仪器响应下比较磁化大气、小热点和磁层传播模型，并对耀斑动力学另设检验。"
+    },
+    {
+      "problem_id": "M2-12",
+      "title_en": "Type Ia supernova progenitors and thermonuclear detonations",
+      "title_zh": "Ia 型超新星前身双星渠道与热核爆轰机制",
+      "domain_en": "Thermonuclear Supernovae & Standardizable Candles",
+      "domain_zh": "热核超新星与宇宙学标准烛光物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Estimate Type Ia supernova progenitor and detonation-channel fractions and their redshift-dependent effects on standardized luminosities.",
+      "precise_statement_zh": "测定 Ia 型超新星前身渠道及爆轰机制的比例，评估种群演化对标准化光度的影响。",
+      "why_millennium_grade_zh": "前身多样性同时影响铁族元素产额与宇宙学距离标定。",
+      "latest_2024_2026_progress_zh": "2412.01766v1 综述多前身渠道。2401.08011v2 与 2507.05000v2 给出双白矮星爆轰模型及星云期谱线的条件检验。2612.19241v1 用 119 条峰值附近光谱识别经验类别 NV1、NV2，二者宿主环境和光变下降率不同，作者提出可能的两条演化序列。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2412.01766v1",
+          "base_id": "2412.01766",
+          "title": "Type Ia supernova progenitors: a contemporary view of a long-standing puzzle",
+          "first_author": "Ashley J. Ruiter",
+          "published_utc": "2024-12-02T18:05:07Z",
+          "updated_utc": "2024-12-02T18:05:07Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2401.08011v2",
+          "base_id": "2401.08011",
+          "title": "Type Ia Supernovae Can Arise from the Detonations of Both Stars in a Double Degenerate Binary",
+          "first_author": "Samuel J. Boos",
+          "published_utc": "2024-01-15T23:38:26Z",
+          "updated_utc": "2024-07-08T18:25:21Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2507.05000v2",
+          "base_id": "2507.05000",
+          "title": "Multidimensional Nebular-Phase Calculations of Dynamically-Driven Double-Degenerate Double-Detonation Models for Type Ia Supernovae",
+          "first_author": "J. M. Pollin",
+          "published_utc": "2025-07-07T13:37:25Z",
+          "updated_utc": "2026-04-16T05:23:04Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.19241v1",
+          "base_id": "2612.19241",
+          "title": "Identifying Two Branches behind Type Ia Supernovae with Unsupervised Machine Learning",
+          "first_author": "Kohki Uno",
+          "published_utc": "2026-12-11T19:00:00Z",
+          "updated_utc": "2026-12-11T19:00:00Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.10451v2",
+          "base_id": "2608.10451",
+          "title": "JWST Spectroscopy of Type Ia Supernova 2025rbs from Maximum Light to the Nebular Phase",
+          "first_author": "Lindsey A. Kwok",
+          "published_utc": "2026-08-11T04:05:56Z",
+          "updated_utc": "2026-11-19T03:24:39Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "须将经验光谱分支与前身星的直接诊断、三维爆轰及非局域热动平衡辐射转移联合检验。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。须将经验光谱分支与前身星的直接诊断、三维爆轰及非局域热动平衡辐射转移联合检验。",
+      "zero_hype_caveat_zh": "NV1/NV2 是观测聚类，作者将两条序列联系单简并或双简并的说法仍属推测，不能据此确定各前身渠道比例。",
+      "v1_source_id": "M2-12",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-01b",
+        "M1-02"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 4,
+        "single_gpu": 2,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 16
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。须将经验光谱分支与前身星的直接诊断、三维爆轰及非局域热动平衡辐射转移联合检验。"
+    },
+    {
+      "problem_id": "M2-13",
+      "title_en": "Binary black hole formation, the pair-instability mass gap and single-event sensitivity",
+      "title_zh": "双黑洞形成渠道、质量空隙与单事例敏感性",
+      "domain_en": "Gravitational-Wave Astrophysics & Black Hole Populations",
+      "domain_zh": "引力波天体物理与黑洞种群演化",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Infer binary formation channels and pair-instability mass-gap occupancy under explicit selection. Separate evidence for rapidly spinning secondaries from the hierarchical merger fraction.",
+      "precise_statement_zh": "在明确选择函数下估计双黑洞形成渠道及质量空隙，区分高自旋次级黑洞证据与等级并合的总体发生率。",
+      "why_millennium_grade_zh": "质量与自旋分布同时依赖恒星演化、动态俘获、探测阈值及波形系统差。",
+      "latest_2024_2026_progress_zh": "GWTC-6.0 目录 2612.23563v1 按 p_astro≥0.5 累计 490 个候选，新增 100 个。种群分析 2612.23189v1 以 FAR<0.25/年选 303 例，含 298 个双黑洞、2 个最可能双中子星和 3 个最可能中子星–黑洞。Wang 2612.23941v1 §III.3 使用 GWTC-5.0 中 FAR<1/年的 259 个双黑洞。高自旋次级模型 A、B 相对基准的贝叶斯因子约为 7、16，剔除 GW231123 后两者均为 1/3<ℬ<1。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2612.23563v1",
+          "base_id": "2612.23563",
+          "title": "GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+          "first_author": " The LIGO Scientific Collaboration",
+          "published_utc": "2026-12-15T01:54:18Z",
+          "updated_utc": "2026-12-15T01:54:18Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.23189v1",
+          "base_id": "2612.23189",
+          "title": "GWTC-6.0: Population Properties of Merging Compact Binaries",
+          "first_author": " The LIGO Scientific Collaboration",
+          "published_utc": "2026-12-14T19:07:25Z",
+          "updated_utc": "2026-12-14T19:07:25Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.23941v1",
+          "base_id": "2612.23941",
+          "title": "Is the Simplest Hierarchical Scenario Sufficient? A Test with GWTC-5.0",
+          "first_author": "Yuan-Zhu Wang",
+          "published_utc": "2026-12-15T07:42:42Z",
+          "updated_utc": "2026-12-15T07:42:42Z",
+          "year": 2026,
+          "role": "GWTC-5.0 的 259 例双黑洞留一检验"
+        },
+        {
+          "arxiv_id": "2507.08219v3",
+          "base_id": "2507.08219",
+          "title": "GW231123: a Binary Black Hole Merger with Total Mass 190-265 $M_{\\odot}$",
+          "first_author": " The LIGO Scientific Collaboration",
+          "published_utc": "2025-07-10T23:52:46Z",
+          "updated_utc": "2025-11-10T18:47:56Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2605.27225v3",
+          "base_id": "2605.27225",
+          "title": "GWTC-5.0: Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave Transient Catalog",
+          "first_author": " The LIGO Scientific Collaboration",
+          "published_utc": "2026-05-26T16:09:49Z",
+          "updated_utc": "2026-06-23T16:50:16Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "在 GWTC-6.0 上以统一波形、选择效应和族群先验重做留一检验，识别高质量事件、进动与偏心率的混淆。",
+      "attack_feasibility_theory_public_data": "HIGH_THEORY_OR_PUBLIC_DATA — 与 N2 共享自旋种群及选择效应，重用数据不计作独立项目。",
+      "zero_hype_caveat_zh": "旧样本的模型证据不能标为 GWTC-6.0 的复算结果，也不代表等级并合相对全部其他渠道的赔率。",
+      "v1_source_id": "M2-13",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M1-13",
+        "M2-07"
+      ],
+      "our_track_overlap": "N2 与本题共享自旋种群推断，区分超辐射和常规并合渠道。",
+      "overlaps_active_N1_N4": true,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 5,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 4,
+        "raw_score_25": 21
+      },
+      "high_exec_spec": {
+        "deliverable": "复现 GWTC-5.0 的留一分析，再单独估计 GWTC-6.0 的自旋与超辐射混淆。",
+        "public_data": "各版公开事件后验和可得的探测效率注入数据。分别登记样本及阈值。",
+        "competitors": "2612.23563v1、2612.23189v1 和 2612.23941v1。",
+        "failure_criterion": "若波形或单事例足以逆转证据，或缺少可比的选择函数，不报告跨版稳健性。"
+      },
+      "highlight_order": 6,
+      "track": "N2",
+      "priority_stage": "",
+      "score_reason": "与 N2 共享自旋种群及选择效应，重用数据不计作独立项目。"
+    },
+    {
+      "problem_id": "M3-01a",
+      "title_en": "Global regularity and breakdown claims for three-dimensional incompressible Navier–Stokes",
+      "title_zh": "三维不可压 Navier–Stokes 方程的整体光滑性与爆破声明",
+      "domain_en": "Mathematical Fluid Dynamics, Nonlinear PDEs & MHD Turbulence",
+      "domain_zh": "数学流体力学、非线性偏微分方程与磁流体湍流",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "For each viscosity ν>0, prove global smooth existence for all admissible divergence-free data with zero forcing on R³ (A) or the torus (B), or exhibit admissible data and forcing precluding such a solution on R³ (C) or the torus (D).",
+      "precise_statement_zh": "对任意 ν>0，在三维全空间或周期域研究不可压 Navier–Stokes 方程。A、B 要求对每个合格无散初值在零外力下整体光滑存在。C、D 分别要求给出一组合格初值和允许的外力，使相应整体解不存在。",
+      "why_millennium_grade_zh": "四条路径任一成立即可回答官方问题。零外力也是允许的外力，数值证书取决于具体证明路线。",
+      "latest_2024_2026_progress_zh": "截至 2026-12-31，Clay 题目页为 Active，12 月公告没有作出授奖裁决。9 月 8 日 OpenAI 公布有外力路线。2610.08144v1 讨论中间引理的语义差异，2611.41379v1 与 2612.23519v1 分别研究光滑及 Gevrey 外力。11 月 20 日 Alpöge 与 Buckmaster 声称，对每个 ν>0，存在光滑紧支撑无散初值使全空间无整体光滑且能量有界的解，另存在光滑周期无散初值使整体光滑周期速度解不存在。两项声明均取零外力。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2610.08144v1",
+          "base_id": "2610.08144",
+          "title": "Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs",
+          "first_author": "Alexander Bastounis",
+          "published_utc": "2026-10-06T10:58:01Z",
+          "updated_utc": "2026-10-06T10:58:01Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.41379v1",
+          "base_id": "2611.41379",
+          "title": "A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing",
+          "first_author": "Zhen Lei",
+          "published_utc": "2026-11-30T15:18:33Z",
+          "updated_utc": "2026-11-30T15:18:33Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.23519v1",
+          "base_id": "2612.23519",
+          "title": "Finite-time Blowup of Navier-Stokes with Gevrey Forcing",
+          "first_author": "Zhen Lei",
+          "published_utc": "2026-12-15T01:05:52Z",
+          "updated_utc": "2026-12-15T01:05:52Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.23868v1",
+          "base_id": "2609.23868",
+          "title": "The Positive Defect Problem: Target and Admissibility Criteria for a Programmatic Search for Unforced Navier-Stokes Blowup",
+          "first_author": "Jarret Petrillo",
+          "published_utc": "2026-09-20T21:00:20Z",
+          "updated_utc": "2026-09-20T21:00:20Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "该公开仓库没有随附 Appendix B 的实际数值证书及 128 位 Arb/FLINT 区间计算。作者说明最后补丁在打包时未重建。需核对最终版本、具体证书满足条件的证明及独立重建结果。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。该公开仓库没有随附 Appendix B 的实际数值证书及 128 位 Arb/FLINT 区间计算。作者说明最后补丁在打包时未重建。需核对最终版本、具体证书满足条件的证明及独立重建结果。",
+      "zero_hype_caveat_zh": "零初值、零外力有平凡整体解。必须保留存在量词。2609.23868v1 的正缺陷充分条件不能倒用。作者声明、条件定理、独立复验和 Clay 裁定分别记录。",
+      "v1_source_id": "M3-01",
+      "non_arxiv_refs": [
+        "NONARXIV-CLAY-NS-STATUS",
+        "NONARXIV-CLAY-DEC-UPDATE",
+        "NONARXIV-OPENAI-NS-2026",
+        "NONARXIV-BUCKMASTER-NS-REPO",
+        "NONARXIV-BUCKMASTER-LEAN-README",
+        "NONARXIV-CLAY-FEFFERMAN"
+      ],
+      "cross_dependencies": [
+        "M3-01b"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 1,
+        "falsifiability": 3,
+        "novelty_headroom": 1,
+        "raw_score_25": 11
+      },
+      "high_exec_spec": null,
+      "highlight_order": 1,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。该公开仓库没有随附 Appendix B 的实际数值证书及 128 位 Arb/FLINT 区间计算。作者说明最后补丁在打包时未重建。需核对最终版本、具体证书满足条件的证明及独立重建结果。"
+    },
+    {
+      "problem_id": "M3-01b",
+      "title_en": "Euler and MHD singularities, turbulent dissipation and intermittency",
+      "title_zh": "Euler 与磁流体奇点、湍流耗散及间歇性",
+      "domain_en": "Mathematical Fluid Dynamics, Nonlinear PDEs & MHD Turbulence",
+      "domain_zh": "数学流体力学、非线性偏微分方程与磁流体湍流",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "Check singularity constructions for periodic Euler and ideal MHD separately. Determine regularity for dissipative MHD and the conditions for anomalous dissipation and intermittency at high Reynolds number.",
+      "precise_statement_zh": "分别检验周期 Euler、无扩散理想磁流体的奇点构造，研究耗散磁流体正则性及高雷诺数湍流的反常耗散与间歇性。",
+      "why_millennium_grade_zh": "涡度、电流密度与总能量控制不同尺度的正则性。",
+      "latest_2024_2026_progress_zh": "2509.14185v1 给出多孔介质流与有边界 Euler 的数值奇点候选。2611.26772v2 声称构造速度有界而涡度爆破的周期 Euler 解。2612.33520v1 报告轴对称理想 MHD 中轴向电流在离轴物质圆附近发散，同时对每个 0<α<1，速度 u 和磁场 B 均保持在 H¹∩C^α。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2509.14185v1",
+          "base_id": "2509.14185",
+          "title": "Discovery of Unstable Singularities",
+          "first_author": "Yongji Wang",
+          "published_utc": "2025-09-17T17:18:10Z",
+          "updated_utc": "2025-09-17T17:18:10Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.26772v2",
+          "base_id": "2611.26772",
+          "title": "Finite-Time Singularity Formation for the Three-Dimensional Euler Equations",
+          "first_author": "Levent Alpöge",
+          "published_utc": "2026-11-19T20:08:10Z",
+          "updated_utc": "2026-12-30T00:30:08Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.33520v1",
+          "base_id": "2612.33520",
+          "title": "Finite-time blowup for 3D ideal magnetohydrodynamics system",
+          "first_author": "Mimi Dai",
+          "published_utc": "2026-12-20T17:51:04Z",
+          "updated_utc": "2026-12-20T17:51:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "分别复核构造的初值、延拓判据与奇点位置。有限黏性或电阻率情形及惯性区统计指数需要独立论证。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。分别复核构造的初值、延拓判据与奇点位置。有限黏性或电阻率情形及惯性区统计指数需要独立论证。",
+      "zero_hype_caveat_zh": "导数发散可与能量有界共存。理想方程的结论不自动迁移到耗散方程。",
+      "v1_source_id": "M3-01",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-01a",
+        "M3-10",
+        "M3-12"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 2,
+        "raw_score_25": 13
+      },
+      "high_exec_spec": null,
+      "highlight_order": 2,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。分别复核构造的初值、延拓判据与奇点位置。有限黏性或电阻率情形及惯性区统计指数需要独立论证。"
+    },
+    {
+      "problem_id": "M3-02",
+      "title_en": "Generation and transport of magnetic fields in cosmic voids",
+      "title_zh": "宇宙空洞磁场的起源与输运",
+      "domain_en": "Cosmic Magnetism, Relativistic Plasma Astrophysics & MHD Dynamo Theory",
+      "domain_zh": "宇宙磁学、相对论等离子体天体物理与磁流体发电机理论",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Distinguish primordial magnetic fields from galactic transport and plasma cooling in blazar cascade constraints, then determine the saturation of astrophysical dynamos at high magnetic Reynolds number.",
+      "precise_statement_zh": "区分原初磁场、星系磁场扩散与耀变体对束冷却效应，并确定高磁雷诺数发电机何时饱和。",
+      "why_millennium_grade_zh": "空洞磁化的来源关系到早期宇宙机制和后期星系反馈，发电机饱和则决定天体内部磁能分配。",
+      "latest_2024_2026_progress_zh": "级联模拟 2604.08375v2 得到模型依赖的空洞磁场下限约 2.7×10⁻¹⁷ G。相干长度低于约 0.20 Mpc 时，该下限按相干长度的负二分之一次幂缩放。2507.02423v1 研究对束等离子体冷却。星系磁场扩散模型 2611.35097v1 在其假定扩散率范围内可以磁化空洞，与 2510.26918v1 的传播阻滞结果构成竞争解释。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2604.08375v2",
+          "base_id": "2604.08375",
+          "title": "The impact of plasma instability cooling on intergalactic magnetic field constraints in GeV cascades for optimized instability cooling parameters",
+          "first_author": "Suman Dey",
+          "published_utc": "2026-04-09T15:38:02Z",
+          "updated_utc": "2026-06-30T12:29:02Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2507.02423v1",
+          "base_id": "2507.02423",
+          "title": "MeV cosmic-ray electrons modify the TeV pair-beam plasma instability",
+          "first_author": "Mahmoud Alawashra",
+          "published_utc": "2025-07-03T08:31:50Z",
+          "updated_utc": "2025-07-03T08:31:50Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.35097v1",
+          "base_id": "2611.35097",
+          "title": "How far do galactic magnetic fields diffuse into cosmic voids?",
+          "first_author": "Deepen Lark",
+          "published_utc": "2026-11-25T19:00:04Z",
+          "updated_utc": "2026-11-25T19:00:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2510.26918v1",
+          "base_id": "2510.26918",
+          "title": "Can galactic magnetic fields diffuse into the voids?",
+          "first_author": "Oindrila Ghosh",
+          "published_utc": "2025-10-30T18:26:54Z",
+          "updated_utc": "2025-10-30T18:26:54Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2201.07757v2",
+          "base_id": "2201.07757",
+          "title": "Tearing instability and current-sheet disruption in the turbulent dynamo",
+          "first_author": "Alisa K. Galishnikova",
+          "published_utc": "2022-01-19T17:55:50Z",
+          "updated_utc": "2022-10-13T19:50:19Z",
+          "year": 2022,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需要同时约束耀变体本征谱、级联冷却率、磁场相干尺度与星系输出，并在弱碰撞条件下建立发电机饱和的可检验模型。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需要同时约束耀变体本征谱、级联冷却率、磁场相干尺度与星系输出，并在弱碰撞条件下建立发电机饱和的可检验模型。",
+      "zero_hype_caveat_zh": "磁场下限依赖级联模型和等离子体假设。即使确认空洞磁场，也不能仅据此认定其原初起源。",
+      "v1_source_id": "M3-02",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-05",
+        "M3-05"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 3,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 4,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需要同时约束耀变体本征谱、级联冷却率、磁场相干尺度与星系输出，并在弱碰撞条件下建立发电机饱和的可检验模型。"
+    },
+    {
+      "problem_id": "M3-03",
+      "title_en": "Coronal heating and solar wind acceleration",
+      "title_zh": "日冕加热与太阳风加速",
+      "domain_en": "Solar & Heliospheric Plasma Physics, MHD Waves & Reconnection",
+      "domain_zh": "太阳与日球层等离子体物理、磁流体波与磁重联",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Test coronal heating, solar-wind acceleration and preferential heavy-ion heating with a joint energy and momentum budget that includes transport and source-mapping uncertainty.",
+      "precise_statement_zh": "在同一套可检验能量预算中解释太阳日冕加热、高速太阳风加速和重离子选择性加热。",
+      "why_millennium_grade_zh": "从光球到日球层的热量与动量转移决定恒星风和磁活动的宏观演化。",
+      "latest_2024_2026_progress_zh": "Rivera 等 2409.00267v2 的一次 Parker Solar Probe 与 Solar Orbiter 联测显示波动耗散的重要性。Dakeyo 等 2605.01511v1 通过源区回溯识别 548 个各持续 30 分钟的双探测器对齐区间，测得所选样本的径向风速演化。它们是按相似源区筛选的观测区间，并非 548 个独立跟踪的同一等离子体团。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2409.00267v2",
+          "base_id": "2409.00267",
+          "title": "In situ observations of large amplitude Alfvén waves heating and accelerating the solar wind",
+          "first_author": "Yeimy J. Rivera",
+          "published_utc": "2024-08-30T21:45:48Z",
+          "updated_utc": "2024-09-05T15:48:21Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2605.01511v1",
+          "base_id": "2605.01511",
+          "title": "On the Radial Evolution of the Solar Wind : The Source Alignment Method Applied to Parker Solar Probe and Solar Orbiter Observations",
+          "first_author": "Jean-Baptiste Dakeyo",
+          "published_utc": "2026-05-02T16:05:34Z",
+          "updated_utc": "2026-05-02T16:05:34Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2602.03724v1",
+          "base_id": "2602.03724",
+          "title": "Generation and Expansion-Driven Growth of Switchbacks in the Outer Solar Corona and Solar Wind",
+          "first_author": "Nikos Sioulas",
+          "published_utc": "2026-02-03T16:44:52Z",
+          "updated_utc": "2026-02-03T16:44:52Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2604.16166v1",
+          "base_id": "2604.16166",
+          "title": "Magnetic switchback formation: a review of proposed mechanisms",
+          "first_author": "Peter F. Wyper",
+          "published_utc": "2026-04-17T15:35:33Z",
+          "updated_utc": "2026-04-17T15:35:33Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "对齐误差、热传导、横向输运和磁通管几何会改变能量残差。须分别处理低层闭合磁环与外流风区，并估计区间间相关性。",
+      "attack_feasibility_theory_public_data": "HIGH_THEORY_OR_PUBLIC_DATA — 先验证双探测器配对。原位数据公开，回溯误差、相关时间与热通量缺测限制可证伪性。",
+      "zero_hype_caveat_zh": "外日球层的区间统计不能推出全部恒星日冕加热机制。若误差吞没残差，现有数据不能裁决候选能量通道。",
+      "v1_source_id": "M3-03",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-04",
+        "M3-05",
+        "M3-12"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 18
+      },
+      "high_exec_spec": {
+        "deliverable": "按流束分组估计有效样本量，纳入热传导、截面变化和横向输运，检验能量与动量预算残差。",
+        "public_data": "PSP 的 FIELDS、SWEAP 与 Solar Orbiter 的 SOAR 档案。需质量标记与配对表。",
+        "competitors": "2409.00267v2 单次联测与 2605.01511v1 的回溯法。",
+        "failure_criterion": "若分组重采样和替代磁场回溯使残差符号不稳，或残差信噪比低于预设的 2，停止排除加热通道。"
+      },
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "先验证双探测器配对",
+      "score_reason": "原位数据公开，回溯误差、相关时间与热通量缺测限制可证伪性。"
+    },
+    {
+      "problem_id": "M3-04",
+      "title_en": "Stellar dynamos and the solar tachocline",
+      "title_zh": "恒星磁发电机与太阳差旋层",
+      "domain_en": "Solar & Stellar Interior MHD, Helioseismology & Rotating Convection",
+      "domain_zh": "太阳与恒星内部磁流体力学、日震学与旋转对流",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Determine whether stellar magnetic cycles originate primarily in near-surface shear, the tachocline or a coupled dynamo, using observables predicted by each mechanism.",
+      "precise_statement_zh": "检验太阳及恒星磁活动周期的主要发电机区域位于近表剪切层、深层差旋层，还是两者耦合。",
+      "why_millennium_grade_zh": "发电机位置决定活动周期、黑子迁移和恒星内部磁通储存的动力学解释。",
+      "latest_2024_2026_progress_zh": "Vasil 等 2404.07740v2 将低纬扭转振荡定位于太阳外层约 5%–10%，提出近表剪切层机制。Mandal 与 Kosovichev 的正式 Scientific Reports 论文 NONARXIV-MANDAL-SCIREP-2026 则报告支持深层差旋层附近发电机的日震学证据。2507.08256v1、2601.11943v3 和 2609.02211v1 提供相关对流及剪切研究。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2404.07740v2",
+          "base_id": "2404.07740",
+          "title": "The solar dynamo begins near the surface",
+          "first_author": "Geoffrey M Vasil",
+          "published_utc": "2024-04-11T13:38:01Z",
+          "updated_utc": "2024-04-13T11:20:22Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2507.08256v1",
+          "base_id": "2507.08256",
+          "title": "Dynamo Confinement of a Radiatively Spreading Solar Tachocline Revealed by Self-consistent Global Simulations",
+          "first_author": "Loren I. Matilsky",
+          "published_utc": "2025-07-11T02:00:07Z",
+          "updated_utc": "2025-07-11T02:00:07Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2601.11943v3",
+          "base_id": "2601.11943",
+          "title": "A Dynamo Confinement Scenario for the Solar Tachocline and its Implications for Spin-down in the Radiative Spreading Regime",
+          "first_author": "Loren I. Matilsky",
+          "published_utc": "2026-01-17T07:33:14Z",
+          "updated_utc": "2026-04-16T22:55:50Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.02211v1",
+          "base_id": "2609.02211",
+          "title": "The relationship between solar and stellar tachoclines, dynamos, and spin-down",
+          "first_author": "Loren I. Matilsky",
+          "published_utc": "2026-09-02T07:23:01Z",
+          "updated_utc": "2026-09-02T07:23:01Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2501.13169v2",
+          "base_id": "2501.13169",
+          "title": "Global Turbulent Solar Convection: a Numerical Path Investigating Key Force Balances in the context of the Convective Conundrum",
+          "first_author": "Quentin Noraz",
+          "published_utc": "2025-01-22T19:00:30Z",
+          "updated_utc": "2025-03-11T12:31:39Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "在统一的日震反演和磁活动指标上比较两类机制，量化转动反演核、空间分辨率和磁场输运的不确定性。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。在统一的日震反演和磁活动指标上比较两类机制，量化转动反演核、空间分辨率和磁场输运的不确定性。",
+      "zero_hype_caveat_zh": "近表扭转振荡的位置不等于发电机产生主磁通的位置，深层证据也未排除层间耦合。",
+      "v1_source_id": "M3-04",
+      "non_arxiv_refs": [
+        "NONARXIV-MANDAL-SCIREP-2026"
+      ],
+      "cross_dependencies": [
+        "M3-03",
+        "M3-11"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 4,
+        "single_gpu": 3,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。在统一的日震反演和磁活动指标上比较两类机制，量化转动反演核、空间分辨率和磁场输运的不确定性。"
+    },
+    {
+      "problem_id": "M3-05",
+      "title_en": "Fast magnetic reconnection and nonthermal particle acceleration",
+      "title_zh": "快速磁重联与非热粒子加速",
+      "domain_en": "Astrophysical Plasma Physics, Magnetic Reconnection & Kinetic Particle Acceleration",
+      "domain_zh": "天体等离子体物理、磁重联与动理学粒子加速",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "Determine reconnection rates, particle-injection efficiencies and nonthermal spectra across kinetic and macroscopic scales at large Lundquist number.",
+      "precise_statement_zh": "确定高伦德奎斯特数重联的速率、粒子注入效率及非热谱如何跨微观和宏观尺度闭合。",
+      "why_millennium_grade_zh": "磁重联把磁能转为粒子能量，是耀斑、喷流及高能暂现源中的关键过程。",
+      "latest_2024_2026_progress_zh": "2506.02101v2 综述相对论重联的动力学进展。French 等 2508.14886v3 在三维相对论正负电子对等离子体模拟中分析非热粒子注入及三维结构。2509.16849v1 在近日太阳风电流片研究次级重联结构。不同工作覆盖的引导场、组分及系统尺度并不相同。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2506.02101v2",
+          "base_id": "2506.02101",
+          "title": "Relativistic Magnetic Reconnection in Astrophysical Plasmas: A Powerful Mechanism of Nonthermal Emission",
+          "first_author": "Lorenzo Sironi",
+          "published_utc": "2025-06-02T18:00:00Z",
+          "updated_utc": "2025-07-16T07:03:15Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2508.14886v3",
+          "base_id": "2508.14886",
+          "title": "Particle injection in three-dimensional relativistic magnetic reconnection",
+          "first_author": "Omar French",
+          "published_utc": "2025-08-20T17:55:49Z",
+          "updated_utc": "2026-02-19T17:01:15Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2509.16849v1",
+          "base_id": "2509.16849",
+          "title": "Magnetic flux ropes within reconnection exhausts close to the centers of heliospheric current sheets near the Sun",
+          "first_author": "Dae-Young Lee",
+          "published_utc": "2025-09-21T00:38:28Z",
+          "updated_utc": "2025-09-21T00:38:28Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2504.03922v1",
+          "base_id": "2504.03922",
+          "title": "Particle acceleration by turbulent-driven magnetic reconnection and the production of gamma-rays and neutrinos in AGNs",
+          "first_author": "E. M. de Gouveia Dal Pino",
+          "published_utc": "2025-04-04T20:39:29Z",
+          "updated_utc": "2025-04-04T20:39:29Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2001.00868v1",
+          "base_id": "2001.00868",
+          "title": "3D Turbulent Reconnection: Theory, Tests and Astrophysical Implications",
+          "first_author": "Alex Lazarian",
+          "published_utc": "2020-01-03T16:01:08Z",
+          "updated_utc": "2020-01-03T16:01:08Z",
+          "year": 2020,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需要连接局部粒子注入与整体湍流、辐射反馈和逃逸，同时控制数值质量比、引导场强度及系统长度。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需要连接局部粒子注入与整体湍流、辐射反馈和逃逸，同时控制数值质量比、引导场强度及系统长度。",
+      "zero_hype_caveat_zh": "弱引导场正负电子对模拟的注入率不能直接当作强引导场电子离子等离子体的普适定律。",
+      "v1_source_id": "M3-05",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-05",
+        "M2-08",
+        "M3-03",
+        "M3-12"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 2,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 4,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需要连接局部粒子注入与整体湍流、辐射反馈和逃逸，同时控制数值质量比、引导场强度及系统长度。"
+    },
+    {
+      "problem_id": "M3-06",
+      "title_en": "The stellar initial mass function and star formation efficiency",
+      "title_zh": "恒星初始质量函数与成星效率",
+      "domain_en": "Star Formation, Supersonic Gravo-Turbulent MHD & Galaxy Evolution",
+      "domain_zh": "恒星形成、超音速引力-磁湍流与星系演化",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Explain low star-formation efficiency per free-fall time and the environmental dependence of the stellar initial mass function under turbulence, magnetic support and stellar feedback.",
+      "precise_statement_zh": "在磁化湍流和多通道恒星反馈下，解释低自由落体效率和初始质量函数的环境依赖。",
+      "why_millennium_grade_zh": "形成效率与质量函数决定星系辐射、化学增丰和超新星事件率。",
+      "latest_2024_2026_progress_zh": "2404.07301v2 综述湍流、引力、尘埃和反馈对初始质量函数的作用。2610.12729v1 使用特定 STARFORGE 分子云模拟及合成远红外观测，得到约 1%–3% 的自由落体效率，并揭示观测映射对分辨率和云演化阶段的敏感性。2410.00730v3 研究高红移紫外光度函数对变化质量函数的响应。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2404.07301v2",
+          "base_id": "2404.07301",
+          "title": "The Physical Origin of the Stellar Initial Mass Function",
+          "first_author": "Patrick Hennebelle",
+          "published_utc": "2024-04-10T18:49:54Z",
+          "updated_utc": "2024-04-14T14:59:57Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.12729v1",
+          "base_id": "2610.12729",
+          "title": "Bridging Theory and Observation: Synthetic Far-infrared Insights into Star Formation Efficiency",
+          "first_author": "Alexander Escamilla",
+          "published_utc": "2026-10-08T21:15:45Z",
+          "updated_utc": "2026-10-08T21:15:45Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2410.00730v3",
+          "base_id": "2410.00730",
+          "title": "Astraeus X: Indications of a top-heavy initial mass function in highly star-forming galaxies from JWST observations at z>10",
+          "first_author": "Anne Hutter",
+          "published_utc": "2024-10-01T14:17:44Z",
+          "updated_utc": "2024-12-20T12:45:18Z",
+          "year": 2024,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "建立能够同时预测云演化、原恒星反馈和质量函数的收敛模型，并用独立观测限制尘埃衰减与爆发式形成史。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。建立能够同时预测云演化、原恒星反馈和质量函数的收敛模型，并用独立观测限制尘埃衰减与爆发式形成史。",
+      "zero_hype_caveat_zh": "1%–3% 是指定模拟和合成观测结果，不能视为对全部云环境已证明的常数。",
+      "v1_source_id": "M3-06",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-01b",
+        "M3-08"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 3,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。建立能够同时预测云演化、原恒星反馈和质量函数的收敛模型，并用独立观测限制尘埃衰减与爆发式形成史。"
+    },
+    {
+      "problem_id": "M3-07",
+      "title_en": "Angular momentum transport in accretion disks and black hole coronae",
+      "title_zh": "吸积盘角动量输运与黑洞冕区",
+      "domain_en": "Accretion Disk MHD, Relativistic Plasma & High-Energy Black-Hole Astrophysics",
+      "domain_zh": "吸积盘磁流体力学、相对论等离子体与高能黑洞天体物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Explain how MRI turbulence, magnetic winds and net poloidal flux determine accretion states and the energy supply and geometry of X-ray coronae.",
+      "precise_statement_zh": "解释磁旋转不稳定性、磁风与净极向磁通如何选择吸积盘状态，并确定 X 射线冕区的能量来源。",
+      "why_millennium_grade_zh": "角动量输运与磁通累积控制黑洞吸积效率、喷流功率及高能辐射。",
+      "latest_2024_2026_progress_zh": "2206.09972v2 在 Cygnus X-1 的指定硬态数据中测得约 4% 的 X 射线偏振。2404.19601v3 追踪 Swift J1727.8−1613 的偏振随谱态变化。2109.15115v3 与 2301.11327v2 分别从磁化吸积流和辐射粒子模型研究重联及冕区发射。",
+      "still_open_audit_status": "GENUINELY_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2206.09972v2",
+          "base_id": "2206.09972",
+          "title": "Polarized x-rays constrain the disk-jet geometry in the black hole x-ray binary Cygnus X-1",
+          "first_author": "Henric Krawczynski",
+          "published_utc": "2022-06-20T19:23:04Z",
+          "updated_utc": "2023-01-23T01:55:13Z",
+          "year": 2022,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2404.19601v3",
+          "base_id": "2404.19601",
+          "title": "Recovery of the X-ray polarisation of Swift J1727.8$-$1613 after the soft-to-hard spectral transition",
+          "first_author": "J. Podgorný",
+          "published_utc": "2024-04-30T14:51:41Z",
+          "updated_utc": "2025-09-09T08:07:14Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2109.15115v3",
+          "base_id": "2109.15115",
+          "title": "Black hole flares: ejection of accreted magnetic flux through 3D plasmoid-mediated reconnection",
+          "first_author": "Bart Ripperda",
+          "published_utc": "2021-09-30T13:30:08Z",
+          "updated_utc": "2022-02-07T00:28:27Z",
+          "year": 2021,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2301.11327v2",
+          "base_id": "2301.11327",
+          "title": "Radiative Particle-in-Cell Simulations of Turbulent Comptonization in Magnetized Black-Hole Coronae",
+          "first_author": "Daniel Groselj",
+          "published_utc": "2023-01-26T18:58:58Z",
+          "updated_utc": "2024-01-25T18:18:39Z",
+          "year": 2023,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2101.08839v1",
+          "base_id": "2101.08839",
+          "title": "Magnetohydrodynamic Simulations of Active Galactic Nucleus Disks and Jets",
+          "first_author": "Shane W. Davis",
+          "published_utc": "2021-01-21T20:23:54Z",
+          "updated_utc": "2021-01-21T20:23:54Z",
+          "year": 2021,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "联合建模磁通输运、辐射转移、电子加热和吸积态演化，以同一参数组解释光变、偏振和喷流。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。联合建模磁通输运、辐射转移、电子加热和吸积态演化，以同一参数组解释光变、偏振和喷流。",
+      "zero_hype_caveat_zh": "少数 X 射线双星的偏振几何不能直接推广为所有活动星系核冕区的统一结构。",
+      "v1_source_id": "M3-07",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-08",
+        "M3-05"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 3,
+        "single_gpu": 2,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 14
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。联合建模磁通输运、辐射转移、电子加热和吸积态演化，以同一参数组解释光变、偏振和喷流。"
+    },
+    {
+      "problem_id": "M3-08",
+      "title_en": "Protoplanetary disk dynamics and planet formation timescales",
+      "title_zh": "原行星盘动力学与行星形成时间",
+      "domain_en": "Protoplanetary Disk Hydrodynamics, Multiphase Dust-Gas Flows & Planet Formation",
+      "domain_zh": "原行星盘流体力学、多相尘埃-气体流与行星形成",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Connect grain growth to planetesimals and planets while distinguishing embedded-planet signals from gas dynamics in protoplanetary discs.",
+      "precise_statement_zh": "建立从尘埃颗粒到星子和行星的可检验形成路径，区分嵌入行星扰动与盘内流体不稳定性。",
+      "why_millennium_grade_zh": "尘埃破碎、流不稳定性和盘内湍流共同决定行星能否形成及最终体系结构。",
+      "latest_2024_2026_progress_zh": "exoALMA 2504.18688v1 测量多处盘内气体运动学次结构。2603.13157v1 用分子线层析在 HD 135344B 的 41、73、95 au 处识别三个嵌入行星候选扰动。2603.04558v3 比较不同数值程序对流不稳定性高密度拖尾的预测，显示有限分辨率下的算法依赖。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2504.18688v1",
+          "base_id": "2504.18688",
+          "title": "exoALMA I. Science Goals, Project Design and Data Products",
+          "first_author": "Richard Teague",
+          "published_utc": "2025-04-25T20:28:39Z",
+          "updated_utc": "2025-04-25T20:28:39Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2603.13157v1",
+          "base_id": "2603.13157",
+          "title": "exoALMA XX: Tomographic Detection of Embedded Planets in Protoplanetary Disks",
+          "first_author": "Andres F. Izquierdo",
+          "published_utc": "2026-03-13T16:51:04Z",
+          "updated_utc": "2026-03-13T16:51:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2603.04558v3",
+          "base_id": "2603.04558",
+          "title": "A Comparative Study of the Streaming Instability: Unstratified Models with Marginally Coupled Grains",
+          "first_author": "Stanley A. Baronett",
+          "published_utc": "2026-03-04T19:42:02Z",
+          "updated_utc": "2026-09-29T15:04:04Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2503.13606v1",
+          "base_id": "2503.13606",
+          "title": "Planetesimal formation via the streaming instability in simulations of infall dominated young disks",
+          "first_author": "L. -A. Hühn",
+          "published_utc": "2025-03-17T18:00:13Z",
+          "updated_utc": "2025-03-17T18:00:13Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2511.22709v1",
+          "base_id": "2511.22709",
+          "title": "Evading the dust fragmentation barrier with the streaming instability in protoplanetary disks",
+          "first_author": "V. Vallucci-Goy",
+          "published_utc": "2025-11-27T19:00:01Z",
+          "updated_utc": "2025-11-27T19:00:01Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "须排除翘曲、涡旋和其他盘内不稳定性，并建立含多粒径、湍流、自引力和观测响应的收敛模型。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。须排除翘曲、涡旋和其他盘内不稳定性，并建立含多粒径、湍流、自引力和观测响应的收敛模型。",
+      "zero_hype_caveat_zh": "扰动位置可用于提出行星候选，不能从这些位置直接推断精确形成时刻或形成速度。",
+      "v1_source_id": "M3-08",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-06"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 4,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 16
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。须排除翘曲、涡旋和其他盘内不稳定性，并建立含多粒径、湍流、自引力和观测响应的收敛模型。"
+    },
+    {
+      "problem_id": "M3-09",
+      "title_en": "Gas cooling and feedback thermalization in galaxy clusters",
+      "title_zh": "星系团气体的冷却与反馈热化",
+      "domain_en": "Galaxy Cluster Plasma Astrophysics, High-Beta Weakly Collisional MHD & AGN Feedback",
+      "domain_zh": "星系团等离子体天体物理、高 beta 弱碰撞磁流体与 AGN 反馈",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Determine how AGN energy is transported and thermalized in cool-core clusters with weakly collisional plasma, separating bulk flow from turbulent dispersion.",
+      "precise_statement_zh": "确定星系团冷却气体所需的热量如何由 AGN 反馈和弱碰撞等离子体过程传递与分配。",
+      "why_millennium_grade_zh": "反馈与辐射冷却的平衡决定星系团核心的温度、恒星形成和黑洞增长。",
+      "latest_2024_2026_progress_zh": "2502.08722v2 在半人马座核心测得约 130–310 km/s 的相对视线体流，并约束局部速度弥散。2510.12782v1 与 2609.10845v1 绘制英仙座不同区域气体运动学图。英仙座东侧约 300 km/s 的速度弥散及约 7%–13% 的局部非热压比例应限定在对应区域。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2502.08722v2",
+          "base_id": "2502.08722",
+          "title": "The bulk motion of gas in the core of the Centaurus galaxy cluster",
+          "first_author": " XRISM collaboration",
+          "published_utc": "2025-02-12T19:00:11Z",
+          "updated_utc": "2025-08-24T05:37:24Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2510.12782v1",
+          "base_id": "2510.12782",
+          "title": "Mapping the Perseus Galaxy Cluster with XRISM: Gas Kinematic Features and their Implications for Turbulence",
+          "first_author": "Congyao Zhang",
+          "published_utc": "2025-10-14T17:53:33Z",
+          "updated_utc": "2025-10-14T17:53:33Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2609.10845v1",
+          "base_id": "2609.10845",
+          "title": "XRISM observations of the Perseus cluster along two arms: Chaotic ICM motions probed by resonant scattering",
+          "first_author": "Annie Heinrich",
+          "published_utc": "2026-09-09T21:27:54Z",
+          "updated_utc": "2026-09-09T21:27:54Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2506.12221v1",
+          "base_id": "2506.12221",
+          "title": "Effective Viscosity in the Intracluster Medium During Magnetic Field Amplification via Turbulent Dynamo",
+          "first_author": "S. Adduci Faria",
+          "published_utc": "2025-06-13T20:48:19Z",
+          "updated_utc": "2025-06-13T20:48:19Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2607.19753v1",
+          "base_id": "2607.19753",
+          "title": "Constraining Effective Viscosity in the Intracluster Medium via the Thermal Sunyaev-Zeldovich Effect -- Predictions from the SLOW Constrained Coma Cluster Simulations",
+          "first_author": "Frederick Groth",
+          "published_utc": "2026-07-22T04:49:14Z",
+          "updated_utc": "2026-07-22T04:49:14Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "区分机械泡、弱激波、混合、湍流和热传导的局部热量贡献，并建立微观不稳定性限制的输运系数。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。区分机械泡、弱激波、混合、湍流和热传导的局部热量贡献，并建立微观不稳定性限制的输运系数。",
+      "zero_hype_caveat_zh": "视线平均体流与速度弥散不能互换。局部非热压占比不能直接代表星系团整体或外围。",
+      "v1_source_id": "M3-09",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M2-08",
+        "M3-07",
+        "M3-12"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 3,
+        "single_gpu": 3,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 16
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。区分机械泡、弱激波、混合、湍流和热传导的局部热量贡献，并建立微观不稳定性限制的输运系数。"
+    },
+    {
+      "problem_id": "M3-10",
+      "title_en": "Three-dimensional MHD equilibria, topological constraints and lifetimes",
+      "title_zh": "三维磁流体平衡、拓扑约束与寿命",
+      "domain_en": "Topological Fluid & Magnetohydrodynamics, Variational Plasma Equilibria",
+      "domain_zh": "拓扑流体与磁流体力学、变分等离子体平衡理论",
+      "millennium_tier": "Tier-M1",
+      "precise_statement_en": "After known three-dimensional magnetostatic equilibrium constructions, determine dynamical stability, free-space relaxation and lifetime bounds for knotted high-conductivity fields.",
+      "precise_statement_zh": "在已有三维磁静力平衡构造基础上，研究高磁雷诺数拓扑场的动力学稳定性、自由空间弛豫与寿命界。",
+      "why_millennium_grade_zh": "拓扑不变量和边界条件决定磁场能否形成长寿命宏观结构。",
+      "latest_2024_2026_progress_zh": "Landreman 2609.26742v3 构造具有嵌套环面磁通面的非轴对称解析三维平衡。Issan 等 2610.07304v3 在这些解析族中解除仿星器对称限制。Enciso 等 2611.21574v1 才进一步构造任意纽结型环域中的光滑无零点平衡。三篇论文的适用域与构造目标不同，均不直接证明自由空间中的长期稳定性。 2507.23749v2 讨论保磁螺旋度的低正则弱解，须与光滑静态平衡区分。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2609.26742v3",
+          "base_id": "2609.26742",
+          "title": "Analytic toroidal 3D MHD equilibria and steady Euler flows with invariant surfaces",
+          "first_author": "Matt Landreman",
+          "published_utc": "2026-09-22T17:27:44Z",
+          "updated_utc": "2026-12-20T16:31:02Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.07304v3",
+          "base_id": "2610.07304",
+          "title": "Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry",
+          "first_author": "Opal Issan",
+          "published_utc": "2026-10-05T19:43:14Z",
+          "updated_utc": "2026-12-11T16:22:07Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2611.21574v1",
+          "base_id": "2611.21574",
+          "title": "Counterexamples to Grad's conjecture of any knot type",
+          "first_author": "Alberto Enciso",
+          "published_utc": "2026-11-16T18:44:39Z",
+          "updated_utc": "2026-11-16T18:44:39Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2507.23749v2",
+          "base_id": "2507.23749",
+          "title": "Hölder continuous dissipative solutions of ideal MHD with nonzero helicity",
+          "first_author": "Alberto Enciso",
+          "published_utc": "2025-07-31T17:36:42Z",
+          "updated_utc": "2026-02-18T09:00:29Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2501.11654v2",
+          "base_id": "2501.11654",
+          "title": "Helicity-preserving finite element discretization for magnetic relaxation",
+          "first_author": "Mingdong He",
+          "published_utc": "2025-01-20T18:35:03Z",
+          "updated_utc": "2025-11-10T16:00:59Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "需在具体边界、耗散机制和外部压力条件下建立非线性稳定性与衰减时间界，并查清弛豫时保留的场线不变量。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。需在具体边界、耗散机制和外部压力条件下建立非线性稳定性与衰减时间界，并查清弛豫时保留的场线不变量。",
+      "zero_hype_caveat_zh": "平衡存在不推出稳定。有限环域的结果不能直接移植到无边界自由空间，也不能替代团队 N4 的动力学问题。 固定磁螺旋度时，自由空间可通过尺度伸展降低磁能，有界域的 Arnold 下界需要另核边界假设。",
+      "v1_source_id": "M3-10",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-01b",
+        "M3-05"
+      ],
+      "our_track_overlap": "N4 在排队，拟研究自由空间弛豫与寿命。避开已有环域平衡构造。",
+      "overlaps_active_N1_N4": true,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 1,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 15
+      },
+      "high_exec_spec": null,
+      "highlight_order": 11,
+      "track": "N4",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。需在具体边界、耗散机制和外部压力条件下建立非线性稳定性与衰减时间界，并查清弛豫时保留的场线不变量。"
+    },
+    {
+      "problem_id": "M3-11",
+      "title_en": "Solar abundances and the standard solar model",
+      "title_zh": "太阳元素丰度与标准太阳模型",
+      "domain_en": "Solar & Stellar Structure, Helioseismology, Neutrino & High-Energy-Density Opacity Physics",
+      "domain_zh": "太阳与恒星结构、日震学、中微子与高能量密度不透明度物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Reconcile solar photospheric abundances, helioseismic structure and CNO neutrino fluxes with a consistent nuclear-reaction and radiative-opacity model.",
+      "precise_statement_zh": "在一致的光谱、核反应率与辐射不透明度模型中，调和太阳表面丰度、日震学结构和 CNO 中微子通量。",
+      "why_millennium_grade_zh": "太阳模型是恒星内部物理的基准，丰度和不透明度误差会影响其他恒星的演化推断。",
+      "latest_2024_2026_progress_zh": "Chen 等的 2025 年正式 PRL 版本 NONARXIV-CHEN-PRL-2025 给出 ¹⁴N(p,γ)¹⁵O 的 S₁₁₄(0)=1.93±0.10 keV b，较 SF-III 参考中心值约高 15%，推得碳氮丰度 N_CN=4.42(+0.70/−0.63)×10⁻⁴。2404.10478v1 与 2504.06891v1 研究丰度和辐射不透明度的剩余差异。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2404.10478v1",
+          "base_id": "2404.10478",
+          "title": "In-depth analysis of solar models with high-metallicity abundances and updated opacity tables",
+          "first_author": "G. Buldgen",
+          "published_utc": "2024-04-16T11:39:40Z",
+          "updated_utc": "2024-04-16T11:39:40Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2504.06891v1",
+          "base_id": "2504.06891",
+          "title": "Helioseismic inference of the solar radiative opacity",
+          "first_author": "Gaël Buldgen",
+          "published_utc": "2025-04-09T13:51:42Z",
+          "updated_utc": "2025-04-09T13:51:42Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2410.16086v1",
+          "base_id": "2410.16086",
+          "title": "Enhanced $S$-factor for the $^{14}$N$(p,γ)^{15}$O reaction and its impact on the solar composition problem",
+          "first_author": "X. Chen",
+          "published_utc": "2024-10-21T15:10:02Z",
+          "updated_utc": "2024-10-21T15:10:02Z",
+          "year": 2024,
+          "role": "历史预印本，数值采用 PRL 正式版。"
+        },
+        {
+          "arxiv_id": "2307.14636v1",
+          "base_id": "2307.14636",
+          "title": "Final results of Borexino on CNO solar neutrinos",
+          "first_author": "D. Basilico",
+          "published_utc": "2023-07-27T05:56:32Z",
+          "updated_utc": "2023-07-27T05:56:32Z",
+          "year": 2023,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2203.02255v1",
+          "base_id": "2203.02255",
+          "title": "Observational constraints on the origin of the elements. IV: The standard composition of the Sun",
+          "first_author": "Ekaterina Magg",
+          "published_utc": "2022-03-04T11:57:38Z",
+          "updated_utc": "2022-03-04T11:57:38Z",
+          "year": 2022,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "分别量化光球三维光谱建模、核反应率和高能量密度下铁族元素不透明度对日震及中微子预测的影响。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。分别量化光球三维光谱建模、核反应率和高能量密度下铁族元素不透明度对日震及中微子预测的影响。",
+      "zero_hype_caveat_zh": "不能继续使用旧预印本 2410.16086v1 的 1.92±0.08 数字作为正式值。CNO 中微子存在性的显著性不等于丰度模型裁决。",
+      "v1_source_id": "M3-11",
+      "non_arxiv_refs": [
+        "NONARXIV-CHEN-PRL-2025"
+      ],
+      "cross_dependencies": [
+        "M3-04"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 3,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。分别量化光球三维光谱建模、核反应率和高能量密度下铁族元素不透明度对日震及中微子预测的影响。"
+    },
+    {
+      "problem_id": "M3-12",
+      "title_en": "Collisionless turbulence and ion–electron heating partition",
+      "title_zh": "无碰撞湍流与离子电子加热分配",
+      "domain_en": "Kinetic Plasma Turbulence, Gyrokinetics & Weakly Collisional Astrophysics",
+      "domain_zh": "动理学等离子体湍流、回旋动理学与弱碰撞天体物理",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Determine the conditions under which helicity barriers and sub-ion turbulent cascades control ion versus electron heating in weakly collisional magnetized plasmas.",
+      "precise_statement_zh": "确定低碰撞磁化等离子体中螺旋度势垒、亚离子级联与离子及电子加热比例的适用范围。",
+      "why_millennium_grade_zh": "能量如何分给离子和电子会改变太阳风、吸积流及星系团等离子体的辐射和动力学。",
+      "latest_2024_2026_progress_zh": "2407.10815v1 在 Parker Solar Probe 的指定太阳风样本中报告螺旋度势垒观测指纹，并识别离子 β 约低于 0.5、归一化交叉螺旋度高于约 0.4 时更明显的经验阈值。2504.16177v3 与 2604.28165v1 在限定的约化模型中分析能量分流。2507.13213v2 提供额外的非局域观测约束。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2407.10815v1",
+          "base_id": "2407.10815",
+          "title": "Evidence for the helicity barrier from measurements of the turbulence transition range in the solar wind",
+          "first_author": "J. R. McIntyre",
+          "published_utc": "2024-07-15T15:32:34Z",
+          "updated_utc": "2024-07-15T15:32:34Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2504.16177v3",
+          "base_id": "2504.16177",
+          "title": "Turbulent heating in collisionless low-beta plasmas: imbalance, Landau damping, and electron-ion energy partition",
+          "first_author": "T. Adkins",
+          "published_utc": "2025-04-22T18:06:20Z",
+          "updated_utc": "2025-09-03T13:12:58Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2604.28165v1",
+          "base_id": "2604.28165",
+          "title": "Determination of turbulent heating rate and relaxed states in finite Larmor radius magnetohydrodynamic turbulence with helicity barrier",
+          "first_author": "Ramesh Sasmal",
+          "published_utc": "2026-04-30T17:50:16Z",
+          "updated_utc": "2026-04-30T17:50:16Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2507.13213v2",
+          "base_id": "2507.13213",
+          "title": "Nonlocal Evolution of Magnetic Helicity across the Magnetohydrodynamic-Kinetic Interface",
+          "first_author": "Masatomi Iizawa",
+          "published_utc": "2025-07-17T15:20:37Z",
+          "updated_utc": "2026-10-13T13:23:09Z",
+          "year": 2025,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2408.04703v2",
+          "base_id": "2408.04703",
+          "title": "Extreme heating of minor ions in imbalanced solar-wind turbulence",
+          "first_author": "Michael F. Zhang",
+          "published_utc": "2024-08-08T18:00:49Z",
+          "updated_utc": "2024-11-19T20:49:48Z",
+          "year": 2024,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "检验不同等离子体 β、压缩模、间歇性和粒子组分下的加热闭合律，并将局部模型与三维动力学连接。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。检验不同等离子体 β、压缩模、间歇性和粒子组分下的加热闭合律，并将局部模型与三维动力学连接。",
+      "zero_hype_caveat_zh": "经验阈值来自选定观测和模型，不能直接宣布为跨太阳风、黑洞吸积流和星系团的普适临界常数。",
+      "v1_source_id": "M3-12",
+      "non_arxiv_refs": [],
+      "cross_dependencies": [
+        "M3-01b",
+        "M3-03",
+        "M3-05",
+        "M3-09"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 4,
+        "public_data": 4,
+        "single_gpu": 3,
+        "falsifiability": 3,
+        "novelty_headroom": 3,
+        "raw_score_25": 17
+      },
+      "high_exec_spec": null,
+      "highlight_order": null,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。检验不同等离子体 β、压缩模、间歇性和粒子组分下的加热闭合律，并将局部模型与三维动力学连接。"
+    },
+    {
+      "problem_id": "M4-01",
+      "title_en": "Low-acceleration gravity and the external field effect in wide binaries",
+      "title_zh": "宽双星的低加速度引力检验与外场效应",
+      "domain_en": "Gravitational Physics & Galactic Dynamics",
+      "domain_zh": "引力物理与星系动力学",
+      "millennium_tier": "Tier-M2",
+      "precise_statement_en": "Test identifiability of Newtonian populations versus a specified external-field model in wide binaries, including hidden companions, unbound pairs, encounters, tides and survey selection.",
+      "precise_statement_zh": "在低加速度宽双星样本中，能否通过速度、分离、方向及外场联合分布，分辨牛顿多体模型与指定外场效应模型？",
+      "why_millennium_grade_zh": "天体测量误差、偏心率、光心运动和未束缚系统会改变相对速度尾部。",
+      "latest_2024_2026_progress_zh": "Pasquini 2602.04661v1 用 Gaia 和 VLT/ESPRESSO 研究 26 套投影间距超过 13,000 AU 的系统，剔除 14 套后 9 套可拟合牛顿束缚轨道，3 套不能，其中一套未完全排除隐藏近伴星，仍可能受遭遇或银河潮汐影响。Shepherd 2612.01848v1 在两种清洗模拟中得到约 18% 和 10% 残留三体。Boufourou 2608.24556v1 的 81,088 对旧样本被作者确认源自牛顿模拟。2026-09-08 作者撤回相应观测解释和引力排除主张，更正研究仅测试条件模拟。",
+      "still_open_audit_status": "CONTESTED_2026",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2602.04661v1",
+          "base_id": "2602.04661",
+          "title": "Wide binaries without viable bound Newtonian orbits",
+          "first_author": "L. Pasquini",
+          "published_utc": "2026-02-04T15:36:29Z",
+          "updated_utc": "2026-02-04T15:36:29Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2612.01848v1",
+          "base_id": "2612.01848",
+          "title": "Wide Binary Gravity Test: Detectability and Impact of Triple System Contamination",
+          "first_author": "P. Shepherd",
+          "published_utc": "2026-12-01T14:04:02Z",
+          "updated_utc": "2026-12-01T14:04:02Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2608.24556v1",
+          "base_id": "2608.24556",
+          "title": "Estimator forensics for the wide-binary gravity test: the eccentricity-triple coupling manufactures a pseudo-signal, and a pre-registered protocol for Gaia DR4",
+          "first_author": "Hicham Boufourou",
+          "published_utc": "2026-08-25T13:42:21Z",
+          "updated_utc": "2026-08-25T13:42:21Z",
+          "year": 2026,
+          "role": "历史版本，仅供追溯；作者已撤回观测解释，须连同更正阅读。"
+        },
+        {
+          "arxiv_id": "2311.03436v4",
+          "base_id": "2311.03436",
+          "title": "Strong constraints on the gravitational law from $Gaia$ DR3 wide binaries",
+          "first_author": "Indranil Banik",
+          "published_utc": "2023-11-06T19:00:01Z",
+          "updated_utc": "2026-09-28T07:37:31Z",
+          "year": 2023,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2504.07569v2",
+          "base_id": "2504.07569",
+          "title": "Wide Binaries from Gaia DR3 : testing GR vs MOND with realistic triple modelling",
+          "first_author": "Charalambos Pittordis",
+          "published_utc": "2025-04-10T09:00:49Z",
+          "updated_utc": "2025-07-31T16:54:32Z",
+          "year": 2025,
+          "role": "延伸阅读或竞争研究"
+        },
+        {
+          "arxiv_id": "2601.21728v1",
+          "base_id": "2601.21728",
+          "title": "Detection of Gravitational Anomaly at Low Acceleration from a Highest-quality Sample of 36 Wide Binaries with Accurate 3D Velocities",
+          "first_author": "K. -H. Chae",
+          "published_utc": "2026-01-29T13:49:36Z",
+          "updated_utc": "2026-01-29T13:49:36Z",
+          "year": 2026,
+          "role": "延伸阅读或竞争研究"
+        }
+      ],
+      "exact_unsolved_core_zh": "分离真实观测、模拟与注入样本，记录查询、版本和对象标识。纳入层级多体、非束缚飞掠、随机对齐、潮汐、视差相关误差与径向速度缺测，比较同一选择下外场角向信号的可辨识域。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 先审数据与竞争研究。理论辨识要求高，多历元速度、伴星信息和完整模拟库的可得性尚待确认。",
+      "zero_hype_caveat_zh": "历史 DR4 预登记不能证明真实样本上的校准已通过。公开 DR4 不保证每对具备足够精度的多历元径向速度。缺少牛顿束缚解本身不能证明修改引力。",
+      "v1_source_id": "NEW_IN_V2",
+      "cross_dependencies": [
+        "M1-04",
+        "M1-14"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 5,
+        "public_data": 3,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 3,
+        "raw_score_25": 19
+      },
+      "high_exec_spec": {
+        "deliverable": "逐对核验观测来源并隔离模拟，比较牛顿多体与指定外场模型在独立校准样本上的方向统计，输出辨识域和误判率。",
+        "public_data": "Gaia DR3、DR4 及可匹配的 ESPRESSO 档案。清点重复视向速度，冻结真实源标识。",
+        "competitors": "2311.03436v4、2504.07569v2、2601.21728v1、2602.04661v1、2612.01848v1。2608.24556v1 观测解释已被作者撤回，见 NONARXIV-WB-CORRECTION。",
+        "failure_criterion": "来源无法复核、选择函数无法校准，或外场效应被多体及非束缚模型吸收时，暂停引力判决。"
+      },
+      "non_arxiv_refs": [
+        "NONARXIV-WB-CORRECTION",
+        "NONARXIV-WB-PROTOCOL",
+        "NONARXIV-ESA-GAIA-DR4",
+        "NONARXIV-WB-LEGACY"
+      ],
+      "highlight_order": 8,
+      "track": "",
+      "priority_stage": "先审数据与竞争研究",
+      "score_reason": "理论辨识要求高，多历元速度、伴星信息和完整模拟库的可得性尚待确认。"
+    },
+    {
+      "problem_id": "M4-02",
+      "title_en": "Escaping photon budget and galaxy contributions during reionization",
+      "title_zh": "宇宙再电离的逃逸光子预算与星系贡献",
+      "domain_en": "High-Redshift Astrophysics & Cosmology",
+      "domain_zh": "高红移天体物理与宇宙学",
+      "millennium_tier": "Tier-M3",
+      "precise_statement_en": "Infer the escaping ionizing emissivity as a function of luminosity and redshift and test it against CMB optical depth and Lyman-series forest constraints.",
+      "precise_statement_zh": "在统一选择函数与红移范围内，确定高逃逸率星系对电离光子预算的贡献，并以 CMB 光深和莱曼森林共同检验再电离历史。",
+      "why_millennium_grade_zh": "从恒星辐射到星系际介质的光子输运受尘埃、气体几何和复合率影响。",
+      "latest_2024_2026_progress_zh": "2404.07250v2 提出部分外推会产生光子过剩，2409.01286v2 的 JADES 样本在适当假设下可以闭合预算。2607.22834v1 对 1,428 个星系拟合多孔遮挡模型，直接估计逃逸电离输出。模型中约 20% 的高逃逸率源（f_esc>10%）贡献约 87% 的光子。亮源在 z=5–6 占主导，z>6 时暗弱星系贡献大致相当。",
+      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "key_arxiv_refs": [
+        {
+          "arxiv_id": "2404.07250v2",
+          "base_id": "2404.07250",
+          "title": "Reionization after JWST: a photon budget crisis?",
+          "first_author": "Julian B. Muñoz",
+          "published_utc": "2024-04-10T18:00:00Z",
+          "updated_utc": "2024-09-05T14:44:46Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2409.01286v2",
+          "base_id": "2409.01286",
+          "title": "Ionising properties of galaxies in JADES for a stellar mass complete sample: resolving the cosmic ionising photon budget crisis at the Epoch of Reionisation",
+          "first_author": "C. Simmonds",
+          "published_utc": "2024-09-02T14:30:43Z",
+          "updated_utc": "2024-11-08T14:28:32Z",
+          "year": 2024,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2607.22834v1",
+          "base_id": "2607.22834",
+          "title": "Reionization driven by the few: the ionizing budget of galaxies at z=5-10 from JWST/NIRSpec",
+          "first_author": "Emma Giovinazzo",
+          "published_utc": "2026-07-24T18:17:00Z",
+          "updated_utc": "2026-07-24T18:17:00Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
+        {
+          "arxiv_id": "2610.28765v1",
+          "base_id": "2610.28765",
+          "title": "Constraints on Reionization from Planck Low-$\\ell$ EE Polarization and the Lyman-Series Forests",
+          "first_author": "Garett Lopez",
+          "published_utc": "2026-10-20T18:03:59Z",
+          "updated_utc": "2026-10-20T18:03:59Z",
+          "year": 2026,
+          "role": "正文依据"
+        }
+      ],
+      "exact_unsolved_core_zh": "联合推断逃逸光度函数、吸收、AGN 贡献和再电离持续时间。2610.28765v1 表明森林观测可进一步约束光深随红移的分配。",
+      "attack_feasibility_theory_public_data": "MEDIUM_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。联合推断逃逸光度函数、吸收、AGN 贡献和再电离持续时间。2610.28765v1 表明森林观测可进一步约束光深随红移的分配。",
+      "zero_hype_caveat_zh": "高逃逸率、亮度与星暴活动是不同变量。模型后验不等同于直接探测到高红移逃逸的莱曼连续谱。",
+      "v1_source_id": "NEW_IN_V2",
+      "cross_dependencies": [
+        "M2-07"
+      ],
+      "our_track_overlap": "人工比对现有方向，未发现相同交付目标。开题前复核。",
+      "overlaps_active_N1_N4": false,
+      "investment_rubric": {
+        "math_depth": 3,
+        "public_data": 4,
+        "single_gpu": 4,
+        "falsifiability": 4,
+        "novelty_headroom": 4,
+        "raw_score_25": 19
+      },
+      "high_exec_spec": null,
+      "non_arxiv_refs": [],
+      "highlight_order": 9,
+      "track": "",
+      "priority_stage": "",
+      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。联合推断逃逸光度函数、吸收、AGN 贡献和再电离持续时间。2610.28765v1 表明森林观测可进一步约束光深随红移的分配。"
+    }
+  ]
+}

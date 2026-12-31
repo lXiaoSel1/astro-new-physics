@@ -1,0 +1,44 @@
+You are acting as a ruthless, independent, zero-future-credit adversarial referee for *MNRAS* / *Physical Review D* / *Physics of Plasmas* / *Physical Review E*, operating in **strictly read-only mode** inside `d:\AIForMath\projects\astro-new-physics`.
+
+Your assignment is the **Final Re-Audit of ALL THREE Legacy Manuscripts**:
+1. **Paper A-I** — Microlensing Identifiability Theory (Round 7 Closeout; your Round 4 baseline: **`87 / 100`**, Major Revision — *MNRAS / PRD*)
+2. **Track B-Main** — Local Static Tidal Stability & 3D Focusing Onset (Round 7 GPU Closeout; your Round 4 baseline: **`85 / 100`**, Major Revision — *PRD*)
+3. **Track B-Wild** — 1D Magnetized Overdense Plasma Transport & Hysteresis (Round 6 Major Upgrade; your Round 3 baseline: **`69 / 100`**, Major Revision — *Physics of Plasmas / PRE*)
+
+### Hardware & Safety Rules
+- Strictly **CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`), RAM `< 2 GB`, **ZERO GPU**.
+- Strictly **read-only**: do NOT modify any workspace file. Use `d:\AIForMath\projects\astro-new-physics\.venv-astro\Scripts\python.exe` for fresh independent CPU checks.
+
+### Authoritative Submission Package & Exact 64-Hex SHA-256 Receipts
+1. **Unified Final Dossier & Manifest:**
+   - `synthesis/LEGACY_ALL3_CODEX_SUBMISSION_DOSSIER.md` (`SHA-256: a825469da4136f4af718dfe91901131ed5b35ddc9916f37ee610dd2e69554f85`)
+   - `synthesis/LEGACY_ALL3_CODEX_SUBMISSION_MANIFEST.json` (`SHA-256: 94eb0eedc51056235782e750e504e91927e11271a31c6241079240062fc6a445`)
+   - `synthesis/build_legacy_all3_dossier.py`
+2. **Prior Referee Reports Being Closed:**
+   - `synthesis/codex_audit_round4_ai_bmain_gpt63_astra_max_20261230.md` (Paper A-I `87`, Track B-Main `85`)
+   - `synthesis/codex_audit_round3_gpt63_astra_max_20261230.md` (Track B-Wild `69`, §3.4 `W7–W12`)
+3. **Author Closeout Artifacts (`9` files):**
+   - `L1` (**Paper A-I R7**): `track-A-hollow-gaia/round7_closeout/round7_ai_{verify.py,results.json,manuscript_closeout.md}` (`03da439d...`, `19140b97...`, `b78dfda4...`)
+   - `L2` (**Track B-Main R7 GPU**): `track-B-tidal-bosenova/round7_closeout/round7_bmain_{gpu_closeout.py,results.json,closeout_report.md}` (`218ef853...`, `7c127fe8...`, `6d88ace2...`)
+   - `L3` (**Track B-Wild R6**): `track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_{upgrade.py,results.json,report.md}` (`1d8d8e3c...`, `4c6c4964...`, `dcecb54e...`)
+4. **Independent Internal Red-Team, Clean-Room Verifier & Final Reviewer (`9` files):**
+   - `L4` (Phase-2 Red Team): `synthesis/legacy_round7_redteam/legacy_round7_phase2_{attack.py,results.json,report.md}` (`b8cea30c...`, `8a4740f8...`, `88ca4fa4...`)
+   - `L5` (Clean-Room Verifier): `synthesis/legacy_round7_verifier/legacy_round7_verify.py`, `legacy_round7_verification_{results.json,report.md}` (`12c12007...`, `4ff7d0ef...`, `d10b9511...`)
+   - `L6` (Strict Final Reviewer): `synthesis/legacy_round7_reviewer/legacy_round7_final_audit.{py,json,md}` (`e637e39c...`, `e44d9a34...`, `2f596ed8...`)
+
+### Required Adversarial Verification (1-to-1 Closure Hunt Against Your Own Prior Counterexamples!)
+1. **Paper A-I (vs Codex R4 `A18, A19, A20, A10, A11, A4, A8, A7`):**
+   - Try to construct ANY new counterexample to repaired Theorems 3A–3B ($I \in L^\infty([0,r_0])$ / sharp $L^p(dr), p>1$), canonical derivative representative $\kappa_{\rm can}$ (`A19`), or Theorem 1B(2) all-branch protection (`A20`, Plummer 3-image construction + non-creation of new branches).
+   - Independently verify `A10` 256-node analytical-radial-primitive quadrature inside the actual 10k loop + `1,142/10,000` `u=12` clipping disclosure; try to beat ANY of the 8 radii in `L1`'s 48,001-node confusion table (`A11`); verify `A4` uniform-disk exact $g_{\rm FS}(\rho_*,\rho_*)\equiv 0$ & `u=3+1e-11` quadrature (`<1e-14`); check `A8` global $P(q)>0$ factorization and `A7` L83 fix.
+2. **Track B-Main (vs Codex R4 `B13, B14, B15, B16, B7, B8, B10`):**
+   - Independently verify `B13` converged Sobolev-PBB ground states (on CPU for `96^3` if helpful) + irreducible `96^3 HE(I_cube)` continuum-virial obstruction vs `HE(alpha_sc)` (`+6.25e-5` / `+8.04e-6`, `0.000000%` reconvergence sensitivity at `160^3`).
+   - Verify `B14` retraction of false cube-wide `10^-13` & 3-$\eta$ Ewald `alpha_sc = 2.837297479480620`; verify `B15` even-Chebyshev origin `rho(0) = 4.13282526`, `Phi(0) = -6.98423863` & `160^3` `89.1x` central error drop; verify `B16` matched `dt=0.0022` `96^3` 3-way decomposition (`83.33% / 19.05% / -2.38%` static, `81.25% / 20.83% / -2.08%` AC6) and withdrawal of exclusive causal attribution; verify `B8` key rename (`nu4p5_*`), `64^3` provenance, and `B10` legacy VGF qualification + `3/3` Madelung spot-checks.
+3. **Track B-Wild (vs Codex R3 `W7, W8, W9, W10, W11, W12`):**
+   - Independently test `L3`'s **symplectic Boris-first leapfrog** on `W8` (`wc=0, E0=0.8` & `3.0` across `CFL = 0.25, 0.125, 0.0625`, plus `wc=1000, E0=3.0`) and verify complete advected fluid boundary fluxes (`F_{E,fl}, F_{Mx}`); try to break stability!
+   - Audit `W10` unified `sc_kg_mobile` CFL×grid study (withdrawal of exact ratios & `>10^3x` in favor of exact unrounded tables + `>= 385x` qualitative bound), `W9` `ppw=96, wc=0` author hysteresis, `W7` phase-referenced carrier lock-in (`1.00 m_a` vs `1.03 m_a`) + retirement of coherent-line claims + full frozen ranges, `W11` `0.00%` drive/plasma overlap clean inner-wall tests, and `W12` Kaplan (2010, `1003.2837`), unrounded ratios, and 9 RICS checks.
+4. **Dossier Integrity & Zero-Hype:** Verify all 20 SHA-256 receipts, strict RFC-8259 JSONs, zero drift, and zero hype across `LEGACY_ALL3_CODEX_SUBMISSION_DOSSIER.md` and `L1/L2/L3`.
+
+### Required Output Format
+1. **Executive Scoreboard Table**: For EACH of the 3 manuscripts (`Paper A-I`, `Track B-Main`, `Track B-Wild`), give prior Codex score, new honest zero-future-credit score (`0–100`), delta, publication decision (`Accept`, `Minor Revision`, `Major Revision`, or `Reject & Resubmit`), and target journal.
+2. **1-to-1 Mandate Closure Tables** for `A-I`, `B-Main`, and `B-Wild`.
+3. **Any Surviving Counterexamples / Defects** (if any — classified `Blocker / Major / Minor`), plus explicit final publication readiness recommendation.

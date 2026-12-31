@@ -1,0 +1,311 @@
+{
+  "exterior_preshred": [
+    {
+      "env": "MS_Sun_Envelope",
+      "bench": "QCD_10ueV",
+      "R_roche_over_Rh": 2.0521786051301927,
+      "R_AS_over_Rh": 0.00016728333320517385,
+      "dv_over_vesc": 0.3986984720607296,
+      "t_tr_over_t0": 0.622909517574871,
+      "t_coll_over_t0": 6.047079319225909,
+      "Om_z_dimless": 0.512644176858066,
+      "verdict": "KILL: Transit too brief (t_tr << t_coll)!"
+    },
+    {
+      "env": "MS_Sun_Core",
+      "bench": "QCD_10ueV",
+      "R_roche_over_Rh": 8.20871442052077,
+      "R_AS_over_Rh": 0.0006691333328206954,
+      "dv_over_vesc": 3.3334133635553447,
+      "t_tr_over_t0": 0.08137473616016928,
+      "t_coll_over_t0": 0.08113008253873369,
+      "Om_z_dimless": 38.21024092413534,
+      "verdict": "KILL: Exterior Roche Pre-Shredded!"
+    },
+    {
+      "env": "M_Dwarf_Envelope",
+      "bench": "QCD_10ueV",
+      "R_roche_over_Rh": 4.800485314705296,
+      "R_AS_over_Rh": 0.0006691333328206954,
+      "dv_over_vesc": 1.4067684127727167,
+      "t_tr_over_t0": 0.17170899006918094,
+      "t_coll_over_t0": 1.4052142497934337,
+      "Om_z_dimless": 2.2060692883349993,
+      "verdict": "KILL: Transit too brief (t_tr << t_coll)!"
+    },
+    {
+      "env": "White_Dwarf",
+      "bench": "QCD_10ueV",
+      "R_roche_over_Rh": 150.52117114956854,
+      "R_AS_over_Rh": 0.014547376863854931,
+      "dv_over_vesc": 265.5371092865986,
+      "t_tr_over_t0": 0.001051376629067824,
+      "t_coll_over_t0": 0.002221838814936022,
+      "Om_z_dimless": 1395.2407254570646,
+      "verdict": "KILL: Exterior Roche Pre-Shredded!"
+    },
+    {
+      "env": "Red_Giant_Envelope",
+      "bench": "Radio_ALP",
+      "R_roche_over_Rh": 0.2237433602130965,
+      "R_AS_over_Rh": 0.001003699999231043,
+      "dv_over_vesc": 0.0041185914585510205,
+      "t_tr_over_t0": 4.965055509075535,
+      "t_coll_over_t0": 17.1,
+      "Om_z_dimless": 0.5022866611645432,
+      "verdict": "KILL: Transit too brief (t_tr << t_coll)!"
+    },
+    {
+      "env": "Stellar_ALP_in_Sun",
+      "bench": "Stellar_ALP",
+      "R_roche_over_Rh": 4.820404569073947,
+      "R_AS_over_Rh": 1.003699999231043,
+      "dv_over_vesc": 1.4353144994186262,
+      "t_tr_over_t0": 0.17303042154857529,
+      "t_coll_over_t0": 17.1,
+      "Om_z_dimless": 0.5022866611645432,
+      "verdict": "KILL: Star > Host (not uniform interior!)"
+    },
+    {
+      "env": "AGN_Disk_Q100_1e8BH",
+      "bench": "Radio_ALP",
+      "R_roche_over_Rh": 0.07225016215179286,
+      "R_AS_over_Rh": 6.982740894650366e-07,
+      "dv_over_vesc": 0.002672814680967562,
+      "t_tr_over_t0": 95.69257292153463,
+      "t_coll_over_t0": 17.1,
+      "Om_z_dimless": 0.5022866611645432,
+      "verdict": "KILL: SMBH shear > Disk compression (Q=100>>1)"
+    },
+    {
+      "env": "AGN_Disk_Q1_1e8BH",
+      "bench": "Radio_ALP",
+      "R_roche_over_Rh": 0.007225016215179287,
+      "R_AS_over_Rh": 6.982740894650367e-08,
+      "dv_over_vesc": 8.488796217657461e-05,
+      "t_tr_over_t0": 3039.1734857583724,
+      "t_coll_over_t0": 17.1,
+      "Om_z_dimless": 0.5022866611645432,
+      "verdict": "SURVIVES PRE-SHRED & TRANSIT!"
+    },
+    {
+      "env": "MW_Disk_Fuzzy",
+      "bench": "Fuzzy_ALP",
+      "R_roche_over_Rh": 0.04376241916049466,
+      "R_AS_over_Rh": 0.002327580298216789,
+      "dv_over_vesc": 0.0013120105283089877,
+      "t_tr_over_t0": 211.37772409593677,
+      "t_coll_over_t0": 17.1,
+      "Om_z_dimless": 2.9715679614361613e-05,
+      "verdict": "SURVIVES PRE-SHRED & TRANSIT!"
+    },
+    {
+      "env": "NSC_Core_Fuzzy",
+      "bench": "Fuzzy_ALP",
+      "R_roche_over_Rh": 0.11256605463627622,
+      "R_AS_over_Rh": 0.0754317402862547,
+      "dv_over_vesc": 0.004840749698523302,
+      "t_tr_over_t0": 45.826443651322954,
+      "t_coll_over_t0": 17.1,
+      "Om_z_dimless": 0.5022866611645433,
+      "verdict": "SURVIVES PRE-SHRED & TRANSIT!"
+    }
+  ],
+  "benches": {
+    "QCD_10ueV": {
+      "m_eV": 1e-05,
+      "f_a_GeV": 600000000000.0,
+      "ell0_km": 141.96025239185101,
+      "R_rms_km": 116.37901491083944,
+      "t0_s": 3406.6408718932466,
+      "T_B_s": 19887.165170600296,
+      "M_98_Msun": 6.533415612141097e-12,
+      "rho_star_cgs": 4.373803252148858,
+      "Om_strip_s1": 0.00021355347609496936,
+      "v_esc_AS_kms": 0.12207034889243541,
+      "kappa6_phys": 1.2880957746003862e-14,
+      "kappa6_ratio_B2_over_phys": 77633978755.20833,
+      "R_dense_m": 5.060657403759879,
+      "m_R_dense": 256.46048976685597,
+      "T_dense_s": 2.720110645335115e-05,
+      "T_dense_over_m_inv": 413257.55584053794
+    },
+    "Radio_ALP": {
+      "m_eV": 1e-09,
+      "f_a_GeV": 10000000000000.0,
+      "ell0_km": 85176.1514351106,
+      "R_rms_km": 69827.40894650367,
+      "t0_s": 122639.07138815688,
+      "T_B_s": 715937.9461416107,
+      "M_98_Msun": 1.0889026020235164e-06,
+      "rho_star_cgs": 0.0033748481883864646,
+      "Om_strip_s1": 5.932041002638038e-06,
+      "v_esc_AS_kms": 2.0345058148739232,
+      "kappa6_phys": 3.578043818334406e-12,
+      "kappa6_ratio_B2_over_phys": 279482323.51875,
+      "R_dense_m": 19811.80391302118,
+      "m_R_dense": 100.40088726265829,
+      "T_dense_s": 0.04168892889348825,
+      "T_dense_over_m_inv": 63336.63260970191
+    },
+    "Stellar_ALP": {
+      "m_eV": 1e-12,
+      "f_a_GeV": 1000000000000000.0,
+      "ell0_km": 851761.5143511059,
+      "R_rms_km": 698274.0894650366,
+      "t0_s": 12263.907138815688,
+      "T_B_s": 71593.79461416107,
+      "M_98_Msun": 0.10889026020235162,
+      "rho_star_cgs": 0.3374848188386465,
+      "Om_strip_s1": 5.9320410026380376e-05,
+      "v_esc_AS_kms": 203.45058148739238,
+      "kappa6_phys": 3.578043818334406e-08,
+      "kappa6_ratio_B2_over_phys": 27948.232351874998,
+      "R_dense_m": 4268323.7622322235,
+      "m_R_dense": 21.630715442865128,
+      "T_dense_s": 1.9350286683729212,
+      "T_dense_over_m_inv": 2939.8260667982727
+    },
+    "Fuzzy_ALP": {
+      "m_eV": 1e-20,
+      "f_a_GeV": 1e+16,
+      "ell0_km": 8517615143511.061,
+      "R_rms_km": 6982740894650.367,
+      "t0_s": 12263907138.81569,
+      "T_B_s": 71593794614.16107,
+      "M_98_Msun": 108890260.20235164,
+      "rho_star_cgs": 3.374848188386464e-13,
+      "Om_strip_s1": 5.932041002638038e-11,
+      "v_esc_AS_kms": 2034.5058148739236,
+      "kappa6_phys": 3.578043818334406e-06,
+      "kappa6_ratio_B2_over_phys": 279.48232351875004,
+      "R_dense_m": 198118039130211.72,
+      "m_R_dense": 10.040088726265823,
+      "T_dense_s": 41688928.89348822,
+      "T_dense_over_m_inv": 633.3663260970186
+    }
+  },
+  "agn_toomre_Q": [
+    {
+      "Q": 0.0,
+      "Om_z_crit": 1.1316711425781254,
+      "xyz": [
+        0.4595279336963436,
+        0.4595279336963436,
+        0.4492659387309947
+      ],
+      "rho_rel": 2.2517301953533533,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 0.25,
+      "Om_z_crit": 1.1377258300781254,
+      "xyz": [
+        0.4612243921321935,
+        0.45911090578237085,
+        0.448814562772487
+      ],
+      "rho_rel": 2.247744074956668,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 0.5,
+      "Om_z_crit": 1.1462988281250004,
+      "xyz": [
+        0.46312894541368255,
+        0.4587959024075548,
+        0.4484133996839414
+      ],
+      "rho_rel": 2.2420414660150847,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 0.75,
+      "Om_z_crit": 1.1578991699218755,
+      "xyz": [
+        0.4653455656555418,
+        0.45863199635117363,
+        0.4480980031413014
+      ],
+      "rho_rel": 2.2337303224134337,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 1.0,
+      "Om_z_crit": 1.1733520507812507,
+      "xyz": [
+        0.46794804894034253,
+        0.4586159044008075,
+        0.4478509574062631
+      ],
+      "rho_rel": 2.2226107908505415,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 1.5,
+      "Om_z_crit": 1.2227832031250006,
+      "xyz": [
+        0.4754880175926092,
+        0.45953965000227825,
+        0.4478901721022557
+      ],
+      "rho_rel": 2.182778054593209,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 2.0,
+      "Om_z_crit": 1.3515808105468758,
+      "xyz": [
+        0.49678406420697885,
+        0.466547332180641,
+        0.4517463144244396
+      ],
+      "rho_rel": 2.0402608374703934,
+      "outcome": "COLLAPSE_BOSENOVA"
+    },
+    {
+      "Q": 3.0,
+      "Om_z_crit": 1.0296630859375004,
+      "xyz": [
+        0.6663223236648699,
+        0.5752087858062265,
+        0.5527079142935744
+      ],
+      "rho_rel": 1.0084122671809046,
+      "outcome": "RADIAL_ROCHE_DISRUPTION"
+    },
+    {
+      "Q": 5.0,
+      "Om_z_crit": 0.7259411621093754,
+      "xyz": [
+        0.7122586697774227,
+        0.6099206561540629,
+        0.5944112804269895
+      ],
+      "rho_rel": 0.8272667118577354,
+      "outcome": "RADIAL_ROCHE_DISRUPTION"
+    },
+    {
+      "Q": 10.0,
+      "Om_z_crit": 0.48187866210937513,
+      "xyz": [
+        0.7409293313734906,
+        0.6325511761186781,
+        0.6240817651389338
+      ],
+      "rho_rel": 0.7303478069411692,
+      "outcome": "RADIAL_ROCHE_DISRUPTION"
+    },
+    {
+      "Q": 100.0,
+      "Om_z_crit": 0.14432739257812502,
+      "xyz": [
+        0.764788151499251,
+        0.6519024986834336,
+        0.6509896281956647
+      ],
+      "rho_rel": 0.6581817136251303,
+      "outcome": "RADIAL_ROCHE_DISRUPTION"
+    }
+  ]
+}

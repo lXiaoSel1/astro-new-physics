@@ -1,0 +1,30 @@
+You are an independent, ruthless, read-only external referee (Physical Review D / JCAP standard) performing the **Round 3 Re-Audit** of **Topic N1 (Cosmic Birefringence — Wave 4 Surgical Closeout)** after your Round 1 (`62/100`, Reject & Resubmit) and Round 2 (`69/100`, Major Revision, `synthesis/codex_audit_N1_round2_gpt63_astra_max_20261230.md`) audits.
+
+Workspace root: `d:\AIForMath\projects\astro-new-physics\nobel-N1-cosmic-birefringence\`
+
+### Primary Wave 4 Files to Audit Directly on Disk (Read-Only)
+1. Fresh Programmatically Generated Wave 4 Submission Dossier:
+   `nobel-N1-cosmic-birefringence/synthesis/N1_WAVE4_CODEX_SUBMISSION_DOSSIER.md` (and its generator `synthesis/build_wave4_dossier.py`)
+2. Your Prior Round 2 Audit (verify every single one of §6 Blockers `#1..#9` and §7 Polish items directly!):
+   `synthesis/codex_audit_N1_round2_gpt63_astra_max_20261230.md`
+3. Seat-by-Seat Wave 4 Deliverables & Machine-Readable JSONs:
+   - `nobel-N1-cosmic-birefringence/seat-2/wave4_closeout.py`, `wave4_closeout_results.json`, `wave4_closeout_report.md`
+   - `nobel-N1-cosmic-birefringence/seat-3/wave4_closeout.py`, `wave4_closeout_results.json`, `wave4_closeout_report.md`
+   - `nobel-N1-cosmic-birefringence/seat-4/wave4_redteam_closeout.py`, `wave4_redteam_results.json`, `wave4_redteam_report.md`
+   - `nobel-N1-cosmic-birefringence/seat-5/wave4_verify.py`, `wave4_verification_results.json`, `wave4_verification_report.md`
+   - `nobel-N1-cosmic-birefringence/seat-6/spotcheck_wave4.py`, `spotcheck_wave4.json`, `wave4_final_gate_audit.md`
+
+### Required Independent Verification Tasks (Zero Trust — Run Python Read-Only Checks!)
+1. **Audit Every Single Round 2 Blocker (`§6 #1..#9`) Binary `CLOSED / PARTIALLY CLOSED / OPEN`:**
+   - **Blocker #1 (Physical PSD MC Generator):** Independently verify `seat-2/wave4_closeout.py`'s noiseless $6\times 6$ 3-frequency and $12\times 12$ 6-map sky covariance matrices across ALL `48/48` bins for `H1, H2, H3` at BOTH `0°` and `0.28°`. Confirm `0/48` non-PSD bins (no negative eigenvalues beyond machine roundoff)! Also spot-check the new `ACT n=1590` headline conditional coverage (`2,000` fits).
+   - **Blocker #2 (Finite-Angle Branch Ambiguity & Noiseless Recovery):** Independently inject noiseless `0.3°` and `5.0°` signals from zero initialization into `seat-2/wave4_closeout.py`'s fundamental-domain bounded solver (`H1, H2, H3` prior-free, LoLLiPoP `[2,30]`, ACT `795` & `1590`) and verify `0` branch flips and `< 1e-8 deg` recovery error!
+   - **Blocker #3 (Honest Coverage Scope):** Verify coverage claims are consistently scoped strictly as conditional parametric coverage under a frozen estimated covariance model.
+   - **Blocker #4 (Remaining Mathematics):** Verify repaired `Thm 3.2` (Codex 3-bin `F=1` rank-`6/6` counterexample), `Thm 1` (sufficiency only + Codex R2 3-channel `W=1/4` counterexample), and `Thm 2A` (exact $\mathcal{S}_5 = \operatorname{span}\{1, x^{-0.42}, x^{-1}, x, x^{-0.42}\ln x\}$, sufficiency only + `g_null` rank-6 test, `Erler et al. 2019, arXiv:1809.06446`). Try to break any remaining mathematical claim!
+   - **Blocker #5 (Calibration & Coverage Reporting + Exact CP Denominators):** Verify fixed-calibration `H2` (`16.2%/14.0%`) vs random-calibration (`96.2%/96.0%`) separation, distinct `nonConv / bndHit / nonPD` counts, and ALL `246/246` exact `scipy.stats.beta.ppf` Clopper–Pearson 95% CIs (`k/500` unconditional & `k/n_pd` conditional, `0` denominator errors!).
+   - **Blocker #6 (Exploratory Inference Scoping):** Verify exact `36/72/126` (+ `252`) Wilson & `6/12/18` odd/even families, explicit 9-tap FIR mask approximation, and full programmatic sync of all 4 previously drifted §5.2 numbers (`+0.853138°`, `-0.096897°`, `+0.005733°`, `+0.59851° / +0.42049°`).
+   - **Blocker #7 (Synthetic Classification):** Verify ZERO hardcoded `"passes_Planck2018XI_bounds": True` booleans, strict synthetic existence classification (`OPEN` observational compatibility), standardized `H_ij = E[P_i^* P_j]` across all seats, and exact `CE-1B` (`dust_amp=3200`) independent verification.
+   - **Blocker #8 (Scientific Verification & Negative Controls):** Verify `seat-5/wave4_verify.py` genuinely rebuilds all 15 arrays & 80 matrices from raw FITS (`cached_npz_used_as_input = False`), run your OWN adversarial in-memory poison test on `seat-5/wave4_verify.py` AND `seat-6/spotcheck_wave4.py` (trying to sneak a corrupted number past them!), and check `CE-W2-5` (`2.027707°`) and dossier zero-drift!
+   - **Blocker #9 (LoLLiPoP Scope) & §7 Polish:** Verify LoLLiPoP is cleanly restricted to a controlled covariance-instability diagnostic, check all 9 §7 polish items, and verify the two-track governance accounting (no internal rubric contradiction!).
+2. **Final Referee Judgment (Zero Future-Credit):**
+   - Give an honest numeric score **`XX / 100`** (explicitly comparing Round 1 `62/100` -> Round 2 `69/100` -> Round 3 `XX/100`) and clear journal decision (**Accept / Minor Revision / Major Revision / Reject & Resubmit**) for *Physical Review D* / *JCAP* under the endorsed title *"Identifiability and Covariance Sensitivity of Isotropic Polarization Rotation in Public ACT and Planck Spectra"*.
+   - State concisely whether Topic N1 is now **publication-ready / closeout-complete** or if any residual minor polish remains.

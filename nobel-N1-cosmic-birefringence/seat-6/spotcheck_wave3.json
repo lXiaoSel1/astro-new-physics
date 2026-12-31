@@ -1,0 +1,276 @@
+{
+  "hashes": {
+    "seat6_wave1_rubric": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-6\\baseline_rubric_and_priority.md",
+      "exists": true,
+      "size_bytes": 42393,
+      "sha256": "74fb36f90156ec43bc31e9fd6094f5ec6115af73f7cc053a5359801a60819d9f",
+      "expected_prefix": "74fb36f90156ec43",
+      "prefix_match": true
+    },
+    "seat6_wave2_audit": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-6\\final_n1_pre_codex_audit.md",
+      "exists": true,
+      "size_bytes": 33252,
+      "sha256": "4009cebf5fa76848fef80c47936bfaf4bb92628b90f55880fff2bca6cb087d2b",
+      "expected_prefix": null,
+      "prefix_match": null
+    },
+    "data_manifest": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\data\\manifest.json",
+      "exists": true,
+      "size_bytes": 285878,
+      "sha256": "831c569599f09e526af5a71dedf1f94d6213841c5937939a7a76d3b32c15ac05",
+      "expected_prefix": "831c5695",
+      "prefix_match": true
+    },
+    "seat1_w3_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-1\\wave3_repro_and_acl_fix.md",
+      "exists": true,
+      "size_bytes": 3778,
+      "sha256": "ae13d51f3ddec194c6748baafc9e3d72c34f6f8358370a62c5dca32c357fec58",
+      "expected_prefix": "ae13d51f",
+      "prefix_match": true
+    },
+    "seat2_w3_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave3_closeout_report.md",
+      "exists": true,
+      "size_bytes": 30261,
+      "sha256": "c53aa64f996bd68e6826873ac7d4e2e16308172c668f6acdac24357635d707f5",
+      "expected_prefix": "c53aa64f",
+      "prefix_match": true
+    },
+    "seat2_w3_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave3_closeout_results.json",
+      "exists": true,
+      "size_bytes": 88419,
+      "sha256": "9cd0e81f8ea2349102c720bd518cad03b696b5b1bff2acbcb395e230d2900374",
+      "expected_prefix": "9cd0e81f",
+      "prefix_match": true
+    },
+    "seat2_w3_spec": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave3_common_spec.json",
+      "exists": true,
+      "size_bytes": 230062,
+      "sha256": "c78b9850da0e37719527f450c2ae611778c89a10303b3da08cbbc9b5a5753f17",
+      "expected_prefix": "c78b9850",
+      "prefix_match": true
+    },
+    "seat3_w3_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-3\\wave3_closeout_report.md",
+      "exists": true,
+      "size_bytes": 34625,
+      "sha256": "7de11345c1e137cb35306b3cead004c0fa200bbcc222f2ecdd160be097d4d815",
+      "expected_prefix": "7de11345",
+      "prefix_match": true
+    },
+    "seat3_w3_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-3\\wave3_closeout_results.json",
+      "exists": true,
+      "size_bytes": 124884,
+      "sha256": "f1267ce6980c01371d76db606572b84accb981a60c4b890a8f06af72ac27442d",
+      "expected_prefix": "f1267ce6",
+      "prefix_match": true
+    },
+    "seat4_w3_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-4\\wave3_redteam_report.md",
+      "exists": true,
+      "size_bytes": 28885,
+      "sha256": "78ce48d18c497524b4f1ddb7f2a6f5cac13f7af870482120e7ba6f0decd82477",
+      "expected_prefix": "78ce48d1",
+      "prefix_match": true
+    },
+    "seat4_w3_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-4\\wave3_redteam_results.json",
+      "exists": true,
+      "size_bytes": 29901,
+      "sha256": "e11ca7ac6bbe4d02acc804234c2b0cc503fca3aadca684537d2bb65eccca7c50",
+      "expected_prefix": "e11ca7ac",
+      "prefix_match": true
+    },
+    "seat5_w3_md": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-5\\wave3_verification_report.md",
+      "exists": true,
+      "size_bytes": 20974,
+      "sha256": "9bbbae8c4dfb3059d13931f70a37921b8705ac9aa31a3d21bd445944a786d315",
+      "expected_prefix": "9bbbae8c",
+      "prefix_match": true
+    },
+    "seat5_w3_json": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-5\\wave3_verification_results.json",
+      "exists": true,
+      "size_bytes": 35093,
+      "sha256": "089ab5a28a5b94bd5f29a884330adc2dd34fce9e5f1100a6ce434ed483921128",
+      "expected_prefix": "089ab5a2",
+      "prefix_match": true
+    },
+    "seat2_w3_npz": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\seat-2\\wave3_common_spec_arrays.npz",
+      "exists": true,
+      "size_bytes": 912226,
+      "sha256": "b6ba8e70eb0fedc78a1d6dca7f4516227c4b2baf0583d3e6814cf2165a763fd4",
+      "expected_prefix": "b6ba8e70",
+      "prefix_match": true
+    }
+  },
+  "strict_json": {
+    "data_manifest": true,
+    "seat2_w3_json": true,
+    "seat2_w3_spec": true,
+    "seat3_w3_json": true,
+    "seat4_w3_json": true,
+    "seat5_w3_json": true
+  },
+  "hype_hits_w3_md": {
+    "seat1_w3_md": [],
+    "seat2_w3_md": [],
+    "seat3_w3_md": [],
+    "seat4_w3_md": [],
+    "seat5_w3_md": [
+      {
+        "line": 114,
+        "pattern": "\\bbulletproof\\b",
+        "snippet": "- **Banned Hype-Word Scan (`bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):** **`0` hits** across all 4 Wave-3 reports (`N1-1`, `N1-2`, `N1-3`, `N"
+      },
+      {
+        "line": 114,
+        "pattern": "\\breferee-proof\\b",
+        "snippet": "- **Banned Hype-Word Scan (`bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):** **`0` hits** across all 4 Wave-3 reports (`N1-1`, `N1-2`, `N1-3`, `N"
+      },
+      {
+        "line": 114,
+        "pattern": "\\birrefutable\\b",
+        "snippet": "- **Banned Hype-Word Scan (`bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):** **`0` hits** across all 4 Wave-3 reports (`N1-1`, `N1-2`, `N1-3`, `N"
+      },
+      {
+        "line": 114,
+        "pattern": "\\bNobel discovery\\b",
+        "snippet": "- **Banned Hype-Word Scan (`bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):** **`0` hits** across all 4 Wave-3 reports (`N1-1`, `N1-2`, `N1-3`, `N"
+      },
+      {
+        "line": 114,
+        "pattern": "\\bglobal first\\b",
+        "snippet": "- **Banned Hype-Word Scan (`bulletproof`, `referee-proof`, `irrefutable`, `global first`, `nobel discovery`):** **`0` hits** across all 4 Wave-3 reports (`N1-1`, `N1-2`, `N1-3`, `N"
+      }
+    ]
+  },
+  "retired_claim_context_w3_md": {
+    "seat1_w3_md": [],
+    "seat2_w3_md": [
+      {
+        "line": 24,
+        "pattern": "0\\.25\\s*(?:°|\\\\circ|\\^\\{\\\\circ\\}|deg)\\s*(?:±|\\\\pm)\\s*0\\.11",
+        "snippet": "2. **Retired Hardcoded External Planck Benchmark:** We retire the unsubstantiated hardcoded `0.25° ± 0.11°` \"Planck dust-mitigated\" external input (noting per Diego-Palazuelos et a"
+      },
+      {
+        "line": 26,
+        "pattern": "k_?\\{?Hartlap\\}?\\s*=\\s*1\\.17",
+        "snippet": "4. **Retired Arbitrary Hartlap Factor on ACT SACC:** We never apply an ad-hoc `k_Hartlap = 1.17` to ACT DR6's semi-analytic SACC covariance."
+      }
+    ],
+    "seat3_w3_md": [
+      {
+        "line": 21,
+        "pattern": "smooth-foreground immunity",
+        "snippet": "- Retracted all claims of *\"exact smooth-foreground immunity\"* and replaced them with **exact algebraic annihilation of the explicitly enumerated 5-dimensional linear nuisance subs"
+      },
+      {
+        "line": 25,
+        "pattern": "exact [ŠS]id[áa]k",
+        "snippet": "- **Retired all \"exact Šidák global significance\" claims.**"
+      },
+      {
+        "line": 80,
+        "pattern": "smooth-foreground immunity",
+        "snippet": "We formally retract the Wave-1/2 phrase *\"exact smooth-foreground immunity\"*. Let $\\mathbf{y} \\in \\mathbb{R}^N$ be the observed binned $D_\\ell^{EB}$ spectrum with positive-definite"
+      }
+    ],
+    "seat4_w3_md": [
+      {
+        "line": 20,
+        "pattern": "0\\.295\\s*(?:σ|\\\\sigma)",
+        "snippet": "| **`P1.7a`** | `CE-1B` Wilson-loop SNR (`0.295σ`) used `H+N` proper complex Wishart; prose overstated zero-twist decorrelation & Cloud-2 sky-frame `EB`; `CE-2E` used loose Jensen "
+      }
+    ],
+    "seat5_w3_md": [
+      {
+        "line": 25,
+        "pattern": "1\\.8\\s*[–\\-]\\s*2\\.6\\s*(?:σ|\\\\sigma)",
+        "snippet": "| **`P1.1`** | Scope narrowed; parent `4.8σ` / `1.8–2.6σ` headline & external hardcoded benchmarks retired; ACT Bayes factor reconciled | **PASS** | `0` retired-claim violations; A"
+      },
+      {
+        "line": 115,
+        "pattern": "0\\.25\\s*(?:°|\\\\circ|\\^\\{\\\\circ\\}|deg)\\s*(?:±|\\\\pm)\\s*0\\.11",
+        "snippet": "- **Leftover Retired-Claim Audit (`4.8σ` re-estimation, hardcoded `0.25°±0.11°`, `1.065×` transfer, `k_Hartlap=1.17` on ACT):** **`0` violations** (every occurrence appears strictl"
+      },
+      {
+        "line": 115,
+        "pattern": "k_?\\{?Hartlap\\}?\\s*=\\s*1\\.17",
+        "snippet": "- **Leftover Retired-Claim Audit (`4.8σ` re-estimation, hardcoded `0.25°±0.11°`, `1.065×` transfer, `k_Hartlap=1.17` on ACT):** **`0` violations** (every occurrence appears strictl"
+      }
+    ]
+  },
+  "synthesis_files": [
+    {
+      "name": "codex_audit_N1_gpt63_astra_max_20261230.md",
+      "size_bytes": 47329,
+      "sha256": "92d72fdb9e3f28b3294df265a84bbb9ba0c352b88604e97fd8af7c3fcac8852a"
+    },
+    {
+      "name": "codex_n1_audit_prompt.md",
+      "size_bytes": 4065,
+      "sha256": "28f5b61d332f230f343ea20f40244ce8240cfd6ce76a8487115bd70e33fca82d"
+    },
+    {
+      "name": "N1_CODEX_SUBMISSION_DOSSIER.md",
+      "size_bytes": 19286,
+      "sha256": "f9e67d819630c8a6c62b749801966141d9aa479ce41198912ce03f30bc1bf673"
+    }
+  ],
+  "cross_seat_checks": {
+    "s2_top_keys": [
+      "metadata",
+      "P1_1_narrowed_scope_and_sensitivity",
+      "P1_2_repaired_theorems_and_counterexamples",
+      "P1_3_end_to_end_coverage_calibration_500MC",
+      "P1_4_frozen_common_spec_summary",
+      "P1_6_lollipop_wishart_pivot_and_instability"
+    ],
+    "s3_top_keys": [
+      "meta",
+      "module1_P1_2_theorem1_wilson_loop_boundaries",
+      "module2_P1_2_theorem2a_eskilt_sensitivity",
+      "module3_P1_5_hillipop_wilson_loop_correlated_mc",
+      "module4_P1_5_act_sacc_wilson_loop_and_oddeven",
+      "module5_P1_5_hillipop_odd_even_reconciled_and_mc"
+    ],
+    "s4_top_keys": [
+      "metadata",
+      "ingested_real_data_sha256",
+      "W3_1_P1_7a_CE1B_CE2E_audit",
+      "W3_2_P1_7b_CE_W2_3_reconciliation",
+      "W3_3_P1_7c_CE_W2_7_unconfounded",
+      "W3_4_P1_1_ACT_BayesFactor_LoLLiPoP_100A",
+      "W3_5_P1_7d_Native512_PySM2_Hemispheric"
+    ],
+    "s5_top_keys": [
+      "metadata",
+      "verdict",
+      "gates_passed",
+      "gates_total",
+      "gates",
+      "codex_p1_binary_scorecard",
+      "explicit_all_8_counterexamples_checks",
+      "module1_p18_acl_manifest",
+      "module2_p14_common_spec",
+      "module3_n12_closeout",
+      "module4_n13_closeout",
+      "module5_n14_and_all8_ce",
+      "module6_hygiene_and_transcription"
+    ],
+    "manifest_files": 584,
+    "manifest_schema": "1.2",
+    "manifest_has_stale_019": false,
+    "all_expected_hashes_match": true
+  }
+}

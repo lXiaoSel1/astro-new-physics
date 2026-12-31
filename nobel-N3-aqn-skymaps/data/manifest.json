@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "topic": "nobel-N3-aqn-skymaps",
+  "generated_utc": "2026-12-30T23:15:37Z",
+  "unit_convention": {
+    "system": "CGS + HEP (eV/GeV) + GALEX CU (ph cm^-2 s^-1 sr^-1 A^-1)",
+    "C_CGS": 29979245800.0,
+    "H_PLANCK_CGS": 6.62607015e-27,
+    "HBAR_CGS": 1.0545718176461565e-27,
+    "KB_CGS": 1.380649e-16,
+    "G_NEWTON_CGS": 6.6743e-08,
+    "SIGMA_SB_CGS": 5.670374419e-05,
+    "EV_TO_ERG": 1.602176634e-12,
+    "KEV_TO_ERG": 1.602176634e-09,
+    "GEV_TO_ERG": 0.001602176634,
+    "GEV_TO_G": 1.7826619216278976e-24,
+    "M_PROTON_G": 1.67262192369e-24,
+    "M_PROTON_GEV": 0.93827208816,
+    "M_ELECTRON_G": 9.1093837015e-28,
+    "M_SUN_G": 1.988409870698051e+33,
+    "PC_CM": 3.0856775814913674e+18,
+    "KPC_CM": 3.0856775814913673e+21,
+    "MPC_CM": 3.085677581491367e+24,
+    "YR_S": 31557600.0,
+    "GYR_S": 3.15576e+16,
+    "ARCSEC_TO_RAD": 4.84813681109536e-06,
+    "ARCMIN2_TO_SR": 8.461594994075237e-08,
+    "ARCSEC2_TO_SR": 2.3504430539097885e-11,
+    "GALEX_FUV_LAM_A": 1528.0,
+    "GALEX_FUV_DLAM_A": 268.0,
+    "GALEX_NUV_LAM_A": 2271.0,
+    "GALEX_NUV_DLAM_A": 732.0,
+    "RHO_NUC_AQN_CGS": 350000000000000.0,
+    "RHO_NUC_SAT_CGS": 230000000000000.0,
+    "WD_CO_ONE_BOUNDARY_MSUN": 1.05
+  },
+  "disk_budget_mb": 1500.0,
+  "total_files": 17,
+  "total_bytes": 20584163,
+  "total_mb": 20.5842,
+  "cross_match_summary": {
+    "sparc_total": 175,
+    "sparc_with_bouquin_galex_radial_profiles": 62,
+    "sparc_with_lvls_galex": 47,
+    "sparc_with_gildepaz_galex": 23,
+    "sparc_with_littlethings": 5,
+    "gf21_massive_wd_total": 8600,
+    "gf21_CO_canonical_0p95_to_1p05": 4639,
+    "gf21_ONe_or_COmerger_ge_1p05": 3961,
+    "erass1_target_fields": 15
+  },
+  "datasets": [
+    {
+      "id": "sparc_table1",
+      "pillar": "A_SPARC_Dwarfs",
+      "relpath": "sparc/SPARC_Lelli2016c.mrt",
+      "size_bytes": 28259,
+      "size_mb": 0.0283,
+      "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+      "rows": 175,
+      "cols": 21,
+      "required_nonnull_verified": {
+        "Galaxy": 0,
+        "D_Mpc": 0,
+        "Inc_deg": 0,
+        "L36_1e9Lsun": 0,
+        "MHI_1e9Msun": 0,
+        "RHI_kpc": 0,
+        "Q": 0
+      },
+      "citation": "Lelli, McGaugh & Schombert 2016, AJ 152, 157 (arXiv:1606.09251)",
+      "source_url": "https://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c.mrt",
+      "query_filter": "Complete official Table 1 (175 disk/dwarf galaxies)"
+    },
+    {
+      "id": "sparc_mass_models",
+      "pillar": "A_SPARC_Dwarfs",
+      "relpath": "sparc/MassModels_Lelli2016c.mrt",
+      "size_bytes": 269518,
+      "size_mb": 0.2695,
+      "sha256": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+      "rows": 3391,
+      "cols": 11,
+      "required_nonnull_verified": {
+        "Galaxy": 0,
+        "Rad_kpc": 0,
+        "Vobs_kms": 0,
+        "e_Vobs_kms": 0,
+        "Vgas_kms": 0,
+        "Vdisk_kms": 0
+      },
+      "citation": "Lelli, McGaugh & Schombert 2016, AJ 152, 157 (arXiv:1606.09251)",
+      "source_url": "https://astroweb.cwru.edu/SPARC/MassModels_Lelli2016c.mrt",
+      "query_filter": "Complete official Table 2 radial rotation curves & mass models (175 galaxies)"
+    },
+    {
+      "id": "hunter2012_littlethings",
+      "pillar": "A_SPARC_Dwarfs",
+      "relpath": "dwarfs/hunter2012_littlethings.tsv",
+      "size_bytes": 18035,
+      "size_mb": 0.018,
+      "sha256": "220437c5d45e6984d61fa3afd00e9af0e2bf7d7a65b0ed1b7a6646a87f4ba2a8",
+      "rows": 41,
+      "cols": 38,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "Dist": 0,
+        "E(B-V)": 0
+      },
+      "citation": "Hunter et al. 2012, AJ 144, 134 (arXiv:1208.5834; VizieR J/AJ/144/134/galaxies)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/AJ/144/134/galaxies&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full LITTLE THINGS sample (41 dwarf galaxies)"
+    },
+    {
+      "id": "mcconnachie2012_localgroup",
+      "pillar": "A_SPARC_Dwarfs",
+      "relpath": "dwarfs/mcconnachie2012_localgroup.tsv",
+      "size_bytes": 103389,
+      "size_mb": 0.1034,
+      "sha256": "72f7f7221e6490b496ee2f542c4f068f2e3d0d8f99b30fa927945e3cd9003c45",
+      "rows": 102,
+      "cols": 97,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "RAJ2000": 0,
+        "DEJ2000": 0
+      },
+      "citation": "McConnachie 2012, AJ 144, 4 (VizieR J/AJ/144/4/catalog)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/AJ/144/4/catalog&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full Local Group & nearby dwarf catalog (102 galaxies incl. Leo T, Draco, Sculptor, Fornax, WLM, NGC 3109)"
+    },
+    {
+      "id": "lee2011_lvls_sample",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/lee2011_lvls_sample.tsv",
+      "size_bytes": 129081,
+      "size_mb": 0.1291,
+      "sha256": "8d367a6fabb7509564f18815f60fb5ffd184fa94ae90b6165b667d51b7c78597",
+      "rows": 463,
+      "cols": 37,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "GLAT": 0,
+        "Dist": 0,
+        "E(B-V)": 0
+      },
+      "citation": "Lee et al. 2011, ApJS 192, 6 (arXiv:1009.4705; VizieR J/ApJS/192/6/sample)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/ApJS/192/6/sample&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full Local Volume Legacy GALEX UV survey sample (463 galaxies)"
+    },
+    {
+      "id": "lee2011_lvls_table3",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/lee2011_lvls_table3.tsv",
+      "size_bytes": 21764,
+      "size_mb": 0.0218,
+      "sha256": "fcbe755fe6c99da5d18e61a8c27e27960bb19a7cf8c59c79edc7d25ac66e5a28",
+      "rows": 258,
+      "cols": 14,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "Seq": 0
+      },
+      "citation": "Lee et al. 2011, ApJS 192, 6 (arXiv:1009.4705; VizieR J/ApJS/192/6/table3)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/ApJS/192/6/table3&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full LVL-aperture matched GALEX FUV/NUV photometry (258 galaxies)"
+    },
+    {
+      "id": "gildepaz2007_galex_atlas",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/gildepaz2007_galex_atlas.tsv",
+      "size_bytes": 634476,
+      "size_mb": 0.6345,
+      "sha256": "fd953c637caab985a20c4018a47e5cd6044605790f88d937397e954b2aae9672",
+      "rows": 1034,
+      "cols": 87,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "RAJ2000": 0,
+        "DEJ2000": 0,
+        "E(B-V)": 0
+      },
+      "citation": "Gil de Paz et al. 2007, ApJS 173, 185 (VizieR J/ApJS/173/185/galex)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/ApJS/173/185/galex&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full GALEX UV Atlas of Nearby Galaxies (1,034 galaxies)"
+    },
+    {
+      "id": "bouquin2018_s4g_galex_table1",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/bouquin2018_s4g_galex_table1.tsv",
+      "size_bytes": 453604,
+      "size_mb": 0.4536,
+      "sha256": "f70b945e9eea69654ef96b18a4a3500d3c06554024c2de8e8656df8bd71d7c9f",
+      "rows": 1931,
+      "cols": 28,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "RAJ2000": 0,
+        "DEJ2000": 0
+      },
+      "citation": "Bouquin et al. 2018, ApJS 234, 18 (arXiv:1710.00955; VizieR J/ApJS/234/18/table1)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/ApJS/234/18/table1&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full GALEX/S4G master galaxy catalog (1,931 galaxies)"
+    },
+    {
+      "id": "bouquin2018_sparc_radial_profiles",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/bouquin2018_sparc_galex_radial_profiles.tsv",
+      "size_bytes": 406147,
+      "size_mb": 0.4061,
+      "sha256": "a9f8901f47c4c5f8a73eaf6c3ed00704bc6d512e8be99421ab4c1f991b188b3f",
+      "rows": 2704,
+      "cols": 23,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "sma": 0,
+        "ell": 0
+      },
+      "citation": "Bouquin et al. 2018, ApJS 234, 18 (arXiv:1710.00955; VizieR J/ApJS/234/18/table3)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/ApJS/234/18/table3&-out.all=1&-out.max=unlimited",
+      "query_filter": "Locally filtered from full table3 (49,678 rows) to 62 SPARC-matched galaxies (2,704 radial FUV/NUV bins)"
+    },
+    {
+      "id": "murthy2010_galex_diffuse_sky",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/murthy2010_galex_diffuse_sky.tsv",
+      "size_bytes": 2331838,
+      "size_mb": 2.3318,
+      "sha256": "a266be5fb55128b756394e4be8a3a483474b40f86abeed3b0c589ccecd1f7222",
+      "rows": 31902,
+      "cols": 11,
+      "required_nonnull_verified": {
+        "GLON": 0,
+        "GLAT": 0,
+        "FUV_CU": 0,
+        "NUV_CU": 0
+      },
+      "citation": "Murthy, Henry & Sujatha 2010, ApJ 724, 1389 (arXiv:1009.4530; VizieR J/ApJ/724/1389/table1)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/ApJ/724/1389/table1&-out.all=1&-out.max=unlimited",
+      "query_filter": "Full all-sky GALEX diffuse FUV/NUV intensity table (31,902 sky bins in CU)"
+    },
+    {
+      "id": "murthy2014_all_galex_visits",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/murthy2014_all_galex_visits.fit.gz",
+      "size_bytes": 5502320,
+      "size_mb": 5.5023,
+      "sha256": "e8045dcd6d6f301b75b2078c5acf694594acb8fc4337d60a1ff8d0c6f64f8773",
+      "rows": 100865,
+      "cols": 6,
+      "required_nonnull_verified": {
+        "RA_CENT": 0,
+        "DEC_CENT": 0,
+        "TILENUM": 0
+      },
+      "citation": "Murthy 2014, ApJS 213, 32 (arXiv:1406.5680; Zenodo DOI:10.5281/zenodo.13337911)",
+      "source_url": "https://zenodo.org/api/records/13337911/files/All_galex_visits.fit.gz/content",
+      "query_filter": "Official Zenodo GALEX diffuse visit exposure/pointing index (100,865 visits)"
+    },
+    {
+      "id": "murthy2025_ngp_dust_params",
+      "pillar": "B_GALEX_UV",
+      "relpath": "galex/murthy2025_ngp_dust_params.csv",
+      "size_bytes": 251986,
+      "size_mb": 0.252,
+      "sha256": "7cee2dcfd4636ec2e1cb36c3b80297be008b2ca832e67cd7ae0a8b9c9005681d",
+      "rows": 5992,
+      "cols": 4,
+      "required_nonnull_verified": {
+        "a": 0,
+        "g": 0,
+        "p0": 0,
+        "p1": 0
+      },
+      "citation": "Murthy 2025 (Zenodo DOI:10.5281/zenodo.15295073); cf. Murthy et al. 2026 (arXiv:2608.22231)",
+      "source_url": "https://zenodo.org/api/records/15295073/files/Table_par.csv/content",
+      "query_filter": "Full NGP GALEX dust-scattering parametric grid (a, g, p0, p1 in CU)"
+    },
+    {
+      "id": "bulbul2024_erass1_clusters",
+      "pillar": "C_eROSITA_Xray",
+      "relpath": "erosita/bulbul2024_erass1_clusters.tsv",
+      "size_bytes": 4692159,
+      "size_mb": 4.6922,
+      "sha256": "f737dd074a5e7b7d48784844d76f90727b395246e0781c7b9e3c4a182e9a4eda",
+      "rows": 12247,
+      "cols": 44,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "RAJ2000": 0,
+        "DEJ2000": 0,
+        "Exp": 0,
+        "zBest": 0
+      },
+      "citation": "Bulbul et al. 2024, A&A 685, A106 (arXiv:2402.08452; VizieR J/A+A/685/A106/emain)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/A+A/685/A106/emain&-out.max=unlimited",
+      "query_filter": "Full eRASS1 optically confirmed cluster & group catalog (12,247 systems, 0.2-2.3 keV, 36 core columns)"
+    },
+    {
+      "id": "merloni2024_erass1_target_fields",
+      "pillar": "C_eROSITA_Xray",
+      "relpath": "erosita/merloni2024_erass1_target_fields.tsv",
+      "size_bytes": 622510,
+      "size_mb": 0.6225,
+      "sha256": "0ef7b106d188081eb22cf7218b454deaf731d98e19118e4e5cf8d5a8f5dd425a",
+      "rows": 888,
+      "cols": 49,
+      "required_nonnull_verified": {
+        "Target": 0,
+        "IAUName": 0,
+        "sep_arcmin": 0,
+        "MLFlux1": 0,
+        "MLBkg1": 0,
+        "MLExp1": 0,
+        "MLBkgP1": 0
+      },
+      "citation": "Merloni et al. 2024, A&A 682, A34 (arXiv:2401.17274; VizieR J/A+A/682/A34/erass1-m)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/A+A/682/A34/erass1-m",
+      "query_filter": "Cone searches (25'-60') around 15 Western-Hemisphere (180<=l<=360) dwarf galaxies & nearby clusters (incl. Leo T, NGC 3109, ESO444-G084, NGC1705, Fornax & Hydra I clusters)"
+    },
+    {
+      "id": "gentilefusillo2021_gaia_edr3_massive_wd",
+      "pillar": "D_Gaia_WhiteDwarfs",
+      "relpath": "whitedwarfs/gentilefusillo2021_gaia_edr3_massive_wd.tsv",
+      "size_bytes": 3854695,
+      "size_mb": 3.8547,
+      "sha256": "d37f7638ca3e3da51181e90b59e560b57b2c74f6473d2cd315f0bc5c13f665c6",
+      "rows": 8600,
+      "cols": 42,
+      "required_nonnull_verified": {
+        "WDJname": 0,
+        "GaiaEDR3": 0,
+        "Plx": 0,
+        "e_Plx": 0,
+        "RPlx": 0,
+        "Pwd": 0,
+        "MassH": 0,
+        "TeffH": 0,
+        "loggH": 0,
+        "dist_pc": 0
+      },
+      "citation": "Gentile Fusillo et al. 2021, MNRAS 508, 3877 (arXiv:2106.07669; VizieR J/MNRAS/508/3877/maincat)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/MNRAS/508/3877/maincat&Pwd=%3E0.75&MassH=%3E%3D0.95&RPlx=%3E10&-out.max=unlimited",
+      "query_filter": "Server-side exact cut: Pwd > 0.75, MassH >= 0.95 M_sun, RPlx = Plx/e_Plx > 10 (N = 8,600 real massive WDs)"
+    },
+    {
+      "id": "obrien2024_gaia_dr3_40pc_wd",
+      "pillar": "D_Gaia_WhiteDwarfs",
+      "relpath": "whitedwarfs/obrien2024_gaia_dr3_40pc_wd.tsv",
+      "size_bytes": 427083,
+      "size_mb": 0.4271,
+      "sha256": "c4385d5b3d58c042f6a1a63491d64a53bca2490da25fb275a8f7082422ad4e54",
+      "rows": 1078,
+      "cols": 27,
+      "required_nonnull_verified": {
+        "Name": 0,
+        "GaiaDR3": 0,
+        "Plx": 0,
+        "RA_ICRS": 0,
+        "DE_ICRS": 0
+      },
+      "citation": "O'Brien et al. 2024, MNRAS 527, 8687 (arXiv:2312.02735; VizieR J/MNRAS/527/8687/tablea1)",
+      "source_url": "https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/MNRAS/527/8687/tablea1&-out.all=1&-out.max=unlimited",
+      "query_filter": "Complete 40 pc Gaia DR3 spectroscopically confirmed white dwarf sample (N = 1,078)"
+    },
+    {
+      "id": "gentilefusillo2021_gaia_edr3_massive_wd_pm",
+      "pillar": "D_Gaia_WhiteDwarfs",
+      "relpath": "whitedwarfs/gentilefusillo2021_gaia_edr3_massive_wd_pm.tsv",
+      "size_bytes": 837299,
+      "size_mb": 0.8373,
+      "sha256": "a694ef512af2d1e75959ddd92626bb5b4fb963ada669009e0fcbfa9f3f65c781",
+      "rows": 8600,
+      "cols": 8,
+      "required_nonnull_verified": {
+        "WDJname": 0,
+        "GaiaEDR3": 0,
+        "pmRA": 0,
+        "e_pmRA": 0,
+        "pmDE": 0,
+        "e_pmDE": 0
+      },
+      "citation": "Gentile Fusillo et al. 2021, MNRAS 508, 3877 (arXiv:2106.07669; VizieR J/MNRAS/508/3877/maincat)",
+      "source_url": "http://vizier.china-vo.org/viz-bin/asu-tsv?-source=J/MNRAS/508/3877/maincat&Pwd=%3E0.75&MassH=%3E%3D0.95&RPlx=%3E10&-out=WDJname,GaiaEDR3,PM,e_PM,pmRA,e_pmRA,pmDE,e_pmDE&-out.max=unlimited",
+      "query_filter": "Wave-2 lightweight proper-motion supplement matched 1-to-1 to the exact 8,600 massive Gaia eDR3 WDs"
+    }
+  ],
+  "updated_wave2_utc": "2026-12-30T23:24:39Z"
+}

@@ -1,0 +1,594 @@
+{
+  "verifier": "Seat L5 \u2014 Clean-Room Independent Numerical & Transcription Verifier (Legacy All-3 Final Closeout)",
+  "utc_timestamp": "2026-12-31T02:31:44Z",
+  "hardware": "CPU-only, OMP/MKL/OPENBLAS/NUMEXPR_NUM_THREADS=2, CUDA_VISIBLE_DEVICES='', ZERO GPU",
+  "total_runtime_s": 32.34,
+  "overall_summary": {
+    "block_verdicts": {
+      "V1": true,
+      "V2": true,
+      "V3": true,
+      "V4": true,
+      "V5": true,
+      "V6": true
+    },
+    "n_blocks_passed": 6,
+    "n_blocks_total": 6,
+    "all_blocks_passed": true
+  },
+  "V1_cryptographic_and_rfc8259": {
+    "deliverables": {
+      "L1_script": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\round7_closeout\\round7_ai_verify.py",
+        "exists": true,
+        "size_bytes": 147595,
+        "sha256": "03da439d59ee8479256e006fa0ac101e57d751b1f84d476760bbd08d36e6ad39",
+        "valid_64hex": true
+      },
+      "L1_json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\round7_closeout\\round7_ai_results.json",
+        "exists": true,
+        "size_bytes": 24692,
+        "sha256": "19140b97b2178c0d4b6a05d0ca4919d12e4be2399eff84ec466c6ee24d0a4449",
+        "valid_64hex": true
+      },
+      "L1_report": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\round7_closeout\\round7_ai_manuscript_closeout.md",
+        "exists": true,
+        "size_bytes": 50238,
+        "sha256": "b78dfda49bb64e9efaf811f237167982722fe406b17fb2079dbec94f6ed2169e",
+        "valid_64hex": true
+      },
+      "L2_script": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round7_closeout\\round7_bmain_gpu_closeout.py",
+        "exists": true,
+        "size_bytes": 128482,
+        "sha256": "218ef85366b0d5cd96add1aac165eb171d4b47fa618b47755c3846a15473a3c6",
+        "valid_64hex": true
+      },
+      "L2_json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round7_closeout\\round7_bmain_results.json",
+        "exists": true,
+        "size_bytes": 67731,
+        "sha256": "7c127fe8595ba1d261089fc6ee8127d580d659a39e2bcc91cdad268c69ed6682",
+        "valid_64hex": true
+      },
+      "L2_report": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round7_closeout\\round7_bmain_closeout_report.md",
+        "exists": true,
+        "size_bytes": 23136,
+        "sha256": "6d88ace21a7e9a5154d212d961f346e61202b12d26fcc2551db149ab45a5081d",
+        "valid_64hex": true
+      },
+      "L3_script": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_bwild_closeout\\round6_bwild_upgrade.py",
+        "exists": true,
+        "size_bytes": 136294,
+        "sha256": "1d8d8e3cccf855ce9c6dc5b1db706e7eba443561d25706ad1a7c2817f4f5184a",
+        "valid_64hex": true
+      },
+      "L3_json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_bwild_closeout\\round6_bwild_results.json",
+        "exists": true,
+        "size_bytes": 466290,
+        "sha256": "4c6c4964c92d0b53fdedc3610f96223b85c83bf30a865114d75031430899c1a6",
+        "valid_64hex": true
+      },
+      "L3_report": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_bwild_closeout\\round6_bwild_report.md",
+        "exists": true,
+        "size_bytes": 34742,
+        "sha256": "dcecb54e0bfdff64796a7fd2254349fd90274b82b1b63ce394ccb2345fe8df4c",
+        "valid_64hex": true
+      }
+    },
+    "rfc8259_checks": {
+      "L1_json": {
+        "strict_rfc8259_and_finite": true,
+        "error": ""
+      },
+      "L2_json": {
+        "strict_rfc8259_and_finite": true,
+        "error": ""
+      },
+      "L3_json": {
+        "strict_rfc8259_and_finite": true,
+        "error": ""
+      }
+    },
+    "embedded_report_receipts": {
+      "L1_script_in_L1_report": true,
+      "L1_json_in_L1_report": true,
+      "L2_script_in_L2_report": true,
+      "L2_json_in_L2_report": true
+    },
+    "prior_untouched_artifacts": {
+      "AI_R6/round6_identifiability_theorem.md": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\seat-3\\round6_identifiability_theorem.md",
+        "expected_sha256": "49b5292f7f6e7014d3f9ed3a9b369438f86351e68cab3708e657bf77dc54f357",
+        "actual_sha256": "49b5292f7f6e7014d3f9ed3a9b369438f86351e68cab3708e657bf77dc54f357",
+        "byte_identical": true
+      },
+      "AI_R6/round6_theorem_verify.py": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\seat-3\\round6_theorem_verify.py",
+        "expected_sha256": "993b1834696aa9a012559a80d421520b424d1fe71c7ad28dba497c6918cebcd6",
+        "actual_sha256": "993b1834696aa9a012559a80d421520b424d1fe71c7ad28dba497c6918cebcd6",
+        "byte_identical": true
+      },
+      "AI_R6/round6_theorem_verify_results.json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\seat-3\\round6_theorem_verify_results.json",
+        "expected_sha256": "17691be6f9db07fff5df7bb825a413185f0ea974a258003c13c86f26e69828c1",
+        "actual_sha256": "17691be6f9db07fff5df7bb825a413185f0ea974a258003c13c86f26e69828c1",
+        "byte_identical": true
+      },
+      "BMain_R6/round6_bmain_closeout_report.md": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_closeout\\round6_bmain_closeout_report.md",
+        "expected_sha256": "a1949e7f5161792d214814488252670db448d14c78fb5f6d636f7a5cf4dc9bcc",
+        "actual_sha256": "a1949e7f5161792d214814488252670db448d14c78fb5f6d636f7a5cf4dc9bcc",
+        "byte_identical": true
+      },
+      "BMain_R6/round6_bmain_results.json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_closeout\\round6_bmain_results.json",
+        "expected_sha256": "a026422b20f242fdab26d28400080d673c09a3a6ee9c9d8d69d0f3e9a8bbc1f8",
+        "actual_sha256": "a026422b20f242fdab26d28400080d673c09a3a6ee9c9d8d69d0f3e9a8bbc1f8",
+        "byte_identical": true
+      },
+      "BMain_R6/round6_bmain_closeout.py": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_closeout\\round6_bmain_closeout.py",
+        "expected_sha256": "e8f113b48ae75b3f89b953e6c423de4a4af69b5ca93730e6c52dc07f4a03585c",
+        "actual_sha256": "e8f113b48ae75b3f89b953e6c423de4a4af69b5ca93730e6c52dc07f4a03585c",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-3/round5_plasma_closure.py": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-3\\round5_plasma_closure.py",
+        "expected_sha256": "4c3be770dbd7e751fdceb88aa6d61d848b41431fac07284a402f92a148700f51",
+        "actual_sha256": "4c3be770dbd7e751fdceb88aa6d61d848b41431fac07284a402f92a148700f51",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-3/round5_plasma_results.json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-3\\round5_plasma_results.json",
+        "expected_sha256": "c76bcfee1a66385f24144e53b3c922e7939314b5d06a602c35b580c8d8a50ca4",
+        "actual_sha256": "c76bcfee1a66385f24144e53b3c922e7939314b5d06a602c35b580c8d8a50ca4",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-3/round5_plasma_report.md": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-3\\round5_plasma_report.md",
+        "expected_sha256": "dedc67329dbaf952ac97e7e9070f6ac68f5d8c94afdb4a392880f8622f79389b",
+        "actual_sha256": "dedc67329dbaf952ac97e7e9070f6ac68f5d8c94afdb4a392880f8622f79389b",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-1/round5_bc_factorial.py": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-1\\bwild_verifier\\round5_bc_factorial.py",
+        "expected_sha256": "ed828c8c2a9952b34949ccf5c697fcf2723611ba413007b984d9f688b6bbe956",
+        "actual_sha256": "ed828c8c2a9952b34949ccf5c697fcf2723611ba413007b984d9f688b6bbe956",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-1/round5_bc_factorial.json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-1\\bwild_verifier\\round5_bc_factorial.json",
+        "expected_sha256": "5c3476fc0b2537dffb14cd8ecd7423af98a0e6f1a7dce0800a215f46633fc86b",
+        "actual_sha256": "5c3476fc0b2537dffb14cd8ecd7423af98a0e6f1a7dce0800a215f46633fc86b",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-1/round5_phase2_b3_results.json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-1\\bwild_verifier\\round5_phase2_b3_results.json",
+        "expected_sha256": "2f64666af0104998eb55dd815466ecd34908c7d8a0390765d6d2f2640a55b77b",
+        "actual_sha256": "2f64666af0104998eb55dd815466ecd34908c7d8a0390765d6d2f2640a55b77b",
+        "byte_identical": true
+      },
+      "BWild_R5/seat-1/round5_regime_correction.json": {
+        "path": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\seat-1\\round5_regime_correction.json",
+        "expected_sha256": "5108cbb297d0341ebeef9ace5dba8bc71428087676128bfd16e794836ab4fce3",
+        "actual_sha256": "5108cbb297d0341ebeef9ace5dba8bc71428087676128bfd16e794836ab4fce3",
+        "byte_identical": true
+      }
+    },
+    "n_deliverables_verified": 9,
+    "n_prior_untouched": 13,
+    "n_prior_total": 13,
+    "v1_passed": true
+  },
+  "V2_paper_AI_clean_room": {
+    "A8": {
+      "passed": true,
+      "50d_exact_match": true,
+      "max_diff": 0.0,
+      "diffs": {
+        "delta_crit_15": 0.0,
+        "min_uprime_035": 0.0,
+        "cex_uprime_i": 0.0,
+        "cex_caustic_gap": 0.0,
+        "above_uprime_i": 0.0
+      },
+      "ref_summary": {
+        "delta_crit_15_50d": "0.22736487002693285095760721759966332050612779742676",
+        "delta_crit_15": 0.22736487002693284,
+        "min_uprime_035": 0.240762713635081,
+        "cex_uprime_i": -5.12596900522077e-06,
+        "cex_x1": 1.329477749994131,
+        "cex_x2": 1.3294800562674287,
+        "cex_gap": 5.910938779320965e-12,
+        "above_uprime_i": 3.5626943952488867e-07,
+        "exact_poly_diff_zero": true,
+        "max_P_rel_err_200": 1.5980669077297827e-15,
+        "min_P_over_o4_200": 1.1364599359214602e-09,
+        "max_t_form_rel_err_200": 4.702338518569604e-11,
+        "n_violations_200": 0
+      }
+    },
+    "A18_A9": {
+      "passed": true,
+      "a9_g_diff": 0.0,
+      "a9_R0_diff": 0.0,
+      "a9_graz_max_diff": 2.7755575615628914e-16,
+      "a18_eq13_diff": 0.0,
+      "a18_max_g_diff": 2.4424906541753444e-15
+    },
+    "A19": {
+      "passed": true,
+      "max_diff": 1.1102230246251565e-16
+    },
+    "A20": {
+      "passed": true,
+      "plummer_max_diff": 2.7755575615628914e-17,
+      "repaired_min_det_B": 0.1069437563045908,
+      "repaired_max_dA_81": 0.0,
+      "repaired_max_dth_81": 0.0
+    },
+    "A10": {
+      "passed": true,
+      "max_diff": 1.8362811271543933e-12,
+      "n_clipped_10k_match": true,
+      "probe_diffs": {
+        "Codex R3 Limb Probe (rho=0.06, z=0.999998)": {
+          "dA_ref": 7.460698725481052e-14,
+          "d_err_A": 7.460698725481052e-14,
+          "d_err_g": 3.2728514519288383e-14
+        },
+        "R6 Seeded Worst Pt (rho=0.06, z=1.000000785941)": {
+          "dA_ref": 6.039613253960852e-14,
+          "d_err_A": 6.039613253960852e-14,
+          "d_err_g": 2.0007128278317493e-14
+        },
+        "Codex R4 Adv Interior (rho=0.06, z=0.01269042316)": {
+          "dA_ref": 0.0,
+          "d_err_A": 0.0,
+          "d_err_g": 1.8362811271543933e-12
+        },
+        "Codex R4 Adv Exterior (rho=0.06, z=152.82158401)": {
+          "dA_ref": 2.220446049250313e-15,
+          "d_err_A": 2.220446049250313e-15,
+          "d_err_g": 1.5491080640472887e-15
+        }
+      }
+    },
+    "A11_48k": {
+      "passed": true,
+      "max_diff": 8.890959080076755e-10,
+      "diffs": {
+        "rho025_fL_max": 1.1102230246251565e-16,
+        "rho025_min_anch": 1.4210854715202004e-14,
+        "rho025_min_sup": 1.4099832412739488e-14,
+        "rho025_codex028105_anch": 1.9539925233402755e-14,
+        "rho300_fL_max": 1.1102230246251565e-16,
+        "rho300_min_anch": 2.6645352591003757e-15,
+        "rho300_min_sup": 8.890959080076755e-10
+      },
+      "ref_rho025": {
+        "fL_min": 0.28100868364730214,
+        "fL_max": 0.9151633361800295,
+        "fL_anch": 0.2810086836474021,
+        "min_anch": 0.5034759055108147,
+        "fL_sup": 0.2810086836474021,
+        "min_sup": 0.7265895898006104,
+        "codex_028105_anch": 0.5035660167560057,
+        "codex_028105_sup": 0.7266562309506573
+      },
+      "ref_rho300": {
+        "fL_min": 0.4580125735844609,
+        "fL_max": 0.8662497418694962,
+        "fL_anch": 0.5380481926958721,
+        "min_anch": 0.20162612661611945,
+        "fL_sup": 0.4775858208970207,
+        "min_sup": 0.3738921766578702
+      }
+    },
+    "A4_endpoint": {
+      "passed": true,
+      "limb_zero_max_err": 1.0691058840368783e-50,
+      "L1_u3p_err_A": 2.220446049250313e-16,
+      "L1_u3p_err_g": 7.409798641374576e-17,
+      "greensinh_f64_err_g": 8.140804332831483e-16
+    },
+    "v2_passed": true
+  },
+  "V3_track_Bmain_clean_room_cpu": {
+    "ewald_and_icube": {
+      "passed": true,
+      "alpha_sc_indep": 2.8372974794806196,
+      "spread_indep": 4.440892098500626e-16,
+      "alpha_sc_diff_L2": 0.0,
+      "i_cube_diff_L2": 0.0,
+      "i_cube_quad_err": 0.0
+    },
+    "gauss_64_cpu_fft": {
+      "passed": true,
+      "max_diff": 1.3322676295501878e-15,
+      "diffs": {
+        "he_icube_opp": 0.0,
+        "he_icube_ctr": 1.3322676295501878e-15,
+        "he_madelung_opp": 1.3877787807814457e-17,
+        "he_madelung_ctr": 1.3322676295501878e-15,
+        "vgf_opp": 1.3877787807814457e-17,
+        "vgf_ctr": 8.881784197001252e-16
+      },
+      "ref_vals": {
+        "he_icube": {
+          "opp_corner_abs_err": 2.8552160635797463e-13,
+          "center_abs_err": 0.04011315984341568
+        },
+        "he_madelung": {
+          "opp_corner_abs_err": 2.8552160635797463e-13,
+          "center_abs_err": 0.005247101961953771
+        },
+        "vgf": {
+          "opp_corner_abs_err": 0.08397822097303555,
+          "center_abs_err": 2.4302689194399818e-08
+        }
+      }
+    },
+    "gpp_ode_and_b6": {
+      "passed": true,
+      "rho0_ode_indep": 4.1328252608167455,
+      "Phi0_ode_indep": -6.9842386252676,
+      "rho0_diff_L2": 8.046896482483135e-13,
+      "Phi0_diff_L2": 1.5010215292932116e-13,
+      "b6_tan_max_diff": 1.4983680962643575e-11,
+      "b6_diffs": {
+        "mu_c": 5.933031843596837e-13,
+        "M_c": 7.815970093361102e-14,
+        "M_pp_c": 1.4983680962643575e-11,
+        "min_abs_Lplus0": 5.217604126528386e-12,
+        "lam1_perp": 9.051870364373826e-12,
+        "sval1_bordered": 2.7711166694643907e-13,
+        "lam_min_Lplus2": 8.636646953164018e-12,
+        "M2_over_Mc": 1.1046892567367905e-12
+      }
+    },
+    "b16_matched_arith": {
+      "passed": true,
+      "max_160_arith_err": 0.0,
+      "max_96_arith_err": 0.0,
+      "brackets_valid": true,
+      "ratio_96_he_mad": 1.104907,
+      "ratio_96_vgf": 1.104553
+    },
+    "b8_keys_and_prov": {
+      "passed": true
+    },
+    "kepler_27_and_spotchecks": {
+      "passed": true,
+      "k27_exact_match": true,
+      "spotchecks_3_of_3": true,
+      "totals": {
+        "total": 27,
+        "collapse": 0,
+        "disrupted": 22,
+        "bound": 5,
+        "E_rem_neg": 4,
+        "E_rem_pos_bound": 1
+      }
+    },
+    "v3_passed": true
+  },
+  "V4_track_Bwild_clean_room_cpu": {
+    "W8_symplectic_and_27runs": {
+      "passed": true,
+      "max_4run_cleanroom_diff": 3.538348000015068e-15,
+      "max_signed_E_27": -8.30222438980864e-06,
+      "max_balance_err_27": 0.0,
+      "max_gauss_27": 5.959122084675528e-14,
+      "run_diffs": {
+        "wc1000_E3.0_48_0.25": {
+          "d_sE": 1.607871821796003e-16,
+          "d_sPx": 3.469446951953614e-18,
+          "d_sub_FMx": 5.889525961377557e-22
+        },
+        "wc1000_E3.0_48_0.125": {
+          "d_sE": 3.538348000015068e-15,
+          "d_sPx": 4.90059381963448e-16,
+          "d_sub_FMx": 7.279189390466644e-22
+        },
+        "wc0_E0.8_48_0.25": {
+          "d_sE": 5.689893001203927e-16,
+          "d_sPx": 4.484260185400046e-16,
+          "d_sub_FMx": 1.3322676295501878e-15
+        },
+        "wc0_E0.8_48_0.125": {
+          "d_sE": 1.124100812432971e-15,
+          "d_sPx": 2.992397996059992e-16,
+          "d_sub_FMx": 2.609024107869118e-15
+        }
+      }
+    },
+    "W7_coherence": {
+      "passed": true,
+      "max_diff": 0.0,
+      "diffs": {
+        "1.00_g2": 0.0,
+        "1.00_lck": 0.0,
+        "1.03_nar": 0.0,
+        "1.03_g2": 0.0
+      }
+    },
+    "W11_overlaps": {
+      "passed": true,
+      "continuous_overlaps_pct": {
+        "b3_xi11+tapered": 0.0,
+        "b3_xi11+untapered": 68.08516563387415,
+        "wave2_xi0+tapered": 97.83831016978436,
+        "wave2_xi0+untapered": 99.66924232154955
+      },
+      "max_disc_vs_cont_pp": 0.02267431747124249
+    },
+    "W10_W12_ratios_and_rics": {
+      "passed": true,
+      "min_ratio_10pairs": 384.89812899553215,
+      "archived_ratios_indep": {
+        "author_b3_ppw_48": 12228.484874903816,
+        "verifier_a1_ppw_48": 12286.444038953487,
+        "author_b3_ppw_96": 3030.0336610487916,
+        "verifier_a1_ppw_96": 3101.2311332196527
+      },
+      "max_archived_ratio_diff": 0.0,
+      "rics_9_max_rel_err": 0.0
+    },
+    "W9_hysteresis": {
+      "passed": true,
+      "n_runs": 9,
+      "max_contrast_rel_err": 0.0
+    },
+    "v4_passed": true
+  },
+  "V5_markdown_ast_hype_audit": {
+    "markdown_cell_audit": {
+      "L1_AI": {
+        "n_cells_checked": 157,
+        "n_drifted": 0,
+        "drifts": []
+      },
+      "L2_BMain": {
+        "n_cells_checked": 323,
+        "n_drifted": 0,
+        "drifts": []
+      },
+      "L3_BWild": {
+        "n_cells_checked": 701,
+        "n_drifted": 0,
+        "drifts": []
+      },
+      "total_cells_checked": 1181,
+      "total_drifted_cells": 0,
+      "whole_file_substring_greps_used": 0,
+      "silent_dot_get_fallbacks_used": 0,
+      "passed": true
+    },
+    "ast_zero_hardcoded_verdicts": {
+      "scripts": {
+        "L1_script": {
+          "file": "d:\\AIForMath\\projects\\astro-new-physics\\track-A-hollow-gaia\\round7_closeout\\round7_ai_verify.py",
+          "n_hardcoded_gate_verdicts": 0,
+          "violations": [],
+          "guarded_accumulators_inspected": [
+            {
+              "line": 868,
+              "var": "all_dPhi_neg",
+              "classification": "loop_accumulator_or_guarded_latch"
+            }
+          ],
+          "n_dot_get_calls": 0,
+          "passed": true
+        },
+        "L2_script": {
+          "file": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round7_closeout\\round7_bmain_gpu_closeout.py",
+          "n_hardcoded_gate_verdicts": 0,
+          "violations": [],
+          "guarded_accumulators_inspected": [
+            {
+              "line": 542,
+              "var": "passed_legacy",
+              "classification": "loop_accumulator_or_guarded_latch"
+            }
+          ],
+          "n_dot_get_calls": 6,
+          "passed": true
+        },
+        "L3_script": {
+          "file": "d:\\AIForMath\\projects\\astro-new-physics\\track-B-tidal-bosenova\\round6_bwild_closeout\\round6_bwild_upgrade.py",
+          "n_hardcoded_gate_verdicts": 0,
+          "violations": [],
+          "guarded_accumulators_inspected": [],
+          "n_dot_get_calls": 1,
+          "passed": true
+        },
+        "L5_self_verifier": {
+          "file": "d:\\AIForMath\\projects\\astro-new-physics\\synthesis\\legacy_round7_verifier\\legacy_round7_verify.py",
+          "n_hardcoded_gate_verdicts": 0,
+          "violations": [],
+          "guarded_accumulators_inspected": [],
+          "n_dot_get_calls": 0,
+          "passed": true
+        }
+      },
+      "total_hardcoded_verdicts": 0,
+      "passed": true
+    },
+    "hype_scan": {
+      "banned_terms": [
+        "bulletproof",
+        "referee-proof",
+        "irrefutable",
+        "breakthrough",
+        "revolutionary",
+        "checkmate",
+        "world-first",
+        "nobel"
+      ],
+      "reports": {
+        "L1_AI": {
+          "report": "round7_ai_manuscript_closeout.md",
+          "n_hits": 0,
+          "hits": [],
+          "passed": true
+        },
+        "L2_BMain": {
+          "report": "round7_bmain_closeout_report.md",
+          "n_hits": 0,
+          "hits": [],
+          "passed": true
+        },
+        "L3_BWild": {
+          "report": "round6_bwild_report.md",
+          "n_hits": 0,
+          "hits": [],
+          "passed": true
+        }
+      },
+      "total_hype_hits": 0,
+      "passed": true
+    },
+    "v5_passed": true
+  },
+  "V6_negative_control_corruption_suite": {
+    "n_flipped": 4,
+    "n_total": 4,
+    "zero_disk_writes_verified": true,
+    "controls": {
+      "NC1_AI_confusion_residual": {
+        "injection": "In-memory +0.02 perturbation to test6_A11_A4.confusion_48001['3.00'].min_anch",
+        "baseline_passed": true,
+        "corrupted_passed": false,
+        "flipped_pass_to_fail": true
+      },
+      "NC2_BMain_madelung_origin": {
+        "injection": "In-memory replacement alpha_sc -> I_cube (2.380077) & rho(0) -= 0.05",
+        "baseline_passed": true,
+        "corrupted_passed": false,
+        "flipped_pass_to_fail": true
+      },
+      "NC3_BWild_positive_energy_blowup": {
+        "injection": "In-memory injection signed_rel_E_err = +0.50 (+50% positive blowup) in symplectic_3x3[9]",
+        "baseline_passed": true,
+        "corrupted_passed": false,
+        "flipped_pass_to_fail": true
+      },
+      "NC4_markdown_cell_drift": {
+        "injection": "In-memory single-cell corruption '1.1049x' -> '1.1149x' in B-Main T8 onset table",
+        "baseline_passed": true,
+        "corrupted_passed": false,
+        "detected_drifted_cells": 1,
+        "flipped_pass_to_fail": true
+      }
+    },
+    "v6_passed": true
+  }
+}

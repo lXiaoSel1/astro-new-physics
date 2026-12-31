@@ -1,0 +1,8 @@
+﻿Seat: N1-3 (Wild-Brain)
+Topic: N1 Cosmic Birefringence
+Wave: 2 (Real-Sky Execution + PATCH-4 & Scope Sync Applied; N1-6 untouched)
+Receipt_Timestamp_UTC: 2026-12-30T21:19:47Z
+SHA256_Content_Fingerprints:
+  4558ed7a5270c2049c8f9e341d772ed82f103455c443a39e80cc879dc4da83ed  (103163 bytes)  wave2_real_wilson_acoustic.py
+  8cf5a2d74622052a08ae098c0f2f94ce80f093130c795ab64008aff52b9471ac  (123965 bytes)  wave2_real_wilson_acoustic_results.json
+  de4c47eefbcb29c733f3908685f4a3b1ad2bf750a7fce62340b6ea85d98ab24f  (29589 bytes)  wave2_real_wilson_acoustic_report.md

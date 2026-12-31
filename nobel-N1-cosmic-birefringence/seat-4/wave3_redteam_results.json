@@ -1,0 +1,743 @@
+{
+  "metadata": {
+    "seat": "N1-4 (Red Team Adversary)",
+    "wave": 3,
+    "mission": "Surgical closeout of Codex gpt-6.3-astra max audit items P1.1, P1.5, P1.7, P1.8 and Priority-2 hemispheric/cycle-space upgrades",
+    "runtime_sec": 5.15,
+    "hardware": "CPU-only, OMP/MKL/OPENBLAS/NUMEXPR_NUM_THREADS=2",
+    "wave1_wave2_preservation": "All wave1_* and wave2_* files preserved 100% untouched.",
+    "provenance_note": "Modules W3-4 and W3-5 analyze ACTUAL downloaded public CMB/PySM2 data (SHA-256 verified below). Modules W3-1, W3-2, W3-3 and the W3-5 1%-5% shell injections are explicitly labeled synthetic/parametric stress tests."
+  },
+  "ingested_real_data_sha256": {
+    "act_dr6/sacc/v1.0/dr6_data.fits": "eca996ddb1fc57750299bf5757a40f5d178c1a8b3446d3341a99ca5ba7378e8b",
+    "act_dr6/best_fits/dr6_lcdm_best_fits/cmb.dat": "8a83622627c48b925f01c8f14347f7a6877f11e87a4a7cedd086366af96f82b1",
+    "planck_pr4/eskilt2023_HFI_f_sky_092_EB_o.npy": "ae5a6ca11abbdb335876667d3da676dc8496c7663caa2e215f6c5a9d7b429dea",
+    "planck_pr4/planck_2020/lollipop/cl_lolEB_NPIPE.dat": "9125f8ce5a36fafb5f43d4dddd620d8638759f0846033cea5d66f7dbb06a422d",
+    "planck_pr4/planck_2020/lollipop/clcov_lolEB_NPIPE.fits": "59c527b840a852243423bf903ef2227a6076b2a217460f0f96796f05b0970155",
+    "planck_pr4/mask_PR4_Lollipop_ns512.fits": "87064a9f94991e8429057819cae3d3293bac47a79ce5bfcdeef363c7b7b4a1d2",
+    "planck_pr3/COM_PowerSpect_CMB-base-plikHM-TTTEEE-lowl-lowE-lensing-minimum-theory_R3.01.txt": "50eecd4422e22026070bdacf9fa8a7e7ef3badf4fa50fffea040df669715cf51",
+    "dust_templates/pysm2_dust_q_ns512_353GHz.fits": "b972b683d2bd8242f00e8713e82fe243607fee402b0c2104424c918580ae1266",
+    "dust_templates/pysm2_dust_u_ns512_353GHz.fits": "fc5f9454e068d63f902165e757323dfb464ba31e9311e051a012df0736148ab2",
+    "dust_templates/pysm2_dust_beta_ns512.fits": "e3f9d5e782da21415630c227494d286ff331f6abd4c97aca159c74106d748ca6",
+    "dust_templates/pysm2_dust_temp_ns512.fits": "b4104dfd8c7dfdfa3c7bc047f49bee4303d9104e8ddb36748bd6e0a89ae60bab",
+    "planck_pr4/hillipop_v4.2_bin/planck_2020/hillipop/data/dl_PR4_v4.2_100Ax100B.fits": "d576eb1423774bbd10557b054a7246c3715b54ce9ce25e17214a0d587229e215"
+  },
+  "W3_1_P1_7a_CE1B_CE2E_audit": {
+    "runtime_sec": 0.126,
+    "CE_1B_WilsonLoop_Real8FieldWishart_vs_Analytic": {
+      "n_bins": 23,
+      "ell_range": [
+        51,
+        491
+      ],
+      "n_wishart_draws_per_bin": 4000,
+      "max_abs_true_Phi_143_217_353_deg": 0.03361,
+      "median_real8_wishart_sigma_Phi_deg": 0.4161,
+      "median_analytic_sigma_Phi_deg": 0.4187,
+      "stacked_SNR_real8_wishart": 0.178892,
+      "stacked_SNR_analytic_first_order": 0.178794,
+      "max_per_bin_rel_diff_wishart_vs_analytic_pct": 1.868,
+      "wave2_bug_diagnosis": {
+        "wave2_submitted_HplusN_proper_complex_SNR": 0.295,
+        "proper_complex_Hplus2N_SNR": 0.178707,
+        "exact_real8_wishart_SNR": 0.178892,
+        "root_causes": [
+          "1. Wave 2 built H+2N unused and drew from H+N (omitting the second N_P in Var(E+iB) = EE+BB+2N_P).",
+          "2. Even with H+2N, P = E + iB is improper because C^EE != C^BB (nonzero pseudo-covariance S = E[PP^T] != 0)."
+        ]
+      }
+    },
+    "CE_1B_Twist_Scan_ell81_Wave1Decay0p40": {
+      "decay_factor_at_ell81": 1.308663,
+      "scan_rows": [
+        {
+          "dtheta_0_deg": 0.0,
+          "dtheta_eff_at_ell_deg": 0.0,
+          "decorr_BB_217_353_pct": 0.08005,
+          "decorr_EE_217_353_pct": 0.08005,
+          "C_E2B2_tot_over_C_E1E1": 0.0,
+          "E_over_B_353": 2.0,
+          "r_TE_353": 0.36,
+          "psi_TB_353_deg": 0.0,
+          "psi_EB_353_deg": 0.0,
+          "psi_EB_143_deg": 0.0
+        },
+        {
+          "dtheta_0_deg": -0.575,
+          "dtheta_eff_at_ell_deg": -0.752481,
+          "decorr_BB_217_353_pct": 0.080349,
+          "decorr_EE_217_353_pct": 0.080151,
+          "C_E2B2_tot_over_C_E1E1": -0.002371,
+          "E_over_B_353": 1.999822,
+          "r_TE_353": 0.35999,
+          "psi_TB_353_deg": -0.217,
+          "psi_EB_353_deg": -0.217,
+          "psi_EB_143_deg": -0.29499
+        },
+        {
+          "dtheta_0_deg": -1.15,
+          "dtheta_eff_at_ell_deg": -1.504963,
+          "decorr_BB_217_353_pct": 0.081247,
+          "decorr_EE_217_353_pct": 0.080455,
+          "C_E2B2_tot_over_C_E1E1": -0.004736,
+          "E_over_B_353": 1.999288,
+          "r_TE_353": 0.35998,
+          "psi_TB_353_deg": -0.43396,
+          "psi_EB_353_deg": -0.43396,
+          "psi_EB_143_deg": -0.58995
+        }
+      ],
+      "zero_twist_baseline_decorr_BB_pct": 0.08005,
+      "twist_induced_increment_pp": 0.001197,
+      "quadratic_scaling_ratio_full_over_half": 4.0033,
+      "constant_twist_no_decay_ell81_crosscheck": {
+        "dtheta_0_deg": -1.15,
+        "dtheta_eff_at_ell_deg": -1.15,
+        "decorr_BB_217_353_pct": 0.080749,
+        "decorr_EE_217_353_pct": 0.080286,
+        "C_E2B2_tot_over_C_E1E1": -0.003621,
+        "E_over_B_353": 1.999584,
+        "r_TE_353": 0.35999,
+        "psi_TB_353_deg": -0.33162,
+        "psi_EB_353_deg": -0.33162,
+        "psi_EB_143_deg": -0.45082
+      },
+      "corrected_physical_description": "Two parity-even input dust components (psi1 = psi2 = 0) with Cloud 2 rotated by a relative LOS magnetic twist; in sky coordinates the rotated Cloud 2 has nonzero intrinsic C^{E2B2}_tot / C^{E1E1} = -0.004736 at ell=81."
+    },
+    "Observational_Validation_CE1B_and_CE2E": {
+      "published_Planck2018XI_and_PR4_reference_bounds": {
+        "E_over_B_353_Planck2018XI": "2.00 +/- 0.05 (intermediate/high-lat f_sky ~ 0.6-0.8)",
+        "r_TE_353_Planck2018XI": "0.355 +/- 0.015 (ell ~ 50-160)",
+        "abs_psi_TB_353_Planck2018XI_Clark2021": "~ 1 deg to 5 deg (mask- and ell-dependent; positive TB excess)",
+        "decorr_1_minus_R_BB_217_353_Planck2018XI": "<= 1% to 3% upper bound at ell ~ 80 (f_sky ~ 0.5-0.8)",
+        "scope_note": "CE-1B and CE-2E are synthetic existence proofs under stated forward models, NOT re-executions of Eskilt (2026)'s cross-experiment mask-scaling likelihood."
+      },
+      "CE_1B_ell81": {
+        "E_over_B_353": 1.999288,
+        "r_TE_353": 0.35998,
+        "psi_TB_353_deg": -0.43396,
+        "psi_EB_353_deg": -0.43396,
+        "psi_EB_143_deg": -0.58995,
+        "decorr_BB_217_353_pct": 0.081247,
+        "decorr_EE_217_353_pct": 0.080455,
+        "C_E2B2_tot_over_C_E1E1_sky_frame": -0.004736,
+        "passes_Planck2018XI_bounds": true
+      },
+      "CE_2E_ell81": {
+        "E_over_B_353_code_approx": 2.0,
+        "E_over_B_353_exact_rigid_mixture": 1.8629,
+        "r_TE_353": 0.35099,
+        "avg_cos2_psi": 0.974979,
+        "avg_sin2_psi": 0.0049,
+        "avg_cos4_psi": 0.904225,
+        "avg_sin4_psi": -0.00755,
+        "psi_TB_353_deg": 0.14399,
+        "psi_EB_code_deg": -0.10815,
+        "psi_EB_exact_rigid_complex_phase_deg": -0.1196,
+        "decorr_BB_217_353_pct": 0.0,
+        "decorr_EE_217_353_pct": 0.0,
+        "note_on_rigid_EB_ratio": "Exact rigid mixture lowers E/B slightly from 2.00 to 1.8629 via <cos 4psi>=0.904225; starting from intrinsic E/B=2.1678 restores observed E/B=2.0000 exactly while keeping identical psi_TB=+0.1440 deg and exact rigid phase psi_EB=-0.1196 deg.",
+        "passes_Planck2018XI_bounds": true
+      }
+    }
+  },
+  "W3_2_P1_7b_CE_W2_3_reconciliation": {
+    "ell": 151.0,
+    "lambda_X13_over_X12": -0.408787,
+    "max_ImH_over_ReH_nonzero_twist": 0.001163,
+    "all_K4_triangles_deg": {
+      "Phi_100_143_217": -0.003907,
+      "Phi_100_143_353": -0.010212,
+      "Phi_100_217_353": -0.006305,
+      "Phi_143_217_353_EXACT_NULL": 0.0
+    },
+    "K4_cycle_space_identity_residual_deg": 1.214306433183765e-17,
+    "wave2_json_match_check": {
+      "w2_json_lambda": -0.408787,
+      "w2_json_Phi_100_217_353_deg": -0.006305,
+      "w2_json_max_ImH_over_ReH": 0.001163,
+      "exact_match_to_wave2_json": true,
+      "origin_of_wave2_report_typo": "Wave-2 prose erroneously quoted stale draft values -0.3712 and +0.029 deg; both committed Wave-2 JSON and independent Wave-3 recomputation give lambda=-0.408787, max|Im H|/|Re H|=0.001163, Phi_143_217_353=0.0 deg, and Phi_100_217_353=-0.006305 deg."
+    }
+  },
+  "W3_3_P1_7c_CE_W2_7_unconfounded": {
+    "seed_exact_wave2_replay": 20261232,
+    "gaussian_reference_gt3sigma_pct": 0.27,
+    "branches_side_by_side": {
+      "Gaussian_HighSNR_Control": {
+        "n_mc": 600,
+        "n_valid": 600,
+        "non_PD_count": 0,
+        "non_PD_rate_pct": 0.0,
+        "injected_var_multiplier_c": 1.0,
+        "injected_ar1_rho": 0.0,
+        "unadjusted_misspecified_gt3sigma_count": 0,
+        "unadjusted_misspecified_gt3sigma_pct": 0.0,
+        "covariance_aware_gt3sigma_count": 0,
+        "covariance_aware_gt3sigma_pct": 0.0,
+        "unadjusted_pull_MAD": 1.002,
+        "covariance_aware_pull_MAD": 1.002,
+        "covariance_aware_pull_std": 0.972
+      },
+      "Gaussian_LowSNR_0p22_NonPD": {
+        "n_mc": 600,
+        "n_valid": 549,
+        "non_PD_count": 51,
+        "non_PD_rate_pct": 8.5,
+        "injected_var_multiplier_c": 1.0,
+        "injected_ar1_rho": 0.0,
+        "unadjusted_misspecified_gt3sigma_count": 1,
+        "unadjusted_misspecified_gt3sigma_pct": 0.18,
+        "covariance_aware_gt3sigma_count": 1,
+        "covariance_aware_gt3sigma_pct": 0.18,
+        "unadjusted_pull_MAD": 0.945,
+        "covariance_aware_pull_MAD": 0.945,
+        "covariance_aware_pull_std": 1.018
+      },
+      "Gaussian_VeryLowSNR_0p12_SevereNonPD": {
+        "n_mc": 600,
+        "n_valid": 403,
+        "non_PD_count": 197,
+        "non_PD_rate_pct": 32.83,
+        "injected_var_multiplier_c": 1.0,
+        "injected_ar1_rho": 0.0,
+        "unadjusted_misspecified_gt3sigma_count": 0,
+        "unadjusted_misspecified_gt3sigma_pct": 0.0,
+        "covariance_aware_gt3sigma_count": 0,
+        "covariance_aware_gt3sigma_pct": 0.0,
+        "unadjusted_pull_MAD": 0.975,
+        "covariance_aware_pull_MAD": 0.975,
+        "covariance_aware_pull_std": 0.971
+      },
+      "NonGaussian_MildLogNormal_s0p65_rho0p35": {
+        "n_mc": 600,
+        "n_valid": 600,
+        "non_PD_count": 0,
+        "non_PD_rate_pct": 0.0,
+        "injected_var_multiplier_c": 1.6338,
+        "injected_ar1_rho": 0.35,
+        "unadjusted_misspecified_gt3sigma_count": 45,
+        "unadjusted_misspecified_gt3sigma_pct": 7.5,
+        "covariance_aware_gt3sigma_count": 10,
+        "covariance_aware_gt3sigma_pct": 1.67,
+        "unadjusted_pull_MAD": 1.046,
+        "covariance_aware_pull_MAD": 0.596,
+        "covariance_aware_pull_std": 0.949
+      },
+      "NonGaussian_Filamentary_s0p80_rho0p65": {
+        "n_mc": 600,
+        "n_valid": 600,
+        "non_PD_count": 0,
+        "non_PD_rate_pct": 0.0,
+        "injected_var_multiplier_c": 1.96,
+        "injected_ar1_rho": 0.65,
+        "unadjusted_misspecified_gt3sigma_count": 79,
+        "unadjusted_misspecified_gt3sigma_pct": 13.17,
+        "covariance_aware_gt3sigma_count": 10,
+        "covariance_aware_gt3sigma_pct": 1.67,
+        "unadjusted_pull_MAD": 1.182,
+        "covariance_aware_pull_MAD": 0.433,
+        "covariance_aware_pull_std": 0.992
+      }
+    },
+    "pure_heavy_tail_unit_variance_4000MC": {
+      "s_0.00": {
+        "E_m_env_sq_exact": 1.0,
+        "empirical_std": 0.9992,
+        "gt3sigma_count_of_4000": 8,
+        "gt3sigma_pct": 0.2,
+        "ratio_to_gaussian_0p27pct": 0.74,
+        "gt4sigma_count_of_4000": 0
+      },
+      "s_0.65": {
+        "E_m_env_sq_exact": 1.0,
+        "empirical_std": 0.9744,
+        "gt3sigma_count_of_4000": 69,
+        "gt3sigma_pct": 1.725,
+        "ratio_to_gaussian_0p27pct": 6.39,
+        "gt4sigma_count_of_4000": 27
+      },
+      "s_0.80": {
+        "E_m_env_sq_exact": 1.0,
+        "empirical_std": 0.9709,
+        "gt3sigma_count_of_4000": 75,
+        "gt3sigma_pct": 1.875,
+        "ratio_to_gaussian_0p27pct": 6.94,
+        "gt4sigma_count_of_4000": 31
+      }
+    },
+    "scope_caveat": "This 1D scalar one-step scoring experiment cleanly separates pure heavy-tail excess (10/600 = 1.67%, 6.2x Gaussian 0.27%) from intentional second-moment covariance misspecification (45/600 and 79/600) and demonstrates low-SNR non-PD debiasing (51/600, 197/600). It is NOT a coverage simulation of the full multi-parameter HiLLiPoP H3 estimator."
+  },
+  "W3_4_P1_1_ACT_BayesFactor_LoLLiPoP_100A": {
+    "runtime_sec": 2.136,
+    "ACT_DR6_FiniteAngle_and_BayesFactor": {
+      "n_pts_EB_BE_TB_BT": 1590,
+      "bands": [
+        "pa4_f220",
+        "pa5_f090",
+        "pa5_f150",
+        "pa6_f090",
+        "pa6_f150"
+      ],
+      "finite_angle_5band_deg": [
+        0.35411,
+        0.10921,
+        0.31848,
+        0.13961,
+        0.19706
+      ],
+      "finite_angle_5band_sigma_deg": [
+        0.26657,
+        0.0632,
+        0.0578,
+        0.07288,
+        0.05795
+      ],
+      "exact_naive_BIC_crossing_rho_inter_finite_angle": 0.152598,
+      "exact_naive_BIC_crossing_rho_inter_linearized": 0.15261,
+      "rho_inter_scan_with_Gaussian_Bayes_factors": [
+        {
+          "rho_inter": 0.0,
+          "beta_hat_deg": 0.21195,
+          "sigma_beta_deg": 0.07266,
+          "Z": 2.917,
+          "naive_delta_BIC_free_minus_null": -1.1368,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 13.6725,
+            "tau_0.30deg": 13.0913,
+            "tau_0.50deg": 9.2714,
+            "tau_1.00deg": 4.9891
+          },
+          "Bayes_factor_B10_max_over_all_tau": 14.638
+        },
+        {
+          "rho_inter": 0.1,
+          "beta_hat_deg": 0.21174,
+          "sigma_beta_deg": 0.07618,
+          "Z": 2.779,
+          "naive_delta_BIC_free_minus_null": -0.3533,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 9.7585,
+            "tau_0.30deg": 9.2677,
+            "tau_0.50deg": 6.5656,
+            "tau_1.00deg": 3.5347
+          },
+          "Bayes_factor_B10_max_over_all_tau": 10.3831
+        },
+        {
+          "rho_inter": 0.15,
+          "beta_hat_deg": 0.21166,
+          "sigma_beta_deg": 0.07787,
+          "Z": 2.718,
+          "naive_delta_BIC_free_minus_null": -0.0166,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 8.4564,
+            "tau_0.30deg": 8.0007,
+            "tau_0.50deg": 5.6691,
+            "tau_1.00deg": 3.0528
+          },
+          "Bayes_factor_B10_max_over_all_tau": 8.972
+        },
+        {
+          "rho_inter": 0.152598,
+          "beta_hat_deg": 0.21166,
+          "sigma_beta_deg": 0.07796,
+          "Z": 2.715,
+          "naive_delta_BIC_free_minus_null": 0.0,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 8.3971,
+            "tau_0.30deg": 7.9431,
+            "tau_0.50deg": 5.6283,
+            "tau_1.00deg": 3.0309
+          },
+          "Bayes_factor_B10_max_over_all_tau": 8.9077
+        },
+        {
+          "rho_inter": 0.2,
+          "beta_hat_deg": 0.2116,
+          "sigma_beta_deg": 0.07951,
+          "Z": 2.661,
+          "naive_delta_BIC_free_minus_null": 0.2893,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 7.432,
+            "tau_0.30deg": 7.0066,
+            "tau_0.50deg": 4.9657,
+            "tau_1.00deg": 2.6747
+          },
+          "Bayes_factor_B10_max_over_all_tau": 7.864
+        },
+        {
+          "rho_inter": 0.3,
+          "beta_hat_deg": 0.21155,
+          "sigma_beta_deg": 0.08266,
+          "Z": 2.559,
+          "naive_delta_BIC_free_minus_null": 0.8218,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 5.9507,
+            "tau_0.30deg": 5.5741,
+            "tau_0.50deg": 3.9526,
+            "tau_1.00deg": 2.1302
+          },
+          "Bayes_factor_B10_max_over_all_tau": 6.266
+        },
+        {
+          "rho_inter": 0.5,
+          "beta_hat_deg": 0.21193,
+          "sigma_beta_deg": 0.08845,
+          "Z": 2.396,
+          "naive_delta_BIC_free_minus_null": 1.6305,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 4.2738,
+            "tau_0.30deg": 3.9665,
+            "tau_0.50deg": 2.8174,
+            "tau_1.00deg": 1.5204
+          },
+          "Bayes_factor_B10_max_over_all_tau": 4.4668
+        },
+        {
+          "rho_inter": 0.7,
+          "beta_hat_deg": 0.21372,
+          "sigma_beta_deg": 0.09348,
+          "Z": 2.286,
+          "naive_delta_BIC_free_minus_null": 2.1448,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 3.4741,
+            "tau_0.30deg": 3.221,
+            "tau_0.50deg": 2.2957,
+            "tau_1.00deg": 1.2415
+          },
+          "Bayes_factor_B10_max_over_all_tau": 3.6199
+        },
+        {
+          "rho_inter": 0.85,
+          "beta_hat_deg": 0.21771,
+          "sigma_beta_deg": 0.09646,
+          "Z": 2.257,
+          "naive_delta_BIC_free_minus_null": 2.2769,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 3.279,
+            "tau_0.30deg": 3.0794,
+            "tau_0.50deg": 2.208,
+            "tau_1.00deg": 1.1978
+          },
+          "Bayes_factor_B10_max_over_all_tau": 3.4322
+        },
+        {
+          "rho_inter": 0.9,
+          "beta_hat_deg": 0.22033,
+          "sigma_beta_deg": 0.09714,
+          "Z": 2.268,
+          "naive_delta_BIC_free_minus_null": 2.2266,
+          "Bayes_factor_B10": {
+            "tau_0.15deg": 3.3293,
+            "tau_0.30deg": 3.1608,
+            "tau_0.50deg": 2.2748,
+            "tau_1.00deg": 1.2362
+          },
+          "Bayes_factor_B10_max_over_all_tau": 3.5023
+        }
+      ],
+      "withdrawn_wave2_claim": "Withdrawn: naive ln(1590) BIC reversal at rho_inter >= 0.50 over-penalizes a calibration-prior-limited parameter. Exact finite-angle BIC crossing is rho_inter = 0.152598 (linearized 0.152610), while proper centered-Gaussian Bayes factor B_10(tau=0.30 deg) = 3.9665 at rho_inter = 0.50 still modestly favors beta != 0.",
+      "prior_art_citation": "Louis et al. (arXiv:2503.14452) explicitly reported the ACT DR6 PA5 90 vs 150 GHz angle discrepancy and its cut sensitivity as established prior art."
+    },
+    "Conditional_Joint_ACT_plus_EskiltHFI_PriorSensitivity": {
+      "strict_scope_label": "CONDITIONAL PRIOR-SENSITIVITY TABLE ONLY \u2014 NOT a re-estimation of Eskilt (2026, arXiv:2608.06480) joint cross-experiment likelihood or Lonappan et al. (2026, arXiv:2612.13768) transfer likelihood.",
+      "rows": [
+        {
+          "conditional_scenario": "Murphy2024_Base_Tube0.90_Inter0.00_HFI0.11",
+          "beta_deg": 0.2336,
+          "sigma_deg": 0.0614,
+          "Z_conditional": 3.806,
+          "Bayes_factor_B10_tau0p30": 209.271
+        },
+        {
+          "conditional_scenario": "Murphy2024_Tube0.90_Inter0.50_HFI0.11",
+          "beta_deg": 0.2401,
+          "sigma_deg": 0.07,
+          "Z_conditional": 3.428,
+          "Bayes_factor_B10_tau0p30": 59.846
+        },
+        {
+          "conditional_scenario": "Murphy2024_Tube0.90_Inter0.70_HFI0.20",
+          "beta_deg": 0.2267,
+          "sigma_deg": 0.0849,
+          "Z_conditional": 2.67,
+          "Bayes_factor_B10_tau0p30": 7.389
+        },
+        {
+          "conditional_scenario": "ACT0.15_Tube0.90_Inter0.70_HFI0.28",
+          "beta_deg": 0.2202,
+          "sigma_deg": 0.1249,
+          "Z_conditional": 1.763,
+          "Bayes_factor_B10_tau0p30": 1.446
+        },
+        {
+          "conditional_scenario": "ACT0.20_Tube0.90_Inter0.85_HFI0.31",
+          "beta_deg": 0.2251,
+          "sigma_deg": 0.1636,
+          "Z_conditional": 1.376,
+          "Bayes_factor_B10_tau0p30": 0.993
+        }
+      ]
+    },
+    "Real_LoLLiPoP_Rank_and_WishartSchur_Audit": {
+      "full_897x897_numerical_rank": 399,
+      "full_897x897_null_eigenvalues": 498,
+      "full_897x897_eig_gap_below": 4.598564990429849e-20,
+      "full_897x897_eig_gap_above": 1.115575896353442e-09,
+      "eb_299x299_rank": 299,
+      "eb_299x299_min_eigenvalue": 5.282384971327988e-11,
+      "diagnosis_clarification": "The +11.263 sigma fit on ell in [2,300] does NOT invert the singular 897x897 matrix; it inverts the strictly PD rank-299 EB submatrix and suffers severe finite-simulation (N_sim=400, p=299) precision-matrix instability.",
+      "fits_ell_2_300": {
+        "full_EB_block": {
+          "beta_deg": 1.27905,
+          "sigma_deg": 0.11356,
+          "Z_naive": 11.263
+        },
+        "diagonal_only": {
+          "beta_deg": 0.22921,
+          "sigma_deg": 0.31227,
+          "Z": 0.734
+        },
+        "banded_abs_dell_le_5": {
+          "beta_deg": 0.23972,
+          "sigma_deg": 0.24794,
+          "Z": 0.967
+        },
+        "hartlap_only_Z": 5.61,
+        "wishart_schur_conditional_pivot": {
+          "nu": 399,
+          "p": 299,
+          "df": 101,
+          "Q_min": 1181.7013,
+          "T_stat": 2.8471,
+          "p_two_sided": 0.00535
+        }
+      },
+      "fits_official_ell_2_30": {
+        "linear": {
+          "beta_deg": -2.44381,
+          "sigma_deg": 1.8129,
+          "Z": -1.348
+        },
+        "exact_finite_angle": {
+          "beta_deg": -2.45582,
+          "sigma_deg": 1.83988,
+          "Z": -1.335
+        }
+      }
+    },
+    "Real_HiLLiPoP_100A_Clarification": {
+      "TB_mean_across_5_partners_deg": 0.3735,
+      "EB_mean_across_5_partners_deg": -0.0012,
+      "TB_minus_EB_deg": 0.3747,
+      "inter_partner_scatter_TB_deg": 0.0197,
+      "median_per_pair_FITS_ERR_TB_deg": 0.214,
+      "median_per_pair_FITS_ERR_EB_deg": 0.1465,
+      "Z_using_independent_per_pair_FITS_ERR": 1.445,
+      "classification": "100A TB-EB yields Z=1.445 sigma using median independent per-pair FITS errors (and 1.350 sigma on Seat 5's symmetrized TB-EB diagnostic; inter-partner scatter +-0.0197 deg is NOT an independent error bar). Both 100A TB-EB and 100Ax100B odd-vs-even (-3.36/-3.40 sigma local) are exploratory local diagnostics without correlated experiment-wide trial calibration."
+    }
+  },
+  "W3_5_P1_7d_Native512_PySM2_Hemispheric": {
+    "runtime_sec": 2.06,
+    "native_resolution": "NSIDE=512 (3,145,728 pixels, 2,047 isolatitude rings, scipy.special.sph_harm_y ring-FFT, zero healpy)",
+    "hemispheric_lmax_scan_10_to_30": [
+      {
+        "lmax": 10,
+        "mean_D_EB_North_353RJ": 0.06033027,
+        "mean_D_EB_South_353RJ": -0.00518153,
+        "retired_NS_ratio_unstable": -11.64332,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.0655118
+      },
+      {
+        "lmax": 11,
+        "mean_D_EB_North_353RJ": 0.0631593,
+        "mean_D_EB_South_353RJ": 0.00042872,
+        "retired_NS_ratio_unstable": 147.32221,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06273058
+      },
+      {
+        "lmax": 12,
+        "mean_D_EB_North_353RJ": 0.06126663,
+        "mean_D_EB_South_353RJ": 0.00137039,
+        "retired_NS_ratio_unstable": 44.70737,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.05989624
+      },
+      {
+        "lmax": 13,
+        "mean_D_EB_North_353RJ": 0.06317233,
+        "mean_D_EB_South_353RJ": 0.00437855,
+        "retired_NS_ratio_unstable": 14.42769,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.05879378
+      },
+      {
+        "lmax": 14,
+        "mean_D_EB_North_353RJ": 0.06190534,
+        "mean_D_EB_South_353RJ": 0.00655662,
+        "retired_NS_ratio_unstable": 9.44165,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.05534872
+      },
+      {
+        "lmax": 15,
+        "mean_D_EB_North_353RJ": 0.05937566,
+        "mean_D_EB_South_353RJ": 0.00235872,
+        "retired_NS_ratio_unstable": 25.17284,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.05701694
+      },
+      {
+        "lmax": 16,
+        "mean_D_EB_North_353RJ": 0.05956695,
+        "mean_D_EB_South_353RJ": -0.00222578,
+        "retired_NS_ratio_unstable": -26.76228,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06179273
+      },
+      {
+        "lmax": 17,
+        "mean_D_EB_North_353RJ": 0.06070288,
+        "mean_D_EB_South_353RJ": -0.00474464,
+        "retired_NS_ratio_unstable": -12.79399,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06544752
+      },
+      {
+        "lmax": 18,
+        "mean_D_EB_North_353RJ": 0.06497826,
+        "mean_D_EB_South_353RJ": -0.00824392,
+        "retired_NS_ratio_unstable": -7.88196,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.07322218
+      },
+      {
+        "lmax": 19,
+        "mean_D_EB_North_353RJ": 0.06909156,
+        "mean_D_EB_South_353RJ": -0.00777904,
+        "retired_NS_ratio_unstable": -8.88176,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.07687061
+      },
+      {
+        "lmax": 20,
+        "mean_D_EB_North_353RJ": 0.06711842,
+        "mean_D_EB_South_353RJ": -0.00163389,
+        "retired_NS_ratio_unstable": -41.07902,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06875231
+      },
+      {
+        "lmax": 21,
+        "mean_D_EB_North_353RJ": 0.0662282,
+        "mean_D_EB_South_353RJ": 0.00255119,
+        "retired_NS_ratio_unstable": 25.95974,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06367701
+      },
+      {
+        "lmax": 22,
+        "mean_D_EB_North_353RJ": 0.07094144,
+        "mean_D_EB_South_353RJ": 0.00175869,
+        "retired_NS_ratio_unstable": 40.33758,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06918275
+      },
+      {
+        "lmax": 23,
+        "mean_D_EB_North_353RJ": 0.07376727,
+        "mean_D_EB_South_353RJ": -0.00083026,
+        "retired_NS_ratio_unstable": -88.84834,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.07459753
+      },
+      {
+        "lmax": 24,
+        "mean_D_EB_North_353RJ": 0.07314863,
+        "mean_D_EB_South_353RJ": -0.00192669,
+        "retired_NS_ratio_unstable": -37.96595,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.07507532
+      },
+      {
+        "lmax": 25,
+        "mean_D_EB_North_353RJ": 0.07339444,
+        "mean_D_EB_South_353RJ": -0.00069543,
+        "retired_NS_ratio_unstable": -105.53798,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.07408988
+      },
+      {
+        "lmax": 26,
+        "mean_D_EB_North_353RJ": 0.0744227,
+        "mean_D_EB_South_353RJ": 0.00133761,
+        "retired_NS_ratio_unstable": 55.63875,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.0730851
+      },
+      {
+        "lmax": 27,
+        "mean_D_EB_North_353RJ": 0.07477855,
+        "mean_D_EB_South_353RJ": 0.00516494,
+        "retired_NS_ratio_unstable": 14.47812,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06961361
+      },
+      {
+        "lmax": 28,
+        "mean_D_EB_North_353RJ": 0.07349883,
+        "mean_D_EB_South_353RJ": 0.01012681,
+        "retired_NS_ratio_unstable": 7.25784,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06337201
+      },
+      {
+        "lmax": 29,
+        "mean_D_EB_North_353RJ": 0.07115484,
+        "mean_D_EB_South_353RJ": 0.01020902,
+        "retired_NS_ratio_unstable": 6.9698,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06094582
+      },
+      {
+        "lmax": 30,
+        "mean_D_EB_North_353RJ": 0.06935259,
+        "mean_D_EB_South_353RJ": 0.0061166,
+        "retired_NS_ratio_unstable": 11.33843,
+        "stable_hemispheric_diff_N_minus_S_353RJ": 0.06323599
+      }
+    ],
+    "retired_ratio_key_sign_flip": {
+      "lmax_14_NS_ratio": 9.44165,
+      "lmax_15_NS_ratio": 25.17284,
+      "lmax_16_NS_ratio": -26.76228,
+      "lmax_30_NS_ratio": 11.33843,
+      "ratio_min_over_10_30": -105.53798,
+      "ratio_max_over_10_30": 147.32221,
+      "diff_min_over_10_30_353RJ": 0.05534872,
+      "diff_max_over_10_30_353RJ": 0.07687061,
+      "reason_retired": "Southern denominator crosses zero between lmax=15 (+0.00235872) and lmax=16 (-0.00222578), flipping N/S ratio from +25.17284 to -26.76228 (overall range -105.54 to +147.32 across lmax in [10, 30]). Replaced by stable difference Delta D_NS^EB = D_North^EB - D_South^EB, strictly positive [0.05535, 0.07687] uK_RJ^2 across all lmax in [10, 30]."
+    },
+    "native512_spatial_MBB_353_to_143_drift": {
+      "psi_143_ell_2_15_deg": 5.411052,
+      "psi_353_ell_2_15_deg": 4.790314,
+      "drift_ell_2_15_deg": 0.620737,
+      "psi_143_ell_2_30_deg": 6.542532,
+      "psi_353_ell_2_30_deg": 6.126224,
+      "drift_ell_2_30_deg": 0.416308
+    },
+    "hypothetical_parametric_shell_injections_LoLLiPoP_C_ell": {
+      "strict_attribution_disclaimer": "HYPOTHETICAL PARAMETRIC SENSITIVITY ONLY: the 1%-5% residual power fraction and 5 deg misalignment are parameterized stress-test inputs, NOT an observational identification of a Local Bubble dust shell in Planck PR4.",
+      "constant_SED_353RJ_to_143CMB_factor": 0.540799,
+      "injections_deg": {
+        "hypothetical_5deg_shell_1pct_SPATIAL_SED_native512": {
+          "ell_2_15": 0.0523,
+          "ell_2_30": 0.0841
+        },
+        "hypothetical_5deg_shell_1pct_CONST_SED_native512": {
+          "ell_2_15": 0.0541,
+          "ell_2_30": 0.0876
+        },
+        "hypothetical_5deg_shell_2pct_SPATIAL_SED_native512": {
+          "ell_2_15": 0.1046,
+          "ell_2_30": 0.1682
+        },
+        "hypothetical_5deg_shell_2pct_CONST_SED_native512": {
+          "ell_2_15": 0.1082,
+          "ell_2_30": 0.1752
+        },
+        "hypothetical_5deg_shell_5pct_SPATIAL_SED_native512": {
+          "ell_2_15": 0.2616,
+          "ell_2_30": 0.4204
+        },
+        "hypothetical_5deg_shell_5pct_CONST_SED_native512": {
+          "ell_2_15": 0.2706,
+          "ell_2_30": 0.438
+        }
+      }
+    }
+  }
+}

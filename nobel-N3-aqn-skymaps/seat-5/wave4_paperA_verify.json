@@ -1,0 +1,358 @@
+{
+  "metadata": {
+    "seat": "N3-5 (Clean-Room Independent Verifier)",
+    "wave": "Wave-4 Paper A Hardened Clean-Room Verification",
+    "utc_timestamp": "2026-12-31T07:45:58Z",
+    "cpu_threads_cap": 2,
+    "gpu_used": false,
+    "portable_relative_paths_only": true,
+    "standalone_zero_cross_seat_imports": true,
+    "runtime_seconds": 33.957,
+    "peak_rss_mb": 207.12,
+    "fresh_mc_seed": 2026123188
+  },
+  "summary": {
+    "overall_verdict": "ALL_VERIFIED",
+    "suites_passed": 5,
+    "suites_total": 5,
+    "PASS_W1": true,
+    "PASS_W2": true,
+    "PASS_W3": true,
+    "PASS_W4": true,
+    "PASS_W5": true,
+    "negative_controls_caught": 10,
+    "negative_controls_total": 10
+  },
+  "suite_W1_crypto_manifest_ast": {
+    "all_6_targets_match": true,
+    "targets": {
+      "seat-2/wave4_paperA_radiation.py": {
+        "expected_bytes": 108289,
+        "actual_bytes": 108289,
+        "expected_sha256": "0975c94f1bdc17fc3efdc633233fc1c3fa77c260ba2efa735edd4b91cdb9d174",
+        "actual_sha256": "0975c94f1bdc17fc3efdc633233fc1c3fa77c260ba2efa735edd4b91cdb9d174",
+        "match": true
+      },
+      "seat-2/wave4_paperA_radiation.json": {
+        "expected_bytes": 64836,
+        "actual_bytes": 64836,
+        "expected_sha256": "a027e9a2ced431c89340500d113f39be003119e2cbf48f8f32b10040fa0761ba",
+        "actual_sha256": "a027e9a2ced431c89340500d113f39be003119e2cbf48f8f32b10040fa0761ba",
+        "match": true
+      },
+      "seat-2/wave4_paperA_radiation.md": {
+        "expected_bytes": 14563,
+        "actual_bytes": 14563,
+        "expected_sha256": "4fb928293d76ed75881ab5d8f4c09a369a06514d6c2c20ade4bee991a571340c",
+        "actual_sha256": "4fb928293d76ed75881ab5d8f4c09a369a06514d6c2c20ade4bee991a571340c",
+        "match": true
+      },
+      "seat-3/wave4_paperA_sparc.py": {
+        "expected_bytes": 125943,
+        "actual_bytes": 125943,
+        "expected_sha256": "a33c028d8c67ae39158f0bd054f1f2a3976401ff7e0c4a61b95b8e8dfe9cd6b3",
+        "actual_sha256": "a33c028d8c67ae39158f0bd054f1f2a3976401ff7e0c4a61b95b8e8dfe9cd6b3",
+        "match": true
+      },
+      "seat-3/wave4_paperA_sparc.json": {
+        "expected_bytes": 216405,
+        "actual_bytes": 216405,
+        "expected_sha256": "4d882aa1066f3d5589031db04bfbde2a7418d967d3ac1f4c87b4ac466285051b",
+        "actual_sha256": "4d882aa1066f3d5589031db04bfbde2a7418d967d3ac1f4c87b4ac466285051b",
+        "match": true
+      },
+      "seat-3/wave4_paperA_sparc.md": {
+        "expected_bytes": 19043,
+        "actual_bytes": 19043,
+        "expected_sha256": "a01f7bb6b07b2e8540cb4ad8349bdc43f3ae4e7df84a405402ac4488b2877d5a",
+        "actual_sha256": "a01f7bb6b07b2e8540cb4ad8349bdc43f3ae4e7df84a405402ac4488b2877d5a",
+        "match": true
+      }
+    },
+    "manifest_sha256": "5c29a86e724fed8454ff7668200693dee002eb999ce6c2c37f90bf2739b789a3",
+    "manifest_sha256_match": true,
+    "raw_datasets_verified": 17,
+    "raw_datasets_total": 17,
+    "raw_total_bytes_verified": 20584163,
+    "raw_mismatches": [],
+    "manifest_17_ok": true,
+    "prior_seat5_untouched": 15,
+    "prior_seat5_total": 15,
+    "prior_seat5_mismatches": [],
+    "rfc8259_strict_no_nan_no_dups": true,
+    "ast_seat2": {
+      "file": "seat-2/wave4_paperA_radiation.py",
+      "lines": 1781,
+      "imports": [
+        "__future__",
+        "copy",
+        "hashlib",
+        "json",
+        "math",
+        "mpmath",
+        "numpy",
+        "os",
+        "pandas",
+        "pathlib",
+        "re",
+        "scipy",
+        "time",
+        "typing"
+      ],
+      "forbidden_imports": [],
+      "hardcoded_pass_keys": [],
+      "hardcoded_drive_literals": [],
+      "pass": true
+    },
+    "ast_seat3": {
+      "file": "seat-3/wave4_paperA_sparc.py",
+      "lines": 2242,
+      "imports": [
+        "copy",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "numpy",
+        "os",
+        "pathlib",
+        "re",
+        "scipy.interpolate",
+        "scipy.optimize",
+        "scipy.special",
+        "scipy.stats",
+        "time"
+      ],
+      "forbidden_imports": [],
+      "hardcoded_pass_keys": [],
+      "hardcoded_drive_literals": [],
+      "pass": true
+    },
+    "ast_self": {
+      "file": "seat-5/wave4_paperA_verify.py",
+      "lines": 2216,
+      "imports": [
+        "__future__",
+        "ast",
+        "copy",
+        "ctypes",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "mpmath",
+        "numpy",
+        "os",
+        "pandas",
+        "pathlib",
+        "re",
+        "scipy",
+        "sys",
+        "time",
+        "typing"
+      ],
+      "forbidden_imports": [],
+      "hardcoded_pass_keys": [],
+      "hardcoded_drive_literals": [],
+      "pass": true
+    },
+    "PASS_W1": true,
+    "post_run_prior_seat5_untouched": 15
+  },
+  "suite_W2_semantic_reltol_audit": {
+    "n_checks_passed": 3604,
+    "n_binomial_objects_audited": 318,
+    "n_wu_estimators_audited": 64,
+    "n_md_tokens_strict_reltol_checked": 635,
+    "n_md_tokens_4sig_plus": 463,
+    "max_md_rel_err_4sig_plus": 0.00042682297750841307,
+    "max_md_rel_err": 0.00042682297750841307,
+    "max_md_rel_err_all_incl_2dec_pct": 0.06819490405946785,
+    "n_errors": 0,
+    "errors": [],
+    "pass": true,
+    "PASS_W2": true
+  },
+  "suite_W3_cleanroom_radiation_leot": {
+    "q001_16p7g_mp60_s2_ref": 4.329067562606354e-06,
+    "q001_16p7g_s2_rel_err": 1.9566175279194222e-16,
+    "q001_16p7g_s3_rel_err_vs_amos": 3.9132350552509207e-16,
+    "q20_200g_s3_rel_err_vs_amos": 4.540072654284155e-16,
+    "fuv_121pt_5mass_max_rel_err_bh_vs_amos": 4.302058217161945e-16,
+    "I_Gould_mp50": 59.96327831971635,
+    "I_Gould_rel_err": 2.369926247099364e-16,
+    "I_pw_mp50": 62.16847601062527,
+    "I_pw_rel_err": 1.074355066224144e-14,
+    "sommer24_mp50": 0.025137821660241193,
+    "sommer24_rel_err": 5.520680349866601e-16,
+    "leot_200g_FS22_T_clean": 2.2249764176927274,
+    "leot_200g_FS22_T_rel_err": 1.554310745129018e-10,
+    "leot_200g_FS22_supp_clean": 863.3618582595493,
+    "leot_200g_FS22_supp_rel_err": 1.1649785273426752e-09,
+    "leot_eta_30pct_clean_f0p01": [
+      0.10697170876472825,
+      0.07488019613530977,
+      0.05760015087331521
+    ],
+    "leot_eta_30pct_clean_f0p03": [
+      0.00043770437331888413,
+      0.0003063930613232189,
+      0.0002356869702486299
+    ],
+    "leot_eta_30pct_max_rel_err": 1.0099184703703283e-07,
+    "PASS_W3": true
+  },
+  "suite_W4_cleanroom_sparc_10k_poles": {
+    "sample_counts": {
+      "matched": 62,
+      "dwarfs": 34,
+      "total_bins": 1056,
+      "B10_min_dof_full": 2
+    },
+    "passband_unit_norm": {
+      "box268": 1.0,
+      "morrissey07": 0.9999999999999998
+    },
+    "clean_bounds_200g": {
+      "B5_FZ08_Ufix": 0.0006210804357599444,
+      "B5_FZ08_Uref": 0.0009033700114374605,
+      "B10_FZ08_Ufix": 0.002244622490325349,
+      "B10_FZ08_Uref": 0.0022322691659238778,
+      "B5_FS22_Ufix": 0.24704178040442654,
+      "B5_FS22_Uref": 0.27082156448380745,
+      "B10_FS22_Ufix": 0.7419800270748531,
+      "B10_FS22_Uref": 1.0313034657017963
+    },
+    "sparc_rel_errs_vs_N33": {
+      "B5_FZ08_Ufix": 1.8305479939865887e-08,
+      "B5_FZ08_Uref": 3.2260318396816953e-09,
+      "B10_FZ08_Ufix": 1.162744200928661e-08,
+      "B10_FZ08_Uref": 1.9739443037250508e-09,
+      "B5_FS22_Ufix": 7.40931567450449e-06,
+      "B5_FS22_Uref": 1.3682954735212489e-05,
+      "B10_FS22_Ufix": 2.0130499345804125e-06,
+      "B10_FS22_Uref": 3.527599585799221e-05
+    },
+    "max_sparc_rel_err": 3.527599585799221e-05,
+    "fresh_10k_seed": 2026123188,
+    "fresh_10k_N_MC": 10000,
+    "fresh_10k_results": {
+      "B5_FZ08_200g": {
+        "dusty_KS_fpr": 0.9998,
+        "BR60_err_excl_fDM1": 0.1509,
+        "Dust60_err_excl_fDM1": 0.0806
+      },
+      "B5_FS22_200g": {
+        "dusty_KS_fpr": 0.9493,
+        "BR60_err_excl_fDM1": 0.2242,
+        "Dust60_err_excl_fDM1": 0.2049
+      },
+      "B10_FZ08_200g": {
+        "dusty_KS_fpr": 0.0398,
+        "BR60_err_excl_fDM1": 0.0398,
+        "Dust60_err_excl_fDM1": 0.0201
+      },
+      "B10_FS22_200g": {
+        "dusty_KS_fpr": 0.0412,
+        "BR60_err_excl_fDM1": 0.0434,
+        "Dust60_err_excl_fDM1": 0.0376
+      }
+    },
+    "fresh_10k_pass": true,
+    "poles_and_xray": {
+      "N_NGP": 343,
+      "N_SGP": 374,
+      "sigma_unb": 6.312341500458519,
+      "t_sec12": -2.8490548258301454,
+      "p_sec12": 0.011031483270526807,
+      "m25_spreads_CU": {
+        "1673": 161.64185610239997,
+        "441": 60.934158100000005,
+        "165": 30.923095159999995
+      },
+      "Bulbul_clean": 10441,
+      "Merloni_unique": 847,
+      "LeoT_nearest_arcmin": 6.0579,
+      "ok": true
+    },
+    "PASS_W4": true
+  },
+  "suite_W5_negative_controls_10": {
+    "baseline_clean_passed": true,
+    "n_caught": 10,
+    "n_total": 10,
+    "cases": {
+      "NC01_R2_9p2_zero_6p211e4_in_md3": {
+        "description": "Replace 6.211e-04 -> 0.000e+00 in wave4_paperA_sparc.md",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 2,
+        "first_error": "md3.T4.All_34_Dwarfs_Baseline.B5_fz_fix: ZEROED NONZERO VALUE: md=0.000e+00 vs target=0.00062108045",
+        "caught": true
+      },
+      "NC02_zero_2p245e3_in_md3": {
+        "description": "Replace 2.2446e-03 / 2.245e-03 -> 0.000e+00 in wave4_paperA_sparc.md",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 4,
+        "first_error": "md3.T1.Closure_I_FZ08_unsupp.200_fix: ZEROED NONZERO VALUE: md=0.0000e+00 vs target=0.0022446225",
+        "caught": true
+      },
+      "NC03_fractional_MC_count_440p5": {
+        "description": "Set B_10 dusty_KS k = 440.5 (float instead of int)",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 1,
+        "first_error": "s3.part2_dual_tier_10k_validation.tiers.B10.models.Closure_I_FZ08_unsupp_200g.off_template_null_dusty_KS.fixed_fpr_1s.k is not strict int: 440.5 (float)",
+        "caught": true
+      },
+      "NC04_impossible_contradictory_FPR_p": {
+        "description": "Set p_hat = 0.0001 & p_emp = 0.0001 contradicting k=440, n=10000",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 6,
+        "first_error": "s3.part2_dual_tier_10k_validation.tiers.B10.models.Closure_I_FZ08_unsupp_200g.off_template_null_dusty_KS.fixed_fpr_1s.p_hat=0.0001 != k/n=0.044",
+        "caught": true
+      },
+      "NC05_negative_Wu_std": {
+        "description": "Set B_10 FZ08 200g sigma_wu_fixed_cap = -1.0",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 1,
+        "first_error": "s3.part1.B10.Closure_I_FZ08_unsupp.200g.sigma_wu_fixed_cap must be > 0, got -1.0",
+        "caught": true
+      },
+      "NC06_inconsistent_Upub_formula": {
+        "description": "Corrupt B_10 FZ08 200g fDM_95_fixed_cap to 0.5555 violating max(0,th)+t1*s_Wu",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 4,
+        "first_error": "s3.part1.B10.Closure_I_FZ08_unsupp.200g.fDM_95_fixed_cap=0.5555 != max(0,th)+t1*s=0.0022446225164245667",
+        "caught": true
+      },
+      "NC07_R2_9p1_FS22_10eV_econs_7e4": {
+        "description": "Corrupt raw FS22 10 eV econs_rel_err to 7e-4 with cached PASS_M1=True",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 2,
+        "first_error": "s2.M1.flux[5](T=10.0) FS22 econs=0.0007 out of [0, 1e-11]",
+        "caught": true
+      },
+      "NC08_R2_9p1_Perturbed_LeoT_FS22_0p1": {
+        "description": "Corrupt raw Perturbed Leo T FS22 f_DM^max(0.03) to 0.1 with cached PASS_M3=True",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 4,
+        "first_error": "s2.M3 Perturbed Blana+24 FS22 self excl count=1 != 0 (ALL 6 must be >= 1.0!)",
+        "caught": true
+      },
+      "NC09_B10_dustyKS_FPR_0p95_cached_PASS": {
+        "description": "Corrupt B_10 dusty_KS to k=9500/10000 (0.95) with valid CP CI & cached gate PASS",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 4,
+        "first_error": "s3.P2.B10.Closure_I_FZ08_unsupp_200g dusty_KS FPR=0.95 > 0.06 (FAILED restoration!)",
+        "caught": true
+      },
+      "NC10_corrupted_denominators_in_md": {
+        "description": "Corrupt 568/600 -> 568/600.9 in md2 & 17/17 -> 17/18 in md3",
+        "cached_verdicts_left_PASS": true,
+        "n_errors_triggered": 4,
+        "first_error": "md2: malformed fractional denominator(s) found: ['568/600.9']",
+        "caught": true
+      }
+    },
+    "PASS_W5": true
+  }
+}

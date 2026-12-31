@@ -1,0 +1,30 @@
+SEAT N1-3 (WILD-BRAIN) — WAVE 5 FINAL SURGICAL CLOSEOUT RECEIPT
+UTC Timestamp: 2026-12-31T05:26:42Z
+Scope: Codex Round 3 (77/100) Priorities 6 & 7 (Blocker #4 Theorem 1, Blocker #6, Polish #4)
+Scientific Gates Audit: PASS (8/8 gates PASS; 76/76 row-specific transcription checks PASS)
+In-Memory Raw-Array Negative Controls: PASS (4/4 controls dynamically flipped report + gates)
+RFC-8259 Strict JSON & No-Duplicate-Keys Check: PASS (allow_nan=False)
+Obsolete Orientation & Banned Hype-Word Scan: PASS (0 hits)
+
+Wave 5 Deliverables (Full 64-Hex SHA-256):
+  wave5_closeout.py                          sha256=6d1f8b01e50a50519165d72735f4b9fba48360423b5e6a7398db7cbcdb6a6b8f (164710 bytes)
+  wave5_closeout.json                        sha256=1aaa8827bfa126795be4b15963911b37582f46717fe4a2a5be60ac4939cdf67b (169268 bytes)
+  wave5_closeout_report.md                   sha256=bf161c29c6e1183a96415a94759e09fdc7872fae7e031bd2db36e768d6872a9a (30703 bytes)
+
+Wave 1, Wave 2, Wave 3 & Wave 4 Immutability Verification (16/16 Byte-for-Byte Intact):
+  [VERIFIED UNTOUCHED] wave1_blind_wildbrain.md                   sha256=0512b8e6e04627b4344fb476ca5b1a59085287d4176d4da2c4f9b2bc0f462c1d (32475 bytes)
+  [VERIFIED UNTOUCHED] wave1_receipt.txt                          sha256=da6f8a20f14d401037dc5203dbfffbb85a6e4704d53003f02b6be0a0aa5ae722 (530 bytes)
+  [VERIFIED UNTOUCHED] wave1_wildbrain_results.json               sha256=52f3c6477ffd1e83bb917c63e049e27e5f8f9f27703e15a760fac5faf3c18413 (12264 bytes)
+  [VERIFIED UNTOUCHED] wave1_wildbrain_verify.py                  sha256=1b50c6c0ba5952ff868453decaa991a65057d2627b484e7db5bea44b513bbf31 (68649 bytes)
+  [VERIFIED UNTOUCHED] wave2_real_wilson_acoustic.py              sha256=4558ed7a5270c2049c8f9e341d772ed82f103455c443a39e80cc879dc4da83ed (103163 bytes)
+  [VERIFIED UNTOUCHED] wave2_real_wilson_acoustic_report.md       sha256=de4c47eefbcb29c733f3908685f4a3b1ad2bf750a7fce62340b6ea85d98ab24f (29589 bytes)
+  [VERIFIED UNTOUCHED] wave2_real_wilson_acoustic_results.json    sha256=8cf5a2d74622052a08ae098c0f2f94ce80f093130c795ab64008aff52b9471ac (123965 bytes)
+  [VERIFIED UNTOUCHED] wave2_receipt.txt                          sha256=4c174e9bfdd522e4f1b26027962865eccfad3c7778320bd21cb1991c7e41fd20 (573 bytes)
+  [VERIFIED UNTOUCHED] wave3_closeout_report.md                   sha256=7de11345c1e137cb35306b3cead004c0fa200bbcc222f2ecdd160be097d4d815 (34625 bytes)
+  [VERIFIED UNTOUCHED] wave3_closeout_results.json                sha256=f1267ce6980c01371d76db606572b84accb981a60c4b890a8f06af72ac27442d (124884 bytes)
+  [VERIFIED UNTOUCHED] wave3_receipt.txt                          sha256=eb83650f6084b482d0ed2300d61355cb1a572989867d43fb87af83fc6c74b1e6 (1663 bytes)
+  [VERIFIED UNTOUCHED] wave3_wilson_acoustic_closeout.py          sha256=47893e5ca930d1e4c54d6d05fb3ffc28cbd5a32999ede44656b317c11aa586c6 (90277 bytes)
+  [VERIFIED UNTOUCHED] wave4_closeout.py                          sha256=ad4420b7cb215932dd1e63a2ce834c5e930318228a02bf4a82ac396655933c14 (117009 bytes)
+  [VERIFIED UNTOUCHED] wave4_closeout_report.md                   sha256=075b4a84cdf41f19addc16e85a6b605ab832406c5905bbd042784caeedd00c3a (24457 bytes)
+  [VERIFIED UNTOUCHED] wave4_closeout_results.json                sha256=55e2d044debca8c96fb76ef27c5437293e47e71eed6f3e061042f38e49712258 (145683 bytes)
+  [VERIFIED UNTOUCHED] wave4_receipt.txt                          sha256=183b12fcfd55890453b151bb8055f7ef9b164dddfb28d8353459a3b01ce21470 (2454 bytes)

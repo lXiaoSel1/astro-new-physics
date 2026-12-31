@@ -1,0 +1,12 @@
+﻿Seat N3-3 (Wild-Brain) — Wave 2 Cryptographic Receipt
+UTC Timestamp: 2026-12-30T23:34:33Z
+Blindness Compliance: N3-1..N3-5 unblinded; N3-6 strictly unread; Wave-1 untouched=True
+Hardware Compliance: CPU-only, OMP=MKL=OPENBLAS=NUMEXPR_NUM_THREADS=2, RAM < 2 GB, ZERO GPU
+Banned Hype Word Hits: 0
+Strict RFC-8259 JSON: PASS
+
+Wave-2 SHA-256 Content Fingerprints:
+  4335ebd781d21f38d6f08ff7e4bab9a6a7aa1e40423ff3912e6ac2a9fb33f78c  wave2_report.md  (30320 bytes)
+  1aa5a97ce368239e7a5c882d280909c9274e8e32a02753759ead7d1c4d5aae10  wave2_nkop_and_orbital_tomography.py  (70592 bytes)
+  30469ff15b4d81d87e1a6beb5bc656caaf11f79dc535b17ef25847a02c099803  wave2_results.json  (73391 bytes)
+  ccfca159cf7a525da57b0c239c74e6e07f1d4745600bc1c4365730e69988c78d  wave2_gaia_dr3_wd_kinematics.csv  (784001 bytes)

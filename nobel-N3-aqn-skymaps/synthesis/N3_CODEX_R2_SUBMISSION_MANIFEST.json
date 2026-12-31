@@ -1,0 +1,185 @@
+{
+  "schema_version": "n3_wave3b_codex_r2_manifest",
+  "generated_utc": "2026-12-31T05:46:40Z",
+  "codex_r1_baseline": {
+    "path": "d:\\AIForMath\\projects\\astro-new-physics\\synthesis\\codex_audit_N3_round1_gpt63_astra_max_20261231.md",
+    "sha256": "4aa849dd19acd63fe3f6c1dd2090446c094528b05152f30ed51762a7dfda976e"
+  },
+  "stale_wave2d_dossier_preserved_untouched": {
+    "relpath": "synthesis/N3_CODEX_SUBMISSION_DOSSIER.md",
+    "sha256": "21e7eb2f3245ae01a15fdcbef507435151eff2ef4ef60fbacc2d840eafe6153f"
+  },
+  "builder": {
+    "relpath": "synthesis/build_wave3b_codex_r2_dossier.py",
+    "sha256": "d15840b1e39b3e1bf88571acac11a244d8cdf908ddcffcb745bc812ac7b0e687"
+  },
+  "dossier": {
+    "relpath": "synthesis/N3_CODEX_R2_SUBMISSION_DOSSIER.md",
+    "bytes": 16246,
+    "sha256": "75f19d1216eb7e5b47c9a9b8e2526093978d4caebe8e24e7358fa413832cfb35"
+  },
+  "verified_bibliography": {
+    "relpath": "synthesis/n3_r2_verified_bibliography.json",
+    "sha256": "f37562bdea5d66b32f6da03cf16de3384bd13c52eab5e866eb8d61416e20159a",
+    "count": 15
+  },
+  "raw_field_gates": {
+    "G1_microphysics": true,
+    "G2_sparc_galex": true,
+    "G3_leot_honesty": true,
+    "G4_wd_rebuild": true,
+    "G5_poles_bench_bib": true,
+    "G6_verification_integrity": true,
+    "overall_ready": true
+  },
+  "raw_field_negative_controls_8": {
+    "NC1_FS22_econs_7e4": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC2_Sommer_wrong": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC3_SPARC_bandpass_bug": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC4_SPARC_raw_FPR_bad": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC5_LeoT_fake_excl": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC6_WD_stale_3p87e7": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC7_Bib_missing_Codex35": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    },
+    "NC8_Seat5_NC_missed": {
+      "gate_flipped": true,
+      "overall_flipped": true,
+      "md_changed": true,
+      "passed": true
+    }
+  },
+  "all_8_negative_controls_passed": true,
+  "banned_hype_hits": 0,
+  "pinned_wave3b_artifacts_16": [
+    {
+      "tag": "DATA_MANIFEST",
+      "relpath": "data/manifest.json",
+      "bytes": 15238,
+      "sha256": "5c29a86e724fed8454ff7668200693dee002eb999ce6c2c37f90bf2739b789a3"
+    },
+    {
+      "tag": "N3_2_PY",
+      "relpath": "seat-2/wave3b_aqn_rebuild.py",
+      "bytes": 134980,
+      "sha256": "d202405171975c9c8e6a40b5650d6da2411adb7ff36d0adbbda6059deb97f14e"
+    },
+    {
+      "tag": "N3_2_JSON",
+      "relpath": "seat-2/wave3b_aqn_results.json",
+      "bytes": 59195,
+      "sha256": "305a72134d48662a76e18644d43fba071f0ceacce1b12150340369d72014fd9f"
+    },
+    {
+      "tag": "N3_2_MD",
+      "relpath": "seat-2/wave3b_aqn_report.md",
+      "bytes": 13335,
+      "sha256": "7b0d8afd36fdbc78e4a44dd11edf6469bee90cee2f390d9af8d914509fc00850"
+    },
+    {
+      "tag": "N3_3_PY",
+      "relpath": "seat-3/wave3b_sparc_galex_rebuild.py",
+      "bytes": 99040,
+      "sha256": "7924a85abb60af376f59fb1189e1f9698765a5befddd8c5afc82eff8eee4cd82"
+    },
+    {
+      "tag": "N3_3_JSON",
+      "relpath": "seat-3/wave3b_sparc_galex_results.json",
+      "bytes": 80439,
+      "sha256": "0ea5497eb0fc5a80e823509b13610a15262a4ee6086b8f23c728d1022bc071ae"
+    },
+    {
+      "tag": "N3_3_MD",
+      "relpath": "seat-3/wave3b_sparc_galex_report.md",
+      "bytes": 16678,
+      "sha256": "b6a35c979c943ff1e4b16a7c3a6791a42a7350ba3c7a58544d0af28fc674c162"
+    },
+    {
+      "tag": "N3_4_PY",
+      "relpath": "seat-4/wave3_phase2_attack.py",
+      "bytes": 58997,
+      "sha256": "a3be30aa3d7b6e44e772c0144b6867cc1167a2c2cbea4081555a1657d38a2b79"
+    },
+    {
+      "tag": "N3_4_JSON",
+      "relpath": "seat-4/wave3_phase2_attack.json",
+      "bytes": 45465,
+      "sha256": "9ffe280df988970930ea8fef047f2c17b0b27865c5a2f9dd80c69a6dbdef7c8f"
+    },
+    {
+      "tag": "N3_4_MD",
+      "relpath": "seat-4/wave3_phase2_attack.md",
+      "bytes": 21366,
+      "sha256": "e5db3b2356e3ee7756e2c7ca84dcbeb8b8f4031d6e404591f2d26c272d2a57c4"
+    },
+    {
+      "tag": "N3_5_PY",
+      "relpath": "seat-5/wave3b_cleanroom_verify.py",
+      "bytes": 149081,
+      "sha256": "aad5661bd03346473c56d2578edee7ccedec60988abe1c21ea49c6829f05cd90"
+    },
+    {
+      "tag": "N3_5_JSON",
+      "relpath": "seat-5/wave3b_cleanroom_verify.json",
+      "bytes": 23272,
+      "sha256": "c17188a5e055c68574f4eff6a557d78263fe318d776c6c2c841943469f065bad"
+    },
+    {
+      "tag": "N3_5_MD",
+      "relpath": "seat-5/wave3b_cleanroom_verify.md",
+      "bytes": 11845,
+      "sha256": "6bb7e5c0c591751af740c1f5f1b7bfa9a6a8b3e5f9e962ccb3a5972f104b6cfb"
+    },
+    {
+      "tag": "N3_6_PY",
+      "relpath": "seat-6/wave3b_final_audit.py",
+      "bytes": 80274,
+      "sha256": "80a1f7e2980d7f32bae018ab8506bd2b321b37bf57dd92ceeb38717df5d97fd9"
+    },
+    {
+      "tag": "N3_6_JSON",
+      "relpath": "seat-6/wave3b_final_audit.json",
+      "bytes": 33191,
+      "sha256": "278fb11fad304e08c4a3afa0c30c4f98fe927f3bbefcad0d4f6f2b143b692987"
+    },
+    {
+      "tag": "N3_6_MD",
+      "relpath": "seat-6/wave3b_final_audit.md",
+      "bytes": 29392,
+      "sha256": "382fcb2ecfddc622872462c45721460687ee4253a45edc6cc36132b154937d18"
+    }
+  ]
+}

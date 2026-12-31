@@ -1,0 +1,450 @@
+{
+  "ledger_version": "1.0",
+  "track": "Track A: Hollow & Transparent Macroscopic Quantum Objects in Gaia DR4",
+  "seat": "Seat A1 (Tool & Data Hunter)",
+  "date_compiled": "2026-12-30",
+  "scope_years": "2020-2026 (with 2016-2019 foundational baselines)",
+  "coverage_status": {
+    "searched": [
+      "arXiv astro-ph.GA / astro-ph.CO / astro-ph.HE / astro-ph.SR (2020-2026, incl. Dec 2026 Gaia DR4 releases)",
+      "arXiv hep-ph / hep-th / gr-qc (Q-balls, Q-shells, Proca Q-shells, boson stars, mirror stars, dark quark nuggets)",
+      "arXiv cond-mat.quant-gas & math-ph / PDEs (3D dark spherical shell solitons in BECs, l-boson star & Schrodinger-Newton shell stability)",
+      "Frozen local Gaia DR4 datasets: gaiadr4_VariMicrolensing.csv (1360x70) and gaiadr4_BhTwoBodyOrbit.csv (126x75)"
+    ],
+    "not_searched": [
+      "Full LaTeX/PDF bodies of Dec 2026 preprints beyond verified arXiv metadata/abstracts",
+      "Non-arXiv proprietary microlensing light-curve archives (OGLE-IV, KMTNet, MOA raw photometry)",
+      "External Gaia DR4 epoch astrometry / epoch photometry / RVS epoch RV tables"
+    ],
+    "unavailable_locally": [
+      "Gaia DR4 epoch-level photometric & astrometric time series (only summary/fit parameters are in the two frozen CSVs)",
+      "Ground-based spectroscopic RV time series for Gaia-BH4..BH26"
+    ]
+  },
+  "fields_covered": [
+    "observational_astronomy_gaia_dr4",
+    "particle_phenomenology_solitons_mirror_dark_matter",
+    "gr_compact_objects_boson_stars",
+    "condensed_matter_bec_analogues",
+    "nonlinear_pdes_stability"
+  ],
+  "entries": [
+    {
+      "id": "wyrzykowski2026_dr4_ml",
+      "arxiv_id": "2612.04044",
+      "url": "https://arxiv.org/abs/2612.04044",
+      "date": "2026-12",
+      "authors": "Wyrzykowski, L. et al. (Gaia Collaboration)",
+      "title": "Gaia Data Release 4. Microlensing events from all over the sky with photometry, astrometry, and lens masses",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Fits 1,360 events exclusively with point-mass, point/blended-source Paczynski models (paczynski0/1/2/3).",
+        "Reports 336 reliable angular Einstein radii and 192 lens mass posteriors (8 BD, 17 NS, 11 BH candidates).",
+        "No extended-lens, caustic-shell, hollow-core, or binary-lens templates in the DR4 VariMicrolensing pipeline."
+      ],
+      "gap_to_track_A": "High-residual events (26 events with min(p1,p2) chi2/dof > 2.0, 15 > 5.0) and negative-theta_E / paczynski3_flag_negative branches remain untested against hollow/extended quantum lenses."
+    },
+    {
+      "id": "gaia2026_dr4_bh",
+      "arxiv_id": "2612.04279",
+      "url": "https://arxiv.org/abs/2612.04279",
+      "date": "2026-12",
+      "authors": "Gaia Collaboration (Mazeh, T., Panuzzo, P., El-Badry, K. et al.)",
+      "title": "Gaia Data Release 4: Dormant black holes discovered in binaries",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Models 126 systems (26 conf=1, 29 conf=2, 71 conf=3) as point-mass Keplerian two-body orbits.",
+        "Absorbs unmodeled orbital/photocenter perturbations into scalar astrometric_jitter, tuwe, gof, and optional fluxratio.",
+        "Does not test extended dark companions, horizonless transparent shells, or non-Keplerian periastron precession."
+      ],
+      "gap_to_track_A": "Conf=1 outliers (Gaia-BH4 P=1.88d gof=7.89, Gaia-BH21 WD+10.2Msun jitter=0.307 mas, Gaia-BH8 fluxratio=0.228, Gaia-BH9/19 jitter=0.08-0.10 mas) and conf=2/3 mass-gap systems are unexamined as hollow/extended mimickers."
+    },
+    {
+      "id": "an2026_reassess_dr4_bh",
+      "arxiv_id": "2612.09953",
+      "url": "https://arxiv.org/abs/2612.09953",
+      "date": "2026-12",
+      "authors": "An, Q.-Y., Zhang, Z.-X., Zhou, J., Liu, H.-B., Zhuang, J., Gu, W.-M.",
+      "title": "Reassessing Gaia DR4 Dormant Black Hole Candidates with Independent Radial Velocities and Stellar Characterization",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Validates DR4 bh_two_body_orbit solutions using Gaia RVS epoch RVs and optical spectra.",
+        "Corrects photocentric dilution and Ca II-Paschen blending aliases under point-mass Keplerian orbits."
+      ],
+      "gap_to_track_A": "Purely astrophysical RV/stellar-characterization audit; does not test dark-sector extended companions or precession."
+    },
+    {
+      "id": "qi2026_lamost_dr4_bh",
+      "arxiv_id": "2612.09854",
+      "url": "https://arxiv.org/abs/2612.09854",
+      "date": "2026-12",
+      "authors": "Qi, S., Wang, X., Yi, T., Gu, W.-m., Zhang, Z.-x.",
+      "title": "Mapping the Gaia DR4 Black Hole Candidates with LAMOST Spectroscopic Observations",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Joint astrometric-spectroscopic Keplerian fitting with LAMOST LRS/MRS spectra (e.g., Gaia BH6 sdO reclassification, Gaia-BHOI-027 mass-gap re-evaluation)."
+      ],
+      "gap_to_track_A": "Keplerian point-mass assumption maintained; no test of extended or transparent dark companions."
+    },
+    {
+      "id": "elbadry2026_openorbit",
+      "arxiv_id": "2612.30798",
+      "url": "https://arxiv.org/abs/2612.30798",
+      "date": "2026-12",
+      "authors": "El-Badry, K. et al.",
+      "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Independent open-source Keplerian orbital solver on Gaia DR4 epoch astrometry."
+      ],
+      "gap_to_track_A": "Identifies 45 BH candidates assuming pure Keplerian two-body motion; excludes non-Keplerian/extended dark orbits."
+    },
+    {
+      "id": "elbadry2026_longperiod",
+      "arxiv_id": "2612.41239",
+      "url": "https://arxiv.org/abs/2612.41239",
+      "date": "2026-12",
+      "authors": "El-Badry, K. et al.",
+      "title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Combines DR4 astrometry with archival imaging for P = 4.5-26 yr Keplerian orbits (incl. BH-WD binaries and 32-41 Msun halo BHs)."
+      ],
+      "gap_to_track_A": "Long-baseline orbits sensitive to secular precession / enclosed extended DM mass, not yet tested for retrograde precession."
+    },
+    {
+      "id": "li2026_massgap",
+      "arxiv_id": "2612.23196",
+      "url": "https://arxiv.org/abs/2612.23196",
+      "date": "2026-12",
+      "authors": "Li, Z.",
+      "title": "A Mass-Gap Black Hole Candidate in a 63-Day Binary Identified with Gaia DR4",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Analyzes a 63-day mass-gap candidate in DR4 assuming point-mass compact remnant."
+      ],
+      "gap_to_track_A": "Mass-gap objects (2.5-5 Msun) are prime boson-star / Q-shell / mirror-star mimicker candidates if no X-ray/radio counterpart exists."
+    },
+    {
+      "id": "wicker2026_gsa_dr4",
+      "arxiv_id": "2611.24561",
+      "url": "https://arxiv.org/abs/2611.24561",
+      "date": "2026-11",
+      "authors": "Wicker, M., Wyrzykowski, L., Hundertmark, M., Kruszynska, K. et al.",
+      "title": "Gaia Science Alerts microlensing events with mass estimates verifiable in Gaia Data Release 4",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Point-lens photometric + astrometric mass estimates for GSA alerts cross-matched to DR4."
+      ],
+      "gap_to_track_A": "Assumes point-lens geometry."
+    },
+    {
+      "id": "kaczmarek2026_aml_preds",
+      "arxiv_id": "2609.10705",
+      "url": "https://arxiv.org/abs/2609.10705",
+      "date": "2026-09",
+      "authors": "Kaczmarek, Z., Sweeney, D., Wyrzykowski, L., Bastian, U.",
+      "title": "Predictions for astrometric microlensing in Gaia",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Forward-models Galactic point-mass compact remnant astrometric microlensing via astromet."
+      ],
+      "gap_to_track_A": "Point-lens compact remnant population only; no extended/hollow lenses."
+    },
+    {
+      "id": "bhandari2025_gaia_aml_edo",
+      "arxiv_id": "2511.21823",
+      "url": "https://arxiv.org/abs/2511.21823",
+      "date": "2025-11",
+      "authors": "Bhandari, L. S., Rentala, V., Thalapillil, A. M., Verma, H.",
+      "title": "Probing Exotic Astrophysical Dark objects through Astrometric Microlensing from Gaia",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Models Q-balls and boson stars with solid, monotonically decreasing core density profiles.",
+        "Demonstrates radial caustics and discontinuous centroid jumps when lens radius falls below critical threshold (M ~ 1-10 Msun, R <= 10 AU).",
+        "Uses Gaia DR3-era forecast (up to ~6000 events over 10 yr); pre-dates Gaia DR4 actual release."
+      ],
+      "gap_to_track_A": "Did NOT treat hollow/shell profiles (Q-shells / l-boson shells, where central deflection vanishes or forms inner/outer double caustics) and NOT applied to actual Gaia DR4 VariMicrolensing residuals."
+    },
+    {
+      "id": "yang2025_oscillating_bs",
+      "arxiv_id": "2511.19606",
+      "url": "https://arxiv.org/abs/2511.19606",
+      "date": "2025-11",
+      "authors": "Yang, X.-Y., Chen, T., Cai, R.-G.",
+      "title": "Periodic Gravitational Lensing with Oscillating Boson Stars",
+      "field": "gr_compact_objects_boson_stars",
+      "assumptions": [
+        "Real-scalar oscillatons with time-periodic radial caustics producing periodic photometric spikes and astrometric oscillations.",
+        "Theoretical waveform study; assumes coherent scalar oscillation timescale comparable to lensing crossing."
+      ],
+      "gap_to_track_A": "Not yet confronted with Gaia DR4 high-chi2 long-timescale (te > 100 d) anomalous microlensing light curves."
+    },
+    {
+      "id": "crispim2024_ml_edo",
+      "arxiv_id": "2402.00107",
+      "url": "https://arxiv.org/abs/2402.00107",
+      "date": "2024-02",
+      "authors": "Crispim Romao, M., Croon, D.",
+      "title": "Microlensing signatures of extended dark objects using machine learning",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Photometric-only light curves (MicroLIA) for ground-state boson stars and NFW/axion miniclusters with 0.8 <= r/r_E <= 3.",
+        "Monotonically decreasing density profiles; no astrometric centroid jumps."
+      ],
+      "gap_to_track_A": "Excludes astrometric microlensing and hollow/shell radial density profiles."
+    },
+    {
+      "id": "ansari2023_qballs_sky",
+      "arxiv_id": "2302.11590",
+      "url": "https://arxiv.org/abs/2302.11590",
+      "date": "2023-02",
+      "authors": "Ansari, A., Bhandari, L. S., Thalapillil, A. M.",
+      "title": "Q-balls in the sky",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Solid-core non-topological Q-ball profiles beyond thin-wall limit.",
+        "Photometric constraints from EROS-2, OGLE-IV, Subaru-HSC."
+      ],
+      "gap_to_track_A": "No Q-shell / hollow configurations; no Gaia DR4 astrometry."
+    },
+    {
+      "id": "fujikura2021_axion_stars",
+      "arxiv_id": "2109.04283",
+      "url": "https://arxiv.org/abs/2109.04283",
+      "date": "2021-09",
+      "authors": "Fujikura, K., Hertzberg, M. P., Schiappacasse, E. D., Yamaguchi, M.",
+      "title": "Microlensing constraints on axion stars including finite lens and source size effects",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Ground-state nodeless axion stars; photometric microlensing (Subaru-HSC, OGLE, EROS) with finite source + lens sizes."
+      ],
+      "gap_to_track_A": "Does not cover excited/hollow shell states or Gaia DR4 astrometric lensing."
+    },
+    {
+      "id": "croon2020_subaru_edo",
+      "arxiv_id": "2007.12697",
+      "url": "https://arxiv.org/abs/2007.12697",
+      "date": "2020-07",
+      "authors": "Croon, D., McKeen, D., Raj, N., Wang, Z.",
+      "title": "Subaru through a different lens: microlensing by extended dark matter structures",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Subaru-HSC M31 photometric bounds on asteroid-to-Earth-mass NFW subhalos and boson stars."
+      ],
+      "gap_to_track_A": "Low-mass regime (asteroid-Earth mass), photometric only, centrally peaked profiles."
+    },
+    {
+      "id": "croon2020_extended",
+      "arxiv_id": "2002.08962",
+      "url": "https://arxiv.org/abs/2002.08962",
+      "date": "2020-02",
+      "authors": "Croon, D., McKeen, D., Raj, N.",
+      "title": "Gravitational microlensing by dark matter in extended structures",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Foundational framework for extended-lens magnification using EROS-2 / OGLE-IV; smooth monotonic profiles (boson stars, NFW)."
+      ],
+      "gap_to_track_A": "Photometric only; no shell/hollow geometry (non-monotonic enclosed-mass rise)."
+    },
+    {
+      "id": "bai2018_dark_quark_nuggets",
+      "arxiv_id": "1810.04360",
+      "url": "https://arxiv.org/abs/1810.04360",
+      "date": "2018-10",
+      "authors": "Bai, Y., Long, A. J., Lu, S.",
+      "title": "Dark Quark Nuggets",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Uniform-density macroscopic dark quark nuggets constrained as point/compact microlenses (also Bai & Orlofsky 1812.01427 for X-ray pulsars)."
+      ],
+      "gap_to_track_A": "Nuclear-density compact nuggets, not transparent/hollow stellar-AU-scale shells."
+    },
+    {
+      "id": "winch2020_lsst_mirror",
+      "arxiv_id": "2012.07136",
+      "url": "https://arxiv.org/abs/2012.07136",
+      "date": "2020-12",
+      "authors": "Winch, H., Setford, J., Bovy, J., Curtin, D.",
+      "title": "Using LSST Microlensing to Constrain Dark Compact Objects in Spherical and Disk Configurations",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Point-lens microlensing event-rate forecasts for mirror stars / dark compact objects in LSST."
+      ],
+      "gap_to_track_A": "Treats mirror stars as point lenses in LSST rates rather than extended/transparent lenses in Gaia DR4."
+    },
+    {
+      "id": "howe2021_mirror_gaia",
+      "arxiv_id": "2112.05766",
+      "url": "https://arxiv.org/abs/2112.05766",
+      "date": "2021-12",
+      "authors": "Howe, A., Setford, J., Curtin, D. et al.",
+      "title": "How to search for Mirror Stars with Gaia",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Searches Gaia DR2/EDR3 HR diagram for faint optical/IR emission from captured baryonic nuggets inside mirror stars (kinetic mixing)."
+      ],
+      "gap_to_track_A": "Requires kinetic mixing + captured gas emission (single isolated stars); see also Armstrong et al. 2311.18086 and Cabral et al. 2604.00106. Does not examine dark mirror companions in Gaia DR4 binaries (nonzero fluxratio) or microlensing."
+    },
+    {
+      "id": "cabral2026_mirror_thick",
+      "arxiv_id": "2604.00106",
+      "url": "https://arxiv.org/abs/2604.00106",
+      "date": "2026-04",
+      "authors": "Cabral, F., Williamson, S., Curtin, D., Matzner, C. D.",
+      "title": "Generalized Predictions for the Electromagnetic Signatures of Mirror Stars",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Extends mirror-star nugget spectra to optically thick regimes on the HR diagram."
+      ],
+      "gap_to_track_A": "Single-object emission focus; if a mirror star orbits a bright star in Gaia DR4 bh_two_body_orbit, its faint nugget yields nonzero fluxratio (e.g., Gaia-BH8 fluxratio=0.228, Gaia-BHOI-075 fluxratio=0.308)!"
+    },
+    {
+      "id": "bhalla2026_gaia_dark_partners",
+      "arxiv_id": "2611.03793",
+      "url": "https://arxiv.org/abs/2611.03793",
+      "date": "2026-11",
+      "authors": "Bhalla, B., Dunsky, D., Ghalsasi, A., Lehmann, B. V., Lodman, J., Sinha, K.",
+      "title": "Gaia's dark partners: A new signature of dissipative dark matter",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "Dissipative dark matter compact objects dynamically exchanged into wide stellar binaries matching Gaia BH1/BH2/BH3 separations."
+      ],
+      "gap_to_track_A": "Treats dark partners as point-like dark remnants for formation rates; does not analyze DR4 astrometric_jitter, fluxratio, or extended-potential orbital anomalies."
+    },
+    {
+      "id": "passos2025_bh1_boson",
+      "arxiv_id": "2504.09521",
+      "url": "https://arxiv.org/abs/2504.09521",
+      "date": "2025-04",
+      "authors": "Passos, P., Olivares-Sanchez, H. R., Font, J. A., Onofre, A.",
+      "title": "Observing boson stars in binary systems: The case of Gaia BH1",
+      "field": "gr_compact_objects_boson_stars",
+      "assumptions": [
+        "Models Bondi-Michel ISM accretion X-rays onto a horizonless boson star in Gaia BH1.",
+        "Single-system case study (BH1 only); ignores orbital astrometric diagnostics."
+      ],
+      "gap_to_track_A": "Does not test Gaia DR4's 26 conf=1 / 29 conf=2 / 71 conf=3 systems or hollow/shell mass profiles."
+    },
+    {
+      "id": "branco2025_gaia_precession",
+      "arxiv_id": "2509.13319",
+      "url": "https://arxiv.org/abs/2509.13319",
+      "date": "2025-09",
+      "authors": "Branco, N. P., Ferreira, R. Z., Rosa, J. G., Vicente, R.",
+      "title": "Constraints on Dark Matter Structures around Gaia Black Holes",
+      "field": "gr_compact_objects_boson_stars",
+      "assumptions": [
+        "Uses retrograde apsidal precession from enclosed extended DM spikes/boson clouds in Gaia BH1 & BH2.",
+        "Pre-DR4; evaluates only BH1/BH2."
+      ],
+      "gap_to_track_A": "Not yet applied to Gaia DR4 shorter-period or high-eccentricity/high-jitter binaries (e.g., Gaia-BH4 P=1.88d, Gaia-BH17 P=21.6d, Gaia-BH21 P=172.8d, Gaia-BH16 e=0.905) or hollow shell potentials."
+    },
+    {
+      "id": "heeck2021_proca_qshells",
+      "arxiv_id": "2107.10280",
+      "url": "https://arxiv.org/abs/2107.10280",
+      "date": "2021-07",
+      "authors": "Heeck, J., Rajaraman, A., Riley, R., Verhaaren, C. B.",
+      "title": "Proca Q-balls and Q-shells",
+      "field": "particle_phenomenology_solitons_mirror_dark_matter",
+      "assumptions": [
+        "U(1) scalar coupled to massive Proca vector boson; electrostatic/Proca repulsion hollows out the core, producing stable Q-shells with potentially macroscopic/unbounded radii."
+      ],
+      "gap_to_track_A": "Purely field-theoretic soliton construction; lensing and binary-orbit observables never computed."
+    },
+    {
+      "id": "klimas2018_cpn_qshells",
+      "arxiv_id": "1812.08363",
+      "url": "https://arxiv.org/abs/1812.08363",
+      "date": "2018-12",
+      "authors": "Klimas, P., Sawado, N. et al.",
+      "title": "Gravitating compact Q-ball and Q-shell solutions in the CP^N nonlinear sigma model",
+      "field": "nonlinear_pdes_stability",
+      "assumptions": [
+        "Self-gravitating compact Q-shells in CP^N nonlinear sigma model (see also 2006.03424, 2201.09239, and Colaco et al. 2602.15276).",
+        "Shows Q-shells can have hollow interiors or harbor central Schwarzschild BHs."
+      ],
+      "gap_to_track_A": "Mathematical/GR soliton existence only; no astrophysical microlensing or Gaia astrometric phenomenology."
+    },
+    {
+      "id": "colaco2026_cpn_skyrme",
+      "arxiv_id": "2602.15276",
+      "url": "https://arxiv.org/abs/2602.15276",
+      "date": "2026-02",
+      "authors": "Colaco, E. L., Klimas, P., Livramento, L. R., Sawado, N., Yanai, S.",
+      "title": "Compact Q-balls and Q-shells within a CP^N Skyrme-Faddeev type model",
+      "field": "nonlinear_pdes_stability",
+      "assumptions": [
+        "Higher-derivative Skyrme-Faddeev stabilization yields compact-support hollow Q-shells with exact outer boundary."
+      ],
+      "gap_to_track_A": "Compact-support hollow shells produce sharp inner and outer deflection transitions (two critical radii!) ideal for microlensing caustic tests—never computed."
+    },
+    {
+      "id": "alcubierre2023_lboson_stability",
+      "arxiv_id": "2302.00717",
+      "url": "https://arxiv.org/abs/2302.00717",
+      "date": "2023-02",
+      "authors": "Roque, A. A., Chavez Nambo, E., Sarbach, O.",
+      "title": "On the radial linear stability of nonrelativistic l-boson stars",
+      "field": "nonlinear_pdes_stability",
+      "assumptions": [
+        "Nonrelativistic Schrodinger-Poisson multi-state l-boson stars; l > 0 modes vanish at r=0, creating hollow/shell-like radial mass profiles."
+      ],
+      "gap_to_track_A": "Provides theoretically well-motivated, radially stable hollow self-gravitating bosonic shells, but observational microlensing/binary tests are missing."
+    },
+    {
+      "id": "delgado2024_ultracompact_bs",
+      "arxiv_id": "2404.03853",
+      "url": "https://arxiv.org/abs/2404.03853",
+      "date": "2024-04",
+      "authors": "Sukhov, N.",
+      "title": "A survey of ultra-compact rotating boson star spacetimes",
+      "field": "gr_compact_objects_boson_stars",
+      "assumptions": [
+        "Solitonic rotating boson stars (toroidal/shell-like energy profiles) acting as ultra-compact BH mimickers with light rings."
+      ],
+      "gap_to_track_A": "Strong-field light-ring focus (EHT/GW), not weak-field Gaia microlensing or wide-binary astrometry."
+    },
+    {
+      "id": "wang2016_bec_shell_solitons",
+      "arxiv_id": "1601.02176",
+      "url": "https://arxiv.org/abs/1601.02176",
+      "date": "2016-01",
+      "authors": "Wang, W., Kevrekidis, P. G., Carretero-Gonzalez, R., Frantzeskakis, D. J.",
+      "title": "Dark spherical shell solitons in three-dimensional Bose-Einstein condensates: Existence, stability and dynamics",
+      "field": "condensed_matter_bec_analogues",
+      "assumptions": [
+        "3D Gross-Pitaevskii BEC analogue: single-component hollow spherical shell solitons suffer snake/azimuthal instabilities unless stabilized by trapping/multi-component filling."
+      ],
+      "gap_to_track_A": "Crucial physical stability lesson from condensed-matter analogues: astrophysical hollow shells require a stabilizing mechanism (Proca repulsion, l>0 angular momentum multiplicity, or multi-component filling) rather than an ad hoc single-scalar thin shell."
+    },
+    {
+      "id": "substellar_weak_lensing2026",
+      "arxiv_id": "2608.27557",
+      "url": "https://arxiv.org/abs/2608.27557",
+      "date": "2026-08",
+      "authors": "Van Tilburg, K., Kaplan, D. E.",
+      "title": "Discovering Substellar Dark Matter Halos with Astrometric Weak Lensing of Multiply Imaged Quasars",
+      "field": "observational_astronomy_gaia_dr4",
+      "assumptions": [
+        "Sub-microarcsecond (0.1-1 uas) astrometric weak lensing of multiply imaged quasars; future post-Gaia precision."
+      ],
+      "gap_to_track_A": "Targets sub-uas extragalactic quasars rather than Gaia DR4 Galactic stellar microlensing."
+    }
+  ],
+  "genuine_open_gaps": [
+    {
+      "gap_id": "GAP-1-HOLLOW-MICROLENSING-DR4",
+      "summary": "No study (2020-2026) has computed photometric + astrometric microlensing signatures (hollow-core flat deflection plateau, inner/outer radial caustics, discontinuous centroid jumps, and apparent negative-theta_E / mirror-branch degeneracies) of hollow/shell macroscopic quantum objects (Proca Q-shells, CP^N compact Q-shells, l-boson shells) and tested them against the 25-47 high-residual point-lens-failing events in Gaia DR4 VariMicrolensing (arXiv:2612.04044)."
+    },
+    {
+      "gap_id": "GAP-2-HOLLOW-MIMICKER-BH-ORBITS-DR4",
+      "summary": "No study has tested hollow/shell or transparent mirror-star / boson-shell dark companions against the newly released Gaia DR4 BhTwoBodyOrbit anomalies (arXiv:2612.04279): e.g., nonzero fluxratio in conf=1/2 (Gaia-BH8 fluxratio=0.228, Gaia-BH15 0.056, Gaia-BHOI-075 0.308), unexplained astrometric_jitter / high GOF in conf=1 (Gaia-BH4 P=1.88d gof=7.89, Gaia-BH21 WD+10.2Msun jitter=0.307 mas, Gaia-BH9/19 jitter=0.08-0.10 mas), and mass-gap m2<5 Msun systems."
+    },
+    {
+      "gap_id": "GAP-3-STABILITY-TO-OBSERVABLE-BRIDGE",
+      "summary": "Nonlinear PDE and BEC literature (1601.02176, 2107.10280, 2302.00717, 2602.15276) establishes which hollow/shell quantum profiles are dynamically stable (Proca Q-shells, l-boson stars, Skyrme-Faddeev compact Q-shells) vs unstable (naive single-scalar spherical shells), yet none of those stable profiles have been mapped into Gaia DR4 forward-modeling pipelines."
+    }
+  ]
+}

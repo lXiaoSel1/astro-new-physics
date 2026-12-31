@@ -1,0 +1,589 @@
+{
+  "metadata": {
+    "seat": "N3-6",
+    "role": "Blind Scientific Value, Global Priority & Strict Binary 10-Gate Reviewer (Unblinded Final Audit)",
+    "utc_timestamp": "2026-12-31T00:22:56Z",
+    "runtime_seconds": 1.074,
+    "python_version": "3.12.10",
+    "locked_baseline_file": "seat-6/baseline_rubric_and_priority.md",
+    "locked_baseline_sha256": "f3abde6bd78c548a119f9a56fff6e7f6c6d75da8b2f64e19002e9c5f44769858",
+    "locked_baseline_untouched": true
+  },
+  "strict_binary_10_gate_summary": {
+    "n_pass": 4,
+    "n_fail": 6,
+    "overall_verdict": "PIVOT",
+    "gates": {
+      "N3-G1": {
+        "status": "FAIL",
+        "energy_balance_pass": true,
+        "g_norm_lt_1e6": false,
+        "Hx_3p61pct_and_c1_31p25x_resolved": true,
+        "FS22_Drude_Mie_bracket_present": false,
+        "reason": "Exact Gould/H(x)/c1/Debye/OML/Wien-cutoff audit is exceptional (econs=4.44e-16), BUT locked N3-G1 sub-clause (3) explicitly requires quantitative FZ08 vs FS22 (2112.07201 Drude/Mie) spectral bracketing (absent from seat-2/wave2c) AND seat-2 g_norm_rel_err=3.15e-5 exceeds 1e-6 on its 2400-pt trapezoid grid."
+      },
+      "N3-G2": {
+        "status": "PASS",
+        "reason": "Exact GR TOV + Salpeter/Ideal EOS + 1D C-ignition PDE + strict <=1.05 Msun C/O baseline (4,639 WDs) + 560x O/Ne bias + coupled ablation + (1-g)-independent Mass-Conservation Survival No-Go Theorem + exact PDG pion/gamma stopping audit (l_mfp ~ 1e-6 cm << lambda_trig, f_dep=0.58) all verified. (Polish note: explicitly cite Lawson & Zhitnitsky 1510.07646 20 MeV CSC meson stopping & carry Wave-2 super-heavy anti-Macro [1e11,1e23] g bounds into final Codex dossier.)"
+      },
+      "N3-G3": {
+        "status": "PASS",
+        "reason": "17/17 real public datasets SHA-256 verified (20.5994 MB < 1500 MB), 18/18 Windows ACLs verified, 100% strict RFC-8259 JSON, locked Wave-1 baseline untouched."
+      },
+      "N3-G4": {
+        "status": "PASS",
+        "reason": "4 independent published benchmarks quantitatively reproduced: Wadekar & Wang (2023) Leo T elastic drag (11.2/14.26/31.91 cm^2/g), Sidhu & Starkman (2020) WD drag ceiling (~1e-16 cm^2/g) + Fedderke+20 Table 1 + TW92 Table 6, Forbes-Zhitnitsky/Sommer+24/Majidi+25 Eq.(7,10), and Murthy+10/25/26 GALEX poles."
+      },
+      "N3-G5": {
+        "status": "PASS",
+        "reason": "Full N3-CE-1..10 adversarial survival: DGL+KS-SFR empirical inflation & LOO Jackknife, Bulbul Virgo 1e16 clamp & DDO 70/75 dedup + clumping-hardened Fornax, Q-branch & Eddington-guarded Gaia C/O strata, Blana+24 Leo T 2D phase diagram, and formal withdrawal of N3-3 Orbital Tomography (N3-CE-9)."
+      },
+      "N3-G6": {
+        "status": "FAIL",
+        "reason": "CRITICAL FORENSIC CATCH: (1) Leo T coverage in seat-2/wave2c_reconciled.py L684 is a trivial Gaussian RNG tautology ((mu+eps)+1.64485*sig >= mu) that never tests the actual non-Gaussian 95%-quantile estimator; (2) _wd_cov_mc(rng) L1422 takes no stratum argument (S1 vs S1-Adv are identical scalar Poisson draws ignoring 4,639 vs 1,811 catalogs); (3) SPARCxGALEX N_MC>=500 coverage is absent from wave2c and seat-3/wave2b only runs fixed-Birge Gaussian MC rather than LOO Jackknife; (4) Fornax MC uses frozen linear Gaussian projection."
+      },
+      "N3-G7": {
+        "status": "FAIL",
+        "reason": "10/17 metrics reconcile < 1e-6 (electrosphere fluxes 5.66e-7, 6-env T 2.29e-7, Asplund09 0.0, Murthy t 0.0, Fornax A_NT 0.0, S1 age 1.68e-16), BUT 7 headline deterministic outputs exceed locked <1e-6 (Leo T thermal fDM95 3.39e-5, Leo T EUV+5%NT 2.49e-6, eROSITA Ch.B 6.05e-5, WD M_min^NoGo 1.99e-4, CE-10 cuts 5.34e-3 to 7.88e-3 with 1-2 star count diffs), AND seat-5 did not independently recompute chord-integrated Gaia S1 bounds."
+      },
+      "N3-G8": {
+        "status": "FAIL",
+        "reason": "Expected pre-dossier gap (seat-1..5 were blind to seat-6): final unified first-kill-check v1.9.1 overlap table not yet assembled; 8 mandatory 2020-2026 competitors missing across all final wave2/2b/2c reports (Majidi24_GlowI_2406.12122, Sekatchev25_GlowIII_2504.15382, Majidi26_GlowIV_2512.05401, Flambaum22_FS22_2112.07201, Kim26_EDCO_2508.18344, Balaji25_eROSITA_2506.02310, SidhuScherrer20_2006.01200, Picker26_2609.05626), notably Picker+ (2609.05626v1, Sep 2026) whose 1.05 Msun C/O cut & 9-WD 27 Gyr baseline MUST be credited (402.2x Gaia exposure gain vs Picker+26, alongside 514.6x vs SS20)."
+      },
+      "N3-G9": {
+        "status": "FAIL",
+        "reason": "Zero banned hype words (0 hits) and exemplary physical honesty (Orbital Tomography withdrawn, FUV-EUV seesaw exposed), BUT 10 literal hardcoded PASS/True flags remain in seat-2/wave2c_reconciled.py (L965 Fornax_passes_hygiene_filter=True, L1797-1806 hardcoded | **PASS** |, L1855-1862 hardcoded gate_matrix PASS strings)."
+      },
+      "N3-G10": {
+        "status": "FAIL",
+        "blind_deletion_test_score": {
+          "dim_A_mechanism_25": 21,
+          "dim_B_observation_25": 21,
+          "dim_C_rigor_20": 10,
+          "dim_D_priority_15": 11,
+          "dim_E_reproducibility_15": 11,
+          "total_100": 74,
+          "pass_floor_75": 75,
+          "dim_A_floor_15_ok": true,
+          "dim_B_floor_15_ok": true
+        },
+        "reason": "Blind Deletion Test pre-fix score = 74/100 (A=21/25, B=21/25, C=10/20, D=11/15, E=11/15), strictly capped below 75/100 solely by Dimension C (<12 due to N3-G6 tautological MC & N3-G7 >1e-6 drift), Dimension D (pre-dossier Picker+26 omission), and Dimension E (N3-G9 hardcoded PASS strings). Projected post-Wave-2D score = 88-90/100!"
+      }
+    }
+  },
+  "forensic_checks": {
+    "F1_hashes_rfc8259_acls": {
+      "baseline_rubric_sha256": "f3abde6bd78c548a119f9a56fff6e7f6c6d75da8b2f64e19002e9c5f44769858",
+      "baseline_rubric_untouched": true,
+      "manifest_sha256": "5c29a86e724fed8454ff7668200693dee002eb999ce6c2c37f90bf2739b789a3",
+      "manifest_acl_ok": true,
+      "n_datasets": 17,
+      "n_datasets_verified": 17,
+      "n_acls_verified_including_manifest": 18,
+      "total_primary_bytes": 20584163,
+      "total_with_manifest_mb": 20.5994,
+      "disk_cap_ok_lt_1500mb": true,
+      "all_datasets_and_acls_ok": true,
+      "rfc8259_checks": {
+        "data/manifest.json": true,
+        "seat-1/wave2_sparc_galex_matched.json": true,
+        "seat-1/wave2_gaia_wd_enriched.json": true,
+        "seat-1/wave2_murthy_pole_audit.json": true,
+        "seat-2/wave2c_common_spec.json": true,
+        "seat-2/wave2c_reconciled_results.json": true,
+        "seat-3/wave2b_results.json": true,
+        "seat-4/wave2_redteam_results.json": true,
+        "seat-5/wave2c_verification_results.json": true
+      },
+      "all_rfc8259_ok": true,
+      "all_authoritative_artifacts_exist": true,
+      "artifact_receipts": {
+        "data/manifest.json": {
+          "exists": true,
+          "size_bytes": 15238,
+          "sha256": "5c29a86e724fed8454ff7668200693dee002eb999ce6c2c37f90bf2739b789a3"
+        },
+        "seat-1/wave2_real_catalog_report.md": {
+          "exists": true,
+          "size_bytes": 15167,
+          "sha256": "c311e17d85b05fab8ea265766708dd8e47ef818f056c13ca8e14102640cd0cff"
+        },
+        "seat-1/wave2_sparc_galex_matched.json": {
+          "exists": true,
+          "size_bytes": 3611961,
+          "sha256": "e9f2e81fb54a7db3925bcbc32e9ed13a6c8e5bdf6397d51cb68c585bd0700c27"
+        },
+        "seat-1/wave2_gaia_wd_enriched.json": {
+          "exists": true,
+          "size_bytes": 6066679,
+          "sha256": "842e399dc7f01cd3ba90cc7ef3801e410bdfc36d5ceb33dc6ae1065c26f9b9a8"
+        },
+        "seat-1/wave2_murthy_pole_audit.json": {
+          "exists": true,
+          "size_bytes": 19215,
+          "sha256": "e5131161461ff432b1c6c11dca67224fc1342318f498d5b4c562c790d4362119"
+        },
+        "seat-2/wave2c_reconciled.py": {
+          "exists": true,
+          "size_bytes": 122240,
+          "sha256": "dde1a2270580fb7b4530d6faae2a3c3b65f4b0fd41e5cf9b04285dd45db1bbe5"
+        },
+        "seat-2/wave2c_common_spec.json": {
+          "exists": true,
+          "size_bytes": 160168,
+          "sha256": "45f8d7da7d82962626c176714c9d679a5f7f5140e8cfe7c3ba59e83aa43facee"
+        },
+        "seat-2/wave2c_common_spec_arrays.npz": {
+          "exists": true,
+          "size_bytes": 15551,
+          "sha256": "f2d838b1c2f63e8c84b34044b9b5414fa63771c9bac80469545770c2e713a4fb"
+        },
+        "seat-2/wave2c_reconciled_results.json": {
+          "exists": true,
+          "size_bytes": 159139,
+          "sha256": "7c99498688e611e5d04f5c21de9045cb62d0d9cc0cd57da77af15a4a88889a66"
+        },
+        "seat-2/wave2c_reconciled_report.md": {
+          "exists": true,
+          "size_bytes": 26197,
+          "sha256": "5ddffece2ef5d4d4ecedb08358b263700c21f4e1b5ff05110df8ce190d4ef144"
+        },
+        "seat-3/wave2b_reconciliation.py": {
+          "exists": true,
+          "size_bytes": 59437,
+          "sha256": "51007640c9915d2fee361957e44840fe34388fae940cce4e483100ec05e4d197"
+        },
+        "seat-3/wave2b_results.json": {
+          "exists": true,
+          "size_bytes": 42454,
+          "sha256": "d91b061927f3953739ce1d0886e6d46512a482393b214c8f6c92a5a574ed6119"
+        },
+        "seat-3/wave2b_report.md": {
+          "exists": true,
+          "size_bytes": 12622,
+          "sha256": "f9feefbfb71a0e7ca08a29d31ec3e101c644885493c1bc6d8c2bddcc2e13f381"
+        },
+        "seat-4/wave2_redteam_attack.py": {
+          "exists": true,
+          "size_bytes": 87610,
+          "sha256": "45d72373680461f57fa40b9ec13c806f276441ecffa1eeaaba454725306974ad"
+        },
+        "seat-4/wave2_redteam_results.json": {
+          "exists": true,
+          "size_bytes": 41113,
+          "sha256": "1935ffbe4cde65727a51013fd6499702e062a874e38b846f3a0fb2e9fbff7fe6"
+        },
+        "seat-4/wave2_redteam_report.md": {
+          "exists": true,
+          "size_bytes": 30202,
+          "sha256": "3785c50edee571134bea75452505b3801f151019857e004c816cf5fbcdd7fcd5"
+        },
+        "seat-5/wave2c_verify.py": {
+          "exists": true,
+          "size_bytes": 148910,
+          "sha256": "c798040ca5b3d474fc79c62fcef1212f40fbe4e5fb677b2c7a79b74021e4f432"
+        },
+        "seat-5/wave2c_verification_results.json": {
+          "exists": true,
+          "size_bytes": 51298,
+          "sha256": "2bdce9147df2e35d69cc35f3cc14a6c2d88c2b69921a8c044e216e2310c48dee"
+        },
+        "seat-5/wave2c_verification_report.md": {
+          "exists": true,
+          "size_bytes": 15041,
+          "sha256": "7058abf1f00434e0837b250c4fc262de7bb782cab1f2b316d03946051b5aca37"
+        }
+      }
+    },
+    "F2_electrosphere_identities": {
+      "I_gould_analytic": 59.96327831971635,
+      "I_gould_quad_rel_err": 1.426347476649353e-51,
+      "I_pw_exact": 62.16847601062527,
+      "I_pw_quad_rel_err": 0.0,
+      "I_pw_excess_over_60_pct": 3.6141266843754507,
+      "c1_mismatch_exact": 31.251776384195225,
+      "c1_mismatch_rel_diff_vs_N32": 1.020194888101286e-16,
+      "N32_g_norm_rel_err": 3.14870899180697e-05,
+      "N32_max_spectral_econs_rel_err": 4.440892098500626e-16,
+      "FS22_2112_07201_Drude_Mie_files_found": [
+        "seat-1/wave1_data_report.md"
+      ],
+      "FS22_implemented_in_seat2_wave2c": false
+    },
+    "F3_raw_murthy_pole": {
+      "murthy2010_rows": 31902,
+      "N_NGP_ge80_clean_FUV_gt_0": 343,
+      "N_NGP_ge80_sentinel_minus1": 23,
+      "N_SGP_le_m80_clean_FUV_gt_0": 374,
+      "N_SGP_le_m80_sentinel_minus1": 0,
+      "NGP_FUV_med_clean_CU": 329.98,
+      "NGP_FUV_mean_clean_CU": 324.02434402332364,
+      "NGP_FUV_p10_clean_CU": 157.76600000000002,
+      "SGP_FUV_med_clean_CU": 360.71500000000003,
+      "delta_NGP_minus_SGP_clean_CU": -30.735000000000014,
+      "welch_t_clean_FUV_gt_0": -6.416487192992433,
+      "welch_p_clean_FUV_gt_0": 2.748448963334929e-10,
+      "welch_t_unfiltered_incl_minus1_sentinel": -8.271948049370783,
+      "welch_p_unfiltered_incl_minus1_sentinel": 8.363816921199905e-16,
+      "abs_diff_unfiltered_welch_t_vs_N31": 0.0,
+      "N31_N35_included_23_minus1_sentinels": true,
+      "murthy2025_rows": 5992,
+      "murthy2025_phys_rows": 1673,
+      "murthy2025_phys_tau0p12_spread_CU": 161.64185610239997,
+      "murthy2025_1sig_box_rows": 165,
+      "murthy2025_1sig_box_tau0p10_spread_CU": 73.5132745
+    },
+    "F4_raw_gaia_wd_and_nogo": {
+      "GF21_rows": 8600,
+      "GF21_PM_exact_1to1_join": true,
+      "GF21_PM_NaNs": 0,
+      "OB24_rows": 1078,
+      "OB24_fit_N": 92,
+      "OB24_fit_rms_dex": 0.07683513905345628,
+      "CO_canonical_N": 4639,
+      "S1_sum_age_Gyr": 10858.231359863541,
+      "S1_ratio_vs_SS20_21p1Gyr": 514.608121320547,
+      "S1_ratio_vs_Picker2026_27Gyr": 402.156717031983,
+      "S1_age_rel_diff_vs_N32": 1.6752170250024183e-16,
+      "Q_branch_pileup_frac_1p08_1p23": 0.45254582484725053,
+      "Cut5_over_Cut1_ONe_sigma_ratio": 560.0,
+      "NoGo_1p05_PDE_g_recomputed": 64420214.74081104,
+      "NoGo_1p05_PDE_rel_diff_vs_N32": 0.0,
+      "NoGo_1p05_TW92_g_recomputed": 1723611889.3139315,
+      "NoGo_1p05_TW92_rel_diff_vs_N32": 0.0,
+      "CSC_20MeV_meson_files_found": []
+    },
+    "F5_raw_erosita_and_sparc": {
+      "bulbul2024_rows": 12247,
+      "bulbul2024_virgo_clamped_count": 1,
+      "bulbul2024_virgo_clamped_name": "1eRASS J123049.2+122332",
+      "bulbul2024_z_lt_0p02_NaN_M500": 13,
+      "bulbul2024_fornax_M500_1e13Msun": 5.43,
+      "merloni2024_rows": 888,
+      "SextansA_DDO75_shared": 22,
+      "SextansB_DDO70_shared": 19,
+      "LeoT_N_lt_3arcmin": 0,
+      "bouquin_sparc_rows": 2704,
+      "bouquin_sparc_unique_galaxies": 62
+    },
+    "F6_coverage_and_clopper_pearson": {
+      "clopper_pearson_audits": [
+        {
+          "key": "coverage_leot_200g",
+          "k": 562,
+          "n": 600,
+          "p_hat": 0.9366666666666666,
+          "ci95_lo": 0.914103398143291,
+          "ci95_hi": 0.9547954000559885,
+          "max_abs_err_vs_N32": 0.0,
+          "in_92_98": true
+        },
+        {
+          "key": "coverage_fornax",
+          "k": 570,
+          "n": 600,
+          "p_hat": 0.95,
+          "ci95_lo": 0.9293885939673254,
+          "ci95_hi": 0.9660144527846245,
+          "max_abs_err_vs_N32": 0.0,
+          "in_92_98": true
+        },
+        {
+          "key": "coverage_gaia_S1",
+          "k": 567,
+          "n": 600,
+          "p_hat": 0.945,
+          "ci95_lo": 0.9236235234824541,
+          "ci95_hi": 0.9618417498704462,
+          "max_abs_err_vs_N32": 0.0,
+          "in_92_98": true
+        },
+        {
+          "key": "coverage_gaia_S1Adv",
+          "k": 568,
+          "n": 600,
+          "p_hat": 0.9466666666666667,
+          "ci95_lo": 0.9255404243339527,
+          "ci95_hi": 0.9632376425320086,
+          "max_abs_err_vs_N32": 0.0,
+          "in_92_98": true
+        }
+      ],
+      "max_cp_abs_err": 0.0,
+      "forensic_defects": {
+        "leot_coverage_is_gaussian_tautology_L684": true,
+        "wd_cov_mc_takes_no_stratum_arg_S1_vs_S1Adv_identical_L1422": true,
+        "sparc_galex_coverage_present_in_wave2c": false,
+        "seat3_wave2b_mc_uses_fixed_birge_gaussian_not_jackknife": true
+      }
+    },
+    "F7_seat2_seat5_reconciliation_lt_1e6": {
+      "metrics": [
+        {
+          "metric": "V2_I_gould_mpquad",
+          "rel_or_abs_diff": 1.426347476649353e-51,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V2_c1_mismatch_vs_N32",
+          "rel_or_abs_diff": 1.044407475836125e-16,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V2_flux_audit_max_vs_N32",
+          "rel_or_abs_diff": 5.661464766991912e-07,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V2_6env_T_max_vs_N32",
+          "rel_or_abs_diff": 2.289934481898208e-07,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V2_LeoT_bonus_T_vs_N32",
+          "rel_or_abs_diff": 2.823375301801817e-09,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V2_LeoT_bonus_fDM95_vs_N32",
+          "rel_or_abs_diff": 3.391596769921989e-05,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V3_Asplund09_q_dm_vs_N32",
+          "rel_or_abs_diff": 0.0,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V3_LeoT_EUV5NT_max_vs_N32",
+          "rel_or_abs_diff": 2.492453545980263e-06,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V3_LeoT_EUVonly_max_vs_N32",
+          "rel_or_abs_diff": 0.06997899526627825,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V4_Murthy10_Welch_t_vs_N31",
+          "rel_or_abs_diff": 0.0,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V5_Fornax_ChB_vs_N32",
+          "rel_or_abs_diff": 6.047704430654437e-05,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V5_LeoT_ChB_vs_N32",
+          "rel_or_abs_diff": 3.0238979572592438e-05,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V6_S1_age_sum_vs_N32",
+          "rel_or_abs_diff": 1.6752170250024183e-16,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V6_M_min_NoGo_max_vs_N32",
+          "rel_or_abs_diff": 0.00019879640624657764,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V6_CE10_cuts_max_vs_N32",
+          "rel_or_abs_diff": 0.007877736109601638,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V7_Fornax_A_NT_95_vs_N32",
+          "rel_or_abs_diff": 0.0,
+          "strict_lt_1e6": true
+        },
+        {
+          "metric": "V7_ClopperPearson_max_vs_N32",
+          "rel_or_abs_diff": 0.0,
+          "strict_lt_1e6": true
+        }
+      ],
+      "n_strict_lt_1e6": 10,
+      "n_total_metrics": 17,
+      "exceeding_1e6": [
+        {
+          "metric": "V2_LeoT_bonus_fDM95_vs_N32",
+          "rel_or_abs_diff": 3.391596769921989e-05,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V3_LeoT_EUV5NT_max_vs_N32",
+          "rel_or_abs_diff": 2.492453545980263e-06,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V3_LeoT_EUVonly_max_vs_N32",
+          "rel_or_abs_diff": 0.06997899526627825,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V5_Fornax_ChB_vs_N32",
+          "rel_or_abs_diff": 6.047704430654437e-05,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V5_LeoT_ChB_vs_N32",
+          "rel_or_abs_diff": 3.0238979572592438e-05,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V6_M_min_NoGo_max_vs_N32",
+          "rel_or_abs_diff": 0.00019879640624657764,
+          "strict_lt_1e6": false
+        },
+        {
+          "metric": "V6_CE10_cuts_max_vs_N32",
+          "rel_or_abs_diff": 0.007877736109601638,
+          "strict_lt_1e6": false
+        }
+      ],
+      "ce10_star_count_discrepancies": {
+        "Cut5_True_ONe_560x_Salp": {
+          "N_clean": 6622,
+          "N_N32": 6624
+        },
+        "Cut6A_N34_FullAdv_m1sig_Ideal": {
+          "N_clean": 1809,
+          "N_N32": 1811
+        },
+        "Cut6B_DoubleGuarded_StrictCO_m1sig_Ideal": {
+          "N_clean": 416,
+          "N_N32": 417
+        }
+      },
+      "seat5_verifies_chord_integrated_gaia_bounds": false
+    },
+    "F8_hype_and_uncomputed_booleans": {
+      "hype_hits_final_wave2c_reports": {
+        "seat-1/wave2_real_catalog_report.md": [],
+        "seat-2/wave2c_reconciled_report.md": [],
+        "seat-3/wave2b_report.md": [],
+        "seat-4/wave2_redteam_report.md": [],
+        "seat-5/wave2c_verification_report.md": []
+      },
+      "total_hype_hits_final_reports": 0,
+      "hardcoded_pass_or_true_flags": {
+        "seat-2/wave2c_reconciled.py": [
+          "L965: \"Fornax_passes_hygiene_filter\": True,",
+          "L1797: lines.append(f\"| **Electrosphere `g_exact` norm / $S_{{\\\\rm pl}}$ energy conservation** | `{pa['g_norm_rel_err",
+          "L1798: lines.append(f\"| **Max relative diff vs `N3-4 CE-1` 6-env table** | `{pa['max_rel_diff_vs_N3_4_CE1_table']:.3e",
+          "L1806: lines.append(f\"| {label} | `{c['k']} / {c['n']}` (**`{100.0*c['p_hat']:.2f}%`**) | `[{100.0*c['ci95_lo']:.2f}%",
+          "L1856: \"N3-RT-1\": \"PASS (31.2518x c1 bug fixed via c1_rad == c1_plasma; Leo T mapped over full 2D f_ion x M_AQN x S_p",
+          "L1857: \"N3-RT-2\": \"PASS (N3-CE-5 adopted: empirical sqrt(max(1,chi2_red)) inflation + foreground-free total-FUV ceili",
+          "L1858: \"N3-RT-3\": \"PASS (Virgo M500=1e16 excluded; DDO 70/75 deduplicated; 3-channel Fornax/Leo T reconciliation comp",
+          "L1859: \"N3-RT-4\": \"PASS (unanimous crust evaporation kill for M <= 1e4 g)\",",
+          "L1860: \"N3-RT-5\": \"PASS (M_min^NoGo reconciled: 6.44e7 g N3-2 PDE vs 1.72-1.74e9 g N3-4 TW92; GR TOV ideal vs Salpete",
+          "L1861: \"N3-RT-6\": \"PASS (Orbital Tomography dropped; strict C/O <= 1.05 primary + Q-branch-excluded + Full Adversaria"
+        ],
+        "seat-3/wave2b_reconciliation.py": [],
+        "seat-4/wave2_redteam_attack.py": [],
+        "seat-5/wave2c_verify.py": []
+      },
+      "total_hardcoded_flags": 10,
+      "silent_except_pass_fallbacks": {
+        "seat-2/wave2c_reconciled.py": [],
+        "seat-3/wave2b_reconciliation.py": [],
+        "seat-4/wave2_redteam_attack.py": [],
+        "seat-5/wave2c_verify.py": []
+      },
+      "total_silent_fallbacks": 0
+    },
+    "F9_competitor_coverage": {
+      "competitor_presence": {
+        "Majidi24_GlowI_2406.12122": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Sommer24_GlowII_2406.17946": {
+          "in_seat2_wave2c_report": true,
+          "in_any_final_wave2_report": true
+        },
+        "Sekatchev25_GlowIII_2504.15382": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Majidi26_GlowIV_2512.05401": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Murthy26_2608.22231": {
+          "in_seat2_wave2c_report": true,
+          "in_any_final_wave2_report": true
+        },
+        "Flambaum22_FS22_2112.07201": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Flambaum25_2405.17775": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": true
+        },
+        "WadekarWang23_2211.07668": {
+          "in_seat2_wave2c_report": true,
+          "in_any_final_wave2_report": true
+        },
+        "Blana24_2411.08963": {
+          "in_seat2_wave2c_report": true,
+          "in_any_final_wave2_report": true
+        },
+        "Kim26_EDCO_2508.18344": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Balaji25_eROSITA_2506.02310": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "SidhuStarkman20_1912.04053": {
+          "in_seat2_wave2c_report": true,
+          "in_any_final_wave2_report": true
+        },
+        "SidhuScherrer20_2006.01200": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Jiang26_2511.23263": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": true
+        },
+        "Picker26_2609.05626": {
+          "in_seat2_wave2c_report": false,
+          "in_any_final_wave2_report": false
+        },
+        "Bedard24_2409.04419": {
+          "in_seat2_wave2c_report": true,
+          "in_any_final_wave2_report": true
+        }
+      },
+      "missing_from_all_final_reports": [
+        "Majidi24_GlowI_2406.12122",
+        "Sekatchev25_GlowIII_2504.15382",
+        "Majidi26_GlowIV_2512.05401",
+        "Flambaum22_FS22_2112.07201",
+        "Kim26_EDCO_2508.18344",
+        "Balaji25_eROSITA_2506.02310",
+        "SidhuScherrer20_2006.01200",
+        "Picker26_2609.05626"
+      ],
+      "missing_from_seat2_wave2c_report": [
+        "Majidi24_GlowI_2406.12122",
+        "Sekatchev25_GlowIII_2504.15382",
+        "Majidi26_GlowIV_2512.05401",
+        "Flambaum22_FS22_2112.07201",
+        "Flambaum25_2405.17775",
+        "Kim26_EDCO_2508.18344",
+        "Balaji25_eROSITA_2506.02310",
+        "SidhuScherrer20_2006.01200",
+        "Jiang26_2511.23263",
+        "Picker26_2609.05626"
+      ]
+    }
+  }
+}

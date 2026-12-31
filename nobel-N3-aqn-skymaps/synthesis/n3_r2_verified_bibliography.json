@@ -1,0 +1,155 @@
+{
+  "fetched_utc": "2026-12-31",
+  "records": [
+    {
+      "base_id": "1805.07381",
+      "latest_id": "1805.07381v2",
+      "authors": "Graham, Peter, Janish, Ryan, Narayan, Vijay, Rajendran, Surjeet et al.",
+      "title": "White Dwarfs as Dark Matter Detectors",
+      "initial_v1_utc": "Fri, 18 May 2018 18:30:42 UTC",
+      "audited_rev_utc": "Wed, 5 Dec 2018 18:40:01 UTC",
+      "n_versions": 2,
+      "journal_status": "Phys. Rev. D 98, 115027 (2018)"
+    },
+    {
+      "base_id": "1903.12190",
+      "latest_id": "1903.12190v3",
+      "authors": "Wadekar, Digvijay, Farrar, Glennys R.",
+      "title": "Gas-rich dwarf galaxies as a new probe of dark matter interactions with ordinary matter",
+      "initial_v1_utc": "Thu, 28 Mar 2019 18:00:19 UTC",
+      "audited_rev_utc": "Wed, 30 Jun 2021 18:00:02 UTC",
+      "n_versions": 3,
+      "journal_status": "Phys. Rev. D 103, 123028 (2021)"
+    },
+    {
+      "base_id": "2111.08025",
+      "latest_id": "2111.08025v2",
+      "authors": "Wadekar, Digvijay, Wang, Zihui",
+      "title": "Strong constraints on decay and annihilation of dark matter from heating of gas-rich dwarf galaxies",
+      "initial_v1_utc": "Mon, 15 Nov 2021 19:00:02 UTC",
+      "audited_rev_utc": "Tue, 11 Oct 2022 14:52:33 UTC",
+      "n_versions": 2,
+      "journal_status": "Phys. Rev. D 106, 075007 (2022)"
+    },
+    {
+      "base_id": "2306.14981",
+      "latest_id": "2306.14981v2",
+      "authors": "Raj, Nirmal",
+      "title": "Supernovae and superbursts by dark matter clumps",
+      "initial_v1_utc": "Mon, 26 Jun 2023 18:07:48 UTC",
+      "audited_rev_utc": "Fri, 14 Jun 2024 12:12:20 UTC",
+      "n_versions": 2,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    },
+    {
+      "base_id": "2401.17305",
+      "latest_id": "2401.17305v1",
+      "authors": "Tubín-Arenas, D., Krumpe, M., Lamer, G., Haase, J. et al.",
+      "title": "The eROSITA Upper Limits: Description and access to the data",
+      "initial_v1_utc": "Tue, 30 Jan 2024 22:40:35 UTC",
+      "audited_rev_utc": "Tue, 30 Jan 2024 22:40:35 UTC",
+      "n_versions": 1,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    },
+    {
+      "base_id": "2211.07668",
+      "latest_id": "2211.07668v2",
+      "authors": "Wadekar, Digvijay, Wang, Zihui",
+      "title": "Constraining axion and compact dark matter with interstellar medium heating",
+      "initial_v1_utc": "Mon, 14 Nov 2022 19:00:03 UTC",
+      "audited_rev_utc": "Thu, 6 Apr 2023 15:10:09 UTC",
+      "n_versions": 2,
+      "journal_status": "Phys. Rev. D 107, 083011 (2023)"
+    },
+    {
+      "base_id": "2406.12122",
+      "latest_id": "2406.12122v2",
+      "authors": "Majidi, Fereshteh, Liang, Xunyu, Van Waerbeke, Ludovic, Zhitnitsky, Ariel et al.",
+      "title": "The Glow of Axion Quark Nugget Dark Matter: (I) Large Scale Structures",
+      "initial_v1_utc": "Mon, 17 Jun 2024 22:04:26 UTC",
+      "audited_rev_utc": "Sat, 19 Oct 2024 05:20:37 UTC",
+      "n_versions": 2,
+      "journal_status": "JCAP09(2024)045"
+    },
+    {
+      "base_id": "2406.17946",
+      "latest_id": "2406.17946v1",
+      "authors": "Sommer, Julian S., Dolag, Klaus, Böss, Ludwig M., Khabibullin, Ildar et al.",
+      "title": "The Glow of Axion Quark Nugget Dark Matter: (II) Galaxy Clusters",
+      "initial_v1_utc": "Tue, 25 Jun 2024 21:42:33 UTC",
+      "audited_rev_utc": "Tue, 25 Jun 2024 21:42:33 UTC",
+      "n_versions": 1,
+      "journal_status": "A&A 691, A38 (2024)"
+    },
+    {
+      "base_id": "2609.05626",
+      "latest_id": "2609.05626v1",
+      "authors": "Picker, Zachary S. C., Buchanan, Andrew, Diamond, Melissa, Bramante, Joseph",
+      "title": "Macroscopic dark matter constraints for extended mass functions",
+      "initial_v1_utc": "Fri, 4 Sep 2026 18:04:37 UTC",
+      "audited_rev_utc": "Fri, 4 Sep 2026 18:04:37 UTC",
+      "n_versions": 1,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    },
+    {
+      "base_id": "2002.07814",
+      "latest_id": "2002.07814v1",
+      "authors": "Alfaro-Cuello, Mayte, Kacharov, Nikolay, Neumayer, Nadine, Bianchini, Paolo et al.",
+      "title": "A deep view into the nucleus of the Sagittarius Dwarf Spheroidal Galaxy with MUSE. II. Kinematic characterization of the stellar populations",
+      "initial_v1_utc": "Tue, 18 Feb 2020 19:00:01 UTC",
+      "audited_rev_utc": "Tue, 18 Feb 2020 19:00:01 UTC",
+      "n_versions": 1,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    },
+    {
+      "base_id": "2209.08088",
+      "latest_id": "2209.08088v2",
+      "authors": "Flynn, E. Victor, Shnidman, Ari",
+      "title": "Arbitrarily large $p$-torsion in Tate-Shafarevich groups",
+      "initial_v1_utc": "Fri, 16 Sep 2022 17:55:47 UTC",
+      "audited_rev_utc": "Tue, 29 Oct 2024 01:53:03 UTC",
+      "n_versions": 2,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    },
+    {
+      "base_id": "2401.08754",
+      "latest_id": "2401.08754v2",
+      "authors": "Kamal, Helia, Kemp, Jack, He, Yin-Chen, Fuji, Yohei et al.",
+      "title": "Floquet Flux Attachment in Cold Atomic Systems",
+      "initial_v1_utc": "Tue, 16 Jan 2024 19:00:01 UTC",
+      "audited_rev_utc": "Fri, 15 Nov 2024 03:20:40 UTC",
+      "n_versions": 2,
+      "journal_status": "Physical Review Letters, 133(16), 163403 (2024)"
+    },
+    {
+      "base_id": "2401.17282",
+      "latest_id": "2401.17282v1",
+      "authors": "Freund, S., Czesla, S., Predehl, P., Robrade, J. et al.",
+      "title": "The SRG/eROSITA all-sky survey -- Identifying the coronal content with HamStar",
+      "initial_v1_utc": "Tue, 30 Jan 2024 22:40:12 UTC",
+      "audited_rev_utc": "Tue, 30 Jan 2024 22:40:12 UTC",
+      "n_versions": 1,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    },
+    {
+      "base_id": "2401.17274",
+      "latest_id": "2401.17274v1",
+      "authors": "Merloni, A., Lamer, G., Liu, T., Ramos-Ceja, M. E. et al.",
+      "title": "The SRG/eROSITA all-sky survey: First X-ray catalogues and data release of the western Galactic hemisphere",
+      "initial_v1_utc": "Tue, 30 Jan 2024 22:40:04 UTC",
+      "audited_rev_utc": "Tue, 30 Jan 2024 22:40:04 UTC",
+      "n_versions": 1,
+      "journal_status": "A&A, vol. 682, A34 (2024)"
+    },
+    {
+      "base_id": "2605.05079",
+      "latest_id": "2605.05079v1",
+      "authors": "Shugaev, Maxim V., Hoque, Md Reshad Ul, Kennedy, Bridget, Riley, Joseph T. et al.",
+      "title": "A unified Benchmark for Multi-Frame Image Restoration under Severe Refractive Warping",
+      "initial_v1_utc": "Wed, 6 May 2026 16:14:21 UTC",
+      "audited_rev_utc": "Wed, 6 May 2026 16:14:21 UTC",
+      "n_versions": 1,
+      "journal_status": "arXiv preprint (journal ref not listed on arXiv)"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "track": "Track B - Sub-Critical Tidal Bosenova & Periodic Burst Trains + CHIME Cat 2",
+  "seat": "B1 (Tool & Data Hunter)",
+  "ledger_date_utc": "2026-12-30",
+  "search_coverage_status": {
+    "searched": [
+      "arXiv (via web search grounded on arxiv.org, aps.org, nih.gov): 2020-2026 axion/boson star bosenova, repeated/accretion-induced bosenovae, subcritical remnants",
+      "arXiv: 2020-2026 tidal disruption, tidal Love numbers, tidal compression, parametric resonance of boson/axion stars and BH superradiant clouds",
+      "arXiv: 2016-2026 axion star / minicluster collisions with neutron stars & magnetars, stimulated decay FRBs, CHIME Cat 2 & FRB 20210601A",
+      "arXiv: 2001-2026 cold-atom BEC (85Rb, 7Li) bosenova, Faraday waves, modulational instability, Gross-Pitaevskii-Poisson / Schrodinger-Newton PDE collapse"
+    ],
+    "not_searched": [
+      "Full-text PDF equations of 2025-2026 preprints (only titles, metadata, and grounded abstracts/summaries inspected in Wave 1)",
+      "Non-arXiv conference proceedings, PhD theses, or unpublished code repositories",
+      "Magnetar crust/magnetospheric non-axion FRB clustering models (out of scope for Track B DM mechanism scan, noted as competing astrophysical null hypothesis)"
+    ],
+    "unavailable": [
+      "Direct programmatic queries to export.arxiv.org XML API timed out from local Windows environment (network/TLS read timeout)"
+    ]
+  },
+  "central_novelty_verdict": {
+    "already_published_subcritical_tidal_bosenova_burst_trains": false,
+    "summary": "NO published 2020-2026 paper models a sub-critical self-gravitating axion/boson star driven across collapse threshold by periodic/eccentric external tidal compression or tidal parametric resonance to produce a repeated bosenova burst train. Existing repeated-bosenova papers rely solely on slow secular accretion/superradiance growth back above M_crit; existing tidal-compression papers consider single-pass flybys/plunges with total disruption; existing BH-cloud tidal-transition papers address superradiant Kerr clouds rather than self-gravitating axion stars."
+  },
+  "pillars": [
+    {
+      "id": "P1_bosenova_and_repeated_bursts",
+      "name": "Axion Star / Boson Star Bosenova, Remnants & Repeated Bursts",
+      "papers": [
+        {
+          "arxiv_id": "1609.03611",
+          "url": "https://arxiv.org/abs/1609.03611",
+          "server_date": "2016-09 (rev 2016-12; PRL 118, 011301, 2017)",
+          "authors": ["D. G. Levkov", "A. G. Panin", "I. I. Tkachev"],
+          "title": "Relativistic axions from collapsing Bose stars",
+          "assumptions": "Isolated spherically symmetric Bose/axion star exceeding M_crit with attractive phi^4 self-interaction; single wave-collapse emission of mildly relativistic axions; no external tidal field.",
+          "relevance_and_gap": "Foundational single-bosenova baseline; leaves subcritical remnant dynamics under external periodic forcing unaddressed."
+        },
+        {
+          "arxiv_id": "2104.00962",
+          "url": "https://arxiv.org/abs/2104.00962",
+          "server_date": "2021-04 (PRD 104, 023504, 2021)",
+          "authors": ["A. S. Dmitriev", "D. G. Levkov", "A. G. Panin", "E. K. Pushnaya", "I. I. Tkachev"],
+          "title": "Instability of rotating Bose stars",
+          "assumptions": "Isolated rotating Bose stars with nonzero angular momentum; attractive vs non-interacting limits.",
+          "relevance_and_gap": "Shows angular momentum / non-spherical modes can destabilize Bose stars, relevant if tidal torque spins up the remnant."
+        },
+        {
+          "arxiv_id": "2109.05481",
+          "url": "https://arxiv.org/abs/2109.05481",
+          "server_date": "2021-09 (IJMPD 30, 2130006, 2021)",
+          "authors": ["Luca Visinelli"],
+          "title": "Boson stars and oscillatons: A review",
+          "assumptions": "Comprehensive equilibrium taxonomy (dilute, dense, oscillon, Proca branches) and stability thresholds.",
+          "relevance_and_gap": "Standard reference for critical mass/radius scaling; no periodic tidal-trigger mechanism."
+        },
+        {
+          "arxiv_id": "2211.13237",
+          "url": "https://arxiv.org/abs/2211.13237",
+          "server_date": "2022-11 (PRD 107, 103503, 2023)",
+          "authors": ["Pierre-Henri Chavanis"],
+          "title": "Maximum mass of relativistic self-gravitating Bose-Einstein condensates with repulsive or attractive |phi|^4 self-interaction",
+          "assumptions": "Spherically symmetric static equilibria in GR with quartic self-interaction.",
+          "relevance_and_gap": "Defines exact static critical mass boundary; static, no time-dependent tidal driving."
+        },
+        {
+          "arxiv_id": "2305.01005",
+          "url": "https://arxiv.org/abs/2305.01005",
+          "server_date": "2023-05 (PRL 132, 091001, 2024)",
+          "authors": ["A. S. Dmitriev", "D. G. Levkov", "A. G. Panin", "I. I. Tkachev"],
+          "title": "Self-similar growth of Bose stars",
+          "assumptions": "Isolated Bose star condensing from an ambient virialized kinetic bath of bosons via gravitational scattering.",
+          "relevance_and_gap": "Secular kinetic growth timescale; no external compact-object tidal forcing."
+        },
+        {
+          "arxiv_id": "2410.13082",
+          "url": "https://arxiv.org/abs/2410.13082",
+          "server_date": "2024-10-16 (PRD 111, 063017, 2025)",
+          "authors": ["Dennis Maseizik", "Joshua Eby", "Hyeonseok Seong", "Gunter Sigl"],
+          "title": "Detectability of accretion-induced bosenovae in the Milky Way",
+          "assumptions": "Axion stars inside Milky Way miniclusters growing via ambient host accretion past M_crit; galactic rate estimates (~up to 10^13 events/galaxy).",
+          "relevance_and_gap": "Closest 2024-2026 rate calculation for repeated/galactic bosenovae, but triggered by secular minicluster accretion, NOT tidal compression or parametric resonance."
+        },
+        {
+          "arxiv_id": "2508.14535",
+          "url": "https://arxiv.org/abs/2508.14535",
+          "server_date": "2025-08-20 (v2 2026-04-18; Phys. Dark Univ. 52, 102290)",
+          "authors": ["Zihang Wang", "Yu Gao"],
+          "title": "Axion Star Bosenova in Axion Miniclusters",
+          "assumptions": "Dilute axion star in isolated minicluster accreting via gravity + self-interactions; leaves subcritical remnant that can regrow.",
+          "relevance_and_gap": "Explicitly models subcritical remnant + repeated cycles, but wait time between bursts is set by slow accretion/regrowth, NOT orbital/tidal resonance."
+        },
+        {
+          "arxiv_id": "2509.02694",
+          "url": "https://arxiv.org/abs/2509.02694",
+          "server_date": "2025-09 (PRD 112, 123533, 2025)",
+          "authors": ["A. S. Dmitriev", "D. G. Levkov", "A. G. Panin", "I. I. Tkachev"],
+          "title": "Self-similar kinetics for gravitational Bose-Einstein condensation",
+          "assumptions": "Kinetic wave turbulence / condensation in homogeneous overpopulated boson gas.",
+          "relevance_and_gap": "Extends kinetic growth theory; no tidal fields."
+        },
+        {
+          "arxiv_id": "2610.20507",
+          "url": "https://arxiv.org/abs/2610.20507",
+          "server_date": "2026-10-14",
+          "authors": ["Samuel Gomez Gomez", "Joshua Eby"],
+          "title": "Can bosenovae deplete the galactic dark matter?",
+          "assumptions": "Repeated bosenova cycles in halo boson stars and stellar gravitational atoms regrowing via ambient halo accretion / superradiance.",
+          "relevance_and_gap": "Proves repeated bosenova pumping is energetically viable over cosmic time, but again assumes accretion/superradiance regrowth rather than tidal burst trains."
+        },
+        {
+          "arxiv_id": "2610.33549",
+          "url": "https://arxiv.org/abs/2610.33549",
+          "server_date": "2026-10-24",
+          "authors": ["Fedor V. Kusmartsev", "Joudy J. F. Beek", "Jack C. M. Hughes"],
+          "title": "Catastrophe Structure and Stability of Axion Stars",
+          "assumptions": "Static spherically symmetric Einstein-Klein-Gordon system with full periodic cosine axion potential; catastrophe bifurcation analysis.",
+          "relevance_and_gap": "Maps static fold bifurcation to bosenova/BH; invites non-static periodic tidal forcing across the catastrophe fold."
+        }
+      ]
+    },
+    {
+      "id": "P2_tidal_disruption_compression_resonance",
+      "name": "Tidal Disruption vs Compression & Parametric Resonance in Compact Binaries",
+      "papers": [
+        {
+          "arxiv_id": "1808.04668",
+          "url": "https://arxiv.org/abs/1808.04668",
+          "server_date": "2018-08-14",
+          "authors": ["Katy Clough", "Tim Dietrich", "Jens C. Niemeyer"],
+          "title": "Axion star collisions with black holes and neutron stars in full 3D numerical relativity",
+          "assumptions": "Head-on relativistic collision of compact axion star with BH or NS in 3D NR.",
+          "relevance_and_gap": "Single head-on impact, not repeated subcritical eccentric encounters."
+        },
+        {
+          "arxiv_id": "2109.01222",
+          "url": "https://arxiv.org/abs/2109.01222",
+          "server_date": "2021-09-02",
+          "authors": ["Yang Bai", "Xiaolong Du", "Yuta Hamada"],
+          "title": "Diluted Axion Star Collisions with Neutron Stars",
+          "assumptions": "SPH + semi-analytic model of a diluted axion star plunging near/into a neutron star; longitudinal tidal stretching + transverse compression + total tidal disruption.",
+          "relevance_and_gap": "Demonstrates real transverse tidal compression enhances density near NS, but assumes single-pass complete disruption rather than surviving subcritical orbital burst trains."
+        },
+        {
+          "arxiv_id": "2205.10336",
+          "url": "https://arxiv.org/abs/2205.10336",
+          "server_date": "2022-05 (PRD 2022)",
+          "authors": ["Noah Glennon", "et al."],
+          "title": "Tidal disruption of solitons in self-interacting ultralight axion dark matter",
+          "assumptions": "Self-interacting ULA soliton orbiting a host galactic halo potential; tracks tidal mass loss and disruption timescale.",
+          "relevance_and_gap": "Crucial result: attractive self-interaction decelerates tidal disruption vs repulsive. Did NOT test whether attractive self-interaction causes bosenova collapse instead of smooth stripping!"
+        },
+        {
+          "arxiv_id": "2303.04089",
+          "url": "https://arxiv.org/abs/2303.04089",
+          "server_date": "2023-03 (PRD 2023)",
+          "authors": ["Robin Fynn Diedrichs", "et al."],
+          "title": "Tidal Deformability of Fermion-Boson Stars: Neutron Stars Admixed with Ultra-Light Dark Matter",
+          "assumptions": "Static equilibrium neutron star admixed with scalar DM; computes static Love numbers.",
+          "relevance_and_gap": "Static equilibrium only; no dynamical collapse."
+        },
+        {
+          "arxiv_id": "2311.11830",
+          "url": "https://arxiv.org/abs/2311.11830",
+          "server_date": "2023-11",
+          "authors": ["Jun-Ru Chen", "Shi-Xian Sun", "Long-Xing Huang", "Yong-Qiang Wang"],
+          "title": "Tidal Love numbers of Axion stars",
+          "assumptions": "Linear static electric & magnetic quadrupolar tidal perturbations on spherically symmetric axion stars.",
+          "relevance_and_gap": "Linear response only; misses nonlinear compression and parametric mode excitation."
+        },
+        {
+          "arxiv_id": "2408.08349",
+          "url": "https://arxiv.org/abs/2408.08349",
+          "server_date": "2024-08",
+          "authors": ["(arXiv:2408.08349 authors)"],
+          "title": "Self-interacting axion clouds around rotating black holes in binary systems",
+          "assumptions": "Superradiant axion cloud bound to a Kerr BH in an inspiraling binary; includes phi^4 self-interactions and tidal transitions; notes bosenova instability possible during inspiral.",
+          "relevance_and_gap": "Applies to BH-bound superradiant clouds (hydrogenic/Kerr states), NOT self-gravitating axion stars; inspiral is secular rather than discrete short-timescale burst trains."
+        },
+        {
+          "arxiv_id": "2512.15242",
+          "url": "https://arxiv.org/abs/2512.15242",
+          "server_date": "2025-12 (PRD)",
+          "authors": ["Bo-Xuan Ge", "et al."],
+          "title": "Massive boson stars: Stability and GW emission in head-on mergers",
+          "assumptions": "Quartically self-interacting massive boson star head-on mergers in 3D NR.",
+          "relevance_and_gap": "Repulsive/massive quartic star mergers; no attractive bosenova train."
+        },
+        {
+          "arxiv_id": "2604.06312",
+          "url": "https://arxiv.org/abs/2604.06312",
+          "server_date": "2026-04 (PRD)",
+          "authors": ["Gareth Arturo Marks", "Seppe J. Staelens", "Ulrich Sperhake"],
+          "title": "Black Hole-Boson Star Binaries: Gravitational Wave Signals and Tidal Disruption",
+          "assumptions": "Full 3D NR of BH-boson star binaries; scalar self-interaction suppresses tidal disruption.",
+          "relevance_and_gap": "Confirms self-interaction stabilizes boson stars against disruption in binaries, opening survival window for repeated passages—does not study attractive bosenova bursts."
+        },
+        {
+          "arxiv_id": "2607.14627",
+          "url": "https://arxiv.org/abs/2607.14627",
+          "server_date": "2026-07-16",
+          "authors": ["(arXiv:2607.14627 author)"],
+          "title": "Relativistic Tidal Transitions of Saturated Kerr Boson Clouds",
+          "assumptions": "Saturated Kerr BH boson clouds (|211>, |322>, |433>) perturbed by adiabatic quadrupolar binary tide (Delta m = -2).",
+          "relevance_and_gap": "Precision relativistic tidal matrix elements for Kerr clouds; inapplicable directly to self-gravitating subcritical axion stars."
+        },
+        {
+          "arxiv_id": "2607.27587",
+          "url": "https://arxiv.org/abs/2607.27587",
+          "server_date": "2026-07",
+          "authors": ["Xin-Lei Zhao", "et al."],
+          "title": "Tidal Love numbers of multi-state Boson stars",
+          "assumptions": "Static multi-state complex scalar boson stars under linear quadrupolar tidal perturbation.",
+          "relevance_and_gap": "Static linear response only."
+        }
+      ]
+    },
+    {
+      "id": "P3_axion_ns_frb_and_20210601A",
+      "name": "Axion-NS/Magnetar FRB Engines & CHIME Episodic Repeaters",
+      "papers": [
+        {
+          "arxiv_id": "1609.01694",
+          "url": "https://arxiv.org/abs/1609.01694",
+          "server_date": "2016-09-06 (rev 2016-12)",
+          "authors": ["Stuart Raby"],
+          "title": "Axion star collisions with Neutron stars and Fast Radio Bursts",
+          "assumptions": "Dilute axion star colliding with magnetar induces time-dependent electric dipole radiation.",
+          "relevance_and_gap": "Single collision event; no periodic train."
+        },
+        {
+          "arxiv_id": "2004.05179",
+          "url": "https://arxiv.org/abs/2004.05179",
+          "server_date": "2020-04",
+          "authors": ["D. G. Levkov", "A. G. Panin", "I. I. Tkachev"],
+          "title": "Radio-emission of axion stars",
+          "assumptions": "Parametric resonance of axion star into radio photons via g_{a gamma gamma}; requires supercritical density/coupling.",
+          "relevance_and_gap": "Mechanism for turning dense axion-star collapse into coherent radio emission; needs dense/compressed state."
+        },
+        {
+          "arxiv_id": "2004.06486",
+          "url": "https://arxiv.org/abs/2004.06486",
+          "server_date": "2020-04-14 (rev 2021-02; PRD 103, 043015)",
+          "authors": ["James H. Buckley", "P. S. Bhupal Dev", "Francesc Ferrer", "F. P. Huang"],
+          "title": "Fast radio bursts from axion stars moving through pulsar magnetospheres",
+          "assumptions": "Axion star traversing pulsar magnetosphere undergoes resonant axion-photon conversion where omega_p = m_a.",
+          "relevance_and_gap": "Requires encounter with magnetosphere; single-transit burst unless multiple fragments/satellites."
+        },
+        {
+          "arxiv_id": "2302.11645",
+          "url": "https://arxiv.org/abs/2302.11645",
+          "server_date": "2023-02-22",
+          "authors": ["Anirudh Prabhu"],
+          "title": "Axion-mediated Transport of Fast Radio Bursts Originating in Inner Magnetospheres of Magnetars",
+          "assumptions": "Magnetar-generated radio waves convert to axions and back to escape dense plasma.",
+          "relevance_and_gap": "Transport mechanism for intrinsic magnetar FRBs, not axion-star bosenova."
+        },
+        {
+          "arxiv_id": "2311.06860",
+          "url": "https://arxiv.org/abs/2311.06860",
+          "server_date": "2023-11 (rev 2024-03)",
+          "authors": ["Haoran Di"],
+          "title": "Stimulated decay of collapsing axion stars and fast radio bursts",
+          "assumptions": "Supercritical axion star collapse triggers Bose-enhanced stimulated decay a -> 2 gamma; claims ~0.1 s to ms bursts matching non-repeating FRBs.",
+          "relevance_and_gap": "Crucial link between bosenova collapse and FRB-scale radio emission (~1.6e42 erg/s), explicitly restricted to NON-REPEATING FRBs from single supercritical collapse!"
+        },
+        {
+          "arxiv_id": "2411.18378",
+          "url": "https://arxiv.org/abs/2411.18378",
+          "server_date": "2024-11 (rev 2025)",
+          "authors": ["Haoran Di", "Zhu Yi", "Haihao Shi", "Yungui Gong"],
+          "title": "Detecting dilute axion stars constrained by fast radio bursts in the Solar System via stimulated decay",
+          "assumptions": "Dilute axion star parameter space inferred from 2311.06860.",
+          "relevance_and_gap": "Assumes non-repeating collapsing axion star origin."
+        },
+        {
+          "arxiv_id": "2501.07176",
+          "url": "https://arxiv.org/abs/2501.07176",
+          "server_date": "2025-01-13 (rev 2025-05)",
+          "authors": ["Jan Tristram Acuna", "Kuan-Yen Chou", "Po-Yan Tseng"],
+          "title": "Constraints on extended axion structures from the lensing of fast radio bursts",
+          "assumptions": "Gravitational + plasma/axion lensing of FRBs by axion stars.",
+          "relevance_and_gap": "Propagation/lensing signature, not burst engine."
+        },
+        {
+          "arxiv_id": "2601.09399",
+          "url": "https://arxiv.org/abs/2601.09399",
+          "server_date": "2026-01",
+          "authors": ["CHIME/FRB Collaboration"],
+          "title": "The Second CHIME/FRB Catalog of Fast Radio Bursts",
+          "assumptions": "4539 bursts (3641 sources; 981 bursts from 83 repeaters), 2018-07-25 to 2023-09-15, 400-800 MHz.",
+          "relevance_and_gap": "Empirical dataset audited in chime_audit.md."
+        },
+        {
+          "arxiv_id": "2610.31365",
+          "url": "https://arxiv.org/abs/2610.31365",
+          "server_date": "2026-10-22",
+          "authors": ["Ryan Mckinven", "Amanda M. Cook", "Alice P. Curtin", "B. M. Gaensler", "Jason W. T. Hessels", "et al."],
+          "title": "FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters",
+          "assumptions": "9 bursts in 106.5 s during single transit (sidelobe), silent over ~320 hr across 7 yr; argues against steady Poisson rate models.",
+          "relevance_and_gap": "Direct observational target for episodic ~100 s burst trains with years of quiescence."
+        }
+      ]
+    },
+    {
+      "id": "P4_cold_atom_bec_and_pde",
+      "name": "Cold-Atom BEC Analogues (85Rb/7Li Bosenova, Parametric Resonance) & Nonlinear PDEs",
+      "papers": [
+        {
+          "arxiv_id": "cond-mat/0105019",
+          "url": "https://arxiv.org/abs/cond-mat/0105019",
+          "server_date": "2001-05 (Nature 412, 295, 2001)",
+          "authors": ["E. A. Donley", "N. R. Claussen", "S. L. Cornish", "J. L. Roberts", "E. A. Cornell", "C. E. Wieman"],
+          "title": "Dynamics of collapsing and exploding Bose-Einstein condensates",
+          "assumptions": "85Rb trapped BEC quenched from repulsive to attractive s-wave scattering length via Feshbach resonance.",
+          "relevance_and_gap": "Proves partial collapse leaves an oscillating subcritical remnant (does not destroy the whole condensate)."
+        },
+        {
+          "arxiv_id": "0710.5921",
+          "url": "https://arxiv.org/abs/0710.5921",
+          "server_date": "2007-10-31 (PRA 76, 063609)",
+          "authors": ["Alexandru I. Nicolin", "Ricardo Carretero-Gonzalez", "Panayotis G. Kevrekidis", "et al."],
+          "title": "Faraday waves in Bose-Einstein condensates",
+          "assumptions": "1D/cigar-shaped GPE with time-periodic modulation of nonlinearity mapped to Mathieu equation.",
+          "relevance_and_gap": "Analytical Mathieu parametric instability framework transferable to time-periodic tidal driving of GPP."
+        },
+        {
+          "arxiv_id": "1703.04662",
+          "url": "https://arxiv.org/abs/1703.04662",
+          "server_date": "2017-03-14 (rev 2017-04-11; Science 356, 422)",
+          "authors": ["Jason H. V. Nguyen", "De Luo", "Randall G. Hulet"],
+          "title": "Formation of matter-wave soliton trains by modulational instability",
+          "assumptions": "7Li BEC quenched to attractive interaction in quasi-1D waveguide; fragments into soliton trains.",
+          "relevance_and_gap": "Demonstrates attractive self-interaction + anisotropic confinement produces regular pulse/soliton trains."
+        },
+        {
+          "arxiv_id": "2012.02391",
+          "url": "https://arxiv.org/abs/2012.02391",
+          "server_date": "2020-12-04 (rev 2021-02)",
+          "authors": ["Kasumi Okazaki", "Junsik Han", "Makoto Tsubota"],
+          "title": "Faraday waves in Bose-Einstein condensate: From instability to destabilization dynamics",
+          "assumptions": "7Li pancake BEC under periodic Feshbach modulation; tracks linear parametric instability to nonlinear destabilization.",
+          "relevance_and_gap": "Direct BEC analogue of periodic-driving-induced nonlinear destabilization, missing gravitational self-binding term."
+        },
+        {
+          "arxiv_id": "2202.07446",
+          "url": "https://arxiv.org/abs/2202.07446",
+          "server_date": "2022-02",
+          "authors": ["(arXiv:2202.07446 authors)"],
+          "title": "Solutions of Gross-Pitaevskii Equation with Periodic Potential in Dimension Three",
+          "assumptions": "3D GPE with spatially periodic potential; PDE non-resonant solution theory.",
+          "relevance_and_gap": "Rigorous 3D PDE context; spatial rather than time-periodic tidal quadratic potential."
+        }
+      ]
+    }
+  ],
+  "open_gaps": [
+    {
+      "gap_id": "GAP-1",
+      "title": "Sub-critical tidal bosenova trigger & parametric breathing-mode collapse in GPP",
+      "description": "No 2020-2026 paper investigates whether a subcritical axion star (M < M_crit) in a binary or close eccentric flyby around a compact object (NS/BH) can be driven across its saddle-node fold by anisotropic tidal compression and/or parametric Mathieu resonance of its monopole/quadrupole modes—producing repeated partial bosenovae without total tidal disruption."
+    },
+    {
+      "gap_id": "GAP-2",
+      "title": "Timescale & energy-budget matching to CHIME episodic burst trains (FRB 20210601A)",
+      "description": "FRB 20210601A exhibits 9 bursts in 106.52 s (median wait 9.05 s, min 0.009 s) followed by ~320 hr quiescence. Existing axion-star FRB models either produce single one-off bursts (Di 2023, Buckley et al. 2020, Bai et al. 2021) or rely on slow accretion regrowth (Maseizik et al. 2024, Wang & Gao 2025). Whether tidal/orbital or internal breathing-mode timescales (~seconds to 100 s) can physically match axion star parameters without violating DM halo/density/radio-opacity bounds is untested and could decisively falsify or constrain the mechanism."
+    },
+    {
+      "gap_id": "GAP-3",
+      "title": "Competition between tidal stripping (Glennon 2022) and attractive-interaction collapse (Bai 2021 / Marks 2026)",
+      "description": "Glennon et al. (2022) showed attractive self-interactions decelerate tidal disruption, and Marks et al. (2026) showed self-interactions suppress disruption in BH binaries, while Bai et al. (2021) showed transverse compression near an NS. The exact dimensionless phase diagram separating (a) smooth tidal stripping, (b) elastic survival, and (c) tidal-induced bosenova collapse is completely unmapped."
+    }
+  ]
+}

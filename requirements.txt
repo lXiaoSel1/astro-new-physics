@@ -1,0 +1,15 @@
+# Core scientific Python dependencies (verified on Python 3.12)
+# For GPU PDE runs (Track B-Main, Topic N2), install CUDA-enabled PyTorch matching your driver.
+numpy>=2.0
+scipy>=1.14
+matplotlib>=3.9
+pandas>=2.2
+astropy>=6.1
+h5py>=3.11
+pyarrow>=17.0
+sympy>=1.13
+mpmath>=1.3
+requests>=2.32
+# Optional (required for GPU PDE tracks and ACT DR6 SACC loading):
+# torch>=2.5
+# sacc>=0.14

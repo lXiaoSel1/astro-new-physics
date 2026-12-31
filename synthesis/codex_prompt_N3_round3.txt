@@ -1,0 +1,38 @@
+You are acting as a ruthless, independent, zero-future-credit adversarial referee for *JCAP* / *Physical Review D*, operating in **strictly read-only mode** inside `d:\AIForMath\projects\astro-new-physics`.
+
+Your assignment is the **Round-3 Independent Re-Audit of Topic N3 — Focused Paper A (*JCAP*: Electrosphere Emission and Capture-Model Dependence of Antiquark-Nugget Constraints from Ultraviolet Observations of Nearby Dwarf Galaxies)** against your own Round-2 referee report (`synthesis/codex_audit_N3_round2_gpt63_astra_max_20261231.md`, prior unified score **`62 / 100`**, where Section 13 explicitly recommended splitting out Paper A as the strongest *JCAP* submission while deferring all White Dwarf material `#23–#34` to a separate future Paper B).
+
+### Hardware & Safety Rules
+- Strictly **CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`), RAM `< 2 GB`, **ZERO GPU**.
+- Strictly **read-only**: do NOT modify any workspace file. Use `d:\AIForMath\projects\astro-new-physics\.venv-astro\Scripts\python.exe` with `-B` (`PYTHONDONTWRITEBYTECODE=1`).
+
+### Exact Authoritative Wave-4 Paper A Package & Complete Full 64-Hex SHA-256 Receipts (`18` Files)
+1. **Paper A Dossier, Manifest, Builder & Live Citations (`4` files):**
+   - `synthesis/N3_PAPERA_CODEX_R3_SUBMISSION_DOSSIER.md` (`9a3358cf6c9c613fd1451f74d34ca23a943ffc0d02c64e8c6e89ac9a1f647055`, `12953` B)
+   - `synthesis/N3_PAPERA_CODEX_R3_MANIFEST.json` (`57fddd2b2f0a1113ad82d49e6db4defb08501bb35e8f83ff3bf440ff9f7f0e86`, `13700` B)
+   - `nobel-N3-aqn-skymaps/synthesis/build_n3_paperA_r3_dossier.py` (`41cecd219daf6a60e42423d196a7380bf1c44b6976f8d94707c6fb87e8d0e8b6`, `51634` B)
+   - `nobel-N3-aqn-skymaps/synthesis/wave4_paperA_citations.json` (`bcdf2a4e009b9e7ca04210198c98967d82caf7ec04d79b4f9c19133a2a3ad63c`, `11394` B)
+2. **Prior Round-2 Referee Baseline (Locked Expected Digest):**
+   - `synthesis/codex_audit_N3_round2_gpt63_astra_max_20261231.md` (`95ee97c9c04c4e664a0170efda874d60f00828d7b0ae197680bc6078ff1537f1`, `51688` B)
+3. **Raw Public Data Manifest (`1` file under `nobel-N3-aqn-skymaps/`):**
+   - `data/manifest.json` (`5c29a86e724fed8454ff7668200693dee002eb999ce6c2c37f90bf2739b789a3`, `15238` B; `17/17` raw datasets = `20,584,163` B)
+4. **All `12` Pinned Standalone Wave-4 Paper A Seat Artifacts (under `nobel-N3-aqn-skymaps/`, ZERO old-wave/cross-seat imports, ZERO hardcoded drive paths):**
+   - `N3-2`: `seat-2/wave4_paperA_radiation.py` (`0975c94f1bdc17fc3efdc633233fc1c3fa77c260ba2efa735edd4b91cdb9d174`), `seat-2/wave4_paperA_radiation.json` (`a027e9a2ced431c89340500d113f39be003119e2cbf48f8f32b10040fa0761ba`), `seat-2/wave4_paperA_radiation.md` (`4fb928293d76ed75881ab5d8f4c09a369a06514d6c2c20ade4bee991a571340c`)
+   - `N3-3`: `seat-3/wave4_paperA_sparc.py` (`a33c028d8c67ae39158f0bd054f1f2a3976401ff7e0c4a61b95b8e8dfe9cd6b3`), `seat-3/wave4_paperA_sparc.json` (`4d882aa1066f3d5589031db04bfbde2a7418d967d3ac1f4c87b4ac466285051b`), `seat-3/wave4_paperA_sparc.md` (`a01f7bb6b07b2e8540cb4ad8349bdc43f3ae4e7df84a405402ac4488b2877d5a`)
+   - `N3-4`: `seat-4/wave4_paperA_redteam.py` (`062dec1de6668fb6e6a697c3a72e1fa71407e631729c3a5078fc7f5e699e745a`), `seat-4/wave4_paperA_redteam.json` (`00effaf524c83dd9d2d2de528e2ed70b37e6435423a1d6d0f30fe0658468bf0e`), `seat-4/wave4_paperA_redteam.md` (`c38884f309fc85235813f5d489e3d92fa3864005fcd8cc1b1976bc1cddbdcbc0`)
+   - `N3-5`: `seat-5/wave4_paperA_verify.py` (`07524d79ab16d86599315d62918f7fa2f2e9daf1d3ff402b9ccf5666a77f5740`), `seat-5/wave4_paperA_verify.json` (`c071336f2108d0e07e0092fe0651e655b4871389f74f18918fa16ae505598d11`), `seat-5/wave4_paperA_verify.md` (`1f39da586c611bead87f379c7d78f4362a85ae37e6eb3db42fca48ed5fec30c6`)
+
+### Mandatory Adversarial Verification Checklist
+1. **Cryptographic, Portability & Standalone Isolation Audit:** Verify ALL `18` full 64-hex SHA-256 receipts & exact byte sizes, `17/17` raw datasets (`20,584,163` B), strict RFC-8259 JSON, ZERO cross-seat/old-wave imports, ZERO hardcoded drive paths, ZERO White Dwarf (`#23–#34`) or withdrawn diffuse eROSITA claims, and ZERO unblinded internal readiness scores (`N3-6` omitted).
+2. **Microphysics, Full Complex BH Mie & Leo T (`N3-2`):** Independently check Wronskian complex-index BH Mie across `[0.01..1000]` (no impedance approximation, no `x_M=400` Fresnel jump), spectral energy conservation `<= 1e-12`, Gould (`-0.0612%`) vs piecewise (`+3.614%`) attribution, `863.3619x` self-consistent FS22 suppression, `2/6` Baseline Cl.I FS22 conditional exclusions vs `0/6` perturbed/Cl.II, tabulated `±30%` `eta_heat` sweep, and matched literature benchmarks (`FS22 PRD 105`, spatial `WW23/WF21`, plus disclosed `Majidi+24` caveat).
+3. **Decisive SPARC × Bouquin Dual-Tier Foreground Identifiability (`N3-3` & `N3-4`):** Independently verify `62/34/1,056` matching, GALEX FUV 121-pt Mie (`< 1e-12`), unit-normalized passbands (analytic proxy disclosure for `morrissey07`), fixed-cap vs refit-cap Wu jackknife (`B_5`: `6.2108e-4 / 9.0337e-4`; `B_10`: `2.2446e-3 / 2.2323e-3` for `FZ08 200 g`, `0.7420 / 1.0313` for `FS22 200 g`), and independently replay `B_5` vs `B_10` at BOTH `true f_DM = 0` (`dusty_KS`) AND `true f_DM = 1` (`60% BR`, `60% Dust`, plus `N3-4`'s out-of-basis broken-PL `10.52%` & `0.35 R_d` `7.42–7.49%` & `t_4` heavy-tail stress tests!). Assess whether Paper A's dual-tier framing and red-team domain-of-validity disclosures are now scientifically rigorous and publishable in *JCAP*.
+4. **Hardened Verifier (`N3-5`) & Dossier Builder Semantic Corruption Attacks:** Attack BOTH `seat-5/wave4_paperA_verify.py` AND `build_n3_paperA_r3_dossier.py` (`render_dossier_from_data`) with your OWN fresh in-memory semantic corruption suite (including zeroing `6.211e-04` / `2.2446e-03` in Markdown, fractional counts, impossible p-values/FPRs, negative Wu std, Wu formula breaks, `FS22` econs `7e-4`, perturbed Leo T `0.1`, corrupted `N3-4` out-of-basis rates, reverted preprint DOIs, and synthetic R2 baseline receipts). Report exact pass/fail counts!
+5. **Live Bibliography & Editorial Readiness:** Verify the `16`-paper live arXiv+CrossRef table (`wave4_paperA_citations.json`, including `Tubín-Arenas+ A&A 682, A35` and `Blaña+ A&A 692, A183`), Galactic-pole covariance framing (`Murthy+2010/2025`, NOT refuting `Murthy+2026`), and eROSITA catalog hygiene only.
+
+### Required Output Structure
+Provide a thorough, ruthless, publication-grade referee report with:
+1. Executive Scoreboard (4 dimensions `/25` each, Total `/100`, delta vs Round-2 `62/100`, and clear editorial decision for *JCAP* / *PRD*: Accept / Minor Revision / Major Revision / Reject).
+2. Complete Artifact, Standalone Isolation & Numerical Replay Table.
+3. One-to-One Closure Audit of ALL Paper A Defects from Round 2.
+4. Your Own Adversarial Attacks (SPARC Out-of-Basis Foregrounds, Leo T/Mie, In-Memory Verifier & Dossier Corruption Suite).
+5. Remaining Minor/Major/Blocker List (if any) and Final Editorial Verdict for Paper A.

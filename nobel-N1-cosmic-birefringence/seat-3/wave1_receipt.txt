@@ -1,0 +1,8 @@
+﻿Seat: N1-3 (Blind Wild-Brain)
+Topic: N1 Cosmic Birefringence
+Wave: 1 (Strictly Blind - zero reads of seat-1/2/4/5/6)
+Receipt_Timestamp_UTC: 2026-12-30T20:09:59Z
+SHA256_Content_Fingerprints:
+  0512b8e6e04627b4344fb476ca5b1a59085287d4176d4da2c4f9b2bc0f462c1d  (32475 bytes)  wave1_blind_wildbrain.md
+  1b50c6c0ba5952ff868453decaa991a65057d2627b484e7db5bea44b513bbf31  (68649 bytes)  wave1_wildbrain_verify.py
+  52f3c6477ffd1e83bb917c63e049e27e5f8f9f27703e15a760fac5faf3c18413  (12264 bytes)  wave1_wildbrain_results.json

@@ -1,0 +1,36 @@
+﻿
+ID: 2302.11590
+  VERSIONS: [v1] Wed, 22 Feb 2023 19:00:07 UTC ; [v2] Tue, 14 Mar 2023 12:34:33 UTC ; [v3] Thu, 6 Jun 2024 08:50:41 UTC
+  TITLE: Q-balls in the sky
+  AUTHORS: Ansari, Arhum; Bhandari, Lalit Singh; Thalapillil, Arun M.
+  JREF: Phys.Rev.D 109 (2024) 2, 023003
+  ABS: There may exist extended configurations in the dark matter sector that are analogues of structures in the visible sector. In this work, we explore non-topological solitonic configurations, specifically Q-balls, and study when they may form macroscopic astrophysical structures and what their distinct characteristics might be. We study in some detail theoretical bounds on their sizes and constraints on the underlying parameters, based on criteria for an astrophysical Q-ball&#39;s existence, gravitational stability and viability of solutions. Following this path, one is able to obtain novel limits on astrophysical Q-ball sizes and their underlying parameters. We also explore the gravitational lensing features of different astrophysical Q-ball profiles, which are more general than the simple thin-wall limit. It is seen that the magnification characteristics may be very distinct, depending on the actual details of the solution, even for astrophysical Q-balls having the same size and mass. Assuming that such astrophysical Q-balls may form a small component of the dark matter in the universe, we place limits on this fraction from the gravitational microlensing surveys EROS-2, OGLE-IV, HSC-Subaru and the proposed future survey WFIRST. Exploring various astrophysical Q-ball profiles and sizes, it is found that while for most intermediate masses that we consider, the dark matter fraction comprising astrophysical Q-balls is at most sub-percent, for other masses it may be significantly higher.
+
+ID: 2108.08416
+  VERSIONS: [v1] Thu, 19 Aug 2021 00:23:03 UTC ; [v2] Wed, 21 Dec 2022 16:41:05 UTC
+  TITLE: Primordial black holes as a dark matter candidate in theories with supersymmetry and inflation
+  AUTHORS: Flores, Marcos M.; Kusenko, Alexander
+  JREF: IPMU21-0053
+  ABS: We show that supersymmetry and inflation, in a broad class of models, generically lead to formation of primordial black holes (PBHs) that can account for dark matter. Supersymmetry predicts a number of scalar fields that develop a coherent condensate along the flat directions of the potential at the end of inflation. The subsequent evolution of the condensate involves perturbative decay, as well as fragmentation into Q-balls, which can interact by some long-range forces mediated by the scalar fields. The attractive scalar long-range interactions between Q-balls facilitates the growth of Q-balls until their ultimate collapse to black holes. For a flat direction lifted by supersymmetry breaking at the scale $\Lambda\sim 100$ TeV, the black hole masses are of the order of $(M_{\rm Planck}^3/\Lambda^2)\sim 10^{22}$ g, in the allowed range for dark matter. Similar potentials with a lower scale $\Lambda$ (not necessarily associated with supersymmetry) can result in a population of primordial black holes with larger masses, which can explain some recently reported microlensing events.
+
+ID: 2109.05481
+  VERSIONS: [v1] Sun, 12 Sep 2021 10:23:13 UTC ; [v2] Fri, 29 Oct 2021 09:25:40 UTC ; [v3] Thu, 12 Jan 2023 05:47:33 UTC
+  TITLE: Boson Stars and Oscillatons: A Review
+  AUTHORS: Visinelli, Luca
+  JREF: Int. J. Mod. Phys. D Vol. 30, Issue 15, No. 2130006 (2021)
+  ABS: Compact objects occupy a pivotal role in the exploration of Nature. The interest spans from the role of compact objects in astrophysics to their detection through various methods (gravitational waves interferometry, microlensing, imaging). While the existence of compact objects made of fermions (neutron stars and white dwarfs) has been assessed, a parallel search for localized solitons made of bosons is ongoing, stemming from Wheeler&#39;s original proposal of electromagnetic &#34;geons&#34;. Boson fields can clump up and form compact objects such as boson stars (for complex scalar fields), oscillons and oscillatons (for real scalar fields), or Proca stars (for massive vector fields), which can show up in searches as black hole mimickers, dark matter sources, and a variety of other phenomena. I review some crucial properties of these bosonic systems, including recent progress in the field.
+
+ID: astro-ph/0003176
+  VERSIONS: [v1] Mon, 13 Mar 2000 13:35:43 UTC
+  TITLE: Reionization Constraints on the Contribution of Primordial Compact Objects to Dark Matter
+  AUTHORS: Miller, M. Coleman
+  JREF: 
+  ABS: Many lines of evidence suggest that nonbaryonic dark matter constitutes roughly 30% of the critical closure density, but the composition of this dark matter is unknown. One class of candidates for the dark matter is compact objects formed in the early universe, with typical masses M between 0.1 and 1 solar masses to correspond to the mass scale of objects found with microlensing observing projects. Specific candidates of this type include black holes formed at the epoch of the QCD phase transition, quark stars, and boson stars. Here we show that accretion onto these objects produces substantial ionization in the early universe, with an optical depth to Thomson scattering out to z=1100 of approximately tau=2-4 [f_CO\epsilon_{-1}(M/Msun)]^{1/2} (H_0/65)^{-1}, where \epsilon_{-1} is the accretion efficiency \epsilon\equiv L/{\dot M}c^2 divided by 0.1 and f_CO is the fraction of matter in the compact objects. The current upper limit to the scattering optical depth, based on the anisotropy of the microwave background, is approximately 0.4. Therefore, if accretion onto these objects is relatively efficient, they cannot be the main component of nonbaryonic dark matter.
+
+ID: gr-qc/0001061
+  VERSIONS: [v1] Thu, 20 Jan 2000 23:19:32 UTC
+  TITLE: Boson Stars: Alternatives to primordial black holes?
+  AUTHORS: Mielke, Eckehard W.; Schunck, Franz E.
+  JREF: Nucl.Phys. B564 (2000) 185-203
+  ABS: The present surge for the astrophysical relevance of boson stars stems from the speculative possibility that these compact objects could provide a considerable fraction of the non-baryonic part of dark matter within the halo of galaxies. For a very light `universal&#39; axion of effective string models, their total gravitational mass will be in the most likely range of \sim 0.5 M_\odot of MACHOs. According to this framework, gravitational microlensing is indirectly ``weighing&#34; the axion mass, resulting in \sim 10^{-10} eV/c^2. This conclusion is not changing much, if we use a dilaton type self-interaction for the bosons. Moreover, we review their formation, rotation and stability as likely candidates of astrophysical importance.
+

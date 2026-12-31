@@ -1,0 +1,1738 @@
+{
+  "metadata": {
+    "seat": "A5 (Independent Re-Computation & Verification)",
+    "threads": 4
+  },
+  "datasets": {
+    "gaiadr4_BhTwoBodyOrbit": {
+      "filename": "gaiadr4_BhTwoBodyOrbit.csv",
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\data\\gaiadr4_BhTwoBodyOrbit.csv",
+      "size_bytes": 206926,
+      "sha256": "6fec77f007f3b6784f78a4373b264487efb07cfd7c2ee74df0e5491f440aee59",
+      "n_rows": 126,
+      "n_cols": 75,
+      "stdlib_csv_cross_check_passed": true,
+      "unique_source_ids": 126,
+      "columns": [
+        "gaia_black_hole_candidate_id",
+        "gaia_black_hole_name",
+        "confidence_level",
+        "refute_reason",
+        "source_id",
+        "special_solution_flag",
+        "solution_type",
+        "subtype",
+        "bit_index",
+        "obj_func_value",
+        "gof",
+        "significance",
+        "correlations",
+        "ra",
+        "ra_error",
+        "dec",
+        "dec_error",
+        "parallax",
+        "parallax_error",
+        "pmra",
+        "pmra_error",
+        "pmdec",
+        "pmdec_error",
+        "period",
+        "period_error",
+        "t_periastron",
+        "t_periastron_error",
+        "eccentricity",
+        "eccentricity_error",
+        "inclination",
+        "inclination_error",
+        "arg_periastron",
+        "arg_periastron_error",
+        "pos_ascending_node",
+        "pos_ascending_node_error",
+        "semi_major_axis",
+        "semi_major_axis_error",
+        "center_of_mass_velocity",
+        "center_of_mass_velocity_error",
+        "semi_amplitude_primary",
+        "semi_amplitude_primary_error",
+        "astrometric_jitter",
+        "tuwe_uncertainty_rescaled",
+        "tuwe",
+        "rv_used",
+        "rv_used_in_astrometry",
+        "mass_function_astro",
+        "mass_function_astro_upper",
+        "mass_function_astro_lower",
+        "mass_function_spectro",
+        "mass_function_spectro_upper",
+        "mass_function_spectro_lower",
+        "m1",
+        "m1_lower",
+        "m1_upper",
+        "m2",
+        "m2_lower",
+        "m2_upper",
+        "fluxratio",
+        "fluxratio_lower",
+        "fluxratio_upper",
+        "combination_method",
+        "m1_ref",
+        "m2_ref",
+        "phot_g_mean_mag",
+        "bp_rp",
+        "ag",
+        "abp",
+        "arp",
+        "a0_ref",
+        "abs_g_mag",
+        "abs_g_mag_dereddened",
+        "bp_rp_dereddened",
+        "tentative_parallax_bias",
+        "notes"
+      ],
+      "all_columns_missingness": {
+        "gaia_black_hole_candidate_id": {
+          "dtype": "str",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "gaia_black_hole_name": {
+          "dtype": "str",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "confidence_level": {
+          "dtype": "int64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "refute_reason": {
+          "dtype": "str",
+          "n_missing": 55,
+          "missing_rate": 0.4365079365079365
+        },
+        "source_id": {
+          "dtype": "int64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "special_solution_flag": {
+          "dtype": "bool",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "solution_type": {
+          "dtype": "str",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "subtype": {
+          "dtype": "str",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "bit_index": {
+          "dtype": "int64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "obj_func_value": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "gof": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "significance": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "correlations": {
+          "dtype": "str",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "ra": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "ra_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "dec": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "dec_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "parallax": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "parallax_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "pmra": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "pmra_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "pmdec": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "pmdec_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "period": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "period_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "t_periastron": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "t_periastron_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "eccentricity": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "eccentricity_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "inclination": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "inclination_error": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "arg_periastron": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "arg_periastron_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "pos_ascending_node": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "pos_ascending_node_error": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "semi_major_axis": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "semi_major_axis_error": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "center_of_mass_velocity": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "center_of_mass_velocity_error": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "semi_amplitude_primary": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "semi_amplitude_primary_error": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "astrometric_jitter": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "tuwe_uncertainty_rescaled": {
+          "dtype": "object",
+          "n_missing": 23,
+          "missing_rate": 0.18253968253968253
+        },
+        "tuwe": {
+          "dtype": "float64",
+          "n_missing": 23,
+          "missing_rate": 0.18253968253968253
+        },
+        "rv_used": {
+          "dtype": "float64",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "rv_used_in_astrometry": {
+          "dtype": "float64",
+          "n_missing": 125,
+          "missing_rate": 0.9920634920634921
+        },
+        "mass_function_astro": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "mass_function_astro_upper": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "mass_function_astro_lower": {
+          "dtype": "float64",
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555
+        },
+        "mass_function_spectro": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "mass_function_spectro_upper": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "mass_function_spectro_lower": {
+          "dtype": "float64",
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936
+        },
+        "m1": {
+          "dtype": "float64",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "m1_lower": {
+          "dtype": "float64",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "m1_upper": {
+          "dtype": "float64",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "m2": {
+          "dtype": "float64",
+          "n_missing": 40,
+          "missing_rate": 0.31746031746031744
+        },
+        "m2_lower": {
+          "dtype": "float64",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "m2_upper": {
+          "dtype": "float64",
+          "n_missing": 14,
+          "missing_rate": 0.1111111111111111
+        },
+        "fluxratio": {
+          "dtype": "float64",
+          "n_missing": 108,
+          "missing_rate": 0.8571428571428571
+        },
+        "fluxratio_lower": {
+          "dtype": "float64",
+          "n_missing": 18,
+          "missing_rate": 0.14285714285714285
+        },
+        "fluxratio_upper": {
+          "dtype": "float64",
+          "n_missing": 21,
+          "missing_rate": 0.16666666666666666
+        },
+        "combination_method": {
+          "dtype": "str",
+          "n_missing": 10,
+          "missing_rate": 0.07936507936507936
+        },
+        "m1_ref": {
+          "dtype": "str",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "m2_ref": {
+          "dtype": "str",
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349
+        },
+        "phot_g_mean_mag": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "bp_rp": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "ag": {
+          "dtype": "float64",
+          "n_missing": 1,
+          "missing_rate": 0.007936507936507936
+        },
+        "abp": {
+          "dtype": "float64",
+          "n_missing": 1,
+          "missing_rate": 0.007936507936507936
+        },
+        "arp": {
+          "dtype": "float64",
+          "n_missing": 1,
+          "missing_rate": 0.007936507936507936
+        },
+        "a0_ref": {
+          "dtype": "str",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "abs_g_mag": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "abs_g_mag_dereddened": {
+          "dtype": "float64",
+          "n_missing": 1,
+          "missing_rate": 0.007936507936507936
+        },
+        "bp_rp_dereddened": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "tentative_parallax_bias": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "notes": {
+          "dtype": "str",
+          "n_missing": 99,
+          "missing_rate": 0.7857142857142857
+        }
+      },
+      "key_numeric_stats": {
+        "m2": {
+          "n_total": 126,
+          "n_non_null": 86,
+          "n_missing": 40,
+          "missing_rate": 0.31746031746031744,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 2.5604277,
+          "p1": 2.655843855,
+          "p5": 3.32095735,
+          "p25": 4.456515749999999,
+          "median": 7.48013995,
+          "mean": 8.05784794767442,
+          "std_ddof1": 5.271266075357484,
+          "p75": 9.69332625,
+          "p95": 14.526046375,
+          "p99": 32.05038540000004,
+          "max": 37.395386
+        },
+        "m2_lower": {
+          "n_total": 126,
+          "n_non_null": 118,
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.071549445,
+          "p1": 1.672914783,
+          "p5": 2.2567092,
+          "p25": 3.35728455,
+          "median": 5.5764849000000005,
+          "mean": 7.697395897838983,
+          "std_ddof1": 9.857861117429833,
+          "p75": 8.03358575,
+          "p95": 16.71749004999999,
+          "p99": 59.003060679999955,
+          "max": 78.23499
+        },
+        "m2_upper": {
+          "n_total": 126,
+          "n_non_null": 112,
+          "n_missing": 14,
+          "missing_rate": 0.1111111111111111,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.18576801,
+          "p1": 3.594398956,
+          "p5": 4.290752365,
+          "p25": 6.343284175,
+          "median": 9.596806,
+          "mean": 11.880296243839284,
+          "std_ddof1": 9.239740723352844,
+          "p75": 14.228481250000002,
+          "p95": 26.75618069999999,
+          "p99": 56.32829064000001,
+          "max": 58.978485
+        },
+        "m1": {
+          "n_total": 126,
+          "n_non_null": 118,
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.16907276,
+          "p1": 0.2440347132,
+          "p5": 0.45,
+          "p25": 0.8695383000000001,
+          "median": 1.0443091,
+          "mean": 2.6214333529661022,
+          "std_ddof1": 3.986295434576662,
+          "p75": 2.2466242000000003,
+          "p95": 8.919272649999991,
+          "p99": 12.981818919999998,
+          "max": 33.032543
+        },
+        "period": {
+          "n_total": 126,
+          "n_non_null": 126,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 1.8777949251220063,
+          "p1": 17.59071306197794,
+          "p5": 25.687189499471092,
+          "p25": 74.63019184398345,
+          "median": 149.3163014427816,
+          "mean": 649.0257994914544,
+          "std_ddof1": 862.8348050955267,
+          "p75": 1183.323178415569,
+          "p95": 2299.829393329675,
+          "p99": 2868.197784695337,
+          "max": 4399.626539833355
+        },
+        "eccentricity": {
+          "n_total": 126,
+          "n_non_null": 126,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.0024280156869416,
+          "p1": 0.0033944420238309512,
+          "p5": 0.029484685992691426,
+          "p25": 0.17674755940633105,
+          "median": 0.3349443350610126,
+          "mean": 0.38227397701215166,
+          "std_ddof1": 0.2588730634554052,
+          "p75": 0.5763097787341112,
+          "p95": 0.8069285144925218,
+          "p99": 0.9888334516190338,
+          "max": 0.9898596694877875
+        },
+        "astrometric_jitter": {
+          "n_total": 126,
+          "n_non_null": 119,
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555,
+          "n_inf": 0,
+          "n_zero": 30,
+          "n_negative": 0,
+          "min": 0.0,
+          "p1": 0.0,
+          "p5": 0.0,
+          "p25": 0.00074195145,
+          "median": 0.03024241,
+          "mean": 0.05032093845294118,
+          "std_ddof1": 0.0748242635735492,
+          "p75": 0.062177538500000004,
+          "p95": 0.14206630599999986,
+          "p99": 0.36096843919999955,
+          "max": 0.5685601
+        },
+        "inclination": {
+          "n_total": 126,
+          "n_non_null": 119,
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 21.250294117962646,
+          "p1": 23.71292856126324,
+          "p5": 29.499755628813027,
+          "p25": 63.488266436851376,
+          "median": 88.00400483845321,
+          "mean": 89.79279246898633,
+          "std_ddof1": 35.64512221795831,
+          "p75": 114.25321854060653,
+          "p95": 151.56113016796502,
+          "p99": 162.55501771574794,
+          "max": 167.08823893334795
+        },
+        "semi_major_axis": {
+          "n_total": 126,
+          "n_non_null": 119,
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.0706413286952407,
+          "p1": 0.15675437669699077,
+          "p5": 0.24224063861803807,
+          "p25": 0.4213619889325589,
+          "median": 0.659195885211604,
+          "mean": 1.7854566545344233,
+          "std_ddof1": 3.467730473644054,
+          "p75": 1.8407278919553778,
+          "p95": 5.269908790140616,
+          "p99": 18.449161653377487,
+          "max": 28.15269790343058
+        },
+        "gof": {
+          "n_total": 126,
+          "n_non_null": 126,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 30,
+          "min": -2.0400336,
+          "p1": -1.2569030749999999,
+          "p5": -1.1208187250000001,
+          "p25": 0.014530933125000001,
+          "median": 1.71831665,
+          "mean": 3.4733686433326976,
+          "std_ddof1": 5.095994404597664,
+          "p75": 5.48260275,
+          "p95": 13.2574465,
+          "p99": 22.23519125,
+          "max": 24.95135
+        },
+        "significance": {
+          "n_total": 126,
+          "n_non_null": 126,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 5.00099,
+          "p1": 5.0526824249999995,
+          "p5": 5.118693525,
+          "p25": 7.346296175,
+          "median": 16.4935275,
+          "mean": 43.308196950793636,
+          "std_ddof1": 113.1951953618767,
+          "p75": 35.2391545,
+          "p95": 111.882045,
+          "p99": 597.2745875,
+          "max": 986.2342
+        },
+        "tuwe": {
+          "n_total": 126,
+          "n_non_null": 103,
+          "n_missing": 23,
+          "missing_rate": 0.18253968253968253,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.82139987,
+          "p1": 0.845236472,
+          "p5": 0.88491441,
+          "p25": 0.93536168,
+          "median": 0.9574749,
+          "mean": 0.9722520225242719,
+          "std_ddof1": 0.06911512564660423,
+          "p75": 1.0014241,
+          "p95": 1.1108795299999998,
+          "p99": 1.1559402699999999,
+          "max": 1.2684896
+        },
+        "fluxratio": {
+          "n_total": 126,
+          "n_non_null": 18,
+          "n_missing": 108,
+          "missing_rate": 0.8571428571428571,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 6,
+          "min": -0.2314669,
+          "p1": -0.2092746665,
+          "p5": -0.12050573249999999,
+          "p25": -0.02568102975,
+          "median": 0.053935291999999996,
+          "mean": 0.07348483255555556,
+          "std_ddof1": 0.21363982434915438,
+          "p75": 0.0781969,
+          "p95": 0.37998620399999933,
+          "p99": 0.7065791607999992,
+          "max": 0.7882274
+        },
+        "mass_function_astro": {
+          "n_total": 126,
+          "n_non_null": 119,
+          "n_missing": 7,
+          "missing_rate": 0.05555555555555555,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 2.0090585,
+          "p1": 2.0123844579999997,
+          "p5": 2.03194494,
+          "p25": 2.3724747500000003,
+          "median": 3.3439515,
+          "mean": 4.870444763865545,
+          "std_ddof1": 4.627432963049113,
+          "p75": 6.0570372500000005,
+          "p95": 10.575465949999995,
+          "p99": 27.3996581799999,
+          "max": 36.481674
+        },
+        "mass_function_spectro": {
+          "n_total": 126,
+          "n_non_null": 26,
+          "n_missing": 100,
+          "missing_rate": 0.7936507936507936,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.06539007,
+          "p1": 0.0676978415,
+          "p5": 0.6313823169999999,
+          "p25": 3.0062826,
+          "median": 4.2602756,
+          "mean": 11.778203666384615,
+          "std_ddof1": 18.97462441840617,
+          "p75": 7.40837435,
+          "p95": 55.31923075,
+          "p99": 73.1779075,
+          "max": 76.96703
+        },
+        "parallax": {
+          "n_total": 126,
+          "n_non_null": 126,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.1145489353764608,
+          "p1": 0.11590096288807564,
+          "p5": 0.18860330551425575,
+          "p25": 0.38841072741827204,
+          "median": 0.6559274208140538,
+          "mean": 1.0336560785324151,
+          "std_ddof1": 1.1323496197343137,
+          "p75": 1.223322595363782,
+          "p95": 3.0984228254489876,
+          "p99": 6.158038207447106,
+          "max": 6.654670589311877
+        },
+        "phot_g_mean_mag": {
+          "n_total": 126,
+          "n_non_null": 126,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 6.164039,
+          "p1": 7.496568875,
+          "p5": 8.443785250000001,
+          "p25": 11.82155475,
+          "median": 13.5746465,
+          "mean": 13.37731171031746,
+          "std_ddof1": 2.4799174025219375,
+          "p75": 14.9705575,
+          "p95": 16.7589105,
+          "p99": 18.074899000000002,
+          "max": 19.08153
+        }
+      },
+      "key_categorical_stats": {
+        "confidence_level": {
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "value_counts": {
+            "3": 71,
+            "2": 29,
+            "1": 26
+          }
+        },
+        "refute_reason": {
+          "n_missing": 55,
+          "missing_rate": 0.4365079365079365,
+          "value_counts": {
+            "NULL": 55,
+            "bad bootstrap": 41,
+            "inconsistent with RV": 16,
+            "eclipsing": 5,
+            "too large scan angle signal": 3,
+            "no astrometric signal": 3,
+            "luminous companion": 1,
+            "implausibly large eccentricity": 1,
+            "refuted in literature": 1
+          }
+        },
+        "solution_type": {
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "value_counts": {
+            "Orbital": 100,
+            "AstroSpectroSB1": 19,
+            "SB1": 7
+          }
+        },
+        "subtype": {
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "value_counts": {
+            "Elliptical": 126
+          }
+        },
+        "combination_method": {
+          "n_missing": 10,
+          "missing_rate": 0.07936507936507936,
+          "value_counts": {
+            "ORBITAL_M1": 91,
+            "ASTROSPECTROSB1_M1": 12,
+            "NULL": 10,
+            "SB1_M1": 7,
+            "ORBITAL_LIA_M1": 4,
+            "ORBITAL_SB1_M1": 2
+          }
+        },
+        "rv_used": {
+          "n_missing": 8,
+          "missing_rate": 0.06349206349206349,
+          "value_counts": {
+            "1.0": 68,
+            "0.0": 49,
+            "NULL": 8,
+            "3.0": 1
+          }
+        },
+        "rv_used_in_astrometry": {
+          "n_missing": 125,
+          "missing_rate": 0.9920634920634921,
+          "value_counts": {
+            "NULL": 125,
+            "34.953968": 1
+          }
+        }
+      },
+      "domain_checks": {
+        "n_confidence_level_1": 26,
+        "n_confidence_level_gt1": 100,
+        "n_m2_gt_3_msun_among_non_null": 83,
+        "n_m2_gt_5_msun_among_non_null": 60,
+        "n_eccentricity_ge_0p5": 37,
+        "n_astrometric_jitter_gt_0": 89,
+        "n_astrometric_jitter_eq_0": 30,
+        "n_m2_present_and_jitter_present": 85
+      }
+    },
+    "gaiadr4_VariMicrolensing": {
+      "filename": "gaiadr4_VariMicrolensing.csv",
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\data\\gaiadr4_VariMicrolensing.csv",
+      "size_bytes": 1112039,
+      "sha256": "b0a55ff80c994d164b4de7fdea9ad9e8e74f4000789cf2cc561bebfba6e27d6a",
+      "n_rows": 1360,
+      "n_cols": 70,
+      "stdlib_csv_cross_check_passed": true,
+      "unique_source_ids": 1360,
+      "columns": [
+        "solution_id",
+        "source_id",
+        "paczynski0_g0",
+        "paczynski0_g0_error",
+        "paczynski0_bp0",
+        "paczynski0_bp0_error",
+        "paczynski0_rp0",
+        "paczynski0_rp0_error",
+        "paczynski0_u0",
+        "paczynski0_u0_error",
+        "paczynski0_te",
+        "paczynski0_te_error",
+        "paczynski0_tmax",
+        "paczynski0_tmax_error",
+        "paczynski0_chi2",
+        "paczynski0_chi2_dof",
+        "paczynski1_g0",
+        "paczynski1_g0_error",
+        "paczynski1_bp0",
+        "paczynski1_bp0_error",
+        "paczynski1_rp0",
+        "paczynski1_rp0_error",
+        "paczynski1_u0",
+        "paczynski1_u0_error",
+        "paczynski1_te",
+        "paczynski1_te_error",
+        "paczynski1_tmax",
+        "paczynski1_tmax_error",
+        "paczynski1_fs_g",
+        "paczynski1_fs_g_error",
+        "paczynski1_fs_bp",
+        "paczynski1_fs_bp_error",
+        "paczynski1_fs_rp",
+        "paczynski1_fs_rp_error",
+        "paczynski1_chi2",
+        "paczynski1_chi2_dof",
+        "paczynski2_g0",
+        "paczynski2_g0_error",
+        "paczynski2_bp0",
+        "paczynski2_bp0_error",
+        "paczynski2_rp0",
+        "paczynski2_rp0_error",
+        "paczynski2_u0",
+        "paczynski2_u0_error",
+        "paczynski2_te",
+        "paczynski2_te_error",
+        "paczynski2_tmax",
+        "paczynski2_tmax_error",
+        "paczynski2_parallax_north",
+        "paczynski2_parallax_north_error",
+        "paczynski2_parallax_east",
+        "paczynski2_parallax_east_error",
+        "paczynski2_chi2",
+        "paczynski2_chi2_dof",
+        "paczynski2_t0_parallax",
+        "paczynski3_chi2",
+        "paczynski3_chi2_dof",
+        "paczynski3_delta_ra_source",
+        "paczynski3_delta_ra_source_error",
+        "paczynski3_delta_dec_source",
+        "paczynski3_delta_dec_source_error",
+        "paczynski3_varpi_source",
+        "paczynski3_varpi_source_error",
+        "paczynski3_pmra_source",
+        "paczynski3_pmra_source_error",
+        "paczynski3_pmdec_source",
+        "paczynski3_pmdec_source_error",
+        "paczynski3_einstein_radius",
+        "paczynski3_einstein_radius_error",
+        "paczynski3_flag_negative"
+      ],
+      "all_columns_missingness": {
+        "solution_id": {
+          "dtype": "int64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "source_id": {
+          "dtype": "int64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_g0": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_g0_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_bp0": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski0_bp0_error": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski0_rp0": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski0_rp0_error": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski0_u0": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_u0_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_te": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_te_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_tmax": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_tmax_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_chi2": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski0_chi2_dof": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_g0": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_g0_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_bp0": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski1_bp0_error": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski1_rp0": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski1_rp0_error": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski1_u0": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_u0_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_te": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_te_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_tmax": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_tmax_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_fs_g": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_fs_g_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_fs_bp": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski1_fs_bp_error": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski1_fs_rp": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski1_fs_rp_error": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski1_chi2": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski1_chi2_dof": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_g0": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_g0_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_bp0": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski2_bp0_error": {
+          "dtype": "float64",
+          "n_missing": 130,
+          "missing_rate": 0.09558823529411764
+        },
+        "paczynski2_rp0": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski2_rp0_error": {
+          "dtype": "float64",
+          "n_missing": 81,
+          "missing_rate": 0.05955882352941176
+        },
+        "paczynski2_u0": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_u0_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_te": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_te_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_tmax": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_tmax_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_parallax_north": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_parallax_north_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_parallax_east": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_parallax_east_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_chi2": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_chi2_dof": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski2_t0_parallax": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_chi2": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_chi2_dof": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_delta_ra_source": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_delta_ra_source_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_delta_dec_source": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_delta_dec_source_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_varpi_source": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_varpi_source_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_pmra_source": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_pmra_source_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_pmdec_source": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_pmdec_source_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_einstein_radius": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_einstein_radius_error": {
+          "dtype": "float64",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        },
+        "paczynski3_flag_negative": {
+          "dtype": "bool",
+          "n_missing": 0,
+          "missing_rate": 0.0
+        }
+      },
+      "key_numeric_stats": {
+        "paczynski0_chi2": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.56025726,
+          "p1": 2.743776312,
+          "p5": 4.300409695,
+          "p25": 8.70186425,
+          "median": 16.487935999999998,
+          "mean": 130.86139258019116,
+          "std_ddof1": 1453.4370917456872,
+          "p75": 37.99671175,
+          "p95": 161.38799499999993,
+          "p99": 1219.6942660000066,
+          "max": 44970.082
+        },
+        "paczynski0_chi2_dof": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.013305144,
+          "p1": 0.018892772500000002,
+          "p5": 0.0270530827,
+          "p25": 0.05877705175,
+          "median": 0.114110343,
+          "mean": 0.7554321209852941,
+          "std_ddof1": 7.763139566103821,
+          "p75": 0.2434609375,
+          "p95": 0.8918226349999995,
+          "p99": 9.0499399500001,
+          "max": 214.59224
+        },
+        "paczynski1_chi2": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.56025726,
+          "p1": 2.72964298,
+          "p5": 4.15406458,
+          "p25": 8.406165,
+          "median": 15.6113635,
+          "mean": 126.45472731070588,
+          "std_ddof1": 1441.1727885274988,
+          "p75": 36.17449775,
+          "p95": 155.98693549999996,
+          "p99": 1072.5764110000073,
+          "max": 44562.742
+        },
+        "paczynski1_chi2_dof": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.013563234,
+          "p1": 0.01899347639,
+          "p5": 0.02706823145,
+          "p25": 0.057356383500000004,
+          "median": 0.109187545,
+          "mean": 0.7474087597720589,
+          "std_ddof1": 7.885605343996771,
+          "p75": 0.23583057000000002,
+          "p95": 0.8887654499999997,
+          "p99": 8.269205280000012,
+          "max": 219.70157
+        },
+        "paczynski2_chi2": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.46095702,
+          "p1": 2.5406703950000002,
+          "p5": 3.98569028,
+          "p25": 7.954407225,
+          "median": 14.976625250000001,
+          "mean": 103.574652101875,
+          "std_ddof1": 1024.9513573597994,
+          "p75": 32.978247249999995,
+          "p95": 136.04801949999992,
+          "p99": 939.6817381000113,
+          "max": 26305.266
+        },
+        "paczynski2_chi2_dof": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.012980414,
+          "p1": 0.01790868549,
+          "p5": 0.02508395255,
+          "p25": 0.054904833,
+          "median": 0.1059708025,
+          "mean": 0.6470273976599265,
+          "std_ddof1": 6.992489979143628,
+          "p75": 0.2223457825,
+          "p95": 0.7875010249999986,
+          "p99": 6.799559047000208,
+          "max": 215.49667
+        },
+        "paczynski3_chi2": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 84,
+          "n_negative": 0,
+          "min": 0.0,
+          "p1": 0.0,
+          "p5": 0.0,
+          "p25": 63.954476,
+          "median": 104.662795,
+          "mean": 905.4664974025735,
+          "std_ddof1": 12946.282451044483,
+          "p75": 286.31782499999997,
+          "p95": 2776.8345699999973,
+          "p99": 7594.868101000003,
+          "max": 473588.9
+        },
+        "paczynski3_chi2_dof": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 84,
+          "n_negative": 0,
+          "min": 0.0,
+          "p1": 0.0,
+          "p5": 0.0,
+          "p25": 1.20371385,
+          "median": 1.66598505,
+          "mean": 20.33291521125735,
+          "std_ddof1": 339.3782375735279,
+          "p75": 4.911437875,
+          "p95": 52.92620329999995,
+          "p99": 166.98847060000028,
+          "max": 12462.866
+        },
+        "paczynski3_einstein_radius": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 84,
+          "n_negative": 298,
+          "min": -489.13718,
+          "p1": -46.05942122,
+          "p5": -5.283034529999999,
+          "p25": 0.0,
+          "median": 0.63487735,
+          "mean": 2.2187798313104414,
+          "std_ddof1": 21.71582046679591,
+          "p75": 2.02251725,
+          "p95": 20.21190784999996,
+          "p99": 73.57217906000002,
+          "max": 190.70549
+        },
+        "paczynski3_einstein_radius_error": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 84,
+          "n_negative": 0,
+          "min": 0.0,
+          "p1": 0.0,
+          "p5": 0.0,
+          "p25": 0.29399418,
+          "median": 0.57586277,
+          "mean": 0.985465115282353,
+          "std_ddof1": 1.7621026123453116,
+          "p75": 1.11225605,
+          "p95": 3.150671159999999,
+          "p99": 6.070809616000006,
+          "max": 44.22432
+        },
+        "paczynski0_u0": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 6.227989392995666e-08,
+          "p1": 2.110851899998588e-06,
+          "p5": 6.250968981074506e-05,
+          "p25": 0.3219499623392694,
+          "median": 0.6481034590317984,
+          "mean": 0.6647688355955425,
+          "std_ddof1": 0.47497948864840567,
+          "p75": 0.9418762227763868,
+          "p95": 1.3494245708214325,
+          "p99": 1.7145259574340201,
+          "max": 9.354951199510847
+        },
+        "paczynski1_u0": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 28,
+          "min": -0.23528421625256923,
+          "p1": -0.003095694875371246,
+          "p5": 2.8653417274512532e-05,
+          "p25": 0.24076313669741553,
+          "median": 0.5635573295037708,
+          "mean": 0.5943646754091272,
+          "std_ddof1": 0.48329463712648757,
+          "p75": 0.8781805541233677,
+          "p95": 1.3094223625836818,
+          "p99": 1.7154667096326475,
+          "max": 9.354951199510847
+        },
+        "paczynski2_u0": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 705,
+          "min": -14.997519183216637,
+          "p1": -5.3281613757133535,
+          "p5": -1.8677895352940077,
+          "p25": -0.7893871179557406,
+          "median": -9.462171657027297e-05,
+          "mean": -0.08897809932730162,
+          "std_ddof1": 1.5143837732873602,
+          "p75": 0.691182417589691,
+          "p95": 1.6271777033592916,
+          "p99": 3.7772864486682356,
+          "max": 12.85445177930653
+        },
+        "paczynski0_te": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.13185711,
+          "p1": 8.15474118,
+          "p5": 18.468610350000002,
+          "p25": 33.540666,
+          "median": 51.3315935,
+          "mean": 75.91384482456618,
+          "std_ddof1": 320.6248063331007,
+          "p75": 73.59527399999999,
+          "p95": 139.36497049999994,
+          "p99": 239.58217700000012,
+          "max": 9904.166
+        },
+        "paczynski1_te": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.14765035,
+          "p1": 7.63925885,
+          "p5": 18.54855395,
+          "p25": 34.945969749999996,
+          "median": 54.491381000000004,
+          "mean": 93.82551569158089,
+          "std_ddof1": 348.6711135486223,
+          "p75": 81.5248775,
+          "p95": 192.32264249999983,
+          "p99": 552.5803314000016,
+          "max": 9902.381
+        },
+        "paczynski2_te": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.13185711,
+          "p1": 5.2692647699999995,
+          "p5": 16.37568945,
+          "p25": 33.06729875,
+          "median": 54.382515,
+          "mean": 63.631808486514714,
+          "std_ddof1": 44.442865733935534,
+          "p75": 80.91933,
+          "p95": 143.58546599999997,
+          "p99": 234.36632810000026,
+          "max": 452.96695
+        },
+        "paczynski1_fs_g": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 0,
+          "n_negative": 0,
+          "min": 0.0029238185,
+          "p1": 0.04201233125,
+          "p5": 0.229958087,
+          "p25": 0.942626185,
+          "median": 1.0,
+          "mean": 0.880404506296691,
+          "std_ddof1": 0.24886524332495105,
+          "p75": 1.0,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "paczynski2_parallax_north": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 210,
+          "n_negative": 533,
+          "min": -10.22751,
+          "p1": -4.336293483,
+          "p5": -1.466390465,
+          "p25": -0.1381104025,
+          "median": 0.0,
+          "mean": 0.007161590136358077,
+          "std_ddof1": 1.3162088135804375,
+          "p75": 0.19742529749999999,
+          "p95": 1.2735137049999996,
+          "p99": 4.21492655900001,
+          "max": 13.95762
+        },
+        "paczynski2_parallax_east": {
+          "n_total": 1360,
+          "n_non_null": 1360,
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "n_inf": 0,
+          "n_zero": 210,
+          "n_negative": 557,
+          "min": -68.309586,
+          "p1": -7.329699957000001,
+          "p5": -1.804049275,
+          "p25": -0.130724795,
+          "median": 0.0,
+          "mean": -0.1060803431935985,
+          "std_ddof1": 4.046029655449321,
+          "p75": 0.15490309000000002,
+          "p95": 2.2293372549999995,
+          "p99": 8.64661735000001,
+          "max": 27.613537
+        }
+      },
+      "key_categorical_stats": {
+        "paczynski3_flag_negative": {
+          "n_missing": 0,
+          "missing_rate": 0.0,
+          "value_counts": {
+            "False": 726,
+            "True": 634
+          }
+        }
+      },
+      "domain_checks": {
+        "n_unique_solution_id": 1,
+        "n_chi2_p3_lt_p0": 144,
+        "n_chi2_p3_lt_p1": 136,
+        "n_chi2_p3_lt_p2": 131,
+        "n_chi2_dof_p3_lt_p2": 100,
+        "n_p3_flag_negative_true": 634,
+        "n_p3_flag_negative_false": 726,
+        "n_p3_einstein_radius_gt_0": 978,
+        "n_p3_einstein_radius_le_0": 382,
+        "n_p3_einstein_radius_snr_ge_3_and_pos": 191,
+        "n_p1_fs_g_gt_1_or_lt_0": 0,
+        "n_p0_u0_lt_0p3": 313,
+        "n_p2_u0_lt_0p3": 841,
+        "note_chi2_p3_scope": "paczynski3_chi2 is combined astrometric+photometric chi2 whereas p0/1/2_chi2 are photometric; compare chi2_dof or residuals carefully."
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+SEAT N3-3 (WILD-BRAIN) — WAVE-4 PAPER A (JCAP) STANDALONE SPARC RECEIPT
+UTC_TIMESTAMP: 2026-12-31T07:10:14Z
+STATUS: 6/6_GATES_PASS_4/4_NEG_CONTROLS_11/11_SELF_CHECK_ZERO_HYPE_ZERO_DRIVE_PATHS
+PRIOR_FILES_PRESERVED: 25/25 pinned wave1..wave3b files byte-identical untouched
+RAW_DATA_MANIFEST: 17/17 verified (20,584,163 bytes exact via relative paths)
+ISOLATION: seat-6 strictly unread; zero cross-seat imports
+
+WAVE-4 DELIVERABLE RECEIPTS (EXACT BYTES & 64-HEX SHA-256):
+  wave4_paperA_sparc.py (125,943 B): a33c028d8c67ae39158f0bd054f1f2a3976401ff7e0c4a61b95b8e8dfe9cd6b3
+  wave4_paperA_sparc.json (216,405 B): 4d882aa1066f3d5589031db04bfbde2a7418d967d3ac1f4c87b4ac466285051b
+  wave4_paperA_sparc.md (19,043 B): a01f7bb6b07b2e8540cb4ad8349bdc43f3ae4e7df84a405402ac4488b2877d5a

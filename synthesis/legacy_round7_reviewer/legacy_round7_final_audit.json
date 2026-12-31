@@ -1,0 +1,562 @@
+{
+  "schema_version": "seat_l6_legacy_round7_final_audit_v1",
+  "reviewer": "Seat L6 \u2014 Independent Scientific Value, Prior-Art & Strict Binary Final Reviewer",
+  "utc_timestamp": "2026-12-31T02:47:16Z",
+  "hardware": "CPU-only, OMP/MKL/OPENBLAS/NUMEXPR_NUM_THREADS=2, CUDA_VISIBLE_DEVICES='', ZERO GPU",
+  "runtime_sec": 0.56,
+  "baseline_evaluation": {
+    "overall_passed": true,
+    "overall_verdict": "PASS",
+    "codex_submission_gate": "GO",
+    "blocks": {
+      "B1_crypto_20_and_rfc8259": true,
+      "B2_dossier_zero_drift": true,
+      "B3_paper_AI_mandates": true,
+      "B4_track_BMain_mandates": true,
+      "B5_track_BWild_mandates": true,
+      "B6_ast_and_zero_hype": true
+    },
+    "dossier_checks": {
+      "sec0_ai_gate": true,
+      "sec0_bmain_gate": true,
+      "sec0_bwild_gate": true,
+      "sec0_L4_survived": true,
+      "sec0_L5_blocks": true,
+      "sec1_ai_48k_table_zero_drift": true,
+      "sec1_ai_key_numbers": true,
+      "sec2_bmain_96_table_zero_drift": true,
+      "sec2_bmain_key_numbers": true,
+      "sec3_bwild_key_numbers": true,
+      "sec4_sha_table_18_of_18": true
+    },
+    "dossier_table_drifts": {
+      "ai_48k_table": 0,
+      "bmain_96_table": 0,
+      "sha_manifest_18_table": 0
+    },
+    "paper_ai_audit": {
+      "codex_baseline_round": "Codex Round 4",
+      "codex_baseline_score": 87,
+      "target_venue": "MNRAS / PRD",
+      "l6_zero_future_credit_score": 92,
+      "score_delta_vs_codex": 5,
+      "binary_verdict": "GO",
+      "submission_priority_rank": 1,
+      "mandates": {
+        "A18_central_regularity_and_sharp_Lp": true,
+        "A19_canonical_convergence_representative": true,
+        "A20_all_branch_nonaxisymmetric_protection": true,
+        "A10_independent_256node_spline_and_u12_disclosure": true,
+        "A11_direct_48001_open_domain_confusion_minima": true,
+        "A4_endpoint_identity_and_reconciliation": true,
+        "A8_global_factorization_and_referee_credit": true,
+        "A7_line83_exact_infimum_and_sufficient_cor1c": true
+      },
+      "n_mandates_closed": 8,
+      "n_mandates_total": 8
+    },
+    "track_bmain_audit": {
+      "codex_baseline_round": "Codex Round 4",
+      "codex_baseline_score": 85,
+      "target_venue": "PRD",
+      "l6_zero_future_credit_score": 90,
+      "score_delta_vs_codex": 5,
+      "binary_verdict": "GO",
+      "submission_priority_rank": 2,
+      "mandates": {
+        "B13_pbb_ground_states_and_sensitivity": true,
+        "B14_ewald_madelung_and_retract_cube_wide_1e13": true,
+        "B15_even_chebyshev_origin_and_spatial_map": true,
+        "B16_matched_3kernel_controls_and_3way_arith": true,
+        "B7_160_5run_ladder_and_scoped_tideoff": true,
+        "B8_key_rename_and_64_vs_96_provenance": true,
+        "B10_kepler_27_legacy_qualification_and_3_spotchecks": true
+      },
+      "n_mandates_closed": 7,
+      "n_mandates_total": 7,
+      "b16_independent_arith_max_err_pp": 0.0033333333333587234,
+      "b16_160_arith_max_err": 1.710261164460103e-16
+    },
+    "track_bwild_audit": {
+      "codex_baseline_round": "Codex Round 3",
+      "codex_baseline_score": 69,
+      "target_venue": "PoP / PRE",
+      "l6_zero_future_credit_score": 84,
+      "score_delta_vs_codex": 15,
+      "binary_verdict": "GO",
+      "submission_priority_rank": 3,
+      "mandates": {
+        "W8_symplectic_27runs_zero_blowup_and_fluid_fluxes": true,
+        "W10_sckg_mobile_ratio_withdrawal_and_min_384p9x": true,
+        "W9_complete_ppw96_hysteresis_and_scoped_duration": true,
+        "W7_phase_lockin_and_coherent_line_retirement": true,
+        "W11_unconfounded_0pct_overlap_and_r5_rescoping": true,
+        "W12_prior_art_kaplan_tushentsov_siminos_rics_and_pic_scope": true
+      },
+      "n_mandates_closed": 6,
+      "n_mandates_total": 6,
+      "w8_27run_max_signed_E": -8.30222438980864e-06,
+      "w8_27run_max_gauss": 5.959122084675528e-14,
+      "w8_27run_max_sinkN": 9.99999016112451e-13,
+      "w8_subvol_px_drop_E3p0": 114.23659156853759,
+      "w8_subvol_px_drop_E0p8": 44.027173969893646,
+      "w10_10pair_min_ratio_exact": 384.89812899553215,
+      "w10_10pair_max_ratio_arith_diff": 0.0,
+      "w12_rics_9_max_rel_err": 0.0
+    },
+    "hygiene_summary": {
+      "ast_all_clean": true,
+      "l6_self_dot_get_total": 0,
+      "l6_self_hardcoded_verdicts": 0,
+      "hype_hits": {
+        "dossier": [],
+        "L1_AI": [],
+        "L2_BMain": [],
+        "L3_BWild": []
+      },
+      "total_hype_hits": 0
+    }
+  },
+  "negative_controls": {
+    "n_flipped": 3,
+    "n_total": 3,
+    "all_3_flipped": true,
+    "controls": {
+      "NC1_AI_A11_48k_drift": {
+        "injection": "In-memory +0.015 perturbation to d1.test6_A11_A4.confusion_48001['3.00'].min_anch",
+        "baseline_overall": "PASS",
+        "corrupted_overall": "FAIL",
+        "baseline_track_verdict": "GO",
+        "corrupted_track_verdict": "PIVOT",
+        "flipped_pass_go_to_fail_pivot": true
+      },
+      "NC2_BMain_B16_B7_corruption": {
+        "injection": "In-memory B16 static Madelung share -> 99.0% AND B7 all_5_ladder_fwhm_ge_6dx -> False",
+        "baseline_overall": "PASS",
+        "corrupted_overall": "FAIL",
+        "baseline_track_verdict": "GO",
+        "corrupted_track_verdict": "PIVOT",
+        "flipped_pass_go_to_fail_pivot": true
+      },
+      "NC3_BWild_W8_blowup_and_hype": {
+        "injection": "In-memory W8 symplectic_3x3[0] signed_rel_E_err -> +0.25 AND banned hype word in l3_md",
+        "baseline_overall": "PASS",
+        "corrupted_overall": "FAIL",
+        "baseline_track_verdict": "GO",
+        "corrupted_track_verdict": "PIVOT",
+        "flipped_pass_go_to_fail_pivot": true
+      }
+    },
+    "zero_disk_writes_verified": true,
+    "negative_controls_passed": true
+  },
+  "independent_spotchecks": {
+    "ai_a18_r175": {
+      "gamma": 1.75,
+      "L1_rdr_integral": 4.0,
+      "excluded_by_H2_Linf": true,
+      "excluded_by_sharp_Lp_gt1": true,
+      "g0_numeric": 0.20000000002501528,
+      "g0_analytic_exact": 0.2,
+      "g0_abs_err": 2.501526763509787e-11,
+      "spotcheck_ok": true
+    },
+    "ai_a8_factorization_100shells": {
+      "n_shells": 100,
+      "max_rel_err": 1.2538310016361635e-15,
+      "min_P_over_o4": 0.0035703768716692434,
+      "spotcheck_ok": true
+    },
+    "ai_a7_a19_exact": {
+      "exp_uprime_1000": 1.000001,
+      "a19_N_exact": -0.7111111111111111,
+      "a19_kap_rec_exact": 0.0,
+      "spotcheck_ok": true
+    },
+    "bmain_ewald_icube": {
+      "i_cube_exact": 2.380077363979553,
+      "alpha_sc_ewald_eta2": 2.8372974794806196,
+      "alpha_minus_icube": 0.45722011550106645,
+      "spotcheck_ok": true
+    },
+    "bwild_w7_scratch_lockin": {
+      "pure_1p00": {
+        "frac_narrow": 1.0,
+        "frac_locked_hann": 0.9999999999999996,
+        "gamma2_drive": 1.0
+      },
+      "detuned_1p03": {
+        "frac_narrow": 0.9999878227882588,
+        "frac_locked_hann": 7.166930907753673e-06,
+        "gamma2_drive": 7.1669309357056335e-06
+      },
+      "separation_ratio": 139529.73859675447,
+      "spotcheck_ok": true
+    }
+  },
+  "sha256_verification_20": [
+    {
+      "relpath": "synthesis/LEGACY_ALL3_CODEX_SUBMISSION_DOSSIER.md",
+      "expected_size_bytes": 16338,
+      "actual_size_bytes": 16338,
+      "expected_sha256": "a825469da4136f4af718dfe91901131ed5b35ddc9916f37ee610dd2e69554f85",
+      "actual_sha256": "a825469da4136f4af718dfe91901131ed5b35ddc9916f37ee610dd2e69554f85",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/LEGACY_ALL3_CODEX_SUBMISSION_MANIFEST.json",
+      "expected_size_bytes": 4384,
+      "actual_size_bytes": 4384,
+      "expected_sha256": "94eb0eedc51056235782e750e504e91927e11271a31c6241079240062fc6a445",
+      "actual_sha256": "94eb0eedc51056235782e750e504e91927e11271a31c6241079240062fc6a445",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_verify.py",
+      "expected_size_bytes": 147595,
+      "actual_size_bytes": 147595,
+      "expected_sha256": "03da439d59ee8479256e006fa0ac101e57d751b1f84d476760bbd08d36e6ad39",
+      "actual_sha256": "03da439d59ee8479256e006fa0ac101e57d751b1f84d476760bbd08d36e6ad39",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_results.json",
+      "expected_size_bytes": 24692,
+      "actual_size_bytes": 24692,
+      "expected_sha256": "19140b97b2178c0d4b6a05d0ca4919d12e4be2399eff84ec466c6ee24d0a4449",
+      "actual_sha256": "19140b97b2178c0d4b6a05d0ca4919d12e4be2399eff84ec466c6ee24d0a4449",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_manuscript_closeout.md",
+      "expected_size_bytes": 50238,
+      "actual_size_bytes": 50238,
+      "expected_sha256": "b78dfda49bb64e9efaf811f237167982722fe406b17fb2079dbec94f6ed2169e",
+      "actual_sha256": "b78dfda49bb64e9efaf811f237167982722fe406b17fb2079dbec94f6ed2169e",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_gpu_closeout.py",
+      "expected_size_bytes": 128482,
+      "actual_size_bytes": 128482,
+      "expected_sha256": "218ef85366b0d5cd96add1aac165eb171d4b47fa618b47755c3846a15473a3c6",
+      "actual_sha256": "218ef85366b0d5cd96add1aac165eb171d4b47fa618b47755c3846a15473a3c6",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_results.json",
+      "expected_size_bytes": 67731,
+      "actual_size_bytes": 67731,
+      "expected_sha256": "7c127fe8595ba1d261089fc6ee8127d580d659a39e2bcc91cdad268c69ed6682",
+      "actual_sha256": "7c127fe8595ba1d261089fc6ee8127d580d659a39e2bcc91cdad268c69ed6682",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_closeout_report.md",
+      "expected_size_bytes": 23136,
+      "actual_size_bytes": 23136,
+      "expected_sha256": "6d88ace21a7e9a5154d212d961f346e61202b12d26fcc2551db149ab45a5081d",
+      "actual_sha256": "6d88ace21a7e9a5154d212d961f346e61202b12d26fcc2551db149ab45a5081d",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_upgrade.py",
+      "expected_size_bytes": 136294,
+      "actual_size_bytes": 136294,
+      "expected_sha256": "1d8d8e3cccf855ce9c6dc5b1db706e7eba443561d25706ad1a7c2817f4f5184a",
+      "actual_sha256": "1d8d8e3cccf855ce9c6dc5b1db706e7eba443561d25706ad1a7c2817f4f5184a",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_results.json",
+      "expected_size_bytes": 466290,
+      "actual_size_bytes": 466290,
+      "expected_sha256": "4c6c4964c92d0b53fdedc3610f96223b85c83bf30a865114d75031430899c1a6",
+      "actual_sha256": "4c6c4964c92d0b53fdedc3610f96223b85c83bf30a865114d75031430899c1a6",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_report.md",
+      "expected_size_bytes": 34742,
+      "actual_size_bytes": 34742,
+      "expected_sha256": "dcecb54e0bfdff64796a7fd2254349fd90274b82b1b63ce394ccb2345fe8df4c",
+      "actual_sha256": "dcecb54e0bfdff64796a7fd2254349fd90274b82b1b63ce394ccb2345fe8df4c",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.py",
+      "expected_size_bytes": 148065,
+      "actual_size_bytes": 148065,
+      "expected_sha256": "9c2c7485fe56e616c7acbdf8090765fbeb7ba6dd2ec034ab05e848123708590f",
+      "actual_sha256": "9c2c7485fe56e616c7acbdf8090765fbeb7ba6dd2ec034ab05e848123708590f",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.json",
+      "expected_size_bytes": 49268,
+      "actual_size_bytes": 49268,
+      "expected_sha256": "d81871bcfeee1411da1dd06ce1e29684268919af55942a83ad0a94444b598a23",
+      "actual_sha256": "d81871bcfeee1411da1dd06ce1e29684268919af55942a83ad0a94444b598a23",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.md",
+      "expected_size_bytes": 25120,
+      "actual_size_bytes": 25120,
+      "expected_sha256": "b96e169b7000dd439620f862e4920e48ab81d77b6ba0fb7bffab3b7b8c11f5ff",
+      "actual_sha256": "b96e169b7000dd439620f862e4920e48ab81d77b6ba0fb7bffab3b7b8c11f5ff",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_attack.py",
+      "expected_size_bytes": 95498,
+      "actual_size_bytes": 95498,
+      "expected_sha256": "b8cea30c0fb529c62d2b5ebb1b2e4e989394e5754720fc29749be410e90c4c31",
+      "actual_sha256": "b8cea30c0fb529c62d2b5ebb1b2e4e989394e5754720fc29749be410e90c4c31",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_results.json",
+      "expected_size_bytes": 18693,
+      "actual_size_bytes": 18693,
+      "expected_sha256": "8a4740f8d323caedac9d01e9ce70a8a3112c7ff7444fbb8b14b931fa635d6f4a",
+      "actual_sha256": "8a4740f8d323caedac9d01e9ce70a8a3112c7ff7444fbb8b14b931fa635d6f4a",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_report.md",
+      "expected_size_bytes": 10723,
+      "actual_size_bytes": 10723,
+      "expected_sha256": "88ca4fa47f71feaf6eafd45c6e70def8a7a8a09b9395204b4195b18116c42ce0",
+      "actual_sha256": "88ca4fa47f71feaf6eafd45c6e70def8a7a8a09b9395204b4195b18116c42ce0",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verify.py",
+      "expected_size_bytes": 163137,
+      "actual_size_bytes": 163137,
+      "expected_sha256": "12c12007d67c83883b7ff87d030d874116a6ed9ef877d1a89c1bd856de7cbc1a",
+      "actual_sha256": "12c12007d67c83883b7ff87d030d874116a6ed9ef877d1a89c1bd856de7cbc1a",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verification_results.json",
+      "expected_size_bytes": 22664,
+      "actual_size_bytes": 22664,
+      "expected_sha256": "4ff7d0ef930fe67410c2d55ba18f372b55ecfb397fa603eb3ec52a9cdd7a77db",
+      "actual_sha256": "4ff7d0ef930fe67410c2d55ba18f372b55ecfb397fa603eb3ec52a9cdd7a77db",
+      "size_match": true,
+      "sha_match": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verification_report.md",
+      "expected_size_bytes": 11207,
+      "actual_size_bytes": 11207,
+      "expected_sha256": "d10b95116c3cfc490f86858cb7cd9a592af46427169cffa1645c2b920f31de16",
+      "actual_sha256": "d10b95116c3cfc490f86858cb7cd9a592af46427169cffa1645c2b920f31de16",
+      "size_match": true,
+      "sha_match": true
+    }
+  ],
+  "rfc8259_verification": [
+    {
+      "key": "manifest",
+      "relpath": "synthesis/LEGACY_ALL3_CODEX_SUBMISSION_MANIFEST.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    },
+    {
+      "key": "d1",
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_results.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    },
+    {
+      "key": "d2",
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_results.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    },
+    {
+      "key": "d3",
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_results.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    },
+    {
+      "key": "d4_prearm",
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    },
+    {
+      "key": "d4",
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_results.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    },
+    {
+      "key": "d5",
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verification_results.json",
+      "strict_rfc8259_finite": true,
+      "error": ""
+    }
+  ],
+  "ast_audit": [
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_verify.py",
+      "n_dot_get_total": 0,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_gpu_closeout.py",
+      "n_dot_get_total": 6,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [
+        {
+          "line": 1376,
+          "code": "c5 = res[\"crossings\"].get(\"5x\", {})"
+        },
+        {
+          "line": 1549,
+          "code": "qm = r.get(\"q_m\", r.get(\"q_m_Om2_over_n2\"))"
+        },
+        {
+          "line": 1381,
+          "code": "\"t5\": c5.get(\"t_cross\"),"
+        },
+        {
+          "line": 1382,
+          "code": "\"fwhm5_min_dx\": c5.get(\"fwhm_min_dx\"),"
+        },
+        {
+          "line": 1383,
+          "code": "\"eta5_pct\": c5.get(\"eta_cell_pct\"),"
+        },
+        {
+          "line": 1549,
+          "code": "qm = r.get(\"q_m\", r.get(\"q_m_Om2_over_n2\"))"
+        }
+      ],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_upgrade.py",
+      "n_dot_get_total": 1,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [
+        {
+          "line": 1680,
+          "code": "frz_val = frz_map.get(pair[\"ppw\"], None)"
+        }
+      ],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_attack.py",
+      "n_dot_get_total": 0,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verify.py",
+      "n_dot_get_total": 0,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    },
+    {
+      "relpath": "synthesis/build_legacy_all3_dossier.py",
+      "n_dot_get_total": 0,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    },
+    {
+      "relpath": "synthesis/legacy_round7_reviewer/legacy_round7_final_audit.py",
+      "n_dot_get_total": 0,
+      "n_silent_gate_get_fallbacks": 0,
+      "dot_get_details": [],
+      "silent_gate_get_details": [],
+      "n_hardcoded_gate_verdicts": 0,
+      "hardcoded_verdict_details": [],
+      "ast_clean_gate": true
+    }
+  ],
+  "scientific_value_and_priority": [
+    {
+      "manuscript": "Paper A-I (Microlensing Identifiability Theory)",
+      "priority_status": "QUALIFIED_FIRST (Global C^1 3-image Area-Closure mimic, all-branch non-axisymmetric jet invariance, unrestricted hollow-shell fold threshold delta_crit(xi), central-regularity grazing laws)",
+      "journal_caliber": "*MNRAS* / *Physical Review D* (First Submission Priority)",
+      "deletion_test": "Loses constructive proof that unresolved Area Closure cannot certify N_img=1 locally, all-branch non-axisymmetric jet non-identifiability for K>=2 images, exact global shell-edge fold criterion across all delta in (0,2), central-regularity transparent/grazing occultation polarity criteria (R_occ,0, unique rho_flip(Gamma)), and 48,001-node admissible confusion minima."
+    },
+    {
+      "manuscript": "Track B-Main (Local Tidal Stability & 3D Focusing Onset)",
+      "priority_status": "QUALIFIED_FIRST (Ansatz-free local perturbative static tidal coefficient Delta M_c/M_c = 0.02166736 Tr(T^2)/6 with projected Hessian kernel + resolved 160^3 Madelung-HE high-frequency focusing ladder + mass-ratio Hill obstruction)",
+      "journal_caliber": "*Physical Review D* (Second Submission Priority)",
+      "deletion_test": "Loses the verified ansatz-free local perturbative static tidal coefficient, the resolved 160^3 Full-FP64 Madelung-HE standard-ramp high-frequency focusing ladder (FWHM>=6dx) separating Mathieu 25/128 q^2 from nonlinear onset timings, the mass-ratio-explicit Hill obstruction against binary-orbit Kapitza trapping, and quantitative Madelung-vs-truncation GPP Poisson diagnostics."
+    },
+    {
+      "manuscript": "Track B-Wild (1D Magnetized Overdense Plasma Transport & Hysteresis)",
+      "priority_status": "NOT_FIRST for RSIT/multihysteresis (preempted by Cattani 2000, Tushentsov 2000, Kaplan 2010, Siminos 2012); QUALIFIED_FIRST for internally driven, compactly supported perpendicular Voigt O-mode magnetized mobile-density history separation & symplectic mask-free fluid-Maxwell-KG transport",
+      "journal_caliber": "*Physics of Plasmas* / *Physical Review E* (Third Submission Priority; strictly NOT PRL/ApJL)",
+      "deletion_test": "Loses the symplectic Boris-first + convex Rusanov + complete fluid-boundary-flux formulation removing forward-Euler Langmuir blowup, evidence that strong perpendicular Voigt guiding fields preserve ~16-22% transmission and 200-cycle driven history separation against mobile-density backreaction while omega_c=0 collapses >99%, phase-referenced lock-in separation proving broadband incoherent sub-cutoff transport, and unconfounded 0.00%-overlap vacuum inner-wall reflection tests."
+    }
+  ],
+  "surgical_polish_items": [
+    {
+      "track": "Paper A-I",
+      "severity": "Minor LaTeX Polish",
+      "note": "In Theorem 1B(2) Eq. (8), explicitly state that ||nabla nabla varphi||_{L^infty} denotes the supremum of the matrix operator (spectral) norm on R^2 so the global mean-value inequality holds cleanly without requiring convexity of V_j."
+    },
+    {
+      "track": "Track B-Main",
+      "severity": "Minor Editorial Polish",
+      "note": "In round7_bmain_closeout_report.md Sec. 2.4B, 1-decimal display of JSON 2-decimal values (19.05% -> 19.1%, 81.25% -> 81.2%) causes a harmless 0.05 pp double-rounding vs exact 83.33% / 19.05% / -2.38% (static) and 81.25% / 20.83% / -2.08% (AC6) in JSON and dossier; also harmonize [0.2937, 0.2984] vs [0.2938, 0.2984] in JSON correction_note, rename perturbed_reconverged_1e12 key in future archival schemas to reflect achieved res_eig=7.89e-10, and include formal 3D Coulomb-quadrature / Madelung references (Ewald 1921, Hockney & Eastwood 1988, Vico et al. 2016) in the PRD LaTeX draft."
+    },
+    {
+      "track": "Track B-Wild",
+      "severity": "Minor Editorial Polish",
+      "note": "In round6_bwild_report.md Sec. 2.2 (line 143), tighten wording 'reproduces Verifier A1 directly at contrast 14.33' to 'qualitatively reproduces Verifier A1's O(10) r5_euler collapse (14.33 vs A1's 23.27, identical to 11 digits in cycles 0-50 before chaotic divergence)'; add round6_bwild_upgrade.py and round6_bwild_results.json SHA-256 receipts to the report header for parity with L1/L2; and note in prose that the 114x local Px error drop applies to wc=0 E0=3.0 (while wc=0 E0=0.8 drops 44.0x) and the exact unrounded minimum sc_kg_mobile ratio is 384.8981x (rounding to 384.90x)."
+    }
+  ]
+}

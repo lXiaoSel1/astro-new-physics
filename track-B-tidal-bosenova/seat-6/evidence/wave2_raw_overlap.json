@@ -1,0 +1,200 @@
+{
+  "fetched_at_utc": "2026-12-30T06:42:01.105964+00:00",
+  "papers": {
+    "2311.14795": {
+      "v1_utc": "Fri, 24 Nov 2023 19:00:00 UTC",
+      "authors": [
+        "Andrea Caputo",
+        "Samuel J. Witte",
+        "Alexander A. Philippov",
+        "Ted Jacobson"
+      ],
+      "title": "Pulsar Nulling and Vacuum Radio Emission from Axion Clouds",
+      "abstract": "Non-relativistic axions can be efficiently produced in in the polar caps of pulsars, resulting in the formation of a dense cloud of gravitationally bound axions. Here, we investigate the interplay between such an axion cloud and the electrodynamics in the pulsar magnetosphere, focusing specifically on the dynamics in the polar caps, where the impact of the axion cloud is expected to be most pronounced. For sufficiently light axions $m_a \\lesssim 10^{-7}$ eV, we show that the axion cloud can occasionally screen the local electric field responsible for particle acceleration and pair production, inducing a periodic nulling of the pulsar&#39;s intrinsic radio emission. At larger axion masses, the small-scale fluctuations in the axion field tend to suppress the back-reaction of the axion on the electrodynamics; however, we point out that the incoherent oscillations of the axion in short-lived regions of vacuum near the neutron star surface can produce a narrow radio line, which provides a complementary source of radio emission to the plasma-resonant emission processes identified in previous work. While this work focuses on the leading order correction to pair production in the magnetosphere, we speculate that there can exist dramatic deviations in the electrodynamics of these systems when the axion back-reaction becomes non-linear."
+    },
+    "2505.20450": {
+      "v1_utc": "Mon, 26 May 2025 18:43:50 UTC",
+      "authors": [
+        "Sandip Roy",
+        "Anirudh Prabhu",
+        "Christopher Thompson",
+        "Samuel J. Witte",
+        "Carlos Blanco"
+      ],
+      "title": "Searching for Axion Dark Matter Near Relaxing Magnetars",
+      "abstract": "Axion dark matter passing through the magnetospheres of magnetars can undergo hyper-efficient resonant mixing with low-energy photons, leading to the production of narrow spectral lines that could be detectable on Earth. Since this is a resonant process triggered by the spatial variation in the photon dispersion relation, the luminosity and spectral properties of the emission are highly sensitive to the charge and current densities permeating the magnetosphere. To date, a majority of the studies investigating this phenomenon have assumed a perfectly dipolar magnetic field structure with a near-field plasma distribution fixed to the minimal charge-separated force-free configuration. While this {may} be a reasonable treatment for the closed field lines of conventional radio pulsars, the strong magnetic fields around magnetars are believed to host processes that drive strong deviations from this minimal configuration. In this work, we study how realistic magnetar magnetospheres impact the electromagnetic emission produced from axion dark matter. Specifically, we construct charge and current distributions that are consistent with magnetar observations, and use these to recompute the prospective sensitivity of radio and sub-mm telescopes to axion dark matter. We demonstrate that the two leading models yield vastly different predictions for the frequency and amplitude of the spectral line, indicating systematic uncertainties in the plasma structure are significant. Finally, we discuss various observational signatures that can be used to differentiate the local plasma loading mechanism of an individual magnetar, which will be necessary if there is hope of using such objects to search for axions."
+    },
+    "2307.11811": {
+      "v1_utc": "Fri, 21 Jul 2023 18:00:01 UTC",
+      "authors": [
+        "Dion Noordhuis",
+        "Anirudh Prabhu",
+        "Christoph Weniger",
+        "Samuel J. Witte"
+      ],
+      "title": "Axion Clouds around Neutron Stars",
+      "abstract": "Recent work has shown that axions can be efficiently produced via non-stationary pair plasma discharges in the polar cap region of pulsars. Here, we point out that for axion masses $10^{-9} \\, {\\rm eV} \\lesssim m_a \\lesssim 10^{-4} \\, \\rm eV$, a sizable fraction of the sourced axion population will be gravitationally confined to the neutron star. These axions accumulate over astrophysical timescales, thereby forming a dense `axion cloud&#39; around the star. We argue that the existence of such a cloud, with densities reaching and potentially exceeding $\\mathcal{O}(10^{22}) \\, {\\rm GeV \\, cm^{-3}}$, is a generic expectation across a wide range of parameter space. For axion masses $m_a \\gtrsim 10^{-7} \\, \\rm eV$, energy is primarily radiated from the axion cloud via resonant axion-photon mixing, generating a number of distinctive signatures that include: a sharp line in the radio spectrum of each pulsar (located at the axion mass, and with an order percent-level width), and transient events arising from the reconfiguration of charge densities in the magnetosphere. While a deeper understanding of the systematic uncertainties in these systems is required, our current estimates suggest that existing radio telescopes could improve sensitivity to the axion-photon coupling by more than an order of magnitude."
+    },
+    "2609.28704": {
+      "v1_utc": "Wed, 23 Sep 2026 18:39:41 UTC",
+      "authors": [
+        "Elizabeth A. Tolman"
+      ],
+      "title": "Plasma instability splits axion-photon conversion lines",
+      "abstract": "The axion coupling to electromagnetism may leave signatures of uncertain nature in astrophysical spectra; one is thought to be a single line centered at the axion frequency $\\omega = \\sqrt{\\left(m_a c^2/\\hbar\\right)^2 + c^2 k_a^2}$, with $m_a c^2/\\hbar$ the axion Compton frequency and $\\hbar k_a$ its momentum. If a parametric plasma instability is excited, this signature is transformed into a set of lines, which may be proportionally spaced and linearly polarized. A Crab pulsar signal at a frequency near recent cosmological predictions for the axion Compton frequency has some qualitative similarity to this signature, though this similarity is not evidence that the signal is caused by axions."
+    },
+    "2007.03700": {
+      "v1_utc": "Tue, 7 Jul 2020 18:00:03 UTC",
+      "authors": [
+        "Lorenzo Annulli",
+        "Vitor Cardoso",
+        "Rodrigo Vicente"
+      ],
+      "title": "Stirred and shaken: dynamical behavior of boson stars and dark matter cores",
+      "abstract": "Bosonic fields can give rise to self-gravitating structures. These are interesting hypothetical new &#34;dark matter stars&#34; and good descriptions of dark matter haloes if the fields are very light. We study the dynamical response of Newtonian boson stars (NBS) when excited by external matter (stars, planets or black holes) in their vicinities. Our setup can describe the interaction between a massive black hole and the surrounding environment, shortly after the massive body has undergone a &#34;kick&#34;, due to the collapse of baryonic matter at the galactic center, or dark matter depletion as a reaction to an inspiralling binary. We perform the first self-consistent calculation of dynamical friction acting on moving bodies in these backgrounds. Binaries close to coalescence &#34;stir&#34; the NBS core, and backreaction affects gravitational waveforms at leading $-6PN$ order with respect to the dominant quadrupolar term; the coefficient is too small to allow detection by next-generation interferometers. We also show that the gravitational collapse to a supermassive black hole at the center of a NBS is accompanied by only a small change in the surrounding core. The NBS eventually gets accreted, but for astrophysical parameters this occurs only after several Hubble times."
+    },
+    "2601.00044": {
+      "v1_utc": "Wed, 31 Dec 2025 09:19:49 UTC",
+      "authors": [
+        "Tak-Pong Woo"
+      ],
+      "title": "Born in the Dark: The Catastrophic Collapse of Fuzzy Dark Matter Solitons as the Origin of Little Red Dots",
+      "abstract": "JWST surveys have uncovered a population of compact, red sources (&#34;Little Red Dots,&#34; LRDs) at $z \\ge 5$ that exhibit broad Balmer emission yet remain X-ray faint, implying heavy obscuration with $N_H \\ge 10^{24}$ cm$^{-2}$. We propose that LRDs may trace a short-lived, obscured phase associated with rapid baryonic inflow inside the deep solitonic cores of fuzzy dark matter (FDM) halos. Combining the soliton size scaling with (i) the observed compact radii ($r_e \\sim 30-100$ pc) and (ii) the requirement that Compton-thick columns be achievable within a region of order the core radius, we find that particle masses $m$ few $\\times 10^{-22}$ eV are plausible for soliton masses $M_s \\sim 10^8 - 10^9 M_\\odot$; we adopt $m_{22}=2$ as a fiducial choice. A conservative mass-budget estimate for the obscuring column, together with isothermal hydrostatic stratification, indicates that configurations reaching $N_H \\ge 10^{24} - 10^{25}$ cm$^{-2}$ require densities for which radiative losses (cooling and/or diffusion) occur faster than the dynamical time, suggesting that a long-lived static hot atmosphere is unlikely (an &#34;Opacity Crisis&#34;) and that rapid inflow or radiation-pressure-driven evolution is favored. Using $512^3$ pseudo-spectral Schrödinger-Poisson simulations of idealized soliton mergers, we illustrate that compact, high-density soliton cores can form via violent relaxation under representative scalings. We discuss observational implications and tests, and outline the need for future radiation-hydrodynamic modeling to predict demographics and detailed spectra."
+    },
+    "2109.01222": {
+      "v1_utc": "Thu, 2 Sep 2021 21:53:27 UTC",
+      "authors": [
+        "Yang Bai",
+        "Xiaolong Du",
+        "Yuta Hamada"
+      ],
+      "title": "Diluted Axion Star Collisions with Neutron Stars",
+      "abstract": "Diluted axion star, a self-gravitating object with the quantum pressure balancing gravity, has been predicted in many models with a QCD axion or axion-like particle. It can be formed in the early universe and composes a sizable fraction of dark matter. One could detect the transient radio signals when it passes by a magnetar with the axion particle converted into photon in the magnetic field. Using both numerical and semi-analytic approaches, we simulate the axion star&#39;s dynamic evolution and estimate the fraction of axion particles that can have a resonance conversion during such a collision event. We have found that both self-gravity and quantum pressure are not important after the diluted axion star enters the Roche radius. A free-fall approximate can capture individual particle trajectories very well. With some optimistic cosmological and astrophysical assumptions, the QCD axion parameter space can be probed from detecting such a collision event by radio telescopes."
+    },
+    "2302.11645": {
+      "v1_utc": "Wed, 22 Feb 2023 20:44:23 UTC",
+      "authors": [
+        "Anirudh Prabhu"
+      ],
+      "title": "Axion-mediated Transport of Fast Radio Bursts Originating in Inner Magnetospheres of Magnetars",
+      "abstract": "Among magnetar models of Fast Radio Bursts (FRBs), there is ongoing debate about whether the site of coherent radio emission lies within or beyond the light cylinder. We propose a mechanism by which FRBs produced near the magnetar surface are transported out of the magnetosphere by axions, which couple to photons. If the emission site hosts strong accelerating electric fields, a considerable fraction of the FRB energy budget is converted to an axion burst. Once produced, the axion burst free-streams out of the magnetosphere due to the rapidly-decreasing magnetic field. The burst may escape through either the open or closed magnetosphere, while retaining the temporal signature of the original FRB. In the wind region, axions resonantly excite ordinary (O) modes that escape as the plasma density decreases. The radio efficiency of this mechanism satisfies energetics constraints from FRB 121102 for axion-photon coupling strengths that have not been excluded by other astrophysical probes."
+    }
+  },
+  "html_checks": {
+    "2311.14795": {
+      "len": 96519,
+      "counts": {
+        "nonlinear": 0,
+        "relativistic": 8,
+        "transparency": 0,
+        "harmonic": 0,
+        "bifurcation": 0,
+        "charge starvation": 0,
+        "screening": 11,
+        "bosenova": 0,
+        "FRB": 0
+      },
+      "snippets": {
+        "nonlinear": [],
+        "relativistic": [
+          ", USA Ted Jacobson Affiliation: Department of Physics, University of Maryland, College Park, MD 20742, USA Abstract Non-relativistic axions can be efficiently produced in in the polar caps of pulsars, resulting in the formation of a dense cloud of gravitationally bound axions. Here, we investigate the interplay",
+          " a ≲ 10 − 4 10^{-10}\\lesssim m_{a}\\lesssim 10^{-4} eV, a sizable fraction of the produced axions will be, at most, semi-relativistic, and will remain gravitationally bound to the star itself. Furthermore, since axions interact feebly with the ambient matter they naturally accumulate on long, astrophysical, time"
+        ],
+        "transparency": [],
+        "harmonic": [],
+        "bifurcation": [],
+        "charge starvation": [],
+        "screening": [
+          "ork are twofold. First, we demonstrate that for sufficiently small axion masses, the axion field will induce a periodic screening of the electric field, suppressing particle acceleration and pair production, and leading to a quasi-periodic cancellation of radio pulses. For heavier axions, the small-scale flu",
+          "The ratio α ≡ j m / ρ GJ \\alpha\\equiv j_{m}/\\rho_{{}_{\\rm GJ}} is called the discharge parameter , since it governs the screening of the electric field. We show in Fig. 2 the evolution of the electron Lorentz factor without axions (black) for α = 0.9 \\alpha=0.9 (top panel) and α = 1.1 \\alpha=1.1 (bottom pane"
+        ],
+        "bosenova": [],
+        "FRB": []
+      }
+    },
+    "2609.28704": {
+      "len": 75941,
+      "counts": {
+        "harmonic": 1,
+        "odd": 0,
+        "parametric": 25,
+        "transparency": 0,
+        "magnetar": 0,
+        "pulsar": 31,
+        "nonlinear": 13,
+        "relativistic": 5
+      },
+      "snippets": {
+        "harmonic": [
+          ". Rasmussen, M. Stejner, M. Hoelzl, T. Jensen, A. U. Team, et al. (2020) Parametric decay instabilities near the second-harmonic upper hybrid resonance in fusion plasmas . Nuclear Fusion 60 ( 10 ), pp. 106008 . Cited by: §V , §VII . [30] S.K. Hansen (2019) Parametric decay instabilities in the electron cycl"
+        ],
+        "odd": [],
+        "parametric": [
+          "ght) normal modes of the axion-plasma system and conversion IV 𝒪 ⁡ ( δ 2 ) \\mathcal{O}\\left(\\delta^{2}\\right) nonlinear parametric instability V Spectral coupling signature produced by propagation of axions across conversion surface VI Qualitative application to pulsar signal VII Conclusion Acknowledgements A",
+          "litative application to pulsar signal VII Conclusion Acknowledgements A Derivation of wave equation for setup in text B Parametric instability C Calculation of conversion D Typical sizes of parameters in text and calculation of instability parameter References License: arXiv.org perpetual non-exclusive licens"
+        ],
+        "transparency": [],
+        "magnetar": [],
+        "pulsar": [
+          "V Spectral coupling signature produced by propagation of axions across conversion surface VI Qualitative application to pulsar signal VII Conclusion Acknowledgements A Derivation of wave equation for setup in text B Parametric instability C Calculation of conversion D Typical sizes of parameters in text a",
+          "d, this signature is transformed into a set of lines, which may be proportionally spaced and linearly polarized. A Crab pulsar signal at a frequency near recent cosmological predictions for the axion Compton frequency has some qualitative similarity to this signature, though this similarity is not evidenc"
+        ],
+        "nonlinear": [
+          "(\\delta\\right) normal modes of the axion-plasma system and conversion IV 𝒪 ⁡ ( δ 2 ) \\mathcal{O}\\left(\\delta^{2}\\right) nonlinear parametric instability V Spectral coupling signature produced by propagation of axions across conversion surface VI Qualitative application to pulsar signal VII Conclusion Acknowl",
+          " convert into a plasma normal mode similar to the ordinary mode. This is the line thought to be the coupling signature. Nonlinearities create a stimulated-Brillouin-scattering-like parametric instability that could scatter this radiation into other frequencies, causing the axion coupling signature to become "
+        ],
+        "relativistic": [
+          " requires computation; to isolate essential physics I study a simplified plasma. This is a quasineutral set of three nonrelativistic, isothermal fluid species s s : a light, negatively charged electron fluid s = − s=- , a light, positively charged positron fluid s = + s=+ , and a small admixture of a heavy, sin",
+          "ble the spectral pattern described above. This investigation is qualitative only. Astrophysical systems have geometric, relativistic, and streaming effects not considered in this paper; in addition, I cannot distinguish axion-induced emission from standard plasma astrophysics. A natural place to look for qualit"
+        ]
+      }
+    },
+    "2612.02768": {
+      "len": 60650,
+      "counts": {
+        "critical mass": 4,
+        "collapse": 12,
+        "tidal": 0,
+        "disk": 1,
+        "time-dependent": 3,
+        "Chavanis": 7,
+        "Korshynska": 3,
+        "Davies": 1,
+        "Bar": 69
+      },
+      "snippets": {
+        "critical mass": [
+          "0 , 9 , 12 ] , as in laboratory condensates with attractive interactions [ 49 , 20 ] . In simulations, cores above this critical mass form dense or collapsed objects [ 35 , 40 ] . As the core approaches the collapse limit, the restoring force against radial compression weakens and the breathing frequency falls [",
+          "e agreement with numerical results (see red dots in Fig. 1 (d)). Even for the case of an absent baryonic component, the critical mass prediction of the hydrogen-like ansatz provides a better estimate of the critical parameter, although the Gaussian ansatz is more energetically favorable. We note that such behavi"
+        ],
+        "collapse": [
+          " limit, and compare the spectra with variational estimates. The breathing-mode frequency vanishes at the baryon-shifted collapse threshold. Baryons lift the zero-frequency dipole mode of an isolated core; for a point-like mass, its frequency is set by the baryonic mass and the central density of the core. I",
+          "ory condensates with attractive interactions [ 49 , 20 ] . In simulations, cores above this critical mass form dense or collapsed objects [ 35 , 40 ] . As the core approaches the collapse limit, the restoring force against radial compression weakens and the breathing frequency falls [ 12 , 49 ] . The spectr"
+        ],
+        "tidal": [],
+        "disk": [
+          "103524 . Cited by: §A.0.4 , §I , §II , §III . [4] N. Bar, K. Blum, J. Eby, and R. Sato (2019) Ultralight dark matter in disk galaxies . Physical Review D 99 ( 10 ), pp. 103020 . External Links: Document , 1903.03402 Cited by: §I . [5] B. Baumgartner, H. Grosse, and A. Martin (1985) Order of levels in po"
+        ],
+        "time-dependent": [
+          " and practically solving the local Schrödinger equation precisely; using the WKB approach; or straightforwardly solving time-dependent GPP simulations with seeded perturbations. A proper linearization to determine the excitation spectrum was applied in the works [ 8 ] and [ 45 ] for fuzzy dark matter solitons and",
+          " cos ⁡ ( θ ) ) \\displaystyle\\phi=\\beta r^{2}+\\alpha r^{l}P_{l}(\\cos(\\theta)) Here R R , α \\alpha , γ \\gamma β \\beta are time-dependent parameters; after integration one would obtain the following Lagrangian: L = 3 / 2 ​ β ˙ + 3 ​ β 2 ​ R 2 + α ˙ ​ γ ​ R 2 ​ l ​ Γ ⁡ ( l + 0.5 ) Γ ⁡ ( 0.5 ) \\displaystyle L=3/2\\dot{"
+        ],
+        "Chavanis": [
+          "al modes . Journal of High Energy Physics 2023 ( 8 ), pp. 45 . Cited by: §A.0.2 , §I , §II , §IV.1 , §IV , §IV . [9] P. Chavanis and L. Delfini (2011) Mass-radius relation of newtonian self-gravitating bose-einstein condensates with short-range interactions: II. numerical results . Phys. Rev. D 84 , pp. 043",
+          "numerical results . Phys. Rev. D 84 , pp. 043532 . External Links: Document , 1103.2054 Cited by: §A.0.4 , §I . [10] P. Chavanis (2011) Mass-radius relation of newtonian self-gravitating bose-einstein condensates with short-range interactions: I. analytical results . Phys. Rev. D 84 , pp. 043531 . External "
+        ],
+        "Korshynska": [
+          "Department of Physics, Taras Shevchenko National University of Kyiv, 64/13, Volodymyrska Street, Kyiv 01601, Ukraine K. Korshynska Affiliation: Fundamentale Physik für Metrologie FPM, Physikalisch-Technische Bundesanstalt PTB, Bundesallee 100, 38116 Braunschweig, Germany Affiliation: Institut für Mathematisch",
+          "tter solitons . Physical Review D 109 ( 10 ), pp. 103518 . External Links: Document , 2312.14917 Cited by: §I . [31] K. Korshynska, E. Gorbar, Y. Bidasyuk, A. Yakimenko, and Y. Revaz (2026) Velocity dispersion profiles of dwarf spheroidal galaxies with self-interacting ultralight dark matter . Physical Review"
+        ],
+        "Davies": [
+          "danus II of fuzzy dark matter . Physical Review D 103 , pp. 103019 . External Links: Document Cited by: §I . [17] E. Y. Davies and P. Mocz (2020) Fuzzy dark matter soliton cores around supermassive black holes . Monthly Notices of the Royal Astronomical Society 492 ( 4 ), pp. 5721–5729 . External Links: D"
+        ],
+        "Bar": [
+          " Collective excitations of ultralight dark matter cores with attractive self-interaction in a baryonic environment Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML?",
+          "nload PDF Contents Reading mode Colour theme Abstract I Introduction II Model III Stationary solitonic core in external baryonic potential IV Excitation spectrum IV.1 Dipole mode and mobile baryons V Conclusions A Variational approach A.0.1 Monopole mode A.0.2 Dipole mode A.0.3 Surface excitation A.0.4"
+        ]
+      }
+    }
+  }
+}

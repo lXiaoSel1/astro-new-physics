@@ -1,0 +1,385 @@
+{
+  "schema": "N1_WAVE5_CODEX_R4_SUBMISSION_MANIFEST_V1",
+  "utc_timestamp": "2026-12-31T06:45:06Z",
+  "overall_readiness_gate": "PASS",
+  "n_raw_invariant_failures": 0,
+  "n_negative_controls_total": 12,
+  "n_negative_controls_passed": 12,
+  "all_negative_controls_rejected_and_changed_md": true,
+  "n_rendered_cells_verified": 20,
+  "builder_receipt": {
+    "path": "nobel-N1-cosmic-birefringence/synthesis/build_wave5_dossier.py",
+    "bytes": 62180,
+    "sha256": "b393ec2b01bb78e99eb0dbab940c3a425c9a64215617bc8698087fbb27b15cfc"
+  },
+  "dossier_receipt": {
+    "path": "nobel-N1-cosmic-birefringence/synthesis/N1_WAVE5_CODEX_SUBMISSION_DOSSIER.md",
+    "bytes": 11131,
+    "sha256": "00ca8c111d9288800447623280d4b95e2223ed2783d703b85b841af75d7967c6"
+  },
+  "codex_r3_baseline_receipt": {
+    "path": "synthesis/codex_audit_N1_round3_gpt63_astra_max_20261230.md",
+    "actual_bytes": 34681,
+    "actual_sha256": "770690e2ac2a85de524cb0bd7b8faee791216a592640656bd41ff4e850dc8425"
+  },
+  "pinned_16_authoritative_inputs": {
+    "data/manifest.json": {
+      "exists": true,
+      "expected_bytes": 285878,
+      "actual_bytes": 285878,
+      "expected_sha256": "831c569599f09e526af5a71dedf1f94d6213841c5937939a7a76d3b32c15ac05",
+      "actual_sha256": "831c569599f09e526af5a71dedf1f94d6213841c5937939a7a76d3b32c15ac05",
+      "exact_match": true
+    },
+    "seat-2/wave5_closeout.py": {
+      "exists": true,
+      "expected_bytes": 137901,
+      "actual_bytes": 137901,
+      "expected_sha256": "28b935b5de7fb1af09d6f86cc1152db9bf82e1133e3bca939d3988786650e49f",
+      "actual_sha256": "28b935b5de7fb1af09d6f86cc1152db9bf82e1133e3bca939d3988786650e49f",
+      "exact_match": true
+    },
+    "seat-2/wave5_closeout_results.json": {
+      "exists": true,
+      "expected_bytes": 144539,
+      "actual_bytes": 144539,
+      "expected_sha256": "0ea6930afc75fa19e41a58f8370fc96590de9e082c4b27a78b4af23615c4e778",
+      "actual_sha256": "0ea6930afc75fa19e41a58f8370fc96590de9e082c4b27a78b4af23615c4e778",
+      "exact_match": true
+    },
+    "seat-2/wave5_closeout_report.md": {
+      "exists": true,
+      "expected_bytes": 29100,
+      "actual_bytes": 29100,
+      "expected_sha256": "d0223262a6b72ddab5b583dcf4081076101dde8c79b742e794075266910b1415",
+      "actual_sha256": "d0223262a6b72ddab5b583dcf4081076101dde8c79b742e794075266910b1415",
+      "exact_match": true
+    },
+    "seat-3/wave5_closeout.py": {
+      "exists": true,
+      "expected_bytes": 164710,
+      "actual_bytes": 164710,
+      "expected_sha256": "6d1f8b01e50a50519165d72735f4b9fba48360423b5e6a7398db7cbcdb6a6b8f",
+      "actual_sha256": "6d1f8b01e50a50519165d72735f4b9fba48360423b5e6a7398db7cbcdb6a6b8f",
+      "exact_match": true
+    },
+    "seat-3/wave5_closeout.json": {
+      "exists": true,
+      "expected_bytes": 169268,
+      "actual_bytes": 169268,
+      "expected_sha256": "1aaa8827bfa126795be4b15963911b37582f46717fe4a2a5be60ac4939cdf67b",
+      "actual_sha256": "1aaa8827bfa126795be4b15963911b37582f46717fe4a2a5be60ac4939cdf67b",
+      "exact_match": true
+    },
+    "seat-3/wave5_closeout_report.md": {
+      "exists": true,
+      "expected_bytes": 30703,
+      "actual_bytes": 30703,
+      "expected_sha256": "bf161c29c6e1183a96415a94759e09fdc7872fae7e031bd2db36e768d6872a9a",
+      "actual_sha256": "bf161c29c6e1183a96415a94759e09fdc7872fae7e031bd2db36e768d6872a9a",
+      "exact_match": true
+    },
+    "seat-4/wave5_redteam_closeout.py": {
+      "exists": true,
+      "expected_bytes": 90763,
+      "actual_bytes": 90763,
+      "expected_sha256": "6f96e000e662433e9f772b2332194b0d1e2231b5eeaaa907c9a3ffd5498d82a4",
+      "actual_sha256": "6f96e000e662433e9f772b2332194b0d1e2231b5eeaaa907c9a3ffd5498d82a4",
+      "exact_match": true
+    },
+    "seat-4/wave5_redteam_closeout.json": {
+      "exists": true,
+      "expected_bytes": 41678,
+      "actual_bytes": 41678,
+      "expected_sha256": "d7668ebfef7ca7a80f1002eac02239ae1f313fc5c7578c7c1a9ff66ca28284f2",
+      "actual_sha256": "d7668ebfef7ca7a80f1002eac02239ae1f313fc5c7578c7c1a9ff66ca28284f2",
+      "exact_match": true
+    },
+    "seat-4/wave5_redteam_closeout.md": {
+      "exists": true,
+      "expected_bytes": 17185,
+      "actual_bytes": 17185,
+      "expected_sha256": "bb802fe68540151e6cf2b85009ecb60f0d72a8e175b22620db54bfdbc0d22bfb",
+      "actual_sha256": "bb802fe68540151e6cf2b85009ecb60f0d72a8e175b22620db54bfdbc0d22bfb",
+      "exact_match": true
+    },
+    "seat-5/wave5_verify.py": {
+      "exists": true,
+      "expected_bytes": 212623,
+      "actual_bytes": 212623,
+      "expected_sha256": "6ebb2a5351f587b3dc6925ed57c9c92305cbd52c40ab1aa89b64e2dc3852be7f",
+      "actual_sha256": "6ebb2a5351f587b3dc6925ed57c9c92305cbd52c40ab1aa89b64e2dc3852be7f",
+      "exact_match": true
+    },
+    "seat-5/wave5_verification_results.json": {
+      "exists": true,
+      "expected_bytes": 49203,
+      "actual_bytes": 49203,
+      "expected_sha256": "253f2f0e5dcb6bf041af95afb20049f253de31a86f4eea4e4fafccd1ac8dda74",
+      "actual_sha256": "253f2f0e5dcb6bf041af95afb20049f253de31a86f4eea4e4fafccd1ac8dda74",
+      "exact_match": true
+    },
+    "seat-5/wave5_verification_report.md": {
+      "exists": true,
+      "expected_bytes": 15661,
+      "actual_bytes": 15661,
+      "expected_sha256": "89eca0ed2dc71937d7c3bc1abfb320e12de9eb4d947fe3d5a85d7d4a2e03dbe7",
+      "actual_sha256": "89eca0ed2dc71937d7c3bc1abfb320e12de9eb4d947fe3d5a85d7d4a2e03dbe7",
+      "exact_match": true
+    },
+    "seat-6/spotcheck_wave5.py": {
+      "exists": true,
+      "expected_bytes": 147513,
+      "actual_bytes": 147513,
+      "expected_sha256": "52553a80296082de3dce58deaf5cb73e3b77f00cf9e16a107e3bbc73b5d77ad2",
+      "actual_sha256": "52553a80296082de3dce58deaf5cb73e3b77f00cf9e16a107e3bbc73b5d77ad2",
+      "exact_match": true
+    },
+    "seat-6/spotcheck_wave5.json": {
+      "exists": true,
+      "expected_bytes": 58477,
+      "actual_bytes": 58477,
+      "expected_sha256": "6aa8583f12342b713e5c6ffe2f3ff72ebcdf2e97bdbb9787b19a66accb96ba6a",
+      "actual_sha256": "6aa8583f12342b713e5c6ffe2f3ff72ebcdf2e97bdbb9787b19a66accb96ba6a",
+      "exact_match": true
+    },
+    "seat-6/wave5_final_gate_audit.md": {
+      "exists": true,
+      "expected_bytes": 51151,
+      "actual_bytes": 51151,
+      "expected_sha256": "34e4308e122d6e204b14f74ed963d210b655bf4c05dea80a36df4ec1ab3f46a1",
+      "actual_sha256": "34e4308e122d6e204b14f74ed963d210b655bf4c05dea80a36df4ec1ab3f46a1",
+      "exact_match": true
+    }
+  },
+  "recomputed_metrics": {
+    "psd_n_skies": 6,
+    "psd_non_psd_total": 0,
+    "psd_worst_min_eig_12x12": -1.0386919606642799e-13,
+    "psd_h3_min_eig_6x6": 8.589792945138296e-06,
+    "noiseless_n_total": 18,
+    "noiseless_n_passed": 18,
+    "noiseless_max_recomp_err_deg": 2.8900437598622375e-11,
+    "noiseless_h3_5deg_max_err_deg": 2.8900437598622375e-11,
+    "noiseless_max_alpha_err_deg": 2.9087510178271714e-11,
+    "noiseless_branch_flips": 0,
+    "h3_5deg_w4_zero_err_deg": 0.00530496230091515,
+    "h3_5deg_w4_psd_err_deg": 0.00017304880163759861,
+    "hillipop_policy_id": "UNIFIED_ZERO_INIT_LM60_PRECOND_LBFGSB_ACTIVESET_NEWTON_KKT1E-8",
+    "ast_has_multistart": false,
+    "mc_total_fits": 13000,
+    "mc_total_nonconv": 0,
+    "cp_intervals_checked": 246,
+    "cp_max_abs_diff": 0.0,
+    "fixed_cal_H2_b0_cov95": 0.162,
+    "fixed_cal_H2_b028_cov95": 0.14,
+    "fixed_cal_H2_rand_est_b0_cov95": 0.962,
+    "fixed_cal_H2_rand_est_b028_cov95": 0.96,
+    "fixed_cal_H2_b0_bias_deg": 0.26202651298084256,
+    "rand_cal_H2_b0_cov95": 0.948,
+    "rand_cal_H2_b028_cov95": 0.934,
+    "rand_cal_H2_fixed_est_b0_cov95": 0.572,
+    "rand_cal_H2_fixed_est_b028_cov95": 0.566,
+    "pf_H3_b0_nonconv": 0,
+    "pf_H3_b028_nonconv": 0,
+    "pf_H3_b0_pd_elig": 467,
+    "pf_H3_b028_pd_elig": 464,
+    "act_selfref_n_blocks": 30,
+    "act_selfref_block_dim": 55,
+    "act_selfref_max_omitted_corr": 0.047196231341764636,
+    "thm32_4ch_max_chi2": 9.244463733058733e-33,
+    "thm32_4ch_beta_dd_rad_inv": -1.4558809370648094,
+    "thm32_3bin_det": -4.0,
+    "thm32_3bin_rank": 6,
+    "thm32_partB2_ranks": {
+      "H1": [
+        7,
+        7
+      ],
+      "H2": [
+        8,
+        8
+      ],
+      "H3": [
+        11,
+        11
+      ]
+    },
+    "thm1_var_factor": 0.5,
+    "thm1_low_band_rms_deg": 0.00029367368901547797,
+    "thm1_necessity_ce_err": 3.3335590258932494e-16,
+    "eskilt_S5_gamma_deg": 0.29043365642892005,
+    "eskilt_S5_sigma_deg": 0.07136631402108046,
+    "eskilt_S5_z": 4.069618284378967,
+    "act_32test_p_global": 0.9960019990004998,
+    "act_peak_summary": {
+      "dr6_pa4_f220": "even=[4, 6, 8, 10]/odd=[5, 7, 9]",
+      "dr6_pa5_f090": "even=[4, 6, 8, 10]/odd=[5, 7, 9]",
+      "dr6_pa5_f150": "even=[4, 6, 8, 10]/odd=[3, 5, 7, 9]",
+      "dr6_pa6_f090": "even=[4, 6, 8, 10]/odd=[5, 7, 9]",
+      "dr6_pa6_f150": "even=[4, 6, 8, 10]/odd=[3, 5, 7, 9]"
+    },
+    "h100ab_1deg_even_deg": 0.7141922245942512,
+    "h100ab_1deg_odd_deg": 0.6586363932336765,
+    "h100ab_1deg_contrast_deg": 0.05555583136057474,
+    "h100ab_3param_contrast_deg": 3.3306690738754696e-16,
+    "percival_N_s": 400,
+    "percival_n_b": 29,
+    "percival_n_p": 1,
+    "percival_m1_den": 1.005449591280654,
+    "percival_m1_full": 1.0702556214751335,
+    "percival_exact_deg": 1.979274874709062,
+    "percival_retired_omitted_deg": 1.9846606666370672,
+    "lollipop_wishart_T": 2.8470577348989616,
+    "lollipop_wishart_df": 101,
+    "lollipop_wishart_p": 0.005345621523361102,
+    "ce1b_partA_snr": 0.1787938441358321,
+    "ce1b_partB_g81": 1.3086630486846615,
+    "ce1b_partB_psi_TB_deg": -0.43396030393608676,
+    "ce1b_partB_E_over_B": 1.9992883181459575,
+    "ce1b_partB_decorr_pp": 0.0011968530462480587,
+    "ce1b_cross_seat_diff": 4.440892098500626e-14,
+    "act_raw_bic_crossing": 0.15259281721328624,
+    "act_cal_bic_crossing": 0.13873992949904299,
+    "act_retired_w3_bic": 0.15259818386145493,
+    "act_bic_cross_seat_diff": 1.4988010832439613e-15,
+    "s4_nc_passed": 6,
+    "s4_nc_total": 6,
+    "s5_gates_passed": 10,
+    "s5_gates_total": 10,
+    "s5_live_cells": 990,
+    "s5_live_mismatches": 0,
+    "s5_live_physics_failures": 0,
+    "s5_live_schema_errors": 0,
+    "s5_nc_rejected": 8,
+    "s5_nc_total": 8,
+    "manifest_files_total": 584,
+    "manifest_files_matched": 584,
+    "manifest_total_gib": 1.2625254560261965,
+    "raw_fits_ingested": 36,
+    "raw_fits_max_frob_err": 1.0128869886646493e-15,
+    "s6_pinned_matched": 13,
+    "s6_pinned_total": 13,
+    "s6_frozen_matched": 12,
+    "s6_frozen_total": 12,
+    "s6_nc_rejected": 6,
+    "s6_nc_total": 6,
+    "s6_hype_hits": 0,
+    "s6_citation_errors": 0,
+    "track1_classification": "KILL / NO-GO (FORMALLY RETIRED)",
+    "track1_score": 50,
+    "track2_pre_dossier_unblinded_score": 81,
+    "track2_manuscript_title": "Identifiability and Covariance Sensitivity of Isotropic Polarization Rotation in Public ACT and Planck Spectra",
+    "manifest_has_per_file_utc": false
+  },
+  "negative_controls_12case": [
+    {
+      "id": "NC01_ACT_400_nonconv_476_covered",
+      "description": "Codex R3 §4.8.C: 400 non-converged with 476 covered in ACT MC",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 4,
+      "first_failure": "ACT_MC_EVENTS[act_eb_795_murphy/murphy_rho_cross_0.0/beta_0.00deg]: n_mc=500, nonconv=400, bnd=0, int=100",
+      "passed": true
+    },
+    {
+      "id": "NC02_H3_40deg_stale_err",
+      "description": "Codex R3 §4.8.D: H3 5 deg beta_rec=40 deg with stale abs_err_deg",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "NOISELESS_FAIL[HiLLiPoP/H3/beta_5.0deg_physical_PSD_dust_EB]: b_rec=40.0, b_inj=5.0, recomp=3.500e+01, stored=2.890e-11, kkt=1.781e-13, conv=True, flip=False",
+      "passed": true
+    },
+    {
+      "id": "NC03_k95_lt_k68",
+      "description": "Monotonicity violation k_cov95 < k_cov68 in prior_H2_wellspec",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 3,
+      "first_failure": "MC_COUNT_INVARIANT[HiLLiPoP/prior_H2_wellspec/beta_0.00deg/godambe_rand_uncond_strict_500]: k68=342, k95=337, n_valid=500, n_denom=500",
+      "passed": true
+    },
+    {
+      "id": "NC04_CP_interval_drift",
+      "description": "Perturb single Clopper-Pearson lower bound by +0.01",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "CP_DRIFT[HiLLiPoP/prior_H1_wellspec/beta_0.28deg/naive_Fobs_uncond_500:95]: err=1.000e-02",
+      "passed": true
+    },
+    {
+      "id": "NC05_PSD_non_psd_bin",
+      "description": "Inject 1 non-PSD bin in H3 beta=0.28 deg sky",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "PSD_NON_PSD[H3/beta_0.28deg]: 6x6=1, 12x12=0",
+      "passed": true
+    },
+    {
+      "id": "NC06_Percival_omitted_denom",
+      "description": "Regress S5 Percival sigma to retired 1.984661 deg",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 2,
+      "first_failure": "PERCIVAL_EQ8_18_DRIFT: recomp=1.979274874709, stored=1.984660666637",
+      "passed": true
+    },
+    {
+      "id": "NC07_CE1B_psi_TB_drift",
+      "description": "Perturb S4 CE-1B Part B psi_TB_353_deg by +0.02 deg",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "CE1B_CROSS_SEAT_DIFF_GT_1E12: 2.000e-02",
+      "passed": true
+    },
+    {
+      "id": "NC08_ACT_raw_BIC_w3_bug",
+      "description": "Regress S4 raw ACT BIC crossing to retired Wave-3 0.152598",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "ACT_BIC_HARMONIZATION_FAIL: s4_raw=0.15259818386145493, s5_raw=0.15259281721328694, diff=5.367e-06",
+      "passed": true
+    },
+    {
+      "id": "NC09_Thm1_2x_variance_bug",
+      "description": "Regress S3 dust_band_30_150 variance factor to 1.0 / RMS 0.0004155 deg",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 2,
+      "first_failure": "THM1_BAND_VAR[dust_band_30_150]: fac=1.0, ratio=1.0122847701067745",
+      "passed": true
+    },
+    {
+      "id": "NC10_ACT_forbidden_Planck_peaks",
+      "description": "Inject forbidden Planck {2,4} peak indices into ACT dr6_pa6_f150",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "ACT_PEAK_LABEL_ERROR[dr6_pa6_f150]: even=[2, 4], odd=[3, 5, 7, 9]",
+      "passed": true
+    },
+    {
+      "id": "NC11_Seat5_live_mismatch_stale_pass",
+      "description": "Inject 1 Seat-5 transcription mismatch while leaving verdict=PASS",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 1,
+      "first_failure": "SEAT5_LIVE_AUDIT_FAIL: cells=990, mm=1, pf=0, se=0, verdict=PASS",
+      "passed": true
+    },
+    {
+      "id": "NC12_Murphy_2408_citation_corrupt",
+      "description": "Replace Murphy 2403.00763 with 2408.06214 in rendered dossier text",
+      "rejected": true,
+      "md_changed": true,
+      "n_failures_triggered": 2,
+      "first_failure": "BANNED_TEXT_HIT[Murphy[^\\n]{0,40}2408\\.06214]: 'Murphy et al. (2024, `arXiv:2408.06214'",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0.0",
+  "topic": "N2: Black Hole Superradiance Gravitational Atoms & Gravitational Auger Effect (arXiv:2611.18833)",
+  "generated_utc": "2026-12-30T22:05:36Z",
+  "disk_cap_gb": 1.5,
+  "total_files": 19,
+  "total_bytes": 1157509,
+  "total_mb": 1.103887,
+  "files": [
+    {
+      "relpath": "binaries/gaia_dr4_and_xrb_binaries.csv",
+      "bytes": 8102,
+      "mb": 0.007727,
+      "sha256": "a4b34eb647cb9956fc59ca513e80a3e5a4a2447f57bf67b2fe9f1694b9667f35",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "arXiv:2612.04279 (Table 1); 2209.06833; 2302.07880; 2404.10486; 2102.09091; 0810.3447; 1409.2453",
+      "url": "https://arxiv.org/e-print/2612.04279",
+      "description": "All 26 Gaia DR4 solid dormant BH binaries (Gaia BH1-BH26) + 5 classic spinning X-ray BH binaries (31 total)."
+    },
+    {
+      "relpath": "binaries/gaia_dr4_and_xrb_binaries.json",
+      "bytes": 22631,
+      "mb": 0.021583,
+      "sha256": "84660d863203a119dd4f3cdcd0ae68b0474d32bac1e927849d8981d2d4c1b4ea",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "same_as_csv",
+      "url": "https://arxiv.org/e-print/2612.04279",
+      "description": "JSON twin of gaia_dr4_and_xrb_binaries.csv."
+    },
+    {
+      "relpath": "eht/eht_m87_sgra_bounds.csv",
+      "bytes": 2435,
+      "mb": 0.002322,
+      "sha256": "ca77b7748daffe2e7af5d73f144c6087003010fe9ebd2d9b800a5288e5a266fe",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "arXiv:1906.11243; 1904.09242; 2310.09015; 2112.07478; 2311.08680; 2311.09478; 2008.11734",
+      "url": "local://seat-1/build_curated_catalogs.py",
+      "description": "Primary-source-verified EHT + GRAVITY + VLBI + S-star mass/spin constraints for M87* and Sgr A* (4 entries documenting systematic tensions)."
+    },
+    {
+      "relpath": "eht/eht_m87_sgra_bounds.json",
+      "bytes": 3886,
+      "mb": 0.003706,
+      "sha256": "6c1eb9c805c2f90bcf16ec0328ad3e5b7b7ef4bb502248269410027f213907f5",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "same_as_csv",
+      "url": "local://seat-1/build_curated_catalogs.py",
+      "description": "JSON twin of eht_m87_sgra_bounds.csv."
+    },
+    {
+      "relpath": "lvk/gwosc_gwtc-1-confident.csv",
+      "bytes": 3849,
+      "mb": 0.003671,
+      "sha256": "53d3cd90c2d3299d071739de71fef12dd43e8e015ee865422bad7ee46cb4461d",
+      "source_type": "raw_gwosc_official",
+      "doi_or_arxiv": "arXiv:1811.12907",
+      "url": "https://gwosc.org/eventapi/csv/GWTC-1-confident/",
+      "description": "GWOSC official CSV for GWTC-1-confident (O1/O2, 11 events)."
+    },
+    {
+      "relpath": "lvk/gwosc_gwtc-2p1-confident.csv",
+      "bytes": 17236,
+      "mb": 0.016438,
+      "sha256": "585707e2fef7f1673766ec678f5744ede2a637b536e914d4cd6f6601da488ffc",
+      "source_type": "raw_gwosc_official",
+      "doi_or_arxiv": "arXiv:2108.01045",
+      "url": "https://gwosc.org/eventapi/csv/GWTC-2.1-confident/",
+      "description": "GWOSC official CSV for GWTC-2.1-confident (O1/O2/O3a, 54 events)."
+    },
+    {
+      "relpath": "lvk/gwosc_gwtc-3-confident.csv",
+      "bytes": 11359,
+      "mb": 0.010833,
+      "sha256": "6e154917fa65b4f0c41e5bc57123aa1e8fa09a3ff027bd7f0c00a7ca82f7766b",
+      "source_type": "raw_gwosc_official",
+      "doi_or_arxiv": "arXiv:2111.03606",
+      "url": "https://gwosc.org/eventapi/csv/GWTC-3-confident/",
+      "description": "GWOSC official CSV for GWTC-3-confident (O3b, 35 events)."
+    },
+    {
+      "relpath": "lvk/gwosc_o4_discovery_papers.csv",
+      "bytes": 3088,
+      "mb": 0.002945,
+      "sha256": "7e5fd147bf46eb0a0f16fde161c919e2ef3243672861c9698491408306a11ef7",
+      "source_type": "raw_gwosc_official",
+      "doi_or_arxiv": "arXiv:2507.08219+",
+      "url": "https://gwosc.org/eventapi/csv/O4_Discovery_Papers/",
+      "description": "GWOSC official CSV for O4 Discovery Papers (8 landmark events including GW231123, GW241011, GW241110)."
+    },
+    {
+      "relpath": "lvk/IGWN-GWTC4p0-38214bd95_724-PESummaryTable.hdf5",
+      "bytes": 205764,
+      "mb": 0.196232,
+      "sha256": "fabc3d16bcd246fc098ac61b7824c88423fd520d84959b2f1220420cc07df2db",
+      "source_type": "raw_zenodo_official",
+      "doi_or_arxiv": "DOI:10.5281/zenodo.17602505",
+      "url": "https://zenodo.org/api/records/17602505/files/IGWN-GWTC4p0-38214bd95_724-PESummaryTable.hdf5/content",
+      "description": "LVK GWTC-4.0 (O4a) official Parameter Estimation Summary Table HDF5 (86 events, 372 waveform rows)."
+    },
+    {
+      "relpath": "lvk/IGWN-GWTC4p1-18965dda8_5-PESummaryTable.hdf5",
+      "bytes": 209500,
+      "mb": 0.199795,
+      "sha256": "df1b28a006c21bb91d88107934eb496451382e78e2ae6371dea6455b0fda8998",
+      "source_type": "raw_zenodo_official",
+      "doi_or_arxiv": "DOI:10.5281/zenodo.20275769",
+      "url": "https://zenodo.org/api/records/20275769/files/IGWN-GWTC4p1-18965dda8_5-PESummaryTable.hdf5/content",
+      "description": "LVK GWTC-4.1 (O4a updated) official PE Summary Table HDF5 (88 events, 379 waveform rows; supersedes GWTC-4.0)."
+    },
+    {
+      "relpath": "lvk/IGWN-GWTC5p0-29ebe06b7_25-PESummaryTable.hdf5",
+      "bytes": 194697,
+      "mb": 0.185678,
+      "sha256": "e6437d5763066e0b6f42f913309f4bcc1e1c50a24aa19335ab8d35198216539b",
+      "source_type": "raw_zenodo_official",
+      "doi_or_arxiv": "DOI:10.5281/zenodo.20348005",
+      "url": "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-PESummaryTable.hdf5/content",
+      "description": "LVK GWTC-5.0 (O4b) official PE Summary Table HDF5 (104 events, 373 waveform rows)."
+    },
+    {
+      "relpath": "lvk/IGWN-GWTC6p0-31a88669f_20-PESummaryTable.hdf5",
+      "bytes": 203560,
+      "mb": 0.19413,
+      "sha256": "22d92426c5638b3ad7c5c25d90f9d16f9cbaa264e7d1390945a1e96228cccf7a",
+      "source_type": "raw_zenodo_official",
+      "doi_or_arxiv": "DOI:10.5281/zenodo.24406113",
+      "url": "https://zenodo.org/api/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-PESummaryTable.hdf5/content",
+      "description": "LVK GWTC-6.0 (O4c, Nov 20 2026) official PE Summary Table HDF5 (68 events, 345 waveform rows)."
+    },
+    {
+      "relpath": "lvk/lvk_gwtc_unified_bbh.csv",
+      "bytes": 121471,
+      "mb": 0.115844,
+      "sha256": "46cb9e4bd27f02bc64bc39e346f3b55e99160b2a4ac3ff1f0b360110a93af968",
+      "source_type": "derived_from_raw_lvk",
+      "doi_or_arxiv": "GWTC-1/2.1/3/4.1/5.0/6.0",
+      "url": "local://seat-1/build_curated_catalogs.py",
+      "description": "Deduplicated unified confirmed BBH merger table (m1,m2>=3 Msun; 340 unique BBHs across O1-O4c; 257 O4 BBHs with final_spin)."
+    },
+    {
+      "relpath": "xray_bh/draghis2025_BH_XBs_NuSTAR_reflection.csv",
+      "bytes": 105249,
+      "mb": 0.100373,
+      "sha256": "a9410135a410d9d4829b6f9a00409e8670fb81ab19b0e8da9cf93eddac54b105",
+      "source_type": "raw_zenodo_official",
+      "doi_or_arxiv": "DOI:10.5281/zenodo.15801174; arXiv:2506.12121; arXiv:2311.16225",
+      "url": "https://zenodo.org/api/records/15801174/files/BH_XBs_NuSTAR_reflection_results_formatted.csv/content",
+      "description": "Draghis+ 2024/2025 uniform NuSTAR relativistic reflection MCMC catalog (245 observations across 36 accreting BH XRBs)."
+    },
+    {
+      "relpath": "xray_bh/draghis2025_README.txt",
+      "bytes": 5951,
+      "mb": 0.005675,
+      "sha256": "172e494f984a5fa43aed13bb3a167fa31a72fe79d7308dd19ca330360293af57",
+      "source_type": "raw_zenodo_official",
+      "doi_or_arxiv": "DOI:10.5281/zenodo.15801174",
+      "url": "https://zenodo.org/api/records/15801174/files/README/content",
+      "description": "Official README & column definitions for Draghis+ 2025 NuSTAR reflection table."
+    },
+    {
+      "relpath": "xray_bh/reynolds2021_smbh_spins.csv",
+      "bytes": 5145,
+      "mb": 0.004907,
+      "sha256": "fec51e295cd0aff9cedefec480b5723c6fc1c6c893b15f9444f7629615222cc3",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "arXiv:2011.08948 (ARA&A 59:117, Table 1)",
+      "url": "https://arxiv.org/e-print/2011.08948",
+      "description": "32 AGN/SMBH X-ray reflection spin measurements with published masses transcribed verbatim from Reynolds 2021 Table 1."
+    },
+    {
+      "relpath": "xray_bh/reynolds2021_smbh_spins.json",
+      "bytes": 15520,
+      "mb": 0.014801,
+      "sha256": "a1a90507e024d78dace7b6e4b692f6a9bd76ef2986450289a7d4228ce08edf53",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "arXiv:2011.08948",
+      "url": "https://arxiv.org/e-print/2011.08948",
+      "description": "JSON twin of reynolds2021_smbh_spins.csv."
+    },
+    {
+      "relpath": "xray_bh/xrb_anchor_spins.csv",
+      "bytes": 6068,
+      "mb": 0.005787,
+      "sha256": "e1cd964ef915b1d276fb9fc72ab08e10cc6deeae19fe591cc6deaaddec9dc1c5",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "arXiv:2102.09091; 2102.09093; 2402.12325; 0803.1834; 2208.07773; 0810.3447; 0901.0920; 1409.2453; 2011.08948; 2412.03655",
+      "url": "local://seat-1/build_curated_catalogs.py",
+      "description": "Primary-source-verified dynamically confirmed BH XRB mass+spin anchor table (15 entries = 12 unique BHs + 3 explicit systematic variants)."
+    },
+    {
+      "relpath": "xray_bh/xrb_anchor_spins.json",
+      "bytes": 11998,
+      "mb": 0.011442,
+      "sha256": "d90ebcead757d9edc15da4cbd0af879843e107b99385de32a03595ee4a6f70ed",
+      "source_type": "curated_primary_literature",
+      "doi_or_arxiv": "same_as_csv",
+      "url": "local://seat-1/build_curated_catalogs.py",
+      "description": "JSON twin of xrb_anchor_spins.csv."
+    }
+  ]
+}

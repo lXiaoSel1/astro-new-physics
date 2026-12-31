@@ -1,0 +1,11 @@
+Seat N3-3 (Wild-Brain) — Wave 2B Reconciliation Cryptographic Receipt
+UTC Timestamp: 2026-12-30T23:42:00Z
+Isolation Attestation: N3-6 (seat-6/) strictly unread; ALL wave1_* (4/4) and wave2_* (5/5) hashes verified unchanged.
+Hardware Attestation: CPU-only (OMP=MKL=OPENBLAS=NUMEXPR_NUM_THREADS=2), RAM < 2 GB, ZERO GPU.
+JSON Validation: Strict RFC-8259 PASS (allow_nan=False, zero NaN/Infinity). Report generated programmatically from JSON.
+Hype-Word Scan: TOTAL_HYPE_HITS=0 across all wave2b_* files.
+
+SHA-256 Fingerprints:
+  wave2b_reconciliation.py: 51007640c9915d2fee361957e44840fe34388fae940cce4e483100ec05e4d197 (59437 bytes)
+  wave2b_results.json: d91b061927f3953739ce1d0886e6d46512a482393b214c8f6c92a5a574ed6119 (42454 bytes)
+  wave2b_report.md: f9feefbfb71a0e7ca08a29d31ec3e101c644885493c1bc6d8c2bddcc2e13f381 (12622 bytes)

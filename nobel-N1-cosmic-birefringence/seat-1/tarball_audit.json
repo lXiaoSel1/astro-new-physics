@@ -1,0 +1,68 @@
+{
+  "dr6_data.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/act/pspipe/sacc_files/dr6_data.tar.gz",
+    "archive_bytes": 413203437,
+    "archive_sha256": "5f5a68b76e0bb074bb0333e7c1b5ba9b556ccd29e58eb66f4cb4251805825383",
+    "extracted_file": "act_dr6/sacc/v1.0/dr6_data.fits",
+    "extracted_bytes": 896860800,
+    "extracted_sha256": "eca996ddb1fc57750299bf5757a40f5d178c1a8b3446d3341a99ca5ba7378e8b",
+    "archive_deleted_to_save_disk": true
+  },
+  "planck_2020_hillipop_TTTEEE_bin_v4.2.tar.gz": {
+    "source_url": "https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/planck_2020_hillipop_TTTEEE_bin_v4.2.tar.gz",
+    "archive_bytes": 194510343,
+    "archive_sha256": "82120210d4349c1d8adcd442d30ae280daf9d472f13e090347efdcd7aefd3111",
+    "extracted_dir": "planck_pr4/hillipop_v4.2_bin",
+    "extracted_total_bytes": 201910114,
+    "archive_deleted_to_save_disk": true
+  },
+  "act_dr6.02_spectra_and_cov_binning_50.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/act/pspipe/spectra_and_cov/act_dr6.02_spectra_and_cov_binning_50.tar.gz",
+    "archive_bytes": 1092260,
+    "archive_sha256": "c4289c259b4b6502bef02775926c153aab12580e0690f2641e36c3407bde6e5e",
+    "extracted_dir": "act_dr6/spectra_and_cov/binning_50",
+    "archive_deleted_to_save_disk": true
+  },
+  "act_dr6.02_spectra_and_cov_binning_20.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/act/pspipe/spectra_and_cov/act_dr6.02_spectra_and_cov_binning_20.tar.gz",
+    "archive_bytes": 14968097,
+    "archive_sha256": "f5d80d7feca74f602aed545865636b4a56f94882a2f0f3d0995477044a827e41",
+    "extracted_dir": "act_dr6/spectra_and_cov/binning_20",
+    "archive_deleted_to_save_disk": true
+  },
+  "act_dr6.02_spectra_and_cov_xtra.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/act/pspipe/spectra_and_cov/act_dr6.02_spectra_and_cov_xtra.tar.gz",
+    "archive_bytes": 25899,
+    "archive_sha256": "ad78ca922d1e80f94e3e61c31022bd7ac36716604059147a28bd6c0e0eea05ea",
+    "extracted_dir": "act_dr6/spectra_and_cov/xtra",
+    "archive_deleted_to_save_disk": true
+  },
+  "act_dr6.02_best_fits_dr6_lcdm.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/act/pspipe/best_fits/act_dr6.02_best_fits_dr6_lcdm.tar.gz",
+    "archive_bytes": 7488682,
+    "archive_sha256": "f63d900ac986bd5b5bd3f523556e42b7b4743c13a81547697675432590514992",
+    "extracted_dir": "act_dr6/best_fits/dr6_lcdm_best_fits",
+    "archive_deleted_to_save_disk": true
+  },
+  "act_dr6.02_best_fits_pact_lcdm.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/act/pspipe/best_fits/act_dr6.02_best_fits_pact_lcdm.tar.gz",
+    "archive_bytes": 7487345,
+    "archive_sha256": "77d785d0421efed03074e08651634aa6e0ba4f178cc0bbc6071680593a5ed719",
+    "extracted_dir": "act_dr6/best_fits/pact_lcdm_best_fits",
+    "archive_deleted_to_save_disk": true
+  },
+  "planck_2020_lollipop.tar.gz": {
+    "source_url": "https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/planck_2020_lollipop.tar.gz",
+    "archive_bytes": 6217890,
+    "archive_sha256": "115564f7acc239f1d47ecac264c93baa702f15f814497211bd24f7ebf9f19a3c",
+    "extracted_dir": "planck_pr4/planck_2020/lollipop",
+    "archive_deleted_to_save_disk": true
+  },
+  "wmap_bandpass_v5.tar.gz": {
+    "source_url": "https://lambda.gsfc.nasa.gov/data/map/dr5/ancillary/response/wmap_bandpass_v5.tar.gz",
+    "archive_bytes": 38783,
+    "archive_sha256": "5f3a3d29dd2346a31f7d4d215f3d7564c0a11b5af283737a6c14edfe6f152feb",
+    "extracted_dir": "wmap_dr5/bandpasses",
+    "archive_deleted_to_save_disk": true
+  }
+}

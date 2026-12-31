@@ -1,0 +1,513 @@
+{
+  "metadata": {
+    "seat": "N2-6 (Blind Scientific Value, Global Priority & 10-Gate Reviewer)",
+    "wave": "Wave-2 Final Unblinded Strict Binary Audit",
+    "timestamp_utc": "2026-12-31T00:49:34Z",
+    "runtime_sec": 30.418,
+    "hardware": "CPU-only (OMP=MKL=OPENBLAS=NUMEXPR=2, ZERO GPU)",
+    "zero_dot_get_fallbacks_verified": true,
+    "locked_wave1_baseline_sha256": "2c6a6a56e7898f9fdd9bef3c754dc274b09227d9a1aa7789b32d7a6b3e3d900f",
+    "locked_wave1_baseline_untouched": true
+  },
+  "summary_verdict": {
+    "binary_verdict": "PIVOT",
+    "gates_passed": 3,
+    "gates_total": 10,
+    "blind_deletion_score_current": 66,
+    "blind_deletion_score_post_remediation_estimate": 86,
+    "negative_controls_caught": 3,
+    "negative_controls_total": 3
+  },
+  "ten_gate_audit": {
+    "N2-G1": {
+      "name": "12-Digit Analytic & Coulomb-Whittaker Benchmark",
+      "PASS": true,
+      "metrics": {
+        "rel_err_C_A2_rec": 0.0,
+        "rel_err_C_A2_norec": 1.7047856037895734e-16,
+        "rel_err_C_C1_l3_rec": 4.309333105775859e-15,
+        "rel_err_fzero_A2": 0.0,
+        "rel_err_fzero_C1": 7.36860289419392e-16,
+        "max_analytic_rel_err": 4.309333105775859e-15,
+        "unit_ratio_MPl_over_Mpl_seat1": 5.013256021440371,
+        "unit_ratio_rel_err": 1.0528518235045851e-07
+      },
+      "failures": []
+    },
+    "N2-G2": {
+      "name": "Exact Free-Space Hockney-Eastwood Poisson & Zero Corner Bug",
+      "PASS": true,
+      "metrics": {
+        "opposite_corner_N56_abs_err": 8.326672684688674e-17,
+        "opposite_corner_N64_abs_err": 1.3877787807814457e-17,
+        "J_211_211_rel_err": 5.462991734295864e-06,
+        "m4_anisotropy_r10": 1.6248652260553146e-05
+      },
+      "failures": []
+    },
+    "N2-G3": {
+      "name": "3D BH Recoil Equivalence-Principle & Interference-Null Verification",
+      "PASS": true,
+      "metrics": {
+        "A2_192_ON_over_OFF": 0.40673264738037873,
+        "A2_exact_ON_over_OFF": 0.4104644714215532,
+        "A2_ratio_rel_err": 0.009091710247783682,
+        "A2_null_suppression_ON": 20.093666362143544,
+        "A2_null_enhancement_OFF": 2.9412938795733545,
+        "C1_128_ON_over_OFF": 0.36329632106690585,
+        "C1_160_ON_over_OFF_unannealed": 0.3121610340402068,
+        "C1_null_suppression_ON": 64.75286914816316,
+        "C1_null_enhancement_OFF": 2.7108254031859587
+      },
+      "failures": [],
+      "advisories": [
+        "Note: un-annealed C1 160^3 drifted to ON/OFF=0.3122 (-10.0% vs 0.3468); tracked under N2-G4."
+      ]
+    },
+    "N2-G4": {
+      "name": "3D Resolution (FWHM >= 6 dx), Absorber Calibration & 3-Grid Convergence",
+      "PASS": false,
+      "metrics": {
+        "Exp1_L140_grid_Ns": [
+          128,
+          160
+        ],
+        "has_3grid_richardson": false,
+        "Exp1_FWHM_211_128": 4.3428571428571425,
+        "Exp1_FWHM_211_160": 5.428571428571429,
+        "Exp1_res_shift_128_to_160": 0.2528492726690603,
+        "Exp1_box_shift_140_to_160": 0.1482315084725299,
+        "Exp1_box_shift_160_to_180": 0.2934284536018705,
+        "Exp2_giant_FWHM_322": 3.4215384615384616,
+        "Exp3_prod_G100_rel_err": 0.03365129608286048,
+        "Exp3_prod_PASS_G3": false,
+        "Exp3_hf_rel_residual": 1.1144480518015356,
+        "Exp3_Gamma_3D_grow_m2": -6.295119163255337e-06,
+        "Exp4_dens_FWHM_over_dx": 4.9536,
+        "Exp4_mu_hf_0p0193": -0.041822179995395774,
+        "Exp4_hf_rel_residual": 0.6795282810008457
+      },
+      "failures": [
+        "No 3-grid Richardson convergence (N1<N2<N3); only [128, 160] on L=140.",
+        "Exp 1 tightest active bound mode |211> FWHM/dx = 4.34 (128^3), 5.43 (160^3) < 6.0.",
+        "Exp 2 headline giant-box (L=260, N=128) FWHM(|322>)/dx = 3.42 < 6.0 (|211> ~ 2.3 < 6.0).",
+        "Exp 4 (L=300, N=128) probability-density FWHM(|psi_433|^2)/dx = 4.95 < 6.0 (amplitude=6.06).",
+        "Exp 3 weak-field eps=0.015 (128^3) FWHM_g2/dx = 4.41 < 6.0.",
+        "Exp 1 convergence > 5%: L140 128->160=25.3%, L140->160=14.8%, L160->180=29.3% (PASS_G4=False, PASS_G4_G5_annealed=False).",
+        "Exp 3 production 192^3 runs used un-recalibrated G3 (err=3.37% > 3%, PASS_G3=False); polish recalibration (0.068%) was NOT re-run on A2_322_*_192.",
+        "Exp 3 A2_322_pureG_ON_192 has hf_rel_residual=1.114 (111%) and negative Gamma_3D_grow_m2=-6.295e-06.",
+        "Exp 4 C4-aliasing contamination: mu_hf=-0.04182 (vs true |433> ~ -0.0332) & hf_rel_residual=0.680 from m=-1 (|2,1,-1>, E=-0.125) sharing m mod 4 == 3 with |4,3,3>!"
+      ]
+    },
+    "N2-G5": {
+      "name": "Exact Signed Conservation Balances (N, E_CM, Lz)",
+      "PASS": false,
+      "metrics": {
+        "G6_unitary_dN": 1.0006258250671104e-12,
+        "G6_unitary_dE_CM": 4.599488192497506e-07,
+        "G6_unitary_dLz": 2.689225573540652e-06,
+        "G6_unitary_PASS_json": false,
+        "Exp2_giant_max_signed_Lz": 0.004058958809412768,
+        "Exp3_A2_422_max_signed_Lz": 0.0014379500715957555,
+        "Exp4_subnyquist_max_dE_CM": 9.50255847392402e-05,
+        "Exp4_subnyquist_max_dLz": 0.0769297852149033,
+        "Exp4_dt_Kmax_half": 1.61703598507448,
+        "md_table12_claims_G6_PASS": true,
+        "md_table13_claims_Exp2_Lz_lt1e5": true,
+        "md_table13_claims_Exp4_Lz_6e4": true
+      },
+      "failures": [
+        "G6 unitary max_rel_dLz=2.689e-06 >= 1e-7 (locked N2-G5 threshold, 26.9x over; JSON PASS=False) and T=100.0 < 100 orbital cycles.",
+        "MISREPORTING: seat-2/wave2_3d_gpu_report.md Table 1.2 stamps G6=PASS while JSON G6_unitary_conservation.PASS=false!",
+        "Exp 4 sub-Nyquist unitary FAILED: max_dE_CM=9.50e-05 (>1e-6), max_dLz=0.0769 (7.69%, 769,000x > 1e-7!), dt*Kmax/2=1.6170 > pi/2=1.5708, all 4 PASS_G6_unitary=false.",
+        "MISREPORTING: seat-2 Table 1.3 states Exp 4 |dLz|/|Lz|=6.0e-4 while JSON unitary_dLz_rel=0.07693 (128x worse!).",
+        "Exp 2 giant-box dissipative signed |dLz|/|Lz|=4.0590e-03 >= 1e-3.",
+        "MISREPORTING: seat-2 Table 1.3 states Exp 2 |dLz|/|Lz| < 1e-5 while JSON signed_Lz_audit_res_rel=4.0590e-03 (406x worse!).",
+        "Exp 3 A2(422) dissipative signed |dLz|/|Lz|=1.4380e-03 >= 1e-3 (and no signed E_CM balance in AccGauge).",
+        "seat-1/wave2_real_bh_bounds.py L487 hardcodes cons_err_E=0.0, cons_err_J=0.0 on all Stage-2 Myr/Gyr runs."
+      ]
+    },
+    "N2-G6": {
+      "name": "Adversarial Breakdown (eps_thr), Backreaction & Counterexample Stress Test",
+      "PASS": false,
+      "metrics": {
+        "seat1_h1Myr_wOT_at_0p049": 1.0000000453464488,
+        "seat1_h1Myr_wOT_at_0p0501": 1.0000000785202139,
+        "seat4_N2_CE_2_t_half_tau_sr": 775.5926634006453,
+        "Exp1_CAP_2x_rel_shift": 0.034637129774182374,
+        "has_Exp3_2x_absorber_sensitivity": false,
+        "Exp2_eps_min": 0.04
+      },
+      "failures": [
+        "UNRECONCILED N2-CE-2 CONTRADICTION: seat-1 Pillar 4 claims h_ON/h_OFF(1 Myr, w/ OT)=1.0000 (fa=0.049) and 1.0000 (fa=0.0501), directly contradicting seat-4 N2-CE-2 (5-level ODE t_1/2=775.6 tau_sr ~ 80 yr!) because seat-1 lumped A2(422) into |322> draining via 67x-faster C1(322).",
+        "Missing 2x horizon-absorber width/strength sensitivity sweep on Exp 3 (A2); 2x perturbation was only run on Exp 1 CAP.",
+        "3D eps sweep only starts at eps=0.04 (no perturbative M_c/M_BH in [1e-4, 1e-2] anchor verifying <2% ODE recovery before measuring eps_thr)."
+      ]
+    },
+    "N2-G7": {
+      "name": "Real Public Astrophysical BH Catalog Provenance (<1.5 GB) & Calibration",
+      "PASS": false,
+      "metrics": {
+        "files_verified": 19,
+        "total_mb": 1.103887,
+        "lvk_bbh_total": 340,
+        "binaries_total": 31,
+        "N_MC_null": 600,
+        "has_empirical_holdout_coverage_metric": false,
+        "clopper_pearson_p_global_0_of_600": [
+          0.0,
+          0.006129271330669259
+        ],
+        "clopper_pearson_broadband_0_of_31": [
+          0.0,
+          0.11218874692236999
+        ],
+        "clopper_pearson_corot_6_of_31": [
+          0.07451989731112885,
+          0.3747321661065841
+        ]
+      },
+      "failures": [
+        "seat-1/wave2_real_bh_bounds.py L1144 contains an unimplemented '# Verify empirical Type-I false-exclusion rate' comment with ZERO empirical holdout coverage / injection-recovery power metrics stored in JSON (and fixed-hyperparameter mu0_6, sig0_6 MC without nuisance-profiling check or Clopper-Pearson 95% CIs)."
+      ]
+    },
+    "N2-G8": {
+      "name": "Strict first-kill-check v1.9.1 Global Priority & Artifact Integrity",
+      "PASS": false,
+      "metrics": {
+        "overclaim_hits": 1,
+        "non_rfc8259_seats": {
+          "seat-3": 162,
+          "seat-4": 10
+        },
+        "seat4_mwu_prose_typo_present": true
+      },
+      "failures": [
+        "Overclaim phrasing found in prose: {'seat-1/wave2_real_bh_report.md': [], 'seat-2/wave2_3d_gpu_report.md': [], 'seat-3/wave2_report.md': [], 'seat-4/wave2_redteam_report.md': [{'word': 'World-First', 'line': 72}], 'seat-5/wave2_verification_report.md': []}.",
+        "Upstream JSONs fail strict RFC-8259 (literal Infinity tokens): {'seat-3': 162, 'seat-4': 10}.",
+        "seat-4/wave2_redteam_report.md Sec 3.2 cites MWU p=7.1e-4 vs exact raw/JSON p=4.0937e-03."
+      ]
+    },
+    "N2-G9": {
+      "name": "Independent Clean-Room Verification by Seat N2-5",
+      "PASS": false,
+      "metrics": {
+        "Exp1_C1_ON_rel_diff": 0.03163269342006765,
+        "Exp2_Ceff22_rel_diff": 0.26393794974501733,
+        "Exp3_A2_322_rel_diff": 0.426652863760923,
+        "Exp3_A2_422_rel_diff": 0.6334919286655599,
+        "GapD_N2_5_C1_boost_0p25": 0.9510521363132136,
+        "GapD_exact_C1_boost_0p25": 2.0921516508708,
+        "GapD_cSG_0p20_rel_diff": 0.19194805991006986,
+        "RegimeA_eps211_rel_diff": 1.5209715551854905,
+        "C1_422_spike_N2_5_vs_N2_3": [
+          11379225.096379507,
+          140.19590088370836
+        ],
+        "GWTC6_astro_d_lnL_abs_diff": 12.471771406410426,
+        "GWTC6_astro_lnB_Kou_abs_diff": 21.430447141089406
+      },
+      "failures": [
+        "3D Exp 1 C1 pureG_ON mismatch 3.16% >= 2% (N2-5=5.72390e-03 vs N2-2=5.91088e-03).",
+        "3D Exp 3 A2 mismatch >= 2%: A2(322) 42.7% (0.04728 vs 0.08246), A2(422) 63.3% (0.00691 vs 0.01886) due to N2-5 uncompensated Gaussian projector.",
+        "3D Exp 2 C_eff(eps=0.22) mismatch 26.4% >= 2% (0.01951 vs 0.01543).",
+        "N2-5 Gap D C1 widening BUG: N2-5 got 0.9511 (wrong trend!) vs 30-dps exact 2.0922 (matches N2-3 2.09x; N2-5 error 54.5%!).",
+        "Gap D c_SG(alpha=0.20, a_sat) mismatch 19.2% >= 1% (N2-5=44.09 vs N2-3=36.99).",
+        "Coherent Regime A eps211_end mismatch 152.1% >= 1% (N2-5=0.06316 vs N2-3=0.02505).",
+        "C1(422) spike mismatch: N2-5=11379225.1 vs N2-3=140.2 (81,164x diff due to missing l=5 floor in N2-5).",
+        "Real-catalog GWTC-6.0 H0_astro mismatch >= 0.2: d_lnL diff=12.47 (12.00 vs 24.48), lnB(Kou+) diff=21.43 (-40.75 vs -19.32)."
+      ]
+    },
+    "N2-G10": {
+      "name": "Zero Hype, Honest Scope Boundaries & Blind Deletion Test (>= 75/100)",
+      "PASS": false,
+      "metrics": {
+        "banned_prose_hits": 0,
+        "deletion_subscores": {
+          "D1_GapA_3D_Nonlinear_PDE_max30": 14,
+          "D2_GapBD_Analytic_FreqShift_Reconcil_max25": 22,
+          "D3_GapC_Real_Catalog_Astrophysics_max25": 19,
+          "D4_Adversarial_and_Repro_G6_G9_max10": 4,
+          "D5_Priority_Attribution_ZeroHype_max10": 7
+        },
+        "blind_deletion_score_total": 66,
+        "post_remediation_projected_score": 86
+      },
+      "failures": [
+        "Pre-remediation Blind Deletion Test score = 66/100 < 75/100 (capped by G4/G5/G6/G7/G8/G9 failures).",
+        "Scope/honesty failure: seat-2 Table 1.2/1.3 contradicts its own JSON."
+      ]
+    }
+  },
+  "rfc8259_audit": {
+    "seat-1": {
+      "relpath": "seat-1/wave2_real_bh_results.json",
+      "strict_rfc8259": true,
+      "non_rfc_token_count": 0,
+      "non_rfc_tokens_unique": [],
+      "strict_error": null
+    },
+    "seat-2": {
+      "relpath": "seat-2/wave2_3d_gpu_results.json",
+      "strict_rfc8259": true,
+      "non_rfc_token_count": 0,
+      "non_rfc_tokens_unique": [],
+      "strict_error": null
+    },
+    "seat-3": {
+      "relpath": "seat-3/wave2_results.json",
+      "strict_rfc8259": false,
+      "non_rfc_token_count": 162,
+      "non_rfc_tokens_unique": [
+        "Infinity"
+      ],
+      "strict_error": "Non-RFC-8259 JSON constant encountered: Infinity"
+    },
+    "seat-4": {
+      "relpath": "seat-4/wave2_redteam_results.json",
+      "strict_rfc8259": false,
+      "non_rfc_token_count": 10,
+      "non_rfc_tokens_unique": [
+        "Infinity"
+      ],
+      "strict_error": "Non-RFC-8259 JSON constant encountered: Infinity"
+    },
+    "seat-5": {
+      "relpath": "seat-5/wave2_verification_results.json",
+      "strict_rfc8259": true,
+      "non_rfc_token_count": 1,
+      "non_rfc_tokens_unique": [
+        "Infinity"
+      ],
+      "strict_error": null
+    }
+  },
+  "raw_data_audit": {
+    "manifest_sha256": "51667588c2aa49ee84c8b97deecc99881ab2a9b84ae7b3b0b796ca045191a0da",
+    "manifest_sha256_match": true,
+    "manifest_bytes": 9845,
+    "files_checked": 19,
+    "files_expected": 19,
+    "total_bytes": 1157509,
+    "total_mb": 1.103887,
+    "under_1p5_gb_cap": true,
+    "hash_mismatches": [],
+    "byte_mismatches": [],
+    "raw_counts": {
+      "lvk_bbh_total": 340,
+      "lvk_gwtc6_o4c_new": 67,
+      "lvk_o4_has_final_spin": 257,
+      "lvk_final_spin_neg1_sentinel": 83,
+      "lvk_final_spin_sentinel_100pct_flagged": true,
+      "binaries_total": 31,
+      "binaries_gaia_dr4": 26,
+      "binaries_spin_neg1_sentinel": 26,
+      "binaries_spin_sentinel_100pct_flagged": true,
+      "xrb_anchor_rows": 15,
+      "xrb_unique_bhs": 12,
+      "reynolds_smbh_rows": 32,
+      "draghis_nustar_rows": 245,
+      "eht_rows": 4
+    },
+    "pisn_raw_recomputation": {
+      "n_hi_ge50": 68,
+      "k_hi_gt0p2": 21,
+      "n_lo_lt50": 272,
+      "k_lo_gt0p2": 22,
+      "excess_ratio": 3.8181818181818183,
+      "fisher_two_sided_p": 4.209610923972176e-06,
+      "mann_whitney_u": 11165.5,
+      "mann_whitney_p_greater": 0.004093711156498906
+    }
+  },
+  "analytic_30dps_benchmarks": {
+    "I_G_rec": -0.0913972286050307,
+    "I_G_norec": 0.1426577076463709,
+    "I_lam": 0.0018350143362206614,
+    "C_A2_rec": 0.06682762717344194,
+    "C_A2_norec": 0.1628097724073394,
+    "recoil_rate_ratio_A2_ON_over_OFF": 0.4104644714215532,
+    "recoil_rate_ratio_A2_OFF_over_ON": 2.4362644507007403,
+    "C_C1_l3_NR_rec": 0.005635704659527077,
+    "C_C1_tot_NR_rec": 0.005640405284305294,
+    "f_zero_A2_over_alpha_Mpl_red": 0.25114709184543876,
+    "f_zero_A2_over_alpha_MPl_unred": 0.0500965967685037,
+    "f_zero_C1_over_alpha_Mpl_red": 0.18883609719724226,
+    "f_zero_C1_over_alpha_MPl_unred": 0.0376673516189872,
+    "sqrt_8pi_exact": 5.013256549262001,
+    "c1_relativistic_widening_exact": {
+      "0.10": {
+        "Ek_rel": 0.014766634947768281,
+        "C_C1_l3_rel": 0.00495914083611531,
+        "C_NR_over_C_rel_exact": 1.1364276284481865
+      },
+      "0.15": {
+        "Ek_rel": 0.01580071962283384,
+        "C_C1_l3_rel": 0.004252899111604888,
+        "C_NR_over_C_rel_exact": 1.3251442161298694
+      },
+      "0.20": {
+        "Ek_rel": 0.017146901319710514,
+        "C_C1_l3_rel": 0.0034631007452045077,
+        "C_NR_over_C_rel_exact": 1.6273579875870086
+      },
+      "0.25": {
+        "Ek_rel": 0.018732885802469137,
+        "C_C1_l3_rel": 0.0026937362103657122,
+        "C_NR_over_C_rel_exact": 2.0921516508708
+      }
+    }
+  },
+  "hype_and_code_defect_scan": {
+    "banned_prose_hits": {
+      "seat-1/wave2_real_bh_report.md": [],
+      "seat-2/wave2_3d_gpu_report.md": [],
+      "seat-3/wave2_report.md": [],
+      "seat-4/wave2_redteam_report.md": [],
+      "seat-5/wave2_verification_report.md": []
+    },
+    "total_banned_prose_hits": 0,
+    "overclaim_prose_hits": {
+      "seat-1/wave2_real_bh_report.md": [],
+      "seat-2/wave2_3d_gpu_report.md": [],
+      "seat-3/wave2_report.md": [],
+      "seat-4/wave2_redteam_report.md": [
+        {
+          "word": "World-First",
+          "line": 72
+        }
+      ],
+      "seat-5/wave2_verification_report.md": []
+    },
+    "total_overclaim_prose_hits": 1,
+    "code_hardcode_and_stub_hits": {
+      "seat-1/wave2_real_bh_bounds.py": [
+        {
+          "line": 487,
+          "code": "cons_err_E = 0.0"
+        },
+        {
+          "line": 1093,
+          "code": "# Verify empirical Type-I false-exclusion rate at mu=1e-13 eV (exact coverage sanity check)",
+          "type": "unimplemented_coverage_comment"
+        }
+      ],
+      "seat-2/wave2_3d_gpu_auger.py": [],
+      "seat-2/wave2_3d_gpu_polish.py": [],
+      "seat-3/wave2_relativistic_krein_and_gapD.py": [],
+      "seat-4/wave2_redteam_attack.py": [],
+      "seat-5/wave2_verify.py": []
+    }
+  },
+  "negative_controls": {
+    "S6-NC1_corrupt_analytic_A2": {
+      "baseline_gate_PASS": true,
+      "poisoned_gate_PASS": false,
+      "caught": true,
+      "triggered_reason": [
+        "max_analytic_rel_err=4.814e-01 or unit_ratio_err=1.053e-07"
+      ]
+    },
+    "S6-NC2_corrupt_poisson_corner": {
+      "baseline_gate_PASS": true,
+      "poisoned_gate_PASS": false,
+      "caught": true,
+      "triggered_reason": [
+        "Poisson test failed: corner56=0.01, j211=5.462991734295864e-06, m4=1.6248652260553146e-05"
+      ]
+    },
+    "S6-NC3_inject_banned_hype": {
+      "baseline_banned_hits": 0,
+      "poisoned_banned_hits": 3,
+      "caught": true,
+      "triggered_hits": [
+        {
+          "word": "revolutionary",
+          "line": 154
+        },
+        {
+          "word": "paradigm shift",
+          "line": 154
+        },
+        {
+          "word": "proves dark matter",
+          "line": 154
+        }
+      ]
+    }
+  },
+  "sha256_receipts": {
+    "data/manifest.json": {
+      "bytes": 9845,
+      "sha256": "51667588c2aa49ee84c8b97deecc99881ab2a9b84ae7b3b0b796ca045191a0da"
+    },
+    "seat-1/wave2_real_bh_bounds.py": {
+      "bytes": 89446,
+      "sha256": "db8e88f43e1f54b364f1ed981b8a24ee8bfeaf06bfb840e8eed814742250bcd5"
+    },
+    "seat-1/wave2_real_bh_results.json": {
+      "bytes": 103282,
+      "sha256": "46cfe737e25aa42d33c0386a65061a04a05f8c06623d5443b95d878f551b8d6b"
+    },
+    "seat-1/wave2_real_bh_report.md": {
+      "bytes": 26356,
+      "sha256": "a2200a019b396387159070d022508a8d31d026d7361bbb16fb8a1b39bc40c212"
+    },
+    "seat-2/wave2_3d_gpu_auger.py": {
+      "bytes": 52425,
+      "sha256": "2a1807d0254f88afa7f0331d50ae0210d236f3852c23f2a4b4afb08033703f6b"
+    },
+    "seat-2/wave2_3d_gpu_polish.py": {
+      "bytes": 20179,
+      "sha256": "e881693a6d19f783626ea61f0bac0de5730cf2daae6d732dea6edca5e49f00c1"
+    },
+    "seat-2/wave2_3d_gpu_results.json": {
+      "bytes": 52095,
+      "sha256": "edf528723cad40dadc7bb5d18c5b7aae30eadfff883250f6c7d927d312db0e8b"
+    },
+    "seat-2/wave2_3d_gpu_report.md": {
+      "bytes": 26976,
+      "sha256": "b455cdd18d75851c24e845f96ff2c910b636b2007fff71fbbf75a937aff1adcd"
+    },
+    "seat-3/wave2_relativistic_krein_and_gapD.py": {
+      "bytes": 49783,
+      "sha256": "5fbf41d3a477ba2bf4c309c4406d2d6f3c5c5275be513eaffe9fc6428f4225de"
+    },
+    "seat-3/wave2_results.json": {
+      "bytes": 124705,
+      "sha256": "1a1d6d115c93cfe47fb9ccd6423174d616a4433ccc16e18e1e361d2b7b500afa"
+    },
+    "seat-3/wave2_report.md": {
+      "bytes": 27076,
+      "sha256": "13b05a213bc2b1e3a16c1586f69b60d6e530c01543e5a7d342c92dc44a30e4af"
+    },
+    "seat-4/wave2_redteam_attack.py": {
+      "bytes": 58722,
+      "sha256": "64981c3e93e065f6212da5483ce267bd3d938065eb2b5c5dff234d4dac8601f4"
+    },
+    "seat-4/wave2_redteam_results.json": {
+      "bytes": 51307,
+      "sha256": "787116e2b1f96899e6c09a8c91b23595f0e907bf2ef6bde790c40a43a2dfddc3"
+    },
+    "seat-4/wave2_redteam_report.md": {
+      "bytes": 28651,
+      "sha256": "0b7164923ba0e62907d7a8246fe2f9acb956c9951da00bd74481ae9ea6b336c6"
+    },
+    "seat-5/wave2_verify.py": {
+      "bytes": 139692,
+      "sha256": "8106d6acf47c5184ccd273a0ee1fbae9e84291a70ab66b3a70e19327988d91a8"
+    },
+    "seat-5/wave2_verification_results.json": {
+      "bytes": 26539,
+      "sha256": "c7c2f739b04f354ce6471da307f2a587d1eb8a69df25da63b59f474cb39ba5b7"
+    },
+    "seat-5/wave2_verification_report.md": {
+      "bytes": 12824,
+      "sha256": "f58e5edcbf314f3a2a8c10269512944e3d795db4a9bd4e128900084a81c691ad"
+    },
+    "seat-6/baseline_rubric_and_priority.md": {
+      "bytes": 39691,
+      "sha256": "2c6a6a56e7898f9fdd9bef3c754dc274b09227d9a1aa7789b32d7a6b3e3d900f"
+    }
+  }
+}

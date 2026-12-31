@@ -1,0 +1,109 @@
+{
+  "schema_version": "legacy_all3_codex_dossier_v1",
+  "generated_utc": "2026-12-31T02:37:49Z",
+  "dossier_relpath": "synthesis/LEGACY_ALL3_CODEX_SUBMISSION_DOSSIER.md",
+  "dossier_size_bytes": 16338,
+  "dossier_sha256": "a825469da4136f4af718dfe91901131ed5b35ddc9916f37ee610dd2e69554f85",
+  "builder_script_sha256": "4d37a615ad153404b9a1ee9798518586ebf9328d9f1288820815a6fb7b694126",
+  "zero_hype_banned_hits": [],
+  "L4_all_three_survived": true,
+  "L5_all_blocks_passed": true,
+  "L5_cells_checked": 1181,
+  "L5_cells_drifted": 0,
+  "L5_negative_controls": {
+    "flipped": 4,
+    "total": 4
+  },
+  "artifacts": [
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_verify.py",
+      "size_bytes": 147595,
+      "sha256": "03da439d59ee8479256e006fa0ac101e57d751b1f84d476760bbd08d36e6ad39"
+    },
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_results.json",
+      "size_bytes": 24692,
+      "sha256": "19140b97b2178c0d4b6a05d0ca4919d12e4be2399eff84ec466c6ee24d0a4449"
+    },
+    {
+      "relpath": "track-A-hollow-gaia/round7_closeout/round7_ai_manuscript_closeout.md",
+      "size_bytes": 50238,
+      "sha256": "b78dfda49bb64e9efaf811f237167982722fe406b17fb2079dbec94f6ed2169e"
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_gpu_closeout.py",
+      "size_bytes": 128482,
+      "sha256": "218ef85366b0d5cd96add1aac165eb171d4b47fa618b47755c3846a15473a3c6"
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_results.json",
+      "size_bytes": 67731,
+      "sha256": "7c127fe8595ba1d261089fc6ee8127d580d659a39e2bcc91cdad268c69ed6682"
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round7_closeout/round7_bmain_closeout_report.md",
+      "size_bytes": 23136,
+      "sha256": "6d88ace21a7e9a5154d212d961f346e61202b12d26fcc2551db149ab45a5081d"
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_upgrade.py",
+      "size_bytes": 136294,
+      "sha256": "1d8d8e3cccf855ce9c6dc5b1db706e7eba443561d25706ad1a7c2817f4f5184a"
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_results.json",
+      "size_bytes": 466290,
+      "sha256": "4c6c4964c92d0b53fdedc3610f96223b85c83bf30a865114d75031430899c1a6"
+    },
+    {
+      "relpath": "track-B-tidal-bosenova/round6_bwild_closeout/round6_bwild_report.md",
+      "size_bytes": 34742,
+      "sha256": "dcecb54e0bfdff64796a7fd2254349fd90274b82b1b63ce394ccb2345fe8df4c"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.py",
+      "size_bytes": 148065,
+      "sha256": "9c2c7485fe56e616c7acbdf8090765fbeb7ba6dd2ec034ab05e848123708590f"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.json",
+      "size_bytes": 49268,
+      "sha256": "d81871bcfeee1411da1dd06ce1e29684268919af55942a83ad0a94444b598a23"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_redteam_prearm.md",
+      "size_bytes": 25120,
+      "sha256": "b96e169b7000dd439620f862e4920e48ab81d77b6ba0fb7bffab3b7b8c11f5ff"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_attack.py",
+      "size_bytes": 95498,
+      "sha256": "b8cea30c0fb529c62d2b5ebb1b2e4e989394e5754720fc29749be410e90c4c31"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_results.json",
+      "size_bytes": 18693,
+      "sha256": "8a4740f8d323caedac9d01e9ce70a8a3112c7ff7444fbb8b14b931fa635d6f4a"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_redteam/legacy_round7_phase2_report.md",
+      "size_bytes": 10723,
+      "sha256": "88ca4fa47f71feaf6eafd45c6e70def8a7a8a09b9395204b4195b18116c42ce0"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verify.py",
+      "size_bytes": 163137,
+      "sha256": "12c12007d67c83883b7ff87d030d874116a6ed9ef877d1a89c1bd856de7cbc1a"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verification_results.json",
+      "size_bytes": 22664,
+      "sha256": "4ff7d0ef930fe67410c2d55ba18f372b55ecfb397fa603eb3ec52a9cdd7a77db"
+    },
+    {
+      "relpath": "synthesis/legacy_round7_verifier/legacy_round7_verification_report.md",
+      "size_bytes": 11207,
+      "sha256": "d10b95116c3cfc490f86858cb7cd9a592af46427169cffa1645c2b920f31de16"
+    }
+  ]
+}

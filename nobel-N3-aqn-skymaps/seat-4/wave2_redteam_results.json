@@ -1,0 +1,979 @@
+{
+  "metadata": {
+    "seat": "N3-4 (Red Team Adversary)",
+    "wave": "Wave 2 (Unblinded Real-Data Adversarial Attack; seat-6 strictly blind)",
+    "python_version": "3.12.10",
+    "numpy_version": "2.6.0",
+    "cpu_threads_cap": 2,
+    "runtime_seconds": 2.38
+  },
+  "CE1_and_CE2": {
+    "N3_CE_1_S_pl_c1_mismatch_audit": {
+      "provenance": "[MODEL]",
+      "c1_FZ_over_c1_Bolt_3_2_bug_factor": 31.2518,
+      "diagnosis": "In seat-2/wave1_aqn_engine.py lines 286-290, F_tot_effective_cgs(use_plasma_supp=True) scales F0 with C1_FZ_EFF^(3/2) while evaluating omega_p0 with C1_BOLTZMANN^(1/2). Because S_pl ~ (omega/omega_p0)^3 ~ c1^(-3/2) at omega < omega_p0, this fails to cancel c1 and inflates plasma-suppressed radiative cooling by 31.24x. Furthermore, seat-2's Table 1.5 changed c1_Q from 1.26 -> 0.127 simultaneously with enabling S_pl, creating the illusion that plasma suppression lowers Closure-I T_AQN in Dwarf WIM/HII when consistent S_pl actually RAISES T_AQN.",
+      "flux_comparison_vs_T": [
+        {
+          "T_eV": 0.2,
+          "F_FZ_unsupp_cgs": 1932.0,
+          "F_N32_inconsistent_cgs": 69.613,
+          "F_Bolt_consistent_cgs": 2.2275,
+          "F_FZ_consistent_cgs": 2.6602,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 26.168,
+          "FZ_cons_over_Bolt_cons_ratio": 1.194
+        },
+        {
+          "T_eV": 0.5,
+          "F_FZ_unsupp_cgs": 94897.0,
+          "F_N32_inconsistent_cgs": 5781.0,
+          "F_Bolt_consistent_cgs": 184.98,
+          "F_FZ_consistent_cgs": 259.55,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 22.273,
+          "FZ_cons_over_Bolt_cons_ratio": 1.403
+        },
+        {
+          "T_eV": 1.0,
+          "F_FZ_unsupp_cgs": 1805600.0,
+          "F_N32_inconsistent_cgs": 156520.0,
+          "F_Bolt_consistent_cgs": 5008.2,
+          "F_FZ_consistent_cgs": 8278.7,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 18.906,
+          "FZ_cons_over_Bolt_cons_ratio": 1.653
+        },
+        {
+          "T_eV": 2.0,
+          "F_FZ_unsupp_cgs": 34356000.0,
+          "F_N32_inconsistent_cgs": 4078700.0,
+          "F_Bolt_consistent_cgs": 130510.0,
+          "F_FZ_consistent_cgs": 262410.0,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 15.543,
+          "FZ_cons_over_Bolt_cons_ratio": 2.011
+        },
+        {
+          "T_eV": 5.0,
+          "F_FZ_unsupp_cgs": 1687500000.0,
+          "F_N32_inconsistent_cgs": 287250000.0,
+          "F_Bolt_consistent_cgs": 9191300.0,
+          "F_FZ_consistent_cgs": 24786000.0,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 11.589,
+          "FZ_cons_over_Bolt_cons_ratio": 2.697
+        },
+        {
+          "T_eV": 10.0,
+          "F_FZ_unsupp_cgs": 32109000000.0,
+          "F_N32_inconsistent_cgs": 6907800000.0,
+          "F_Bolt_consistent_cgs": 221040000.0,
+          "F_FZ_consistent_cgs": 753630000.0,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 9.166,
+          "FZ_cons_over_Bolt_cons_ratio": 3.41
+        },
+        {
+          "T_eV": 50.0,
+          "F_FZ_unsupp_cgs": 30009000000000.0,
+          "F_N32_inconsistent_cgs": 9976600000000.0,
+          "F_Bolt_consistent_cgs": 319230000000.0,
+          "F_FZ_consistent_cgs": 1843600000000.0,
+          "N32_over_Bolt_consistent_ratio": 31.252,
+          "N32_over_FZ_consistent_ratio": 5.411,
+          "FZ_cons_over_Bolt_cons_ratio": 5.775
+        }
+      ],
+      "consistent_Spl_environment_bridge": [
+        {
+          "env": "LeoT_neutral_HI",
+          "Cl1_unsupp_T_eV": 0.1031,
+          "Cl1_N32_bug_T_eV": 0.2221,
+          "Cl1_Bolt_consistent_Spl_T_eV": 0.4534,
+          "Cl1_FZ_consistent_Spl_T_eV": 0.4254,
+          "Cl2_Bolt_consistent_Spl_T_eV": 0.4534,
+          "Cl2_Bolt_consistent_log10_fFUV": -5.31,
+          "Cl2_Bolt_consistent_log10_feROSITA": -189.63,
+          "Cl3_Rich_consistent_Spl_T_eV": 0.4534,
+          "Cl3_Rich_consistent_log10_fFUV": -5.31,
+          "Cl3_Rich_consistent_log10_feROSITA": -189.63
+        },
+        {
+          "env": "DDO154_neutral_HI",
+          "Cl1_unsupp_T_eV": 0.1025,
+          "Cl1_N32_bug_T_eV": 0.221,
+          "Cl1_Bolt_consistent_Spl_T_eV": 0.4511,
+          "Cl1_FZ_consistent_Spl_T_eV": 0.4233,
+          "Cl2_Bolt_consistent_Spl_T_eV": 0.4511,
+          "Cl2_Bolt_consistent_log10_fFUV": -5.34,
+          "Cl2_Bolt_consistent_log10_feROSITA": -190.63,
+          "Cl3_Rich_consistent_Spl_T_eV": 0.4511,
+          "Cl3_Rich_consistent_log10_fFUV": -5.34,
+          "Cl3_Rich_consistent_log10_feROSITA": -190.63
+        },
+        {
+          "env": "DDO154_WIM_fion0p1",
+          "Cl1_unsupp_T_eV": 5.7847,
+          "Cl1_N32_bug_T_eV": 4.403,
+          "Cl1_Bolt_consistent_Spl_T_eV": 23.2954,
+          "Cl1_FZ_consistent_Spl_T_eV": 32.6034,
+          "Cl2_Bolt_consistent_Spl_T_eV": 1.1092,
+          "Cl2_Bolt_consistent_log10_fFUV": -1.73,
+          "Cl2_Bolt_consistent_log10_feROSITA": -76.76,
+          "Cl3_Rich_consistent_Spl_T_eV": 0.5002,
+          "Cl3_Rich_consistent_log10_fFUV": -4.72,
+          "Cl3_Rich_consistent_log10_feROSITA": -171.75
+        },
+        {
+          "env": "MW_CNM_neutral",
+          "Cl1_unsupp_T_eV": 0.2816,
+          "Cl1_N32_bug_T_eV": 0.5388,
+          "Cl1_Bolt_consistent_Spl_T_eV": 1.1119,
+          "Cl1_FZ_consistent_Spl_T_eV": 0.9997,
+          "Cl2_Bolt_consistent_Spl_T_eV": 1.1119,
+          "Cl2_Bolt_consistent_log10_fFUV": -1.73,
+          "Cl2_Bolt_consistent_log10_feROSITA": -76.58,
+          "Cl3_Rich_consistent_Spl_T_eV": 1.1119,
+          "Cl3_Rich_consistent_log10_fFUV": -1.73,
+          "Cl3_Rich_consistent_log10_feROSITA": -76.58
+        },
+        {
+          "env": "MW_WIM_ionized",
+          "Cl1_unsupp_T_eV": 0.8685,
+          "Cl1_N32_bug_T_eV": 0.9579,
+          "Cl1_Bolt_consistent_Spl_T_eV": 4.6679,
+          "Cl1_FZ_consistent_Spl_T_eV": 8.0467,
+          "Cl2_Bolt_consistent_Spl_T_eV": 1.2696,
+          "Cl2_Bolt_consistent_log10_fFUV": -1.45,
+          "Cl2_Bolt_consistent_log10_feROSITA": -66.93,
+          "Cl3_Rich_consistent_Spl_T_eV": 0.7045,
+          "Cl3_Rich_consistent_log10_fFUV": -3.11,
+          "Cl3_Rich_consistent_log10_feROSITA": -121.56
+        },
+        {
+          "env": "Fornax_ICM",
+          "Cl1_unsupp_T_eV": 0.0733,
+          "Cl1_N32_bug_T_eV": 0.1648,
+          "Cl1_Bolt_consistent_Spl_T_eV": 0.3353,
+          "Cl1_FZ_consistent_Spl_T_eV": 0.3183,
+          "Cl2_Bolt_consistent_Spl_T_eV": 0.3561,
+          "Cl2_Bolt_consistent_log10_fFUV": -7.04,
+          "Cl2_Bolt_consistent_log10_feROSITA": -241.87,
+          "Cl3_Rich_consistent_Spl_T_eV": 0.3934,
+          "Cl3_Rich_consistent_log10_fFUV": -6.27,
+          "Cl3_Rich_consistent_log10_feROSITA": -218.77
+        }
+      ],
+      "verdict": "Fixing N3-2's 31.25x c1-mismatch bug raises neutral-HI dwarf T_AQN from 0.103 eV to 0.451-0.453 eV (still Wien-suppressed in GALEX FUV at log10 f_FUV = -5.31 to -5.34 and eROSITA at log10 f_eROSITA = -190). For DDO 154 WIM (f_ion=0.1), consistent S_pl REVERSES N3-2's Table 1.5 sign, raising Closure I T_AQN from 5.78 eV to 23.30 eV (Bolt) / 32.60 eV (FZ), raising Closure II to 1.11 eV (f_FUV = 1.86%, still eROSITA-dead at 10^-76.8), and keeping Closure III at 0.50 eV (f_FUV = 1.9e-5). In neutral MW CNM (n=1 cm^-3), consistent S_pl raises T_AQN to 1.11 eV (f_FUV = 1.86%), while Fornax ICM stays at 0.335-0.393 eV (log10 f_eROSITA <= -218.8, still 100% Wien-dead)."
+    },
+    "N3_CE_2_floating_potential_closure_gap": {
+      "provenance": "[MODEL]",
+      "comparison": [
+        {
+          "env": "DDO154_WIM_f1",
+          "N3_2_OML_10T_unsupp": {
+            "T_eV": 0.1134,
+            "ePhi_over_T": 19.0,
+            "R_eff_over_R": 1.166,
+            "log10_f_FUV": -26.33,
+            "log10_f_eROSITA": -765.17
+          },
+          "N3_4_OML_20T_unsupp": {
+            "T_eV": 0.1138,
+            "ePhi_over_T": 20.0,
+            "R_eff_over_R": 1.175,
+            "log10_f_FUV": -26.23,
+            "log10_f_eROSITA": -762.5
+          },
+          "N3_3_Rich_55T_unsupp": {
+            "T_eV": 0.1249,
+            "ePhi_over_T": 50.56,
+            "R_eff_over_R": 1.433,
+            "log10_f_FUV": -23.88,
+            "log10_f_eROSITA": -694.24
+          },
+          "N3_3_Rich_consistent_Spl": {
+            "T_eV": 0.6981,
+            "ePhi_over_T": 52.75,
+            "R_eff_over_R": 2.674,
+            "log10_f_FUV": -3.14,
+            "log10_f_eROSITA": -122.67
+          }
+        },
+        {
+          "env": "LeoT_WNM_f0p03",
+          "N3_2_OML_10T_unsupp": {
+            "T_eV": 0.0854,
+            "ePhi_over_T": 15.25,
+            "R_eff_over_R": 1.291,
+            "log10_f_FUV": -34.97,
+            "log10_f_eROSITA": -1016.01
+          },
+          "N3_4_OML_20T_unsupp": {
+            "T_eV": 0.0855,
+            "ePhi_over_T": 20.0,
+            "R_eff_over_R": 1.369,
+            "log10_f_FUV": -34.92,
+            "log10_f_eROSITA": -1014.54
+          },
+          "N3_3_Rich_55T_unsupp": {
+            "T_eV": 0.0864,
+            "ePhi_over_T": 53.75,
+            "R_eff_over_R": 1.837,
+            "log10_f_FUV": -34.57,
+            "log10_f_eROSITA": -1004.34
+          },
+          "N3_3_Rich_consistent_Spl": {
+            "T_eV": 0.4065,
+            "ePhi_over_T": 55.53,
+            "R_eff_over_R": 3.543,
+            "log10_f_FUV": -6.04,
+            "log10_f_eROSITA": -211.7
+          }
+        },
+        {
+          "env": "MW_WIM_f1",
+          "N3_2_OML_10T_unsupp": {
+            "T_eV": 0.1642,
+            "ePhi_over_T": 13.11,
+            "R_eff_over_R": 1.004,
+            "log10_f_FUV": -18.11,
+            "log10_f_eROSITA": -528.01
+          },
+          "N3_4_OML_20T_unsupp": {
+            "T_eV": 0.1644,
+            "ePhi_over_T": 20.0,
+            "R_eff_over_R": 1.006,
+            "log10_f_FUV": -18.09,
+            "log10_f_eROSITA": -527.46
+          },
+          "N3_3_Rich_55T_unsupp": {
+            "T_eV": 0.1651,
+            "ePhi_over_T": 49.93,
+            "R_eff_over_R": 1.016,
+            "log10_f_FUV": -18.01,
+            "log10_f_eROSITA": -525.09
+          },
+          "N3_3_Rich_consistent_Spl": {
+            "T_eV": 0.7045,
+            "ePhi_over_T": 52.73,
+            "R_eff_over_R": 1.071,
+            "log10_f_FUV": -3.11,
+            "log10_f_eROSITA": -121.56
+          }
+        },
+        {
+          "env": "Fornax_ICM_f1",
+          "N3_2_OML_10T_unsupp": {
+            "T_eV": 0.0879,
+            "ePhi_over_T": 35907.81,
+            "R_eff_over_R": 1.469,
+            "log10_f_FUV": -33.99,
+            "log10_f_eROSITA": -987.5
+          },
+          "N3_4_OML_20T_unsupp": {
+            "T_eV": 0.0879,
+            "ePhi_over_T": 35907.81,
+            "R_eff_over_R": 1.469,
+            "log10_f_FUV": -33.99,
+            "log10_f_eROSITA": -987.5
+          },
+          "N3_3_Rich_55T_unsupp": {
+            "T_eV": 0.0879,
+            "ePhi_over_T": 35907.81,
+            "R_eff_over_R": 1.469,
+            "log10_f_FUV": -33.99,
+            "log10_f_eROSITA": -987.5
+          },
+          "N3_3_Rich_consistent_Spl": {
+            "T_eV": 0.3934,
+            "ePhi_over_T": 8019.18,
+            "R_eff_over_R": 1.469,
+            "log10_f_FUV": -6.27,
+            "log10_f_eROSITA": -218.77
+          }
+        }
+      ],
+      "verdict": "Across ALL physically self-consistent OML/Richardson/Debye closures (Lambda in [10, 56]), unsuppressed DDO 154 WIM (f_ion=1) stays at 0.113-0.125 eV (log10 f_FUV <= -23.9, log10 f_eROSITA <= -694), and even with consistent S_pl reaches only T_AQN = 0.698 eV (log10 f_FUV = -3.14, log10 f_eROSITA = -122.7). Fornax ICM stays at 0.088 eV unsuppressed / 0.393 eV with consistent S_pl (log10 f_eROSITA <= -218.8). The N3-4 (20 T) vs N3-3 (51-56 T) gap shifts T_AQN by < 10% unsuppressed and NEVER rescues thermal GALEX FUV or eROSITA soft X-rays."
+    }
+  },
+  "CE3_and_CE4_LeoT": {
+    "real_leot_catalog_row": {
+      "source": "McConnachie 2012 (data/dwarfs/mcconnachie2012_localgroup.tsv)",
+      "D_kpc": 417.0,
+      "HRV_kms": 38.1,
+      "MHI_Msun_McC12": 280000.0,
+      "sigHI_kms": 6.9,
+      "sigma_star_kms": 7.5,
+      "Fe_H_McC12": -1.99,
+      "MHI_Msun_AO18": 410000.0,
+      "Fe_H_AO18": -1.7
+    },
+    "N3_CE_3_fion_collapse_killer": {
+      "provenance": "[REAL+MODEL]",
+      "f_ion_scan_B1e25": [
+        {
+          "f_ion": 0.0001,
+          "unsupp_T_eV": 0.3346,
+          "unsupp_log10_f_EUV": -17.41,
+          "unsupp_fDM_max_EUV_only": 1.507e+17,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 3.733,
+          "consistent_Spl_T_eV": 2.1377,
+          "consistent_Spl_log10_f_EUV": -1.84,
+          "consistent_Spl_fDM_max_EUV_only": 3.922,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 0.3304
+        },
+        {
+          "f_ion": 0.0003,
+          "unsupp_T_eV": 0.6251,
+          "unsupp_log10_f_EUV": -9.29,
+          "unsupp_fDM_max_EUV_only": 82020000.0,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 0.2622,
+          "consistent_Spl_T_eV": 3.56,
+          "consistent_Spl_log10_f_EUV": -0.87,
+          "consistent_Spl_fDM_max_EUV_only": 0.03911,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 0.01808
+        },
+        {
+          "f_ion": 0.001,
+          "unsupp_T_eV": 1.2436,
+          "unsupp_log10_f_EUV": -4.68,
+          "unsupp_fDM_max_EUV_only": 105.9,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 0.01409,
+          "consistent_Spl_T_eV": 6.2909,
+          "consistent_Spl_log10_f_EUV": -0.29,
+          "consistent_Spl_fDM_max_EUV_only": 0.0007497,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 0.000573
+        },
+        {
+          "f_ion": 0.003,
+          "unsupp_T_eV": 2.3297,
+          "unsupp_log10_f_EUV": -2.51,
+          "unsupp_fDM_max_EUV_only": 0.05048,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 0.0009596,
+          "consistent_Spl_T_eV": 10.6728,
+          "consistent_Spl_log10_f_EUV": -0.07,
+          "consistent_Spl_fDM_max_EUV_only": 4.031e-05,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 3.397e-05
+        },
+        {
+          "f_ion": 0.01,
+          "unsupp_T_eV": 4.6355,
+          "unsupp_log10_f_EUV": -1.29,
+          "unsupp_fDM_max_EUV_only": 0.0001611,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 3.963e-05,
+          "consistent_Spl_T_eV": 19.2326,
+          "consistent_Spl_log10_f_EUV": -0.02,
+          "consistent_Spl_fDM_max_EUV_only": 2.487e-06,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 2.131e-06
+        },
+        {
+          "f_ion": 0.03,
+          "unsupp_T_eV": 8.6843,
+          "unsupp_log10_f_EUV": -0.71,
+          "unsupp_fDM_max_EUV_only": 2.953e-06,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 1.632e-06,
+          "consistent_Spl_T_eV": 33.1937,
+          "consistent_Spl_log10_f_EUV": -0.08,
+          "consistent_Spl_fDM_max_EUV_only": 2.393e-07,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 2.013e-07
+        },
+        {
+          "f_ion": 0.1,
+          "unsupp_T_eV": 17.2792,
+          "unsupp_log10_f_EUV": -0.38,
+          "unsupp_fDM_max_EUV_only": 7.411e-08,
+          "unsupp_fDM_max_EUV_plus_5pctNT": 5.377e-08,
+          "consistent_Spl_T_eV": 60.8936,
+          "consistent_Spl_log10_f_EUV": -0.29,
+          "consistent_Spl_fDM_max_EUV_only": 2.602e-08,
+          "consistent_Spl_fDM_max_EUV_plus_5pctNT": 1.983e-08
+        }
+      ],
+      "relaxation_10x_fion_drop_EUV_only": 17090.0,
+      "relaxation_10x_fion_drop_with_5pct_NT": 588.0,
+      "relaxation_30x_fion_drop_EUV_only": 35860000.0,
+      "verdict": "DIRECT REFUTATION of N3-3's Wave-1 claim ('Even a 10x downward revision of f_ion leaves Regime IIIb excluded by >10^3x at B=1e25'). Because Closure I focuses ONLY pre-existing ions (n_p = f_ion n_H), a 10x drop f_ion: 0.03 -> 0.003 lowers unsuppressed T_IIIb from 8.68 -> 2.33 eV and relaxes the EUV-only bound by 1.71e4x (from f_DM^max = 2.95e-6 to 0.0505, leaving only 12x margin below 0.6, NOT >10^3x!). At f_ion = 1e-3 (expected inside a tau_EUV=1260 self-shielded core), unsuppressed EUV-only collapses by 3.59e7x to f_DM^max = 105.9 (completely unconstrained), while the 5% non-thermal e+- floor drops to f_DM^max = 0.0141 (and 3.73 > 0.6 at f_ion = 1e-4). Conversely, consistent S_pl raises T_IIIb and strengthens Leo T by 12x-1.4e5x down to f_ion = 1e-3 (still failing EUV-only at f_ion = 1e-4 with f_DM^max = 3.92)."
+    },
+    "N3_CE_4_blana2024_systematics_budget": {
+      "provenance": "[REAL+MODEL]",
+      "components": {
+        "Blana2024_cored_halo_80pc_offset_rhoDM_factor": 3.89,
+        "velocity_v20_vs_v15_Cl1_factor": 8.13,
+        "metallicity_plus0p2dex_factor": 1.58,
+        "WNM_Lya_ceiling_8000K_vs_7500K_factor": 2.5,
+        "HM12_UVB_skin_heating_erg_s_H": 1e-29,
+        "HM12_fraction_of_qWNM_max": 0.165
+      },
+      "combined_conservative_Blana24_fion3e-3_B1e25": {
+        "T_eV": 0.8701,
+        "fDM_max_EUV_only": 425100.0,
+        "fDM_max_EUV_plus_5pctNT": 0.3137,
+        "survives_exclusion_at_fDM_0p6": false
+      },
+      "elastic_macro_sigma_over_M_cm2_g": {
+        "N3_3_baseline": 11.2,
+        "Blana2024_conservative": 264.3,
+        "relaxation_factor": 23.6
+      }
+    }
+  },
+  "CE5_real_SPARC_Bouquin_GALEX": {
+    "provenance": "[REAL]",
+    "dataset": "Bouquin+2018 Table 3 x SPARC (62 real galaxies, 2,704 radial bins)",
+    "outer_disk_FUV_NUV_reddening_audit": {
+      "N_galaxies_all": 62,
+      "positive_reddening_frac_all": 0.2097,
+      "positive_gt_2sigma_frac_all": 0.1452,
+      "median_slope_all": -0.0453,
+      "N_dwarfs": 30,
+      "positive_reddening_frac_dwarfs": 0.3333,
+      "positive_gt_2sigma_frac_dwarfs": 0.2333,
+      "median_slope_dwarfs": -0.0328,
+      "spearman_slope_vs_DM_proxy_dwarfs": {
+        "rho": 0.4681,
+        "p_value": 0.0581
+      },
+      "spearman_slope_vs_outer_muFUV_dwarfs": {
+        "rho": 0.3353,
+        "p_value": 0.0701
+      },
+      "top_reddening_real_dwarfs": [
+        {
+          "galaxy": "UGC7577",
+          "n_outer_bins": 28,
+          "Vflat_kms": 0.0,
+          "slope_dFN_dRrd": 0.687,
+          "z_reddening": 12.851,
+          "med_muFUV_outer": 29.879
+        },
+        {
+          "galaxy": "NGC300",
+          "n_outer_bins": 55,
+          "Vflat_kms": 93.3,
+          "slope_dFN_dRrd": 0.011,
+          "z_reddening": 11.306,
+          "med_muFUV_outer": 25.195
+        },
+        {
+          "galaxy": "UGC4483",
+          "n_outer_bins": 11,
+          "Vflat_kms": 0.0,
+          "slope_dFN_dRrd": 0.146,
+          "z_reddening": 10.562,
+          "med_muFUV_outer": 26.691
+        },
+        {
+          "galaxy": "DDO168",
+          "n_outer_bins": 30,
+          "Vflat_kms": 53.4,
+          "slope_dFN_dRrd": 0.104,
+          "z_reddening": 8.496,
+          "med_muFUV_outer": 27.988
+        },
+        {
+          "galaxy": "UGC7690",
+          "n_outer_bins": 13,
+          "Vflat_kms": 57.4,
+          "slope_dFN_dRrd": 0.053,
+          "z_reddening": 8.266,
+          "med_muFUV_outer": 26.103
+        },
+        {
+          "galaxy": "UGC7089",
+          "n_outer_bins": 27,
+          "Vflat_kms": 0.0,
+          "slope_dFN_dRrd": 0.066,
+          "z_reddening": 4.014,
+          "med_muFUV_outer": 28.428
+        }
+      ]
+    },
+    "real_NKOP_projection_audit": {
+      "N_dwarfs_stacked": 27,
+      "N_total_radial_bins": 741,
+      "median_single_gal_eta_orth2": 0.04254,
+      "median_single_gal_chi2_red": 67.71,
+      "joint_ModeA_eta_orth2": 0.076788,
+      "joint_ModeA_chi2_red_bg": 2902.9,
+      "joint_ModeA_raw_Z_uninflated": -300.0,
+      "joint_ModeA_Z_chi2_rescaled": -5.57,
+      "per_galaxy_sample": [
+        {
+          "galaxy": "DDO168",
+          "n_bins": 30,
+          "eta_orth2_5nuis": 0.01901,
+          "VIF_single": 52.61,
+          "chi2_red_5nuis_bg": 66.91,
+          "theta_z_unscaled": 0.03,
+          "theta_z_chi2_inflated": 0.0
+        },
+        {
+          "galaxy": "DDO64",
+          "n_bins": 15,
+          "eta_orth2_5nuis": 0.1972,
+          "VIF_single": 5.07,
+          "chi2_red_5nuis_bg": 27.01,
+          "theta_z_unscaled": 2.34,
+          "theta_z_chi2_inflated": 0.45
+        },
+        {
+          "galaxy": "IC2574",
+          "n_bins": 76,
+          "eta_orth2_5nuis": 0.05826,
+          "VIF_single": 17.17,
+          "chi2_red_5nuis_bg": 2047.74,
+          "theta_z_unscaled": 25.72,
+          "theta_z_chi2_inflated": 0.57
+        },
+        {
+          "galaxy": "NGC1705",
+          "n_bins": 18,
+          "eta_orth2_5nuis": 0.0537,
+          "VIF_single": 18.62,
+          "chi2_red_5nuis_bg": 95.63,
+          "theta_z_unscaled": 24.41,
+          "theta_z_chi2_inflated": 2.5
+        },
+        {
+          "galaxy": "NGC247",
+          "n_bins": 73,
+          "eta_orth2_5nuis": 0.04238,
+          "VIF_single": 23.6,
+          "chi2_red_5nuis_bg": 248.25,
+          "theta_z_unscaled": -13.08,
+          "theta_z_chi2_inflated": -0.83
+        },
+        {
+          "galaxy": "NGC300",
+          "n_bins": 68,
+          "eta_orth2_5nuis": 0.0506,
+          "VIF_single": 19.76,
+          "chi2_red_5nuis_bg": 4860.84,
+          "theta_z_unscaled": 122.82,
+          "theta_z_chi2_inflated": 1.76
+        },
+        {
+          "galaxy": "NGC4010",
+          "n_bins": 18,
+          "eta_orth2_5nuis": 0.02319,
+          "VIF_single": 43.12,
+          "chi2_red_5nuis_bg": 1.28,
+          "theta_z_unscaled": -1.1,
+          "theta_z_chi2_inflated": -0.98
+        },
+        {
+          "galaxy": "NGC4068",
+          "n_bins": 17,
+          "eta_orth2_5nuis": 0.005518,
+          "VIF_single": 181.23,
+          "chi2_red_5nuis_bg": 127.08,
+          "theta_z_unscaled": -23.92,
+          "theta_z_chi2_inflated": -2.12
+        }
+      ]
+    },
+    "verdict": "On REAL Bouquin+2018 x SPARC outer disks: (1) 33.3% (10/30) of real gas-rich dwarfs ALREADY exhibit outward (FUV-NUV) reddening \u2014 with 23.3% (7/30) exceeding +2 sigma (e.g. UGC7577 +12.9 sigma, NGC300 +11.3 sigma, UGC4483 +10.6 sigma, DDO168 +8.5 sigma) \u2014 confounding N3-3's S_FN > 0 color-lock signature, with marginal Spearman rho = 0.468 (p = 0.058) vs DM proxy comparable to outer-muFUV IMF-truncation correlation (rho = 0.335, p = 0.070); (2) applying N3-3's NKOP Mode A stack to 27 real dwarfs (741 bins) yields catastrophic background misspecification (median single-gal chi2_red = 67.7, joint Mode A chi2_red = 2902.9) from unmodeled HII knots and metallicity-dependent dust/KS scatter, producing a spurious raw Z = -300.0 (-5.57 even after chi2 rescaling)."
+  },
+  "CE6_real_Murthy_Poles": {
+    "provenance": "[REAL]",
+    "murthy2010_real_sky_stats": {
+      "N_total_bins": 31902,
+      "N_high_lat_gt60": 6416,
+      "NGP_b_gt_70": {
+        "N": 1469,
+        "FUV_median_CU": 356.6,
+        "FUV_p10_CU": 258.3,
+        "NUV_median_CU": 347.6,
+        "NUV_p10_CU": 277.5
+      },
+      "SGP_b_lt_m70": {
+        "N": 1426,
+        "FUV_median_CU": 356.5,
+        "FUV_p10_CU": 271.8,
+        "NUV_median_CU": 360.4,
+        "NUV_p10_CU": 286.6
+      },
+      "spearman_FUV_vs_csc_abs_b": 0.8118,
+      "spearman_NUV_vs_csc_abs_b": 0.8566
+    },
+    "unitarity_triangle_pole_test": {
+      "Murthy2026_residual_FUV_CU": 165.0,
+      "Murthy2026_residual_NUV_CU": 346.0,
+      "observed_L_FUV_over_L_NUV": 0.2595,
+      "err_L_FUV_over_L_NUV": 0.0381,
+      "T_AQN_needed_unsuppressed_eV": 1.948,
+      "T_AQN_needed_consistent_Spl_eV": 1.705,
+      "MW_WIM_Cl1_unsupp_N32_R_fn": 0.0549,
+      "MW_WIM_Cl1_unsupp_N33_R_fn": 0.0927,
+      "tension_vs_MW_WIM_Cl1_N32_sigma": 5.37,
+      "tension_vs_MW_WIM_Cl1_N33_sigma": 4.38
+    },
+    "murthy2025_real_dust_grid_uncertainty": {
+      "N_grid_points_physical_a0p3_0p7_g0p4_0p8": 1673,
+      "tau_NGP_ref": 0.12,
+      "S_dust_p10_CU": 54.8,
+      "S_dust_median_CU": 110.9,
+      "S_dust_p90_CU": 216.4,
+      "dust_model_p90_minus_p10_spread_CU": 161.6,
+      "non_AQN_pole_budget_EBL_2ph_H2_dust_range_CU": [
+        85.0,
+        255.8
+      ]
+    },
+    "verdict": "On REAL Murthy+2010 & Murthy 2025 data: (1) Murthy+2026's pole residual (165+/-18 FUV, 346+/-34 NUV CU) has L_FUV/L_NUV = 0.2595 +/- 0.0381, which is 5.37 sigma (vs N3-2) / 4.38 sigma (vs N3-3) BLUER than unsuppressed MW-WIM Closure I (T ~ 0.87-1.07 eV) and unreachable by Closure II/III; (2) across Murthy 2025's real (a, g) dust grid at tau=0.12 (N=1,673 physical points), dust-scattering alone spans a 161.6 CU (p90-p10) systematic envelope (54.8 to 216.4 CU), which combined with EBL (60-110 CU) and two-photon/H2 fluorescence (25-65 CU) covers 85.0-255.8 CU \u2014 completely encompassing the 165 +/- 18 CU FUV residual without invoking AQNs."
+  },
+  "CE7_real_eROSITA_DR1": {
+    "provenance": "[REAL+MC]",
+    "bulbul2024_virgo_clamp_bug": {
+      "N_clamped_M500_ge_999e13": 1,
+      "clamped_cluster": "1eRASS J123049.2+122332",
+      "zBest": 0.003,
+      "catalog_M500_Msun": 1e+16,
+      "catalog_R500_kpc": 3272.0,
+      "physical_Virgo_M500_Msun": 200000000000000.0,
+      "overestimate_factor_if_uncleaned": 50.0,
+      "N_near_z_lt_0p02_NaN_M500": 13
+    },
+    "merloni2024_duplicate_aliases": [
+      {
+        "target_A": "Sextans B",
+        "target_B": "DDO 70",
+        "N_A": 26,
+        "N_B": 19,
+        "shared_IAUNames": 19
+      },
+      {
+        "target_A": "Sextans A",
+        "target_B": "DDO 75",
+        "N_A": 32,
+        "N_B": 22,
+        "shared_IAUNames": 22
+      }
+    ],
+    "western_dwarf_real_diffuse_floors": [
+      {
+        "Target": "Leo T",
+        "N_within_3arcmin": 0,
+        "med_MLExp1_s": 70.1,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 1.806e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.28,
+        "diffuse_3arcmin_95UL_flux_cgs": 9.52e-14
+      },
+      {
+        "Target": "NGC 3109",
+        "N_within_3arcmin": 1,
+        "med_MLExp1_s": 93.3,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 1.796e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.253,
+        "diffuse_3arcmin_95UL_flux_cgs": 8.481e-14
+      },
+      {
+        "Target": "ESO444-G084",
+        "N_within_3arcmin": 0,
+        "med_MLExp1_s": 151.1,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 3.035e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.246,
+        "diffuse_3arcmin_95UL_flux_cgs": 1.035e-13
+      },
+      {
+        "Target": "Sextans A",
+        "N_within_3arcmin": 0,
+        "med_MLExp1_s": 89.1,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 1.81e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.292,
+        "diffuse_3arcmin_95UL_flux_cgs": 8.668e-14
+      },
+      {
+        "Target": "Sextans B",
+        "N_within_3arcmin": 0,
+        "med_MLExp1_s": 84.8,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 1.817e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.306,
+        "diffuse_3arcmin_95UL_flux_cgs": 8.787e-14
+      },
+      {
+        "Target": "F564-V3",
+        "N_within_3arcmin": 0,
+        "med_MLExp1_s": 74.5,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 1.856e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.277,
+        "diffuse_3arcmin_95UL_flux_cgs": 9.41e-14
+      },
+      {
+        "Target": "NGC1705",
+        "N_within_3arcmin": 2,
+        "med_MLExp1_s": 652.3,
+        "diffuse_SB_0p2_2p3_cgs_deg2": 1.853e-11,
+        "soft_band_0p2_0p5_count_fraction": 0.306,
+        "diffuse_3arcmin_95UL_flux_cgs": 5.263e-14
+      }
+    ],
+    "nonthermal_g_channel_limits_B1e25": {
+      "LeoT_L_ann_geom_erg_s": 3.916e+32,
+      "LeoT_F_nt_xray_cgs": 1.016e-21,
+      "LeoT_eRASS1_3arcmin_95UL_cgs": 9.52e-14,
+      "LeoT_fDM_max_nonthermal_xray": 93660000.0,
+      "Fornax_real_L500_erg_s": 6.173e+42,
+      "Fornax_L_nt_xray_erg_s": 7.571e+34,
+      "Fornax_10pct_sys_fDM_max_nonthermal_xray": 8153000.0,
+      "Fornax_cone_N_resolved_sources": 281,
+      "Fornax_cone_sum_resolved_flux_cgs": 2.925e-11,
+      "Fornax_MC500_clumping_CXB_frac_sys": 0.0975
+    },
+    "verdict": "Real eROSITA-DE DR1 data confirms: (1) Bulbul+2024 clamps Virgo/M87 at M500=1.0e16 M_sun (50x too high!) and Merloni+2024 duplicates Sextans A/B as DDO 75/70 (sharing 22/22 and 19/19 IAU sources); (2) soft band (0.2-0.5 keV) LHB/SWCX accounts for 24.6%-30.6% of ALL diffuse background counts across the 7 Western dwarfs; (3) even for the surviving non-thermal g-channel (IC-starlight + Ore-Powell 3gamma), real eRASS1 diffuse limits yield f_DM^max = 9.37e+07 (Leo T) and 8.15e+06 (Fornax, 10% clumping/CXB floor) at B=1e25 \u2014 >6-7 orders of magnitude too weak to constrain f_DM <= 1."
+  },
+  "CE8_CE9_CE10_real_Gaia_WDs": {
+    "N3_CE_8_real_Qbranch_Eddington_atmosphere_audit": {
+      "provenance": "[REAL+MC]",
+      "GF21_total_massive_WDs": 8600,
+      "GF21_Q_branch_1p08_1p23_total": 2455,
+      "GF21_Q_branch_inside_CMD_halt_strip": 1076,
+      "GF21_Q_branch_halt_fraction": 0.4383,
+      "OB24_40pc_volume_complete_stats": {
+        "low_0p50_0p95": {
+          "N": 835,
+          "Agec_median_Gyr": 2.63,
+          "Agec_p90_Gyr": 7.252,
+          "magnetic_or_DQ_fraction": 0.1401
+        },
+        "CO_top_0p95_1p05": {
+          "N": 21,
+          "Agec_median_Gyr": 1.98,
+          "Agec_p90_Gyr": 4.44,
+          "magnetic_or_DQ_fraction": 0.1429
+        },
+        "massive_ge_1p05": {
+          "N": 22,
+          "Agec_median_Gyr": 1.025,
+          "Agec_p90_Gyr": 4.575,
+          "magnetic_or_DQ_fraction": 0.5
+        }
+      },
+      "GF21_mass_bin_systematics": [
+        {
+          "mass_bin_Msun": "[0.95,1.05)",
+          "N": 4639,
+          "TeffH_median_K": 9928.6,
+          "e_MassH_median_Msun": 0.1747,
+          "MassH_minus_MassHe_median": 0.0619,
+          "frac_prefer_He_chisq": 0.2628
+        },
+        {
+          "mass_bin_Msun": "[1.05,1.20)",
+          "N": 3001,
+          "TeffH_median_K": 12222.7,
+          "e_MassH_median_Msun": 0.1424,
+          "MassH_minus_MassHe_median": 0.0549,
+          "frac_prefer_He_chisq": 0.2196
+        },
+        {
+          "mass_bin_Msun": "[1.20,1.30)",
+          "N": 775,
+          "TeffH_median_K": 17504.5,
+          "e_MassH_median_Msun": 0.0945,
+          "MassH_minus_MassHe_median": 0.0291,
+          "frac_prefer_He_chisq": 0.1626
+        },
+        {
+          "mass_bin_Msun": "[1.30,1.35)",
+          "N": 150,
+          "TeffH_median_K": 19613.8,
+          "e_MassH_median_Msun": 0.1304,
+          "MassH_minus_MassHe_median": 0.0273,
+          "frac_prefer_He_chisq": 0.1733
+        },
+        {
+          "mass_bin_Msun": "[1.35,1.50)",
+          "N": 35,
+          "TeffH_median_K": 27309.1,
+          "e_MassH_median_Msun": 0.1437,
+          "MassH_minus_MassHe_median": 0.0312,
+          "frac_prefer_He_chisq": 0.0857
+        }
+      ],
+      "Eddington_bias_MC500": {
+        "N_MC": 500,
+        "interloper_frac_Mtrue_lt_1p25_among_Mobs_ge_1p30": 0.8201,
+        "interloper_frac_Mtrue_lt_1p30_among_Mobs_ge_1p35": 0.8868
+      },
+      "verdict": "On REAL Gaia eDR3 (8,600 WDs) and 40 pc Gaia DR3 (1,078 WDs): (1) 43.8% (1,076/2,455) of 1.08-1.23 M_sun WDs pile directly into the Bedard+2024 22Ne Q-branch cooling-halt strip; (2) median GF21 mass error e_MassH = 0.13-0.14 M_sun at M >= 1.30 M_sun causes severe Eddington bias (>80% of M_obs >= 1.35 WDs can be scattered upward from M_true < 1.30); (3) Malmquist bias forces median TeffH from 9,929 K (0.95-1.05 M_sun) up to 27,309 K (>=1.35 M_sun); (4) in the volume-complete 40 pc sample, magnetic/DQ merger signatures jump from 14.0% (<1.05) to 50.0% (>=1.05) while median Agec drops from 2.63 -> 1.03 Gyr."
+    },
+    "N3_CE_9_orbital_tomography_attack": {
+      "provenance": "[REAL+MC]",
+      "catalog_kinematics_check": {
+        "GF21_has_pm_or_RV_columns": false,
+        "OB24_has_pm_or_RV_columns": false,
+        "Gaia_DR3_RVS_WDs_have_RV": false,
+        "GF21_Mge1p20_frac_with_abs_sinl_cosb_gt_0p5": 0.5781,
+        "missing_vr_induced_vphi_rms_err_halo_kms": 57.2
+      },
+      "Macro0_DWD_merger_clock_reset_mimic_MC500": {
+        "N_MC": 500,
+        "N_wd_per_draw": 960,
+        "merger_fraction": 0.4,
+        "mean_Welch_Z_HighD_minus_LowD_age": -3.54,
+        "std_Welch_Z": 1.203,
+        "mean_delta_age_Gyr_HighD_minus_LowD": -0.724,
+        "false_positive_rate_Z_lt_m2": 0.9,
+        "false_positive_rate_Z_lt_m3": 0.656
+      },
+      "verdict": "DIRECT REFUTATION of N3-3's Wave-1 Invention 4C sign-uniqueness claim: (1) neither downloaded WD catalog includes proper motions or RVs, and even full Gaia DR3 lacks WD RVs, inducing 57.2 km/s rms v_phi projection error on halo WDs (57.8% of M>=1.20 WDs have |sin l cos b| > 0.5); (2) on a 100% Macro=0 Milky Way sky (N_MC=500, N=960, f_merger=0.40 calibrated to real OB24), double-WD merger clock-reset (older dynamically heated progenitors -> high D_orb, recent merger -> reset young t_cool) produces a strong NEGATIVE age-vs-D_orb correlation (mean Welch Z = -3.54 +/- 1.20, delta_age = -0.724 Gyr, 90.0% FPR < -2 sigma and 65.6% FPR < -3 sigma), mimicking the EXACT sign of Macro ignition!"
+    },
+    "N3_CE_10_GR_TOV_Salpeter_and_Jiang2026_ONe_audit": {
+      "provenance": "[REAL+EXACT]",
+      "Mestel_age_calibration_ratio_vs_OB24": 0.809,
+      "GR_TOV_ideal_vs_Salpeter_Coulomb_table": [
+        {
+          "M_Msun": 1.0,
+          "rho_c_TOV_ideal": 28560000.0,
+          "rho_c_TOV_Salpeter": 34780000.0,
+          "rho_c_Salpeter_over_ideal": 1.22,
+          "sigma_X_min_ideal_cm2": 0.0001832,
+          "sigma_X_min_Salpeter_cm2": 8.446e-05,
+          "sigma_X_min_shift_factor": 2.17
+        },
+        {
+          "M_Msun": 1.05,
+          "rho_c_TOV_ideal": 39190000.0,
+          "rho_c_TOV_Salpeter": 48610000.0,
+          "rho_c_Salpeter_over_ideal": 1.24,
+          "sigma_X_min_ideal_cm2": 5.172e-05,
+          "sigma_X_min_Salpeter_cm2": 2.221e-05,
+          "sigma_X_min_shift_factor": 2.33
+        },
+        {
+          "M_Msun": 1.15,
+          "rho_c_TOV_ideal": 80070000.0,
+          "rho_c_TOV_Salpeter": 105200000.0,
+          "rho_c_Salpeter_over_ideal": 1.31,
+          "sigma_X_min_ideal_cm2": 3.019e-06,
+          "sigma_X_min_Salpeter_cm2": 1.117e-06,
+          "sigma_X_min_shift_factor": 2.7
+        },
+        {
+          "M_Msun": 1.25,
+          "rho_c_TOV_ideal": 199000000.0,
+          "rho_c_TOV_Salpeter": 296600000.0,
+          "rho_c_Salpeter_over_ideal": 1.49,
+          "sigma_X_min_ideal_cm2": 2.232e-07,
+          "sigma_X_min_Salpeter_cm2": 8.365e-08,
+          "sigma_X_min_shift_factor": 2.67
+        },
+        {
+          "M_Msun": 1.33,
+          "rho_c_TOV_ideal": 573900000.0,
+          "rho_c_TOV_Salpeter": 1153000000.0,
+          "rho_c_Salpeter_over_ideal": 2.01,
+          "sigma_X_min_ideal_cm2": 1.601e-08,
+          "sigma_X_min_Salpeter_cm2": 2.794e-09,
+          "sigma_X_min_shift_factor": 5.73
+        },
+        {
+          "M_Msun": 1.35,
+          "rho_c_TOV_ideal": 829100000.0,
+          "rho_c_TOV_Salpeter": 2032000000.0,
+          "rho_c_Salpeter_over_ideal": 2.45,
+          "sigma_X_min_ideal_cm2": 6.428e-09,
+          "sigma_X_min_Salpeter_cm2": 6.131e-10,
+          "sigma_X_min_shift_factor": 10.48
+        },
+        {
+          "M_Msun": 1.37,
+          "rho_c_TOV_ideal": 1305000000.0,
+          "rho_c_TOV_Salpeter": 4935000000.0,
+          "rho_c_Salpeter_over_ideal": 3.78,
+          "sigma_X_min_ideal_cm2": 1.98e-09,
+          "sigma_X_min_Salpeter_cm2": 5.701e-11,
+          "sigma_X_min_shift_factor": 34.73
+        },
+        {
+          "M_Msun": 1.38,
+          "rho_c_TOV_ideal": 1722000000.0,
+          "rho_c_TOV_Salpeter": 12940000000.0,
+          "rho_c_Salpeter_over_ideal": 7.52,
+          "sigma_X_min_ideal_cm2": 9.425e-10,
+          "sigma_X_min_Salpeter_cm2": 6.159e-12,
+          "sigma_X_min_shift_factor": 153.03
+        }
+      ],
+      "real_GF21_8600_WDs_exclusion_cuts": {
+        "cut1_naive_all_CO_TOV_Salpeter": {
+          "N_stars_contributing_at_1e-3": 8600,
+          "N_stars_contributing_at_1e-6": 1604,
+          "sigma_X_min_at_M1e18g_cm2": 3.506e-12,
+          "M_X_max_95CL_at_sigma1e-3_g": 3.455e+23,
+          "M_X_max_95CL_at_sigma1e-6_g": 3.381e+22
+        },
+        "cut2_naive_all_CO_TOV_ideal": {
+          "N_stars_contributing_at_1e-3": 8600,
+          "N_stars_contributing_at_1e-6": 1140,
+          "sigma_X_min_at_M1e18g_cm2": 2.147e-10,
+          "M_X_max_95CL_at_sigma1e-3_g": 3.691e+23,
+          "M_X_max_95CL_at_sigma1e-6_g": 2.441e+22
+        },
+        "cut3_Jiang26_30pct_CO_above_1p05_Salpeter": {
+          "N_stars_contributing_at_1e-3": 8600,
+          "N_stars_contributing_at_1e-6": 1604,
+          "sigma_X_min_at_M1e18g_cm2": 3.506e-12,
+          "M_X_max_95CL_at_sigma1e-3_g": 2.614e+23,
+          "M_X_max_95CL_at_sigma1e-6_g": 1.014e+22
+        },
+        "cut4_strict_single_star_CO_le_1p05_Salpeter": {
+          "N_stars_contributing_at_1e-3": 4639,
+          "N_stars_contributing_at_1e-6": 0,
+          "sigma_X_min_at_M1e18g_cm2": 2.224e-05,
+          "M_X_max_95CL_at_sigma1e-3_g": 2.254e+23,
+          "M_X_max_95CL_at_sigma1e-6_g": 0.0
+        },
+        "cut5_true_ONe_560x_above_1p05_Salpeter": {
+          "N_stars_contributing_at_1e-3": 6622,
+          "N_stars_contributing_at_1e-6": 62,
+          "sigma_X_min_at_M1e18g_cm2": 1.964e-09,
+          "M_X_max_95CL_at_sigma1e-3_g": 2.7e+23,
+          "M_X_max_95CL_at_sigma1e-6_g": 6.565e+20
+        },
+        "cut6_full_adversarial_1sig_mLo_He_ideal_CO_le_1p05": {
+          "N_stars_contributing_at_1e-3": 1811,
+          "N_stars_contributing_at_1e-6": 0,
+          "sigma_X_min_at_M1e18g_cm2": 5.188e-05,
+          "M_X_max_95CL_at_sigma1e-3_g": 6.145e+22,
+          "M_X_max_95CL_at_sigma1e-6_g": 0.0
+        }
+      },
+      "verdict": "On the REAL 8,600 GF21 massive WDs: (1) GR TOV + Salpeter Coulomb vs ideal TOV shifts rho_c by 7.52x at 1.38 M_sun (shifting sigma_X_min by 153.0x at 1.38 M_sun and 61.2x across the full sample, from 3.51e-12 to 2.15e-10 cm^2 at M_X=1e18 g); (2) enforcing strict single-star C/O stratification (M <= 1.05 M_sun, N=4,639) weakens sigma_X_min by 6.34e6x (to 2.22e-5 cm^2) and eliminates ALL exclusion at sigma_X = 1e-6 cm^2; (3) applying true O/Ne thresholds (560x higher dE/dx) above 1.05 M_sun weakens sigma_X_min by 560x (to 1.96e-9 cm^2) and reduces M_X_max(1e-6) by 51.5x (3.38e22 -> 6.57e20 g); (4) full adversarial cut (1-sigma e_MassH Eddington guard + He atm + ideal TOV + C/O <= 1.05) gives sigma_X_min = 5.19e-5 cm^2 (1.48e7x weaker than naive) with 1,811 stars and M_X_max(1e-3) = 6.15e22 g."
+    }
+  },
+  "wave2_gate_verdicts_N3_RT_1_to_6": [
+    {
+      "gate_id": "N3-RT-1",
+      "status_against_wave1_drafts": "FAIL (N3-2 code bug) / CONDITIONAL REPAIR REQUIRED",
+      "finding": "N3-2/N3-3/N3-5 passed the eROSITA Wien-kill check, BUT N3-2's Wave-1 S_pl code has a 31.24x c1-mismatch bug (C1_FZ_EFF^(3/2) vs C1_BOLTZMANN^(1/2)), and N3-3's Closure I Leo T bound lacked the f_ion collapse sensitivity. Must be fixed in Wave 2 before N3-5 freeze."
+    },
+    {
+      "gate_id": "N3-RT-2",
+      "status_against_wave1_drafts": "FAIL on real SPARC x Bouquin+2018 (without overdispersion & IMF control)",
+      "finding": "33.3% (10/30) of real SPARC dwarfs already redden outward in (FUV-NUV) (23.3% at >+2 sigma), confounding N3-3's S_FN; real dwarf NKOP Mode A suffers chi^2_red = 2902.9 (raw Z = -300.0) from unmodeled HII knots/metallicity scatter, requiring empirical variance inflation + matched-muFUV control."
+    },
+    {
+      "gate_id": "N3-RT-3",
+      "status_against_wave1_drafts": "PASS for thermal kill / HARD DATA-HYGIENE WARNING for non-thermal",
+      "finding": "Real Bulbul+2024 clamps Virgo at M500=1e16 M_sun (50x bug); Merloni+2024 duplicates Sextans A/B; LHB/SWCX 0.2-0.5 keV accounts for 25-31% of diffuse counts; non-thermal g-channel limits remain >10^6x too weak for f_DM=1."
+    },
+    {
+      "gate_id": "N3-RT-4",
+      "status_against_wave1_drafts": "PASS (UNANIMOUS ACROSS N3-2, N3-3, N3-4)",
+      "finding": "All seats independently verified that canonical anti-AQNs (10^-3 - 10^4 g) completely vaporize in the outer WD crust and NEVER reach the C/O core. Only high-Sigma Elastic Macros & superheavy nuggets (M >= 10^11 g) survive."
+    },
+    {
+      "gate_id": "N3-RT-5",
+      "status_against_wave1_drafts": "PASS (with EOS + Eddington guard required in Wave 2)",
+      "finding": "N3-2's 1D reactive-diffusive PDE and N3-3/N3-4's evaporation/No-Go proofs pass microphysical trigger transport, provided Wave 2 propagates the 7.5x GR TOV vs Salpeter Coulomb rho_c sensitivity and e_MassH Eddington bias."
+    },
+    {
+      "gate_id": "N3-RT-6",
+      "status_against_wave1_drafts": "FAIL for N3-3 Orbital Tomography & naive M > 1.05 C/O cuts",
+      "finding": "Real GF21 (8,600 WDs) & OB24 (40 pc) expose 43.8% Q-branch halt, 50.0% magnetic/DQ mergers above 1.05 M_sun, 88.7% e_MassH Eddington interlopers at M>=1.35, missing Gaia WD RVs (57.2 km/s rms v_phi error), and a Welch Z = -3.54 (65.6% FPR < -3 sigma) Macro=0 DWD-merger clock-reset mimic that falsifies N3-3's orbital tomography sign argument! Wave 2 MUST publish strict M <= 1.05 M_sun C/O bounds alongside any merger-marginalized M > 1.05 bound."
+    }
+  ]
+}

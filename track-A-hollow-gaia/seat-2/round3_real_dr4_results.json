@@ -1,0 +1,1574 @@
+{
+  "targets": {
+    "2032454944878107008": {
+      "tag": "Anomalous_Long_JointFailure",
+      "astrometry_hygiene": {
+        "ruwe": 2.97,
+        "ipd_frac_multi_peak": 0,
+        "ipd_gof_harmonic_amplitude": 0.0658,
+        "astrometric_excess_noise": 0.5032,
+        "parallax_mas": 0.279,
+        "parallax_err_mas": 0.0362,
+        "thE_cat_mas": 1.7693,
+        "thE_cat_err_mas": 0.0692
+      },
+      "photometry_hygiene": {
+        "N_g": 116,
+        "N_far": 14,
+        "N_non564_flags": 2,
+        "F0_med": 10430.26,
+        "mad_far_frac": 0.00274,
+        "chi2_far_raw": 1.474,
+        "sig_sys_frac_cal": 0.0008,
+        "max_A_g": 5.381,
+        "base_bprp": 2.04,
+        "n_high_mag_color_pts": 21,
+        "med_dbprp_at_Agt1p25": -0.0078,
+        "color_slope_mag_per_x": -0.0203,
+        "color_slope_err": 0.0034,
+        "color_slope_snr": -5.94
+      },
+      "models": {
+        "H0a_PSPL_par": {
+          "model": "H0a_PSPL_par",
+          "k": 7,
+          "N": 116,
+          "dof": 109,
+          "chi2_cal": 379670.728,
+          "chi2_cal_dof": 3483.218,
+          "chi2_raw": 672538.4,
+          "chi2_raw_dof": 6170.08,
+          "BIC_cal": 379704.003,
+          "F0": 10079.9,
+          "fs": 1.0,
+          "params": {
+            "t0": 2409.753,
+            "u0": 0.0867,
+            "tE": 224.55,
+            "piN": -0.3419,
+            "piE": -0.0432
+          }
+        },
+        "H0_PSPL_nopar_chi2": 1258973.884,
+        "H0b_FSPL_par": {
+          "model": "H0b_FSPL_par",
+          "k": 8,
+          "N": 116,
+          "dof": 108,
+          "chi2_cal": 378854.273,
+          "chi2_cal_dof": 3507.91,
+          "chi2_raw": 668555.92,
+          "chi2_raw_dof": 6190.33,
+          "BIC_cal": 378892.302,
+          "F0": 10086.97,
+          "fs": 1.0,
+          "params": {
+            "t0": 2402.345,
+            "u0": 0.0545,
+            "tE": 232.3,
+            "piN": -0.3309,
+            "piE": -0.053,
+            "rho_star": 0.1821
+          }
+        },
+        "H0c_2L1S_par": {
+          "model": "H0c_2L1S_par",
+          "k": 10,
+          "N": 116,
+          "dof": 106,
+          "chi2_cal": 139475.679,
+          "chi2_cal_dof": 1315.808,
+          "chi2_raw": 200706.41,
+          "chi2_raw_dof": 1893.46,
+          "BIC_cal": 139523.214,
+          "F0": 10454.63,
+          "fs": 0.7024,
+          "params": {
+            "t0": 2460.693,
+            "u0": -0.0556,
+            "tE": 174.81,
+            "piN": -0.3804,
+            "piE": -0.0439,
+            "s": 1.3837,
+            "q": 0.0888,
+            "alpha_deg": 122.44
+          }
+        },
+        "H1a_HollowShell_par": {
+          "model": "H1a_HollowShell_par",
+          "k": 9,
+          "N": 116,
+          "dof": 107,
+          "chi2_cal": 363372.304,
+          "chi2_cal_dof": 3396.003,
+          "chi2_raw": 612988.03,
+          "chi2_raw_dof": 5728.86,
+          "BIC_cal": 363415.087,
+          "F0": 10363.06,
+          "fs": 1.0,
+          "params": {
+            "t0": 2409.67,
+            "u0": 0.086,
+            "tE": 196.09,
+            "piN": -0.3835,
+            "piE": -0.0489,
+            "xi": 0.4796,
+            "delta": 0.02
+          }
+        },
+        "H1b_FermiBall_par": {
+          "model": "H1b_FermiBall_par",
+          "k": 8,
+          "N": 116,
+          "dof": 108,
+          "chi2_cal": 379514.665,
+          "chi2_cal_dof": 3514.025,
+          "chi2_raw": 672185.25,
+          "chi2_raw_dof": 6223.94,
+          "BIC_cal": 379552.694,
+          "F0": 10059.69,
+          "fs": 1.0,
+          "params": {
+            "t0": 2409.76,
+            "u0": 0.0866,
+            "tE": 224.93,
+            "piN": -0.3414,
+            "piE": -0.0431,
+            "xi": 0.2061
+          }
+        },
+        "H1c_l1BosonStar_par": {
+          "model": "H1c_l1BosonStar_par",
+          "k": 8,
+          "N": 116,
+          "dof": 108,
+          "chi2_cal": 336943.325,
+          "chi2_cal_dof": 3119.846,
+          "chi2_raw": 478618.13,
+          "chi2_raw_dof": 4431.65,
+          "BIC_cal": 336981.354,
+          "F0": 10056.11,
+          "fs": 0.19,
+          "params": {
+            "t0": 2381.395,
+            "u0": 0.0974,
+            "tE": 574.42,
+            "piN": -0.1398,
+            "piE": -0.0315,
+            "xi": 0.7188
+          }
+        }
+      }
+    },
+    "6059400613544951552": {
+      "tag": "Anomalous_Achromatic50pct_Test",
+      "astrometry_hygiene": {
+        "ruwe": 1.649,
+        "ipd_frac_multi_peak": 0,
+        "ipd_gof_harmonic_amplitude": 0.5353,
+        "astrometric_excess_noise": 0.1506,
+        "parallax_mas": 0.2817,
+        "parallax_err_mas": 0.012,
+        "thE_cat_mas": 1.9897,
+        "thE_cat_err_mas": 0.0416
+      },
+      "photometry_hygiene": {
+        "N_g": 124,
+        "N_far": 87,
+        "N_non564_flags": 4,
+        "F0_med": 63752.05,
+        "mad_far_frac": 0.00407,
+        "chi2_far_raw": 20.463,
+        "sig_sys_frac_cal": 0.00265,
+        "max_A_g": 2.088,
+        "base_bprp": 2.414,
+        "n_high_mag_color_pts": 8,
+        "med_dbprp_at_Agt1p25": 0.011,
+        "color_slope_mag_per_x": 0.0504,
+        "color_slope_err": 0.0049,
+        "color_slope_snr": 10.32
+      },
+      "models": {
+        "H0a_PSPL_par": {
+          "model": "H0a_PSPL_par",
+          "k": 7,
+          "N": 124,
+          "dof": 117,
+          "chi2_cal": 123.704,
+          "chi2_cal_dof": 1.057,
+          "chi2_raw": 1947.15,
+          "chi2_raw_dof": 16.64,
+          "BIC_cal": 157.446,
+          "F0": 63767.26,
+          "fs": 0.8563,
+          "params": {
+            "t0": 2066.459,
+            "u0": 0.4209,
+            "tE": 54.35,
+            "piN": 0.2569,
+            "piE": -0.0295
+          }
+        },
+        "H0_PSPL_nopar_chi2": 583.711,
+        "H0b_FSPL_par": {
+          "model": "H0b_FSPL_par",
+          "k": 8,
+          "N": 124,
+          "dof": 116,
+          "chi2_cal": 123.719,
+          "chi2_cal_dof": 1.067,
+          "chi2_raw": 1947.22,
+          "chi2_raw_dof": 16.79,
+          "BIC_cal": 162.281,
+          "F0": 63767.25,
+          "fs": 0.8512,
+          "params": {
+            "t0": 2066.465,
+            "u0": 0.4224,
+            "tE": 54.45,
+            "piN": 0.2559,
+            "piE": -0.0303,
+            "rho_star": 0.1003
+          }
+        },
+        "H0c_2L1S_par": {
+          "model": "H0c_2L1S_par",
+          "k": 10,
+          "N": 124,
+          "dof": 114,
+          "chi2_cal": 120.424,
+          "chi2_cal_dof": 1.056,
+          "chi2_raw": 1895.34,
+          "chi2_raw_dof": 16.63,
+          "BIC_cal": 168.627,
+          "F0": 63766.94,
+          "fs": 0.8895,
+          "params": {
+            "t0": 2069.038,
+            "u0": 0.5238,
+            "tE": 57.36,
+            "piN": 0.2231,
+            "piE": -0.0189,
+            "s": 1.0973,
+            "q": 0.7893,
+            "alpha_deg": 51.0
+          }
+        },
+        "H1a_HollowShell_par": {
+          "model": "H1a_HollowShell_par",
+          "k": 9,
+          "N": 124,
+          "dof": 115,
+          "chi2_cal": 133.914,
+          "chi2_cal_dof": 1.164,
+          "chi2_raw": 2130.94,
+          "chi2_raw_dof": 18.53,
+          "BIC_cal": 177.296,
+          "F0": 63784.17,
+          "fs": 0.9024,
+          "params": {
+            "t0": 2066.444,
+            "u0": 0.4415,
+            "tE": 51.6,
+            "piN": 0.2707,
+            "piE": -0.0357,
+            "xi": 0.2688,
+            "delta": 0.0488
+          }
+        },
+        "H1b_FermiBall_par": {
+          "model": "H1b_FermiBall_par",
+          "k": 8,
+          "N": 124,
+          "dof": 116,
+          "chi2_cal": 172.653,
+          "chi2_cal_dof": 1.488,
+          "chi2_raw": 2711.21,
+          "chi2_raw_dof": 23.37,
+          "BIC_cal": 211.216,
+          "F0": 63731.12,
+          "fs": 1.0,
+          "params": {
+            "t0": 2067.463,
+            "u0": 0.2689,
+            "tE": 68.66,
+            "piN": 0.1646,
+            "piE": -0.0426,
+            "xi": 0.8435
+          }
+        },
+        "H1c_l1BosonStar_par": {
+          "model": "H1c_l1BosonStar_par",
+          "k": 8,
+          "N": 124,
+          "dof": 116,
+          "chi2_cal": 122.356,
+          "chi2_cal_dof": 1.055,
+          "chi2_raw": 1919.57,
+          "chi2_raw_dof": 16.55,
+          "BIC_cal": 160.918,
+          "F0": 63753.75,
+          "fs": 0.5869,
+          "params": {
+            "t0": 2066.259,
+            "u0": 0.3318,
+            "tE": 78.64,
+            "piN": 0.1799,
+            "piE": -0.0121,
+            "xi": 0.6635
+          }
+        }
+      }
+    },
+    "4050302358026285312": {
+      "tag": "Anomalous_NegativeThetaE",
+      "astrometry_hygiene": {
+        "ruwe": 1.797,
+        "ipd_frac_multi_peak": 0,
+        "ipd_gof_harmonic_amplitude": 0.9728,
+        "astrometric_excess_noise": 0.2202,
+        "parallax_mas": 0.0208,
+        "parallax_err_mas": 0.0281,
+        "thE_cat_mas": -1.2705,
+        "thE_cat_err_mas": 0.0527
+      },
+      "photometry_hygiene": {
+        "N_g": 61,
+        "N_far": 28,
+        "N_non564_flags": 0,
+        "F0_med": 27723.52,
+        "mad_far_frac": 0.00345,
+        "chi2_far_raw": 12.777,
+        "sig_sys_frac_cal": 0.00232,
+        "max_A_g": 2.915,
+        "base_bprp": 2.21,
+        "n_high_mag_color_pts": 3,
+        "med_dbprp_at_Agt1p25": 0.0106,
+        "color_slope_mag_per_x": 0.0083,
+        "color_slope_err": 0.006,
+        "color_slope_snr": 1.38
+      },
+      "models": {
+        "H0a_PSPL_par": {
+          "model": "H0a_PSPL_par",
+          "k": 7,
+          "N": 61,
+          "dof": 54,
+          "chi2_cal": 233.524,
+          "chi2_cal_dof": 4.325,
+          "chi2_raw": 1476.91,
+          "chi2_raw_dof": 27.35,
+          "BIC_cal": 262.3,
+          "F0": 27742.62,
+          "fs": 1.0,
+          "params": {
+            "t0": 2685.559,
+            "u0": -0.3506,
+            "tE": 57.62,
+            "piN": 0.5498,
+            "piE": -0.107
+          }
+        },
+        "H0_PSPL_nopar_chi2": 246.206,
+        "H0b_FSPL_par": {
+          "model": "H0b_FSPL_par",
+          "k": 8,
+          "N": 61,
+          "dof": 53,
+          "chi2_cal": 232.864,
+          "chi2_cal_dof": 4.394,
+          "chi2_raw": 1476.79,
+          "chi2_raw_dof": 27.86,
+          "BIC_cal": 265.751,
+          "F0": 27734.48,
+          "fs": 1.0,
+          "params": {
+            "t0": 2685.01,
+            "u0": -0.4902,
+            "tE": 57.41,
+            "piN": 0.4971,
+            "piE": -0.1202,
+            "rho_star": 0.5502
+          }
+        },
+        "H0c_2L1S_par": {
+          "model": "H0c_2L1S_par",
+          "k": 10,
+          "N": 61,
+          "dof": 51,
+          "chi2_cal": 232.281,
+          "chi2_cal_dof": 4.555,
+          "chi2_raw": 1471.48,
+          "chi2_raw_dof": 28.85,
+          "BIC_cal": 273.39,
+          "F0": 27731.76,
+          "fs": 0.9423,
+          "params": {
+            "t0": 2686.105,
+            "u0": -0.3575,
+            "tE": 59.43,
+            "piN": 0.4097,
+            "piE": -0.1183,
+            "s": 0.3493,
+            "q": 0.2852,
+            "alpha_deg": 0.07
+          }
+        },
+        "H1a_HollowShell_par": {
+          "model": "H1a_HollowShell_par",
+          "k": 9,
+          "N": 61,
+          "dof": 52,
+          "chi2_cal": 247.34,
+          "chi2_cal_dof": 4.757,
+          "chi2_raw": 1594.95,
+          "chi2_raw_dof": 30.67,
+          "BIC_cal": 284.338,
+          "F0": 27803.7,
+          "fs": 0.6977,
+          "params": {
+            "t0": 2685.834,
+            "u0": -0.2966,
+            "tE": 64.9,
+            "piN": 0.7219,
+            "piE": -0.1756,
+            "xi": 0.4588,
+            "delta": 0.02
+          }
+        },
+        "H1b_FermiBall_par": {
+          "model": "H1b_FermiBall_par",
+          "k": 8,
+          "N": 61,
+          "dof": 53,
+          "chi2_cal": 252.905,
+          "chi2_cal_dof": 4.772,
+          "chi2_raw": 1606.97,
+          "chi2_raw_dof": 30.32,
+          "BIC_cal": 285.792,
+          "F0": 27723.55,
+          "fs": 1.0,
+          "params": {
+            "t0": 2682.768,
+            "u0": -0.2058,
+            "tE": 77.85,
+            "piN": 0.5315,
+            "piE": -0.1103,
+            "xi": 1.0968
+          }
+        },
+        "H1c_l1BosonStar_par": {
+          "model": "H1c_l1BosonStar_par",
+          "k": 8,
+          "N": 61,
+          "dof": 53,
+          "chi2_cal": 212.349,
+          "chi2_cal_dof": 4.007,
+          "chi2_raw": 1355.62,
+          "chi2_raw_dof": 25.58,
+          "BIC_cal": 245.236,
+          "F0": 27727.97,
+          "fs": 0.3693,
+          "params": {
+            "t0": 2693.656,
+            "u0": -0.223,
+            "tE": 81.83,
+            "piN": 0.3386,
+            "piE": -0.2783,
+            "xi": 0.8229
+          }
+        }
+      }
+    },
+    "4055680099471023616": {
+      "tag": "Anomalous_MassGap_2.75Msun",
+      "astrometry_hygiene": {
+        "ruwe": 1.15,
+        "ipd_frac_multi_peak": 1,
+        "ipd_gof_harmonic_amplitude": 0.2856,
+        "astrometric_excess_noise": 0.264,
+        "parallax_mas": 0.0702,
+        "parallax_err_mas": 0.0731,
+        "thE_cat_mas": 1.5781,
+        "thE_cat_err_mas": 0.2226
+      },
+      "photometry_hygiene": {
+        "N_g": 84,
+        "N_far": 21,
+        "N_non564_flags": 0,
+        "F0_med": 2239.77,
+        "mad_far_frac": 0.03006,
+        "chi2_far_raw": 26.168,
+        "sig_sys_frac_cal": 0.02305,
+        "max_A_g": 2.425,
+        "base_bprp": 3.057,
+        "n_high_mag_color_pts": 18,
+        "med_dbprp_at_Agt1p25": -0.043,
+        "color_slope_mag_per_x": 0.058,
+        "color_slope_err": 0.0417,
+        "color_slope_snr": 1.39
+      },
+      "models": {
+        "H0a_PSPL_par": {
+          "model": "H0a_PSPL_par",
+          "k": 7,
+          "N": 84,
+          "dof": 77,
+          "chi2_cal": 67.811,
+          "chi2_cal_dof": 0.881,
+          "chi2_raw": 1267.51,
+          "chi2_raw_dof": 16.46,
+          "BIC_cal": 98.827,
+          "F0": 2222.45,
+          "fs": 1.0,
+          "params": {
+            "t0": 2948.153,
+            "u0": 0.4291,
+            "tE": 120.89,
+            "piN": -0.0091,
+            "piE": -0.0044
+          }
+        },
+        "H0_PSPL_nopar_chi2": 67.857,
+        "H0b_FSPL_par": {
+          "model": "H0b_FSPL_par",
+          "k": 8,
+          "N": 84,
+          "dof": 76,
+          "chi2_cal": 67.762,
+          "chi2_cal_dof": 0.892,
+          "chi2_raw": 1268.06,
+          "chi2_raw_dof": 16.68,
+          "BIC_cal": 103.208,
+          "F0": 2222.46,
+          "fs": 1.0,
+          "params": {
+            "t0": 2948.015,
+            "u0": 0.5178,
+            "tE": 120.21,
+            "piN": -0.0013,
+            "piE": -0.0044,
+            "rho_star": 0.4845
+          }
+        },
+        "H0c_2L1S_par": {
+          "model": "H0c_2L1S_par",
+          "k": 10,
+          "N": 84,
+          "dof": 74,
+          "chi2_cal": 65.259,
+          "chi2_cal_dof": 0.882,
+          "chi2_raw": 1168.83,
+          "chi2_raw_dof": 15.8,
+          "BIC_cal": 109.567,
+          "F0": 2220.21,
+          "fs": 0.594,
+          "params": {
+            "t0": 2936.245,
+            "u0": 0.2496,
+            "tE": 151.99,
+            "piN": -0.0013,
+            "piE": -0.0048,
+            "s": 1.189,
+            "q": 0.3772,
+            "alpha_deg": 143.01
+          }
+        },
+        "H1a_HollowShell_par": {
+          "model": "H1a_HollowShell_par",
+          "k": 9,
+          "N": 84,
+          "dof": 75,
+          "chi2_cal": 55.808,
+          "chi2_cal_dof": 0.744,
+          "chi2_raw": 1315.55,
+          "chi2_raw_dof": 17.54,
+          "BIC_cal": 95.686,
+          "F0": 2230.04,
+          "fs": 0.3027,
+          "params": {
+            "t0": 2949.118,
+            "u0": 0.2361,
+            "tE": 221.32,
+            "piN": -0.0074,
+            "piE": 0.0058,
+            "xi": 0.67,
+            "delta": 0.02
+          }
+        },
+        "H1b_FermiBall_par": {
+          "model": "H1b_FermiBall_par",
+          "k": 8,
+          "N": 84,
+          "dof": 76,
+          "chi2_cal": 65.427,
+          "chi2_cal_dof": 0.861,
+          "chi2_raw": 1205.02,
+          "chi2_raw_dof": 15.86,
+          "BIC_cal": 100.873,
+          "F0": 2223.49,
+          "fs": 1.0,
+          "params": {
+            "t0": 2946.617,
+            "u0": 0.4245,
+            "tE": 116.25,
+            "piN": -0.0092,
+            "piE": -0.0047,
+            "xi": 0.3174
+          }
+        },
+        "H1c_l1BosonStar_par": {
+          "model": "H1c_l1BosonStar_par",
+          "k": 8,
+          "N": 84,
+          "dof": 76,
+          "chi2_cal": 68.367,
+          "chi2_cal_dof": 0.9,
+          "chi2_raw": 1262.19,
+          "chi2_raw_dof": 16.61,
+          "BIC_cal": 103.813,
+          "F0": 2218.47,
+          "fs": 0.9999,
+          "params": {
+            "t0": 2948.451,
+            "u0": 0.3499,
+            "tE": 160.15,
+            "piN": -0.0088,
+            "piE": -0.0083,
+            "xi": 0.592
+          }
+        }
+      }
+    },
+    "6028496189222706432": {
+      "tag": "Anomalous_ExtremeRUWE_6.62",
+      "astrometry_hygiene": {
+        "ruwe": 6.616,
+        "ipd_frac_multi_peak": 2,
+        "ipd_gof_harmonic_amplitude": 3.5325,
+        "astrometric_excess_noise": 1.6072,
+        "parallax_mas": -0.2054,
+        "parallax_err_mas": 0.154,
+        "thE_cat_mas": 5.3108,
+        "thE_cat_err_mas": 0.0778
+      },
+      "photometry_hygiene": {
+        "N_g": 85,
+        "N_far": 52,
+        "N_non564_flags": 0,
+        "F0_med": 17179.21,
+        "mad_far_frac": 0.02301,
+        "chi2_far_raw": 219.317,
+        "sig_sys_frac_cal": 0.01709,
+        "max_A_g": 1.546,
+        "base_bprp": 1.849,
+        "n_high_mag_color_pts": 2,
+        "med_dbprp_at_Agt1p25": -0.0155,
+        "color_slope_mag_per_x": -0.0984,
+        "color_slope_err": 0.0124,
+        "color_slope_snr": -7.96
+      },
+      "models": {
+        "H0a_PSPL_par": {
+          "model": "H0a_PSPL_par",
+          "k": 7,
+          "N": 85,
+          "dof": 78,
+          "chi2_cal": 120.632,
+          "chi2_cal_dof": 1.547,
+          "chi2_raw": 12349.82,
+          "chi2_raw_dof": 158.33,
+          "BIC_cal": 151.731,
+          "F0": 16986.26,
+          "fs": 1.0,
+          "params": {
+            "t0": 2550.605,
+            "u0": 0.1638,
+            "tE": 39.63,
+            "piN": -0.5502,
+            "piE": 0.9473
+          }
+        },
+        "H0_PSPL_nopar_chi2": 158.039,
+        "H0b_FSPL_par": {
+          "model": "H0b_FSPL_par",
+          "k": 8,
+          "N": 85,
+          "dof": 77,
+          "chi2_cal": 112.272,
+          "chi2_cal_dof": 1.458,
+          "chi2_raw": 11322.63,
+          "chi2_raw_dof": 147.05,
+          "BIC_cal": 147.813,
+          "F0": 17021.0,
+          "fs": 0.7984,
+          "params": {
+            "t0": 2547.925,
+            "u0": 0.2563,
+            "tE": 34.85,
+            "piN": -0.6427,
+            "piE": 1.1376,
+            "rho_star": 1.2167
+          }
+        },
+        "H0c_2L1S_par": {
+          "model": "H0c_2L1S_par",
+          "k": 10,
+          "N": 85,
+          "dof": 75,
+          "chi2_cal": 82.226,
+          "chi2_cal_dof": 1.096,
+          "chi2_raw": 6792.53,
+          "chi2_raw_dof": 90.57,
+          "BIC_cal": 126.652,
+          "F0": 16816.3,
+          "fs": 0.3308,
+          "params": {
+            "t0": 2544.733,
+            "u0": 0.1104,
+            "tE": 35.47,
+            "piN": -0.3413,
+            "piE": 1.3603,
+            "s": 2.0989,
+            "q": 0.9998,
+            "alpha_deg": 359.96
+          }
+        },
+        "H1a_HollowShell_par": {
+          "model": "H1a_HollowShell_par",
+          "k": 9,
+          "N": 85,
+          "dof": 76,
+          "chi2_cal": 123.513,
+          "chi2_cal_dof": 1.625,
+          "chi2_raw": 12989.1,
+          "chi2_raw_dof": 170.91,
+          "BIC_cal": 163.497,
+          "F0": 17075.17,
+          "fs": 0.9087,
+          "params": {
+            "t0": 2548.978,
+            "u0": 0.1842,
+            "tE": 39.19,
+            "piN": -0.6537,
+            "piE": 1.1452,
+            "xi": 0.4891,
+            "delta": 0.02
+          }
+        },
+        "H1b_FermiBall_par": {
+          "model": "H1b_FermiBall_par",
+          "k": 8,
+          "N": 85,
+          "dof": 77,
+          "chi2_cal": 129.974,
+          "chi2_cal_dof": 1.688,
+          "chi2_raw": 13786.18,
+          "chi2_raw_dof": 179.04,
+          "BIC_cal": 165.515,
+          "F0": 16971.42,
+          "fs": 1.0,
+          "params": {
+            "t0": 2553.409,
+            "u0": 0.1537,
+            "tE": 55.84,
+            "piN": -0.3925,
+            "piE": 0.6179,
+            "xi": 0.7624
+          }
+        },
+        "H1c_l1BosonStar_par": {
+          "model": "H1c_l1BosonStar_par",
+          "k": 8,
+          "N": 85,
+          "dof": 77,
+          "chi2_cal": 107.601,
+          "chi2_cal_dof": 1.397,
+          "chi2_raw": 10955.72,
+          "chi2_raw_dof": 142.28,
+          "BIC_cal": 143.142,
+          "F0": 17000.29,
+          "fs": 1.0,
+          "params": {
+            "t0": 2546.286,
+            "u0": 0.0265,
+            "tE": 39.5,
+            "piN": -0.5527,
+            "piE": 1.1233,
+            "xi": 0.8207
+          }
+        }
+      }
+    },
+    "4511290951726598656": {
+      "tag": "Control_IsolatedBH_6.07Msun",
+      "astrometry_hygiene": {
+        "ruwe": 1.085,
+        "ipd_frac_multi_peak": 0,
+        "ipd_gof_harmonic_amplitude": 0.0395,
+        "astrometric_excess_noise": 0.4079,
+        "parallax_mas": -0.0883,
+        "parallax_err_mas": 0.1129,
+        "thE_cat_mas": 4.7112,
+        "thE_cat_err_mas": 0.3593
+      },
+      "photometry_hygiene": {
+        "N_g": 99,
+        "N_far": 57,
+        "N_non564_flags": 0,
+        "F0_med": 697.89,
+        "mad_far_frac": 0.01017,
+        "chi2_far_raw": 0.883,
+        "sig_sys_frac_cal": 0.0,
+        "max_A_g": 1.771,
+        "base_bprp": 1.714,
+        "n_high_mag_color_pts": 27,
+        "med_dbprp_at_Agt1p25": -0.0038,
+        "color_slope_mag_per_x": 0.0041,
+        "color_slope_err": 0.0496,
+        "color_slope_snr": 0.08
+      },
+      "models": {
+        "H0a_PSPL_par": {
+          "model": "H0a_PSPL_par",
+          "k": 7,
+          "N": 99,
+          "dof": 92,
+          "chi2_cal": 100.292,
+          "chi2_cal_dof": 1.09,
+          "chi2_raw": 100.29,
+          "chi2_raw_dof": 1.09,
+          "BIC_cal": 132.458,
+          "F0": 696.29,
+          "fs": 1.0,
+          "params": {
+            "t0": 2413.158,
+            "u0": -0.6559,
+            "tE": 95.27,
+            "piN": 0.0099,
+            "piE": -0.1112
+          }
+        },
+        "H0_PSPL_nopar_chi2": 151.223,
+        "H0b_FSPL_par": {
+          "model": "H0b_FSPL_par",
+          "k": 8,
+          "N": 99,
+          "dof": 91,
+          "chi2_cal": 99.838,
+          "chi2_cal_dof": 1.097,
+          "chi2_raw": 99.84,
+          "chi2_raw_dof": 1.1,
+          "BIC_cal": 136.599,
+          "F0": 696.33,
+          "fs": 1.0,
+          "params": {
+            "t0": 2413.219,
+            "u0": -0.7593,
+            "tE": 94.2,
+            "piN": 0.0067,
+            "piE": -0.1087,
+            "rho_star": 0.6274
+          }
+        },
+        "H0c_2L1S_par": {
+          "model": "H0c_2L1S_par",
+          "k": 10,
+          "N": 99,
+          "dof": 89,
+          "chi2_cal": 101.21,
+          "chi2_cal_dof": 1.137,
+          "chi2_raw": 101.21,
+          "chi2_raw_dof": 1.14,
+          "BIC_cal": 147.161,
+          "F0": 696.09,
+          "fs": 0.9733,
+          "params": {
+            "t0": 2413.533,
+            "u0": -0.6366,
+            "tE": 97.42,
+            "piN": 0.0057,
+            "piE": -0.1143,
+            "s": 0.3693,
+            "q": 0.3182,
+            "alpha_deg": 74.47
+          }
+        },
+        "H1a_HollowShell_par": {
+          "model": "H1a_HollowShell_par",
+          "k": 9,
+          "N": 99,
+          "dof": 90,
+          "chi2_cal": 105.859,
+          "chi2_cal_dof": 1.176,
+          "chi2_raw": 105.86,
+          "chi2_raw_dof": 1.18,
+          "BIC_cal": 147.215,
+          "F0": 697.44,
+          "fs": 0.7413,
+          "params": {
+            "t0": 2412.249,
+            "u0": -0.6026,
+            "tE": 100.74,
+            "piN": 0.0088,
+            "piE": -0.1215,
+            "xi": 0.4249,
+            "delta": 0.0564
+          }
+        },
+        "H1b_FermiBall_par": {
+          "model": "H1b_FermiBall_par",
+          "k": 8,
+          "N": 99,
+          "dof": 91,
+          "chi2_cal": 107.491,
+          "chi2_cal_dof": 1.181,
+          "chi2_raw": 107.49,
+          "chi2_raw_dof": 1.18,
+          "BIC_cal": 144.252,
+          "F0": 695.68,
+          "fs": 0.9999,
+          "params": {
+            "t0": 2414.698,
+            "u0": -0.4216,
+            "tE": 128.09,
+            "piN": 0.0167,
+            "piE": -0.0601,
+            "xi": 0.805
+          }
+        },
+        "H1c_l1BosonStar_par": {
+          "model": "H1c_l1BosonStar_par",
+          "k": 8,
+          "N": 99,
+          "dof": 91,
+          "chi2_cal": 102.059,
+          "chi2_cal_dof": 1.122,
+          "chi2_raw": 102.06,
+          "chi2_raw_dof": 1.12,
+          "BIC_cal": 138.82,
+          "F0": 695.86,
+          "fs": 1.0,
+          "params": {
+            "t0": 2413.077,
+            "u0": -0.5306,
+            "tE": 125.48,
+            "piN": 0.0148,
+            "piE": -0.0807,
+            "xi": 0.609
+          }
+        }
+      }
+    }
+  },
+  "bounds": {
+    "4511290951726598656": {
+      "source_id": 4511290951726598656,
+      "rho_smooth": 0.01,
+      "chi2_pspl_unbl": 100.292,
+      "chi2_pspl_free": 100.292,
+      "profiles": {
+        "ThinHollowShell_d0.05": {
+          "unblended_fs1": {
+            "chi2_min": 95.836,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              4.682,
+              0.0,
+              0.791,
+              68.883,
+              218.027,
+              8.118,
+              8.118,
+              291.655,
+              24155.537,
+              8390.047,
+              9244.946,
+              2015.42,
+              835.172
+            ],
+            "xi_95_1sided": 0.404,
+            "xi_95_2sided": 0.407,
+            "xi_3sigma": 1.0
+          },
+          "free_blend": {
+            "chi2_min": 95.503,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              5.015,
+              0.0,
+              0.836,
+              8.651,
+              34.285,
+              8.452,
+              8.451,
+              291.339,
+              4385.241,
+              2633.946,
+              3431.327,
+              3894.072,
+              3790.617
+            ],
+            "xi_95_1sided": 0.436,
+            "xi_95_2sided": 0.458,
+            "xi_3sigma": 1.0
+          }
+        },
+        "ThickHollowShell_d0.35": {
+          "unblended_fs1": {
+            "chi2_min": 99.994,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              0.0,
+              0.132,
+              77.995,
+              6119.003,
+              74.762,
+              3.961,
+              3.961,
+              55.208,
+              33928.74,
+              5318.847,
+              1957.023,
+              4693.993,
+              3166.502
+            ],
+            "xi_95_1sided": 0.255,
+            "xi_95_2sided": 0.257,
+            "xi_3sigma": 1.015
+          },
+          "free_blend": {
+            "chi2_min": 99.951,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              0.0,
+              0.345,
+              2.65,
+              62.838,
+              144.629,
+              4.003,
+              4.003,
+              55.251,
+              660.163,
+              529.704,
+              596.06,
+              292.734,
+              2971.809
+            ],
+            "xi_95_1sided": 0.4,
+            "xi_95_2sided": 0.403,
+            "xi_3sigma": 1.015
+          }
+        },
+        "DarkFermiBall_fw1o3": {
+          "unblended_fs1": {
+            "chi2_min": 100.135,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              0.0,
+              0.658,
+              43.211,
+              3563.249,
+              681.314,
+              3.819,
+              3.819,
+              3.819,
+              502.983,
+              22033.025,
+              32710.462,
+              9382.491,
+              2266.394
+            ],
+            "xi_95_1sided": 0.257,
+            "xi_95_2sided": 1.15,
+            "xi_3sigma": 1.152
+          },
+          "free_blend": {
+            "chi2_min": 98.969,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              1.167,
+              0.0,
+              1.602,
+              34.913,
+              159.682,
+              4.987,
+              4.986,
+              4.986,
+              88.425,
+              281.482,
+              1232.707,
+              1634.745,
+              2000.627
+            ],
+            "xi_95_1sided": 0.405,
+            "xi_95_2sided": 0.41,
+            "xi_3sigma": 1.157
+          }
+        },
+        "l1_HollowBosonStar": {
+          "unblended_fs1": {
+            "chi2_min": 100.292,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              2.206,
+              236.845,
+              288.87,
+              1.819,
+              3.738,
+              7.295,
+              12.233,
+              26.722,
+              133.11,
+              2297.95,
+              6462.769,
+              11027.395,
+              16742.18
+            ],
+            "xi_95_1sided": 0.619,
+            "xi_95_2sided": 0.704,
+            "xi_3sigma": 0.902
+          },
+          "free_blend": {
+            "chi2_min": 98.9,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              3.218,
+              7.524,
+              173.748,
+              3.22,
+              3.723,
+              0.0,
+              8.375,
+              28.114,
+              134.502,
+              2299.342,
+              6464.161,
+              11028.786,
+              16743.571
+            ],
+            "xi_95_1sided": 0.898,
+            "xi_95_2sided": 0.919,
+            "xi_3sigma": 1.005
+          }
+        }
+      }
+    },
+    "4055680099471023616": {
+      "source_id": 4055680099471023616,
+      "rho_smooth": 0.01,
+      "chi2_pspl_unbl": 67.811,
+      "chi2_pspl_free": 67.811,
+      "profiles": {
+        "ThinHollowShell_d0.05": {
+          "unblended_fs1": {
+            "chi2_min": 57.856,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              9.965,
+              10.596,
+              19.943,
+              0.0,
+              88.575,
+              10.479,
+              10.196,
+              171.769,
+              539.499,
+              727.94,
+              519.039,
+              161.794,
+              1439.304
+            ],
+            "xi_95_1sided": 0.555,
+            "xi_95_2sided": 0.557,
+            "xi_3sigma": 0.565
+          },
+          "free_blend": {
+            "chi2_min": 50.924,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              16.896,
+              16.103,
+              12.7,
+              0.0,
+              5.018,
+              18.653,
+              17.883,
+              34.722,
+              274.903,
+              528.204,
+              526.954,
+              716.711,
+              48.99
+            ],
+            "xi_95_1sided": 0.631,
+            "xi_95_2sided": 0.665,
+            "xi_3sigma": 0.744
+          }
+        },
+        "ThickHollowShell_d0.35": {
+          "unblended_fs1": {
+            "chi2_min": 67.811,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              0.039,
+              0.419,
+              8.492,
+              432.814,
+              80.215,
+              0.418,
+              0.376,
+              148.982,
+              167.101,
+              207.042,
+              85.601,
+              97.13,
+              339.086
+            ],
+            "xi_95_1sided": 1.002,
+            "xi_95_2sided": 1.003,
+            "xi_3sigma": 1.009
+          },
+          "free_blend": {
+            "chi2_min": 58.987,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              8.849,
+              6.019,
+              2.517,
+              15.745,
+              0.0,
+              9.242,
+              9.283,
+              27.327,
+              2.951,
+              28.773,
+              6.036,
+              617.774,
+              660.763
+            ],
+            "xi_95_1sided": 0.744,
+            "xi_95_2sided": 1.307,
+            "xi_3sigma": 1.751
+          }
+        },
+        "DarkFermiBall_fw1o3": {
+          "unblended_fs1": {
+            "chi2_min": 67.753,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              0.0,
+              2.544,
+              25.751,
+              44.086,
+              256.372,
+              3.4,
+              0.476,
+              21.529,
+              161.513,
+              216.485,
+              1289.094,
+              1133.709,
+              414.54
+            ],
+            "xi_95_1sided": 1.016,
+            "xi_95_2sided": 1.024,
+            "xi_3sigma": 1.061
+          },
+          "free_blend": {
+            "chi2_min": 53.231,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              14.522,
+              16.165,
+              7.322,
+              9.03,
+              0.0,
+              34.923,
+              14.998,
+              14.893,
+              30.336,
+              101.845,
+              173.64,
+              217.619,
+              381.691
+            ],
+            "xi_95_1sided": 0.712,
+            "xi_95_2sided": 0.716,
+            "xi_3sigma": 0.739
+          }
+        },
+        "l1_HollowBosonStar": {
+          "unblended_fs1": {
+            "chi2_min": 65.524,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              0.0,
+              49.014,
+              603.701,
+              2.807,
+              2.917,
+              2.55,
+              2.659,
+              75.571,
+              295.914,
+              573.69,
+              1130.09,
+              1810.531,
+              2492.005
+            ],
+            "xi_95_1sided": 1.0,
+            "xi_95_2sided": 1.002,
+            "xi_3sigma": 1.013
+          },
+          "free_blend": {
+            "chi2_min": 54.253,
+            "xi_grid": [
+              0.1,
+              0.25,
+              0.4,
+              0.55,
+              0.7,
+              0.85,
+              1.0,
+              1.15,
+              1.3,
+              1.5,
+              1.75,
+              2.0,
+              2.3
+            ],
+            "delta_chi2": [
+              11.256,
+              10.192,
+              0.0,
+              14.079,
+              13.948,
+              13.453,
+              13.93,
+              86.842,
+              307.185,
+              581.36,
+              1141.311,
+              1821.8,
+              2504.017
+            ],
+            "xi_95_1sided": 0.429,
+            "xi_95_2sided": 0.441,
+            "xi_3sigma": 0.496
+          }
+        }
+      }
+    }
+  }
+}

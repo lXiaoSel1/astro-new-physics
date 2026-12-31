@@ -1,0 +1,77 @@
+﻿
+=== OA [kubo_sakai_gravastar] count=45 ===
+  [2017-06-06] cites=187 | Physical Review D | Amit Das; Shounak Ghosh; B. K. Guha | Gravastars in f(R,T) gravity | https://doi.org/10.1103/physrevd.95.124011
+  [2018-05-21] cites=101 | Physical Review D | Muhammad Farasat Shamir; Mushtaq Ahmad | Gravastars in f(G,T) gravity | https://doi.org/10.1103/physrevd.97.104031
+  [2019-06-27] cites=45 | Results in Physics | Shounak Ghosh; Dibyendu Shee; Saibal Ray | Gravastars with Kuchowicz metric potential | https://doi.org/10.1016/j.rinp.2019.102473
+  [2018-05-09] cites=58 | Annals of Physics | Shounak Ghosh; Saibal Ray; Farook Rahaman | Gravastars with higher dimensional spacetimes | https://doi.org/10.1016/j.aop.2018.05.002
+  [2020-07-10] cites=56 | Physical Review D | Rikpratik Sengupta; Shounak Ghosh; Saibal Ray | Gravastar in the framework of braneworld gravity | https://doi.org/10.1103/physrevd.102.024037
+  [2021-07-01] cites=50 | Journal of Cosmology and Astroparticle Physics | Shounak Ghosh; Sagar Dey; Amit Das | Study of gravastars in Rastall gravity | https://doi.org/10.1088/1475-7516/2021/07/004
+=== OA [asada_exotic_astro] count=34 ===
+  [2011-10-04] cites=122 | The Astrophysical Journal | Yukiharu Toki; Takao Kitamura; Hideki Asada | ASTROMETRIC IMAGE CENTROID DISPLACEMENTS DUE TO GRAVITATIONAL MICROLENSING BY THE ELLIS WORMHOLE | https://doi.org/10.1088/0004-637x/740/2/121
+  [2017-06-04] cites=4 | Institutional Repositories DataBase (IRDB) | Takao Kitamura | Gravitational lensing in an exotic spacetime | 
+  [2017-10-31] cites=28 | Modern Physics Letters A | Hideki Asada | Gravitational lensing by exotic objects | https://doi.org/10.1142/s0217732317300312
+  [2018-04-27] cites=47 | Physical Review D | Naoki Tsukamoto; Yungui Gong | Extended source effect on microlensing light curves by an Ellis wormhole | https://doi.org/10.1103/physrevd.97.084051
+  [2014-04-03] cites=30 | Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields | Takao Kitamura; Koji Izumi; Koki Nakajima | Microlensed image centroid motions by an exotic lens object with negative convergence or negative mass | https://doi.org/10.1103/physrevd.89.084020
+  [2024-09-12] cites=9 | Physics Letters B | Ke Gao; Lei-Hua Liu | Microlensing and event rate of static spherically symmetric wormhole | https://doi.org/10.1016/j.physletb.2024.139019
+=== OA [verma_rentala_pbh] count=13 ===
+  [2026-09-01] cites=1 | Journal of Cosmology and Astroparticle Physics | Lalit Singh Bhandari; Vikram Rentala; Arun M. Thalapillil | Probing extended dark objects through astrometric microlensing from Gaia | https://doi.org/10.1088/1475-7516/2026/09/072
+  [2024-04-01] cites=42 | The Astrophysical Journal | James Fardeen; Peter McGill; Scott Perkins | Astrometric Microlensing by Primordial Black Holes with the Roman Space Telescope | https://doi.org/10.3847/1538-4357/ad3243
+  [2026-11-12] cites=2 | arXiv | Zofia Kaczmarek; Peter McGill | Astrometric microlensing by isolated black holes in the Roman Galactic Bulge Time Domain Survey | https://doi.org/10.48550/arxiv.2611.17410
+  [2025-06-14] cites=0 | Monthly Notices of the Royal Astronomical Society | Jie Su; Jiancheng Wang; Yigong Zhang | Predicting astrometric microlensing events from intermediate-mass stars (3 M⊙ < ML < 5 M⊙) | https://doi.org/10.1093/mnras/staf907
+  [2023-07-01] cites=16 | Journal of Cosmology and Astroparticle Physics | I. Chen; Marius Kongsore; Ken Van Tilburg | Detecting dark compact objects in Gaia DR4: A data analysis pipeline for transient astrometric lensing searches | https://doi.org/10.1088/1475-7516/2023/07/037
+  [2026-04-25] cites=11 | Universe | Anne M. Green | Stellar Microlensing Surveys as a Probe of Primordial Black Holes: Status and Prospects | https://doi.org/10.3390/universe12050123
+=== OA [mondino_subhalo] count=18 ===
+  [2026-08-24] cites=1 | arXiv | Matthias Daniel; Xiao Xue; Kris Pardo | A New Probe of Dark Matter Subhalos: Stellar Aberration with TESS | https://doi.org/10.48550/arxiv.2608.23795
+  [2025-09-16] cites=14 | The Astrophysical Journal | Duncan K. Adams; Aditya Parikh; Oren Slone | Semianalytic Modeling of Dark Matter Subhalo Encounters with Thin Stellar Streams: Statistical Predictions for GD-1-like Streams in Cold Dark Matter | https://doi.org/10.3847/1538-4357/adf740
+  [2026-11-02] cites=1 | arXiv | Badal Bhalla; David I. Dunsky; Akshay Ghalsasi | Gaia's dark partners: A new signature of dissipative dark matter | https://doi.org/10.48550/arxiv.2611.03793
+  [2024-04-15] cites=18 | Monthly Notices of the Royal Astronomical Society | Cristina Mondino; Andreas Tsantilas; Anna-Maria Taki | Astrometric weak lensing with Gaia DR3 and future catalogues: searches for dark matter substructure | https://doi.org/10.1093/mnras/stae1017
+  [2021-09-02] cites=52 | Physical Review D | Han Gil Choi; Chanung Park; Sunghoon Jung | Small-scale shear: Peeling off diffuse subhalos with gravitational waves | https://doi.org/10.1103/physrevd.104.063001
+  [2020-12-17] cites=95 | Journal of Cosmology and Astroparticle Physics | Harikrishnan Ramani; Tanner Trickle; Kathryn M. Zurek | Observability of dark matter substructure with pulsar timing correlations | https://doi.org/10.1088/1475-7516/2020/12/033
+=== OA [dabrowski_schunck] count=49 ===
+  [2002-12-01] cites=1 | The Ninth Marcel Grossmann Meeting | Franz E. Schunck; Mariusz P. Da̧browski | GRAVITATIONAL LENSING BY BOSON STARS | https://doi.org/10.1142/9789812777386_0496
+  [2026-07-17] cites=14 | Physical Review Letters | Xing-Yu Yang; Tan Chen; Rong-Gen Cai | Periodic Gravitational Lensing with Oscillating Boson Stars | https://doi.org/10.1103/6w3p-8ym2
+  [2003-09-16] cites=882 | Classical and Quantum Gravity | Franz E. Schunck; Eckehard W. Mielke | General relativistic boson stars | https://doi.org/10.1088/0264-9381/20/20/201
+  [2000-10-01] cites=66 | International Journal of Modern Physics D | Franz E. Schunck; Diego F. Torres | BOSON STARS WITH GENERIC SELF-INTERACTIONS | https://doi.org/10.1142/s0218271800000608
+  [2000-07-10] cites=17 | The Astrophysical Journal | Neven Bilić; Hrvoje Nikolić; Raoul D. Viollier | Fermion Stars as Gravitational Lenses | https://doi.org/10.1086/309081
+  [2021-11-09] cites=158 | International Journal of Modern Physics D | Luca Visinelli | Boson stars and oscillatons: A review | https://doi.org/10.1142/s0218271821300068
+=== OA [hollow_shell_lens] count=5 ===
+  [2017-11-03] cites=22 | Astronomy and Astrophysics | L. Braibant; Damien Hutsemékers; Dominique Sluse | Constraining the geometry and kinematics of the quasar broad emission line region using gravitational microlensing: I. Models and simulations | https://doi.org/10.1051/0004-6361/201731086
+  [2011-09-19] cites=14 | Monthly Notices of the Royal Astronomical Society | Hugh Garsden; Nicholas F. Bate; Geraint F. Lewis | Gravitational microlensing of a reverberating quasar broad-line region - I. Method and qualitative results★ | https://doi.org/10.1111/j.1365-2966.2011.19552.x
+  [2026-10-31] cites=0 | Zenodo (CERN European Organization for Nuclear Research) | Tihami Syed Muhammad | Modeling a Composite Horizon-Free Non-Singular Alternative to Primordial Black Holes Using Clustered Vector Boson Fields | https://doi.org/10.5281/zenodo.23842098
+  [2024-11-20] cites=25 | The Astrophysical Journal | Massimo Pascale; Liang Dai | A Young Super Star Cluster Powering a Nebula of Retained Massive Star Ejecta | https://doi.org/10.3847/1538-4357/ad7732
+  [2026-11-19] cites=0 | Zenodo (CERN European Organization for Nuclear Research) | 文正 陈 | Mass Scales of Singularity Resolution: Repulsion, Vacuum Cores and Observational Bounds in Regular Black-Hole Interiors | https://doi.org/10.5281/zenodo.24370528
+=== OA [thin_shell_lens_astro] count=144 ===
+  [1998-11-01] cites=27 | Monthly Notices of the Royal Astronomical Society | Shude Mao; Hans J. Witt | Extended source effects in astrometric gravitational microlensing | https://doi.org/10.1046/j.1365-8711.1998.t01-1-01969.x
+  [2022-05-23] cites=52 | The European Physical Journal C | Jing Zhang; Yi Xie | Gravitational lensing by a black-bounce-Reissner–Nordström spacetime | https://doi.org/10.1140/epjc/s10052-022-10441-7
+  [2025-11-12] cites=3 | Universe | Kirill A. Bronnikov; Valeria A. Ishkaeva; Sergey V. Sushkov | Gravitational Lensing by Lemaître–Tolman–Bondi Wormholes in a Friedmann Universe | https://doi.org/10.3390/universe11110374
+  [2023-11-01] cites=28 | Journal of Cosmology and Astroparticle Physics | Faizuddin Ahmed | Geodesics motion of test particles around Schwarzschild-Klinkhamer wormhole with topological defects and gravitational lensing | https://doi.org/10.1088/1475-7516/2023/11/010
+  [2011-11-23] cites=1 | ERA | A. Kiessling | Simulating weak gravitational lensing for cosmology | 
+  [2012-12-13] cites=408 | The Astrophysical Journal | Dan Coe; Adi Zitrin; Mauricio Carrasco | CLASH: THREE STRONGLY LENSED IMAGES OF A CANDIDATE z ≈ 11 GALAXY | https://doi.org/10.1088/0004-637x/762/1/32
+=== OA [boson_star_caustic_lens] count=68 ===
+  [2020-04-08] cites=111 | Physical Review D | Djuna Lize Croon; David McKeen; Nirmal Raj | Gravitational microlensing by dark matter in extended structures | https://doi.org/10.1103/physrevd.101.083013
+  [2026-07-17] cites=14 | Physical Review Letters | Xing-Yu Yang; Tan Chen; Rong-Gen Cai | Periodic Gravitational Lensing with Oscillating Boson Stars | https://doi.org/10.1103/6w3p-8ym2
+  [2024-06-03] cites=14 | Physical Review D | Miguel Crispim Romão; Djuna Lize Croon | Microlensing signatures of extended dark objects using machine learning | https://doi.org/10.1103/physrevd.109.123004
+  [2004-01-09] cites=5 | arXiv | Vakif K Onemli | Gravitational Lensing by Dark Matter Caustics | https://doi.org/10.48550/arxiv.astro-ph/0401162
+  [2024-12-23] cites=42 | The Astrophysical Journal Letters | Tom J. Broadhurst; Sung Kei Li; Alfred Amruth | Dark Matter Distinguished by Skewed Microlensing in the “Dragon Arc” | https://doi.org/10.3847/2041-8213/ad9aa8
+  [2026-09-01] cites=1 | Journal of Cosmology and Astroparticle Physics | Lalit Singh Bhandari; Vikram Rentala; Arun M. Thalapillil | Probing extended dark objects through astrometric microlensing from Gaia | https://doi.org/10.1088/1475-7516/2026/09/072
+=== OA [qshell_compact_object] count=1095 ===
+  [2023-08-04] cites=3 | Physical Review D | Rui-Xin Yang; Fei Xie; Dao-Jun Liu | Tidal Love numbers of a nonexotic compact object with a thin shell | https://doi.org/10.1103/physrevd.108.044014
+  [2021-06-21] cites=4 | Physical Review D | Nobuyuki Sawado; Shota Yanai | Phase analyses for compact, charged boson stars and shells harboring black holes in the CPN nonlinear sigma model | https://doi.org/10.1103/physrevd.103.125018
+  [2025-08-04] cites=2 | Physical Review D | Andrew DeBenedictis; Saša Ilijić | Analysis of Born-Infeld boson compact objects | https://doi.org/10.1103/6mtm-bgy1
+  [2020-05-12] cites=211 | Journal of High Energy Physics | Rafael Aoude; Kays Haddad; Andreas Helset | On-shell heavy particle effective theories | https://doi.org/10.1007/jhep05(2020)051
+  [2022-04-08] cites=6 | Physical Review D | Paweł Klimas; Nobuyuki Sawado; Shota Yanai | Nodal compact Q -ball and Q -shell in the C P N nonlinear sigma model | https://doi.org/10.1103/physrevd.105.085004
+  [2003-06-16] cites=4 | arXiv | Michael Petri | The holostar - a self-consistent model for a compact self-gravitating object | https://doi.org/10.48550/arxiv.gr-qc/0306066
+=== OA [gaia_bh3_mimicker] count=2307801 ===
+  [2002-12-01] cites=167 | The Astrophysical Journal Supplement Series | Amiel Sternberg; Christopher F. McKee; M. G. Wolfire | Atomic Hydrogen Gas in Dark Matter Minihalos and the Compact High‐Velocity Clouds | https://doi.org/10.1086/343032
+  [2023-02-01] cites=30 | The Astrophysical Journal | Marie Cassing; Alexander Brisebois; Muhammad Azeem | Exotic Compact Objects with Two Dark Matter Fluids | https://doi.org/10.3847/1538-4357/acb3be
+  [2019-07-08] cites=1517 | Living Reviews in Relativity | Vítor Cardoso; Paolo Pani | Testing the nature of dark compact objects: a status report | https://doi.org/10.1007/s41114-019-0020-4
+  [2022-06-24] cites=38 | Physical Review D | Michael P. Ryan; David Radice | Exotic compact objects: The dark white dwarf | https://doi.org/10.1103/physrevd.105.115034
+  [2019-03-22] cites=116 | Journal of Cosmology and Astroparticle Physics | Jae Hyeok Chang; Daniel Egaña-Ugrinovic; Rouven Essig | Structure formation and exotic compact objects in a dissipative dark sector | https://doi.org/10.1088/1475-7516/2019/03/036
+  [2018-06-13] cites=33 | Physical Review D | Martti Raidal; Sergey N. Solodukhin; Ville Vaskonen | Light primordial exotic compact objects as all dark matter | https://doi.org/10.1103/physrevd.97.123520
+=== OA [mirror_star_microlensing] count=501 ===
+  [2002-04-01] cites=119 | Monthly Notices of the Royal Astronomical Society | Vasily A Belokurov; Neil Wyn Evans | Astrometric microlensing with the GAIA satellite | https://doi.org/10.1046/j.1365-8711.2002.05222.x
+  [2018-02-16] cites=69 | Monthly Notices of the Royal Astronomical Society | Krzysztof A. Rybicki; Ł. Wyrzykowski; Jakub Klencki | On the accuracy of mass measurement for microlensing black holes as seen by Gaia and OGLE | https://doi.org/10.1093/mnras/sty356
+  [2024-11-01] cites=8 | The Astrophysical Journal | Krzysztof A. Rybicki; Yossi Shvartzvald; Jennifer C. Yee | Analysis of the Full Spitzer Microlensing Sample. I. Dark Remnant Candidates and Gaia Predictions | https://doi.org/10.3847/1538-4357/ad7bb1
+  [2026-09-01] cites=1 | Journal of Cosmology and Astroparticle Physics | Lalit Singh Bhandari; Vikram Rentala; Arun M. Thalapillil | Probing extended dark objects through astrometric microlensing from Gaia | https://doi.org/10.1088/1475-7516/2026/09/072
+  [2022-07-11] cites=22 | Journal of High Energy Physics | Aaron Howe; Jack Setford; David Y. Curtin | How to search for mirror stars with Gaia | https://doi.org/10.1007/jhep07(2022)059
+  [2024-05-20] cites=14 | Monthly Notices of the Royal Astronomical Society | David Sweeney; Peter Tuthill; A. Krone-Martins | Observing the galactic underworld: predicting photometry and astrometry from compact remnant microlensing events | https://doi.org/10.1093/mnras/stae1302

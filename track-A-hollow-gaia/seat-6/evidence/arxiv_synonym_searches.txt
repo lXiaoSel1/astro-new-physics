@@ -1,0 +1,19 @@
+﻿
+[qball_ml] q="Q-ball" microlensing | TOTAL=3 | IDS(3): 2511.21823, 2302.11590, 2108.08416
+[qballs_ml] q="Q-balls" microlensing | TOTAL=3 | IDS(3): 2511.21823, 2302.11590, 2108.08416
+[gauged_qball_lens] q="gauged Q-ball" lensing | TOTAL=0_OR_PARSE | IDS(0): 
+[boson_star_ml] q="boson star" microlensing | TOTAL=9 | IDS(9): 2511.21823, 2511.00104, 2402.00107, 2109.05481, 2109.04283, 2007.12697, 2002.08962, astro-ph/0003176, gr-qc/0001061
+[boson_stars_ml] q="boson stars" microlensing | TOTAL=9 | IDS(9): 2511.21823, 2511.00104, 2402.00107, 2109.05481, 2109.04283, 2007.12697, 2002.08962, astro-ph/0003176, gr-qc/0001061
+[radial_caustic_astro] q="radial caustic" astrometric | TOTAL=1 | IDS(1): 2511.19606
+[transparent_ml] q="transparent" microlensing | TOTAL=0_OR_PARSE | IDS(0): 
+[thinshell_ml] q="thin shell" microlensing | TOTAL=0_OR_PARSE | IDS(0): 
+[shell_boson_lens] q="boson star" shell lensing | TOTAL=0_OR_PARSE | IDS(0): 
+[excited_boson_lens] q="excited boson" lensing | TOTAL=0_OR_PARSE | IDS(0): 
+[dark_star_gaia] q="dark star" Gaia | TOTAL=0_OR_PARSE | IDS(0): 
+[dark_star_ml] q="dark star" microlensing | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh1_dm] q="Gaia BH1" "dark matter" | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh3_dm] q="Gaia BH3" "dark matter" | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh1_mimicker] q="Gaia BH1" mimicker | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh_exotic] q="Gaia BH1" exotic | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_dr4_soliton] q="Gaia DR4" soliton | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_dr4_dco] q="Gaia DR4" "dark compact" | TOTAL=0_OR_PARSE | IDS(0): 

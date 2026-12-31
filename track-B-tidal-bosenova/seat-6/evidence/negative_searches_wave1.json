@@ -1,0 +1,141 @@
+{
+  "fetched_at_utc": "2026-12-30T05:50:45.503985+00:00",
+  "inspire": {
+    "exact_tidal_bosenova": {
+      "query": "\"tidal bosenova\"",
+      "total": 0,
+      "hits": []
+    },
+    "exact_subcritical_bosenova": {
+      "query": "(\"subcritical\" OR \"sub-critical\") AND bosenova",
+      "total": 0,
+      "hits": []
+    },
+    "triaxial_tidal_axion_boson": {
+      "query": "tidal AND triaxial AND (soliton OR \"axion star\" OR \"boson star\" OR \"bose star\")",
+      "total": 0,
+      "hits": []
+    },
+    "quadrupole_breathing_coupling_axion": {
+      "query": "quadrupole AND breathing AND (\"axion star\" OR \"boson star\" OR \"Gross-Pitaevskii-Poisson\")",
+      "total": 3,
+      "hits": [
+        {
+          "arxiv": "2307.14018",
+          "date": "2023-07-26",
+          "title": "Collective Excitations of Self-Gravitating Bose–Einstein Condensates: Breathing Mode and Appearance of Anisotropy under Self-Gravity"
+        },
+        {
+          "arxiv": "2409.07860",
+          "date": "2024-09-12",
+          "title": "Corotation of two quantized vortices coupled with collective modes in self-gravitating Bose-Einstein condensates"
+        },
+        {
+          "arxiv": "1501.07274",
+          "date": "2015-01-28",
+          "title": "Testing General Relativity with Present and Future Astrophysical Observations"
+        }
+      ]
+    },
+    "tidal_induced_collapse_axion_star": {
+      "query": "(\"tidal-induced\" OR \"tidally induced\" OR \"tidal collapse\" OR \"tidal compression\") AND (\"axion star\" OR \"axion stars\" OR \"bose star\" OR \"bosenova\")",
+      "total": 0,
+      "hits": []
+    },
+    "parametric_resonance_tidal_axion_star": {
+      "query": "\"parametric resonance\" AND tidal AND (\"axion star\" OR \"boson star\" OR soliton OR bosenova)",
+      "total": 4,
+      "hits": [
+        {
+          "arxiv": "2509.08932",
+          "date": "2025-09-10",
+          "title": "Constraining dark photon dark matter with radio silence from soliton mergers around supermassive black holes"
+        },
+        {
+          "arxiv": "2104.13359",
+          "date": "2021-04-27",
+          "title": "Soliton Oscillations and Revised Constraints from Eridanus II of Fuzzy Dark Matter"
+        },
+        {
+          "arxiv": "2305.03756",
+          "date": "2023-05-05",
+          "title": "ALP dark matter with non-periodic potentials: parametric resonance, halo formation and gravitational signatures"
+        },
+        {
+          "arxiv": "1909.11665",
+          "date": "2019-09-25",
+          "title": "Large-misalignment mechanism for the formation of compact axion structures: Signatures from the QCD axion to fuzzy dark matter"
+        }
+      ]
+    },
+    "chime_cat2_axion_star": {
+      "query": "(\"Catalog 2\" OR \"20210601A\") AND (\"axion star\" OR bosenova)",
+      "total": 0,
+      "hits": []
+    },
+    "periodic_burst_train_bosenova": {
+      "query": "(\"burst train\" OR \"burst trains\") AND (bosenova OR \"axion star\" OR \"boson star\")",
+      "total": 0,
+      "hits": []
+    }
+  },
+  "openalex": {
+    "oa_exact_tidal_bosenova": {
+      "query": "\"tidal bosenova\"",
+      "total": 0,
+      "hits": []
+    },
+    "oa_exact_subcritical_bosenova": {
+      "query": "\"subcritical bosenova\" OR \"sub-critical bosenova\"",
+      "total": 0,
+      "hits": []
+    },
+    "oa_tidal_collapse_axion_star": {
+      "query": "\"tidal collapse\" \"axion star\"",
+      "total": 0,
+      "hits": []
+    },
+    "oa_tidal_resonance_axion_star": {
+      "query": "\"tidal resonance\" \"axion star\"",
+      "total": 2,
+      "hits": [
+        {
+          "date": "2025-10-17",
+          "title": "Gravitational wave duet by resonating binary black holes within ultralight dark matter",
+          "doi": "https://doi.org/10.1103/ybtp-fzwl"
+        },
+        {
+          "date": "2021-09-20",
+          "title": "A Horizon Study for Cosmic Explorer: Science, Observatories, and Community",
+          "doi": "https://doi.org/10.48550/arxiv.2109.09882"
+        }
+      ]
+    },
+    "oa_frb_20210601A_axion": {
+      "query": "\"20210601A\" axion",
+      "total": 3,
+      "hits": [
+        {
+          "date": "2026-10-22",
+          "title": "FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters",
+          "doi": "https://doi.org/10.48550/arxiv.2610.31365"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
+          "doi": "https://doi.org/10.48550/arxiv.2612.04749"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "New Candidate Activity Periods from FRB 20240209A and Repeating Fast Radio Burst Sources in the Second CHIME/FRB Catalog",
+          "doi": "https://doi.org/10.48550/arxiv.2611.25797"
+        }
+      ]
+    },
+    "oa_frb_20210601A_bosenova": {
+      "query": "\"20210601A\" bosenova",
+      "total": 0,
+      "hits": []
+    }
+  }
+}

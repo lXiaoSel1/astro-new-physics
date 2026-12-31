@@ -1,0 +1,40 @@
+You are acting as a ruthless, independent, zero-future-credit adversarial referee for *Physical Review D* / *JCAP*, operating in **strictly read-only mode** inside `d:\AIForMath\projects\astro-new-physics`.
+
+Your assignment is the **Round-2 Independent Re-Audit of Topic N3 (Macroscopic Dark Matter / Antiquark Nuggets — Wave-3B First-Principles Rebuild)** against ALL `40` defects (including `10` Blockers) from your own Round-1 audit (`synthesis/codex_audit_N3_round1_gpt63_astra_max_20261231.md`, prior score **`41 / 100`**, Reject & Resubmit).
+
+### Hardware & Safety Rules
+- Strictly **CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`), RAM `< 2 GB`, **ZERO GPU**.
+- Strictly **read-only**: do NOT modify any workspace file. Use `d:\AIForMath\projects\astro-new-physics\.venv-astro\Scripts\python.exe`.
+
+### Exact Authoritative Wave-3B Submission Package & Complete Full 64-Hex SHA-256 Receipts
+1. **Unified Round-2 Dossier, Manifest, Builder & Live Citations (`4` files):**
+   - `synthesis/N3_CODEX_R2_SUBMISSION_DOSSIER.md` (`d7d24246f397c2d5e7fa31e4cd3cd3bb9ba000efc5f40cc905e8541627980416`)
+   - `synthesis/N3_CODEX_R2_MANIFEST.json` (`447844f1b62de804f2ce8136f0be067ef711ce354d31b9896930fc415a186cf9`)
+   - `nobel-N3-aqn-skymaps/synthesis/build_n3_codex_r2_dossier.py` (`be32f8e9f43c2d9725f3234e3f12a93529b3bffc7a2acb14420a75fe689f1b96`)
+   - `nobel-N3-aqn-skymaps/synthesis/wave3b_live_citations.json` (`4205a805b69c42ac0e91fc3c13e2a24a8021119bd3e31527998043260c613657`)
+2. **Prior Round-1 Referee Baseline:**
+   - `synthesis/codex_audit_N3_round1_gpt63_astra_max_20261231.md`
+3. **All `15` Pinned Standalone Wave-3B Seat Artifacts (under `nobel-N3-aqn-skymaps/`):**
+   - `N3-2`: `seat-2/wave3b_aqn_rebuild.py` (`d202405171975c9c8e6a40b5650d6da2411adb7ff36d0adbbda6059deb97f14e`), `wave3b_aqn_results.json` (`305a72134d48662a76e18644d43fba071f0ceacce1b12150340369d72014fd9f`), `wave3b_aqn_report.md` (`7b0d8afd36fdbc78e4a44dd11edf6469bee90cee2f390d9af8d914509fc00850`)
+   - `N3-3`: `seat-3/wave3b_sparc_galex_rebuild.py` (`7924a85abb60af376f59fb1189e1f9698765a5befddd8c5afc82eff8eee4cd82`), `wave3b_sparc_galex_results.json` (`0ea5497eb0fc5a80e823509b13610a15262a4ee6086b8f23c728d1022bc071ae`), `wave3b_sparc_galex_report.md` (`b6a35c979c943ff1e4b16a7c3a6791a42a7350ba3c7a58544d0af28fc674c162`)
+   - `N3-4`: `seat-4/wave3_phase2_attack.py` (`a3be30aa3d7b6e44e772c0144b6867cc1167a2c2cbea4081555a1657d38a2b79`), `wave3_phase2_attack.json` (`9ffe280df988970930ea8fef047f2c17b0b27865c5a2f9dd80c69a6dbdef7c8f`), `wave3_phase2_attack.md` (`e5db3b2356e3ee7756e2c7ca84dcbeb8b8f4031d6e404591f2d26c272d2a57c4`)
+   - `N3-5`: `seat-5/wave3b_cleanroom_verify.py` (`aad5661bd03346473c56d2578edee7ccedec60988abe1c21ea49c6829f05cd90`), `wave3b_cleanroom_verify.json` (`c17188a5e055c68574f4eff6a557d78263fe318d776c6c2c841943469f065bad`), `wave3b_cleanroom_verify.md` (`6bb7e5c0c591751af740c1f5f1b7bfa9a6a8b3e5f9e962ccb3a5972f104b6cfb`)
+   - `N3-6`: `seat-6/wave3b_final_audit.py` (`80a1f7e2980d7f32bae018ab8506bd2b321b37bf57dd92ceeb38717df5d97fd9`), `wave3b_final_audit.json` (`278fb11fad304e08c4a3afa0c30c4f98fe927f3bbefcad0d4f6f2b143b692987`), `wave3b_final_audit.md` (`382fcb2ecfddc622872462c45721460687ee4253a45edc6cc36132b154937d18`)
+
+### Required Adversarial Verification (1-to-1 Hunt Against ALL 40 Round-1 Defects!)
+1. **Verify All 6 Priority-0 Withdrawals & Scope Narrowings:** Confirm NO stale Wave-2D claims survive in any Wave-3B report or the Round-2 dossier (Leo T `9.0449e-5`, observational diffuse eROSITA limits, hardcoded `560x` O/Ne bias, universal WD No-Go wording, `402.16x / 514.61x` exposures, `Murthy+ 2026` refutation, or unconditional `SPARC FS22` exclusion).
+2. **Independent Microphysics, Radiation & `Sommer+ 24` Verification (`#1–#6, #10, #21`):**
+   - Independently check fixed `-i * zeta * xi_l'` vs full complex Bohren–Huffman Mie (`x_M in [0.01, 400]`), `FS22` `< 1e-11` spectral energy conservation, Leo T `200 g` self-consistent `FS22` `863x` EUV suppression, unified `F_anti = 0.6`, exact `Sommer+ 24` incomplete gamma (`0.0251378217`), and `N3-5`'s candid note on `N3-3` `mie_D_downward` (`1.795e-5` at `x_M = 0.01` -> `1.70e-11` in FUV).
+3. **Independent `SPARC x Bouquin+ 18` & Galactic-Pole Verification (`#10–#18, KILL-5..7`):**
+   - Verify unit-normalized GALEX passbands (`box268` & `morrissey07`: `1 CU -> 1.000000`), deterministic design-weight Wu (1986) LOO bounds (`Cl1_FZ08_unsupp (200 g) = 6.2108e-4`, all 14 variants `<= 1.7245e-2`; `Cl1_FS22_c1FZ (200 g) = 0.2470` baseline, fragile `2.752 > 1` at `f_ion = 0.01`), coherent null FPR (`3.67–6.50%`) & interior `U_pub` coverage (`93.50–97.00%`) + `KILL-7` negative-projected `Blitz–Rosolowsky` SFR stress test, plus aligned `Murthy+ 2010` (`6.3123 sigma` -> 12-sector `t = -2.8491`) and `Murthy 2025` dust boxes (`161.64 / 60.93 / 30.92 CU`).
+4. **Independent White-Dwarf Physics, Catalogs & Conditional Survival Theorem (`#23–#34, KILL-1..3`):**
+   - Verify exact mass-matched `1.050000 M_sun` Salpeter GR TOV (`rho_c = 4.85519e7`, `Sigma_c = 8.31291e15`, `M_min = 3.3156e7 g`), 1D C/O PDE + `KILL-1` isochoric breakdown / `T_hot` sweep, Bethe–Bloch + EM shower containment, `KILL-2` drag-surviving `1e6 g` counterexample pinning `H3`, `KILL-3` consistent `(Massc, Agec)` Tier-A `OB24` bounds (`WDJ072251`, `WDJ131924`), exact `GF21` Q-branch (`1,076/2,455 = 43.8289%`), 40-bin chord convergence (`40 vs 64 = 1.28%`), adaptive anti-Macros onset (`3e13 g`), matched-estimator MC, and scratch benchmarks (`WW23`, `Majidi+24`, `Picker+26` `39.196 Gyr`).
+5. **Engineering, Standalone Isolation, Citations & In-Memory Negative Controls (`#35–#40`):**
+   - Verify 100% standalone raw-`data/` execution (`17/17` SHA-256 exact, zero cross-seat/old-wave imports in `N3-2`/`N3-3`), all `15 + 4` full 64-hex SHA-256 receipts, all `5` missing `#35` citations + `#36` date separation, honest unblinded `N3-6` audit (`#40`), AND run your own **in-memory raw-array negative control** on `build_n3_codex_r2_dossier.py`!
+
+### Required Output Format
+Provide a brutally honest, zero-hype referee report with:
+1. Executive Scoreboard (Prior R1 `41 / 100` vs Final R2 Score `/ 100` with 4 sub-scores `/ 25`, Δ, Editorial Decision `Accept / Minor Revision / Major Revision / Reject`, Realistic Target Journal);
+2. 1-to-1 closure audit of ALL 10 Round-1 Blockers + remaining Majors/Minors (`#1–#40`);
+3. Any remaining real scientific, statistical, or engineering defects (do NOT hide real defects, and do NOT invent defects where cleanly closed);
+4. Concrete recommendation on publication packaging (e.g. split into AQN radiation/SPARC paper + WD survival paper vs unified paper).

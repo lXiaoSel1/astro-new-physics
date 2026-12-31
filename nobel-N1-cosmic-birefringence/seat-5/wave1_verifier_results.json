@@ -1,0 +1,2146 @@
+{
+  "metadata": {
+    "seat": "N1-5 (Independent Numerical Verifier)",
+    "topic": "Topic N1: Cosmic Birefringence",
+    "data_provenance": "100% analytic + synthetic multi-frequency mocks (Wave 1 reference suite; ZERO real public sky data claimed)",
+    "hardware_limits": {
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "peak_rss_mb": 173.46875,
+      "elapsed_seconds": 805.8280420000083
+    },
+    "software_versions": {
+      "numpy": "2.4.4",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0"
+    }
+  },
+  "summary_gates": {
+    "gate1_sympy_exact_zero": true,
+    "gate2_mpmath_50digit": true,
+    "gate3_float64_rotation_lt_1e14": true,
+    "gate4_cov_strictly_pd": true,
+    "gate5_alm_mc_whitened_mp_ok": true,
+    "gate6_form1_eq_form2_lt_1e12": false,
+    "gate7_batched_vs_bfgs_lt_1e9": true,
+    "gate8_nested_monotonicity_clean_and_adv": true,
+    "gate9_exact_coverage_95_and_997_both_truths": true,
+    "gate10_stat_confusion_guard_caught": true,
+    "gate11_flat_angle_degeneracy_exact_lt_1e14": true,
+    "gate12_ram_under_2gb": true,
+    "ALL_GATES_PASSED": false
+  },
+  "part1_exact_spin2_rotation": {
+    "sympy_symbolic": {
+      "all_symbolic_identities_exact_zero": true,
+      "formula_residuals": {
+        "TE": "0",
+        "TB": "0",
+        "ET": "0",
+        "BT": "0",
+        "EE": "0",
+        "BB": "0",
+        "EB": "0",
+        "BE": "0"
+      },
+      "sumdiff_residuals": {
+        "EE_plus_BB": "0",
+        "EB_minus_BE": "0",
+        "EE_minus_BB": "0",
+        "EB_plus_BE": "0"
+      },
+      "invariant_residuals": {
+        "inv_delta_sector": "0",
+        "inv_sigma_sector": "0",
+        "inv_TE_TB": "0",
+        "inv_ET_BT": "0",
+        "inv_det_2x2": "0"
+      },
+      "minami_komatsu_residuals": {
+        "form1_exact_zero": "0",
+        "form2_exact_zero": "0"
+      }
+    },
+    "mpmath_50digit": {
+      "mpmath_dps": 50,
+      "form1_residual": 1.3363823550460978e-51,
+      "form2_residual": 1.202744119541488e-50,
+      "invariant_residual": 0.0,
+      "passed_1e_minus_45": true
+    },
+    "float64_battery": {
+      "n_random_trials": 1000,
+      "max_err_explicit_vs_matrix": 6.661338147750939e-16,
+      "max_err_sumdiff_vs_matrix": 8.881784197001252e-16,
+      "max_err_orthogonality_inverse": 8.881784197001252e-16,
+      "max_err_group_composition": 8.881784197001252e-16,
+      "max_err_exact_invariants_rel": 9.453681466052148e-16,
+      "max_err_minami_komatsu_form1_rel": 4.002581395312451e-16,
+      "max_err_minami_komatsu_form2_rel": 6.383016780385537e-16,
+      "max_err_direct_complex_alm": 8.326672684688674e-17,
+      "overall_max_error": 9.453681466052148e-16,
+      "passed_1e_minus_14": true,
+      "passed_1e_minus_15_core": true,
+      "small_angle_error_table": [
+        {
+          "alpha_deg": 0.1,
+          "theta_deg": 0.38,
+          "BB_exact_uK2": 0.08526402614755871,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 6.173794958320095,
+          "EE_rel_error_pct": 0.017549833251240463,
+          "EB_rel_error_pct": 0.011730764633749786,
+          "TB_rel_error_pct": 0.0029325105571345544,
+          "MK_alpha_coeff_rel_err_pct": 0.0016246315177072949,
+          "MK_beta_coeff_rel_err_pct": 0.003931734111273288
+        },
+        {
+          "alpha_deg": 0.3,
+          "theta_deg": 0.5800000000000001,
+          "BB_exact_uK2": 0.09226232899349701,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 13.290721280579534,
+          "EE_rel_error_pct": 0.04089114400034544,
+          "EB_rel_error_pct": 0.0273314412950176,
+          "TB_rel_error_pct": 0.006831880039387077,
+          "MK_alpha_coeff_rel_err_pct": 0.014622063752111638,
+          "MK_beta_coeff_rel_err_pct": 0.015564230527220708
+        },
+        {
+          "alpha_deg": 0.5,
+          "theta_deg": 0.78,
+          "BB_exact_uK2": 0.10217472291571952,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 21.702748275628505,
+          "EE_rel_error_pct": 0.07397041883712792,
+          "EB_rel_error_pct": 0.04943823267025319,
+          "TB_rel_error_pct": 0.012356351201132494,
+          "MK_alpha_coeff_rel_err_pct": 0.040618955617490585,
+          "MK_beta_coeff_rel_err_pct": 0.054552359027308706
+        },
+        {
+          "alpha_deg": 0.8,
+          "theta_deg": 1.08,
+          "BB_exact_uK2": 0.12250285210121559,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 34.69539800273257,
+          "EE_rel_error_pct": 0.1418771798304248,
+          "EB_rel_error_pct": 0.09481108049355368,
+          "TB_rel_error_pct": 0.023690978685802302,
+          "MK_alpha_coeff_rel_err_pct": 0.1039977077626854,
+          "MK_beta_coeff_rel_err_pct": 0.1495646935168189
+        },
+        {
+          "alpha_deg": 1.0,
+          "theta_deg": 1.28,
+          "BB_exact_uK2": 0.13969077750397332,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 42.730650205075634,
+          "EE_rel_error_pct": 0.19936593526938085,
+          "EB_rel_error_pct": 0.13321347545572987,
+          "TB_rel_error_pct": 0.03328009634622391,
+          "MK_alpha_coeff_rel_err_pct": 0.1625154366096891,
+          "MK_beta_coeff_rel_err_pct": 0.23724166936458926
+        },
+        {
+          "alpha_deg": 1.5,
+          "theta_deg": 1.78,
+          "BB_exact_uK2": 0.19536056366315374,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 59.05007720087342,
+          "EE_rel_error_pct": 0.3860195934734337,
+          "EB_rel_error_pct": 0.25783773203732374,
+          "TB_rel_error_pct": 0.06437231443365869,
+          "MK_alpha_coeff_rel_err_pct": 0.3658084234615517,
+          "MK_beta_coeff_rel_err_pct": 0.5414765334528828
+        },
+        {
+          "alpha_deg": 2.0,
+          "theta_deg": 2.2800000000000002,
+          "BB_exact_uK2": 0.26911625633409886,
+          "BB_lin_uK2": 0.08,
+          "BB_rel_error_pct": 70.27307042325876,
+          "EE_rel_error_pct": 0.6343866151713191,
+          "EB_rel_error_pct": 0.4235243958066537,
+          "TB_rel_error_pct": 0.10564627767132626,
+          "MK_alpha_coeff_rel_err_pct": 0.6506966781445346,
+          "MK_beta_coeff_rel_err_pct": 0.9668862879740622
+        }
+      ]
+    }
+  },
+  "part2_full_covariance_and_alm_mc": {
+    "n_channels": 4,
+    "full_teb_dim": 78,
+    "pol_eb_dim": 36,
+    "mk_cross_eb_dim": 12,
+    "positive_definite_audit": {
+      "full_78x78_min_eig": 1.413134031778067e-11,
+      "full_78x78_max_eig": 150.36069354811931,
+      "full_78x78_sym_err": 0.0,
+      "pol_36x36_min_eig": 3.726724834180001e-11,
+      "mk_12x12_min_eig": 1.119350252033675e-10,
+      "all_strictly_pd": true
+    },
+    "off_diagonal_correlation_audit": {
+      "max_abs_corr_EE_x_EB": 0.05062721190795888,
+      "max_abs_corr_BB_x_EB": 0.03337296796502697,
+      "max_abs_corr_interfreq_EB_x_EB": 0.9923359165939523
+    },
+    "single_ell_direct_alm_mc": {
+      "ell": 50,
+      "modes_2l_plus_1": 101,
+      "n_mc": 10000,
+      "mean_max_abs_z": 2.722385808852949,
+      "mean_rms_z": 0.9709592315138021,
+      "whitened_cov_trace_over_M": 0.9981121486102029,
+      "whitened_cov_min_eig": 0.8206459918576335,
+      "whitened_cov_max_eig": 1.181550254388487,
+      "marchenko_pastur_bounds": [
+        0.8311647826734432,
+        1.1844352173265569
+      ],
+      "whitened_within_mp_margin": true,
+      "all_3081_cov_entries_rms_z": 0.858219578012962,
+      "all_3081_cov_entries_frac_within_2sigma": 0.9785783836416748,
+      "specific_off_diagonal_blocks": {
+        "EE01_x_EB01": {
+          "analytic": -8.738397776450366e-09,
+          "mc_10000": -4.845634602067157e-09,
+          "z_score": 1.0911962086527793
+        },
+        "BB01_x_EB01": {
+          "analytic": 6.270280403924849e-10,
+          "mc_10000": 2.234639061507809e-11,
+          "z_score": -0.5460807049589783
+        },
+        "EE23_x_EB23": {
+          "analytic": -0.00017957556668600253,
+          "mc_10000": -0.0001938345560995331,
+          "z_score": -0.40148530198595733
+        },
+        "TE12_x_TB12": {
+          "analytic": 3.303428029837484e-05,
+          "mc_10000": 3.9887179320630386e-05,
+          "z_score": 0.30275931500640924
+        },
+        "EB01_x_EB12_interfreq": {
+          "analytic": 7.340733649050299e-07,
+          "mc_10000": 7.575442021939454e-07,
+          "z_score": 2.15439685354344
+        },
+        "EB01_x_EB23_interfreq": {
+          "analytic": 1.2899164115324745e-05,
+          "mc_10000": 1.3436875147241065e-05,
+          "z_score": 2.506165168768641
+        }
+      },
+      "convergence_scaling": [
+        {
+          "n_mc": 500,
+          "whitened_rms_error": 0.044197420067507355,
+          "scaled_by_sqrt_n": 0.9882843570105979
+        },
+        {
+          "n_mc": 2000,
+          "whitened_rms_error": 0.02227028576296562,
+          "scaled_by_sqrt_n": 0.9959574568867379
+        },
+        {
+          "n_mc": 10000,
+          "whitened_rms_error": 0.010028643131585921,
+          "scaled_by_sqrt_n": 1.0028643131585921
+        }
+      ]
+    },
+    "binned_bandpower_mc": {
+      "ells_range": [
+        50,
+        69
+      ],
+      "delta_ell": 20,
+      "n_mc": 10000,
+      "whitened_bin_trace_over_M": 0.9980932038494189,
+      "whitened_bin_min_eig": 0.8923173443154588,
+      "whitened_bin_max_eig": 1.0988103571927916,
+      "knox_const_cl_vs_exact_binsum_rel_frob": 0.053365370608784476,
+      "form1_vs_form2_max_abs_chi2_diff": 1.0186340659856796e-10,
+      "mean_chi2_at_truth": 11.998802743341102,
+      "expected_chi2_dof": 12,
+      "score_cancellation_verification": {
+        "exact_alpha_dep_V_no_lndet": {
+          "mean_grad": [
+            -1.421372664028948,
+            11.951991535402078,
+            -18.907634406578595,
+            5.952781772031359
+          ],
+          "se_grad": [
+            10.78072033057571,
+            22.68094325049246,
+            39.353843542801684,
+            31.5966775001852
+          ],
+          "z_scores": [
+            -0.13184394181877865,
+            0.5269618376714809,
+            -0.4804520398627503,
+            0.18839897872162245
+          ],
+          "max_abs_z": 0.5269618376714809
+        },
+        "frozen_V_biased": {
+          "mean_grad": [
+            -2.7707900484660977,
+            10.183136294632183,
+            -18.83634572590833,
+            6.043996905224427
+          ],
+          "se_grad": [
+            10.780702474474214,
+            22.680733609520146,
+            39.35414620061434,
+            31.596778038353897
+          ],
+          "z_scores": [
+            -0.2570138685328325,
+            0.44897737744946015,
+            -0.47863687932364,
+            0.19128522844601095
+          ],
+          "max_abs_z": 0.47863687932364
+        },
+        "wrong_plus_lndet_biased": {
+          "mean_grad": [
+            -2.7892083842924107,
+            10.173738787522321,
+            -18.872811841089643,
+            6.065035661972217
+          ],
+          "se_grad": [
+            10.78072033057571,
+            22.680943250492454,
+            39.35384354280169,
+            31.5966775001852
+          ],
+          "z_scores": [
+            -0.2587218941559782,
+            0.4485588925981474,
+            -0.4795671818068636,
+            0.1919516905515356
+          ],
+          "max_abs_z": 0.4795671818068636
+        }
+      }
+    }
+  },
+  "part3_solver_cross_verification": {
+    "n_mocks_checked": 25,
+    "max_abs_chi2_diff_batched_vs_bfgs_zero_init": 5.9969806898152456e-12,
+    "max_abs_beta_diff_deg": 8.720315541058485e-09,
+    "max_batch_grad_inf_norm": 0.02439733764549601,
+    "passed_1e_minus_9": true
+  },
+  "part4_frequentist_coverage_5000mocks": {
+    "null_beta_0p00deg": {
+      "alphas_true_deg": [
+        0.35,
+        -0.45,
+        0.55,
+        -0.8
+      ],
+      "exact_full": {
+        "label": "Exact_MK_FullCov_null_beta_0p00deg",
+        "beta_true_deg": 0.0,
+        "n_mocks": 5000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -9.50004164224083e-09,
+          "max_chi2_free_minus_true": -9.50004164224083e-09,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.0012191225765731991,
+          "bias_deg": 0.0012191225765731991,
+          "bias_se_deg": 0.0007887758489379296,
+          "bias_z_score": 1.545588113802828,
+          "empirical_std_deg": 0.05577487516201859,
+          "bias_over_std": 0.0218579167238261
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 4739,
+            "n_total": 5000,
+            "empirical_coverage": 0.9478,
+            "clopper_pearson_95ci": [
+              0.94126830892004,
+              0.9538023605495176
+            ],
+            "z_deviation_from_nominal": -0.7137742529753482,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 4987,
+            "n_total": 5000,
+            "empirical_coverage": 0.9974,
+            "clopper_pearson_95ci": [
+              0.9955580246744349,
+              0.9986149057855831
+            ],
+            "z_deviation_from_nominal": 0.517174123374587,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 4988,
+            "n_total": 5000,
+            "empirical_coverage": 0.9976,
+            "clopper_pearson_95ci": [
+              0.9958114398139561,
+              0.998759289230398
+            ],
+            "z_deviation_from_nominal": 0.4085380334497614,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.9453624979259443,
+          "empirical_FC_quantile_997": 8.380205050401026
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 2.7498225021791125,
+          "empirical_FC_phys_quantile_997": 8.03107905999872,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 4763,
+            "n_total": 5000,
+            "empirical_coverage": 0.9526,
+            "clopper_pearson_95ci": [
+              0.9463403626908578,
+              0.9583241161446756
+            ],
+            "z_deviation_from_nominal": 0.84355138987998,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 4988,
+            "n_total": 5000,
+            "empirical_coverage": 0.9976,
+            "clopper_pearson_95ci": [
+              0.9958114398139561,
+              0.998759289230398
+            ],
+            "z_deviation_from_nominal": 0.775761185062024,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 0.45056528882767566,
+          "mean_T_det": 1.005194146670437,
+          "frac_T_det_gt_chi2_95": 0.0522,
+          "frac_T_det_gt_chi2_997": 0.0026,
+          "frac_T_det_gt_9_3sigma": 0.0024,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        }
+      },
+      "linearized_full": {
+        "label": "Linearized_MK_FullCov_null_beta_0p00deg",
+        "beta_true_deg": 0.0,
+        "n_mocks": 5000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -1.3722404901272967e-07,
+          "max_chi2_free_minus_true": -1.3722404901272967e-07,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.0010941561507537352,
+          "bias_deg": 0.0010941561507537352,
+          "bias_se_deg": 0.0007894265221339606,
+          "bias_z_score": 1.3860139228614161,
+          "empirical_std_deg": 0.05582088470494357,
+          "bias_over_std": 0.019601196873485514
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 4742,
+            "n_total": 5000,
+            "empirical_coverage": 0.9484,
+            "clopper_pearson_95ci": [
+              0.9419014851490406,
+              0.9543684150769833
+            ],
+            "z_deviation_from_nominal": -0.5191085476184187,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 4987,
+            "n_total": 5000,
+            "empirical_coverage": 0.9974,
+            "clopper_pearson_95ci": [
+              0.9955580246744349,
+              0.9986149057855831
+            ],
+            "z_deviation_from_nominal": 0.517174123374587,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 4988,
+            "n_total": 5000,
+            "empirical_coverage": 0.9976,
+            "clopper_pearson_95ci": [
+              0.9958114398139561,
+              0.998759289230398
+            ],
+            "z_deviation_from_nominal": 0.4085380334497614,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.932969483287921,
+          "empirical_FC_quantile_997": 8.36996138317748
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 2.725874870485291,
+          "empirical_FC_phys_quantile_997": 8.032701686148055,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 4763,
+            "n_total": 5000,
+            "empirical_coverage": 0.9526,
+            "clopper_pearson_95ci": [
+              0.9463403626908578,
+              0.9583241161446756
+            ],
+            "z_deviation_from_nominal": 0.84355138987998,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 4989,
+            "n_total": 5000,
+            "empirical_coverage": 0.9978,
+            "clopper_pearson_95ci": [
+              0.9960670096597382,
+              0.998901272317783
+            ],
+            "z_deviation_from_nominal": 1.0343482467493175,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 0.4523838320921527,
+          "mean_T_det": 1.0054197284088986,
+          "frac_T_det_gt_chi2_95": 0.0516,
+          "frac_T_det_gt_chi2_997": 0.0026,
+          "frac_T_det_gt_9_3sigma": 0.0024,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        }
+      },
+      "exact_diag": {
+        "label": "Exact_MK_DiagCov_null_beta_0p00deg",
+        "beta_true_deg": 0.0,
+        "n_mocks": 5000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -5.485042464670187e-07,
+          "max_chi2_free_minus_true": -5.485042464670187e-07,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.002272448158809188,
+          "bias_deg": 0.002272448158809188,
+          "bias_se_deg": 0.0011149869121324719,
+          "bias_z_score": 2.0380940207298126,
+          "empirical_std_deg": 0.07884148065031202,
+          "bias_over_std": 0.028823002055076125
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 3720,
+            "n_total": 5000,
+            "empirical_coverage": 0.744,
+            "clopper_pearson_95ci": [
+              0.7316629782209645,
+              0.7560515344205472
+            ],
+            "z_deviation_from_nominal": -66.83522550587412,
+            "within_3se": false
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 4593,
+            "n_total": 5000,
+            "empirical_coverage": 0.9186,
+            "clopper_pearson_95ci": [
+              0.9106736727971891,
+              0.9260334245252821
+            ],
+            "z_deviation_from_nominal": -101.36612818143024,
+            "within_3se": false
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 4609,
+            "n_total": 5000,
+            "empirical_coverage": 0.9218,
+            "clopper_pearson_95ci": [
+              0.9140091465749587,
+              0.9290940272488821
+            ],
+            "z_deviation_from_nominal": -102.88562333320478,
+            "within_3se": false
+          },
+          "empirical_FC_quantile_95": 10.973273386641292,
+          "empirical_FC_quantile_997": 26.453141522154002
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 8.352320412724492,
+          "empirical_FC_phys_quantile_997": 22.34390372370292,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 4160,
+            "n_total": 5000,
+            "empirical_coverage": 0.832,
+            "clopper_pearson_95ci": [
+              0.8213440775167193,
+              0.8422667744167744
+            ],
+            "z_deviation_from_nominal": -38.28425538685994,
+            "within_3se": false
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 4747,
+            "n_total": 5000,
+            "empirical_coverage": 0.9494,
+            "clopper_pearson_95ci": [
+              0.9429572903959584,
+              0.955311324997284
+            ],
+            "z_deviation_from_nominal": -61.5437206815826,
+            "within_3se": false
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 1.3638303613318215,
+          "mean_T_det": 2.9368203240254735,
+          "frac_T_det_gt_chi2_95": 0.256,
+          "frac_T_det_gt_chi2_997": 0.0814,
+          "frac_T_det_gt_9_3sigma": 0.0782,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        }
+      }
+    },
+    "signal_beta_0p28deg": {
+      "alphas_true_deg": [
+        0.35,
+        -0.45,
+        0.55,
+        -0.8
+      ],
+      "exact_full": {
+        "label": "Exact_MK_FullCov_signal_beta_0p28deg",
+        "beta_true_deg": 0.28,
+        "n_mocks": 5000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -1.8552793558103673,
+          "max_chi2_free_minus_true": -1.573333463511517e-08,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.2805348896841491,
+          "bias_deg": 0.0005348896841490536,
+          "bias_se_deg": 0.0007864203400277252,
+          "bias_z_score": 0.6801574894797305,
+          "empirical_std_deg": 0.0556083155296635,
+          "bias_over_std": 0.009618879461718705
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 4744,
+            "n_total": 5000,
+            "empirical_coverage": 0.9488,
+            "clopper_pearson_95ci": [
+              0.9423237298130884,
+              0.9547456569004895
+            ],
+            "z_deviation_from_nominal": -0.38933141071382305,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 4985,
+            "n_total": 5000,
+            "empirical_coverage": 0.997,
+            "clopper_pearson_95ci": [
+              0.9950567759686939,
+              0.9983199806250636
+            ],
+            "z_deviation_from_nominal": 0.0,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 4985,
+            "n_total": 5000,
+            "empirical_coverage": 0.997,
+            "clopper_pearson_95ci": [
+              0.9950567759686939,
+              0.9983199806250636
+            ],
+            "z_deviation_from_nominal": -0.4090938507190683,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.8683306770728962,
+          "empirical_FC_quantile_997": 8.72413881643918
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 3.8683306770728962,
+          "empirical_FC_phys_quantile_997": 8.72413881643918,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 4751,
+            "n_total": 5000,
+            "empirical_coverage": 0.9502,
+            "clopper_pearson_95ci": [
+              0.9438024052977656,
+              0.9560651796471487
+            ],
+            "z_deviation_from_nominal": 0.06488856845233386,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 4984,
+            "n_total": 5000,
+            "empirical_coverage": 0.9968,
+            "clopper_pearson_95ci": [
+              0.9948085886679228,
+              0.9981698513401807
+            ],
+            "z_deviation_from_nominal": -0.2585870616872935,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 25.322154212002992,
+          "mean_T_det": 26.428917144359904,
+          "frac_T_det_gt_chi2_95": 0.9992,
+          "frac_T_det_gt_chi2_997": 0.9806,
+          "frac_T_det_gt_9_3sigma": 0.9796,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "anti_confusion_guard_test": {
+          "beta_true_deg": 0.28,
+          "misused_T_det_as_coverage_value": 0.0008,
+          "nominal_cl": 0.95,
+          "confusion_detected_and_flagged": true,
+          "status": "AUDIT_FAIL_STAT_CONFUSION_CAUGHT"
+        }
+      },
+      "linearized_full": {
+        "label": "Linearized_MK_FullCov_signal_beta_0p28deg",
+        "beta_true_deg": 0.28,
+        "n_mocks": 5000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -1.87547894791021,
+          "max_chi2_free_minus_true": -5.116284285122674e-08,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.2803484767740496,
+          "bias_deg": 0.00034847677404958866,
+          "bias_se_deg": 0.0007864328614702198,
+          "bias_z_score": 0.4431106469764229,
+          "empirical_std_deg": 0.05560920092935332,
+          "bias_over_std": 0.006266530865859739
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 4742,
+            "n_total": 5000,
+            "empirical_coverage": 0.9484,
+            "clopper_pearson_95ci": [
+              0.9419014851490406,
+              0.9543684150769833
+            ],
+            "z_deviation_from_nominal": -0.5191085476184187,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 4985,
+            "n_total": 5000,
+            "empirical_coverage": 0.997,
+            "clopper_pearson_95ci": [
+              0.9950567759686939,
+              0.9983199806250636
+            ],
+            "z_deviation_from_nominal": 0.0,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 4985,
+            "n_total": 5000,
+            "empirical_coverage": 0.997,
+            "clopper_pearson_95ci": [
+              0.9950567759686939,
+              0.9983199806250636
+            ],
+            "z_deviation_from_nominal": -0.4090938507190683,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.888755140181337,
+          "empirical_FC_quantile_997": 8.762927676087715
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 3.888755140181337,
+          "empirical_FC_phys_quantile_997": 8.762927676087715,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 4750,
+            "n_total": 5000,
+            "empirical_coverage": 0.95,
+            "clopper_pearson_95ci": [
+              0.9435910867578192,
+              0.9558767560200043
+            ],
+            "z_deviation_from_nominal": 0.0,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 4984,
+            "n_total": 5000,
+            "empirical_coverage": 0.9968,
+            "clopper_pearson_95ci": [
+              0.9948085886679228,
+              0.9981698513401807
+            ],
+            "z_deviation_from_nominal": -0.2585870616872935,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 25.289526774602805,
+          "mean_T_det": 26.40605024796893,
+          "frac_T_det_gt_chi2_95": 0.9992,
+          "frac_T_det_gt_chi2_997": 0.9806,
+          "frac_T_det_gt_9_3sigma": 0.9794,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        }
+      },
+      "exact_diag": {
+        "label": "Exact_MK_DiagCov_signal_beta_0p28deg",
+        "beta_true_deg": 0.28,
+        "n_mocks": 5000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -0.0042860751199214064,
+          "max_chi2_free_minus_true": -3.9524650219391333e-10,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.27904748079582103,
+          "bias_deg": -0.000952519204178992,
+          "bias_se_deg": 0.0010976831560640399,
+          "bias_z_score": -0.8677542320995779,
+          "empirical_std_deg": 0.07761792032471339,
+          "bias_over_std": 0.012271898038418737
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 3766,
+            "n_total": 5000,
+            "empirical_coverage": 0.7532,
+            "clopper_pearson_95ci": [
+              0.7410036397232593,
+              0.7651000697009356
+            ],
+            "z_deviation_from_nominal": -63.8503513570681,
+            "within_3se": false
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 4633,
+            "n_total": 5000,
+            "empirical_coverage": 0.9266,
+            "clopper_pearson_95ci": [
+              0.9190192796758383,
+              0.9336779848104833
+            ],
+            "z_deviation_from_nominal": -91.02264571393735,
+            "within_3se": false
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 4644,
+            "n_total": 5000,
+            "empirical_coverage": 0.9288,
+            "clopper_pearson_95ci": [
+              0.9213185425890378,
+              0.9357760026677338
+            ],
+            "z_deviation_from_nominal": -93.34658468456914,
+            "within_3se": false
+          },
+          "empirical_FC_quantile_95": 10.644007018572193,
+          "empirical_FC_quantile_997": 25.685210263341084
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 10.644007018572193,
+          "empirical_FC_phys_quantile_997": 25.685210263341084,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 4160,
+            "n_total": 5000,
+            "empirical_coverage": 0.832,
+            "clopper_pearson_95ci": [
+              0.8213440775167193,
+              0.8422667744167744
+            ],
+            "z_deviation_from_nominal": -38.28425538685994,
+            "within_3se": false
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 4750,
+            "n_total": 5000,
+            "empirical_coverage": 0.95,
+            "clopper_pearson_95ci": [
+              0.9435910867578192,
+              0.9558767560200043
+            ],
+            "z_deviation_from_nominal": -60.76795949652072,
+            "within_3se": false
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 36.95564586342648,
+          "mean_T_det": 39.59216285263202,
+          "frac_T_det_gt_chi2_95": 0.9912,
+          "frac_T_det_gt_chi2_997": 0.971,
+          "frac_T_det_gt_9_3sigma": 0.968,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        }
+      }
+    }
+  },
+  "part4b_low_dust_snr_bartlett_audit": {
+    "label": "LowDustSNR_Bartlett_Audit_beta0",
+    "beta_true_deg": 0.0,
+    "n_mocks": 1000,
+    "nested_monotonicity_across_mocks": {
+      "violations_vs_beta0": 0,
+      "violations_vs_betatrue": 0,
+      "max_chi2_free_minus_zero": -5.9401962033689415e-06,
+      "max_chi2_free_minus_true": -5.9401962033689415e-06,
+      "passed": true
+    },
+    "estimator_summary": {
+      "mean_beta_hat_deg": 0.020361354673408702,
+      "bias_deg": 0.020361354673408702,
+      "bias_se_deg": 0.02061410835392438,
+      "bias_z_score": 0.9877388012046827,
+      "empirical_std_deg": 0.6518753433190543,
+      "bias_over_std": 0.031235043451310642
+    },
+    "T_FC_two_sided_coverage_at_truth": {
+      "CL_95_wilks": {
+        "nominal": 0.95,
+        "threshold_chi2": 3.8414588206941254,
+        "n_covered": 930,
+        "n_total": 1000,
+        "empirical_coverage": 0.93,
+        "clopper_pearson_95ci": [
+          0.9123837665107177,
+          0.9450284750808291
+        ],
+        "z_deviation_from_nominal": -2.9019050004400317,
+        "within_3se": true
+      },
+      "CL_997_wilks": {
+        "nominal": 0.997,
+        "threshold_chi2": 8.807468393511948,
+        "n_covered": 998,
+        "n_total": 1000,
+        "empirical_coverage": 0.998,
+        "clopper_pearson_95ci": [
+          0.9927941610885427,
+          0.9997576988831225
+        ],
+        "z_deviation_from_nominal": 0.5782182480347838,
+        "within_3se": true
+      },
+      "CL_3sigma_wilks": {
+        "nominal": 0.9973002039367398,
+        "threshold_chi2": 9.0,
+        "n_covered": 999,
+        "n_total": 1000,
+        "empirical_coverage": 0.999,
+        "clopper_pearson_95ci": [
+          0.9944410757201749,
+          0.9999746825125087
+        ],
+        "z_deviation_from_nominal": 1.0359013171714038,
+        "within_3se": true
+      },
+      "empirical_FC_quantile_95": 4.349246568086368,
+      "empirical_FC_quantile_997": 7.585771402330426
+    },
+    "T_FC_physical_nonneg_belt": {
+      "empirical_FC_phys_quantile_95": 3.0099857513867563,
+      "empirical_FC_phys_quantile_997": 7.062395272969661,
+      "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+    },
+    "T_excl_one_sided_upper_limit_coverage": {
+      "CL_95_onesided": {
+        "nominal": 0.95,
+        "threshold_chi2": 2.705543454095416,
+        "n_covered": 939,
+        "n_total": 1000,
+        "empirical_coverage": 0.939,
+        "clopper_pearson_95ci": [
+          0.9223292259508766,
+          0.9530221244589188
+        ],
+        "z_deviation_from_nominal": -1.5960477502420263,
+        "within_3se": true
+      },
+      "CL_997_onesided": {
+        "nominal": 0.997,
+        "threshold_chi2": 7.550302542198003,
+        "n_covered": 998,
+        "n_total": 1000,
+        "empirical_coverage": 0.998,
+        "clopper_pearson_95ci": [
+          0.9927941610885427,
+          0.9997576988831225
+        ],
+        "z_deviation_from_nominal": 0.5782182480347838,
+        "within_3se": true
+      }
+    },
+    "T_det_detection_statistic_vs_H0_beta0": {
+      "median_T_det": 0.473583428343467,
+      "mean_T_det": 1.1083193757531062,
+      "frac_T_det_gt_chi2_95": 0.07,
+      "frac_T_det_gt_chi2_997": 0.002,
+      "frac_T_det_gt_9_3sigma": 0.001,
+      "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+    },
+    "bartlett_mean_T_FC": 1.1083193757531062,
+    "split_half_empirical_FC_q95": 4.515909779559516,
+    "split_half_holdout_cov95": 0.964
+  },
+  "part5_large_angle_estimator_stress_test": {
+    "noiseless_deterministic_bias_table": [
+      {
+        "config": "realistic_0p35_to_0p80",
+        "alphas_deg": [
+          0.35,
+          -0.45,
+          0.55,
+          -0.8
+        ],
+        "beta_true_deg": 0.28,
+        "exact_full": {
+          "beta_hat_deg": 0.27999999999999947,
+          "beta_bias_deg": -5.466578358765419e-16,
+          "max_alpha_abs_err_deg": 4.969616689786745e-16
+        },
+        "linearized_full": {
+          "beta_hat_deg": 0.27981013461767795,
+          "beta_bias_deg": -0.0001898653823220469,
+          "max_alpha_abs_err_deg": 0.0006291463624796518
+        },
+        "exact_lndet": {
+          "beta_hat_deg": 0.2796069587587241,
+          "beta_bias_deg": -0.00039304124127594904,
+          "max_alpha_abs_err_deg": 0.00040172023947543324
+        }
+      },
+      {
+        "config": "same_sign_0p8_to_1p4",
+        "alphas_deg": [
+          0.8,
+          1.0,
+          1.1,
+          1.4
+        ],
+        "beta_true_deg": 0.28,
+        "exact_full": {
+          "beta_hat_deg": 0.2800000000000002,
+          "beta_bias_deg": 1.4908850069360235e-16,
+          "max_alpha_abs_err_deg": 0.0
+        },
+        "linearized_full": {
+          "beta_hat_deg": 0.278075961947027,
+          "beta_bias_deg": -0.0019240380529730284,
+          "max_alpha_abs_err_deg": 0.003929192167002621
+        },
+        "exact_lndet": {
+          "beta_hat_deg": 0.2796069591354637,
+          "beta_bias_deg": -0.00039304086453636463,
+          "max_alpha_abs_err_deg": 0.000401719853188917
+        }
+      },
+      {
+        "config": "large_same_sign_1p5_to_2p2",
+        "alphas_deg": [
+          1.5,
+          1.8,
+          2.0,
+          2.2
+        ],
+        "beta_true_deg": 0.28,
+        "exact_full": {
+          "beta_hat_deg": 0.2800000000000017,
+          "beta_bias_deg": 1.6896696745274934e-15,
+          "max_alpha_abs_err_deg": 1.7890620083232284e-15
+        },
+        "linearized_full": {
+          "beta_hat_deg": 0.2748726336570197,
+          "beta_bias_deg": -0.005127366342980312,
+          "max_alpha_abs_err_deg": 0.01609303241458448
+        },
+        "exact_lndet": {
+          "beta_hat_deg": 0.2796069591354964,
+          "beta_bias_deg": -0.00039304086450366456,
+          "max_alpha_abs_err_deg": 0.00040171985315601814
+        }
+      },
+      {
+        "config": "alternating_0p9_to_1p5",
+        "alphas_deg": [
+          0.9,
+          -1.1,
+          1.25,
+          -1.5
+        ],
+        "beta_true_deg": 0.28,
+        "exact_full": {
+          "beta_hat_deg": 0.28000000000000075,
+          "beta_bias_deg": 6.957463365701443e-16,
+          "max_alpha_abs_err_deg": 5.963540027744094e-16
+        },
+        "linearized_full": {
+          "beta_hat_deg": 0.27991786376812006,
+          "beta_bias_deg": -8.213623187998696e-05,
+          "max_alpha_abs_err_deg": 0.0054952192928051456
+        },
+        "exact_lndet": {
+          "beta_hat_deg": 0.2796069591354647,
+          "beta_bias_deg": -0.00039304086453537075,
+          "max_alpha_abs_err_deg": 0.0004017198531878237
+        }
+      }
+    ],
+    "alphas_true_deg": [
+      0.8,
+      1.0,
+      1.1,
+      1.4
+    ],
+    "beta_true_deg": 0.28,
+    "n_mocks": 2000,
+    "estimators": {
+      "exact_full": {
+        "label": "Stress_exact_full",
+        "beta_true_deg": 0.28,
+        "n_mocks": 2000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -2.355177032219302,
+          "max_chi2_free_minus_true": -2.3154854886797693e-06,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.2811808757421787,
+          "bias_deg": 0.0011808757421786775,
+          "bias_se_deg": 0.0012520019575444452,
+          "bias_z_score": 0.9431900126536003,
+          "empirical_std_deg": 0.055991229700643706,
+          "bias_over_std": 0.021090369839923368
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 1899,
+            "n_total": 2000,
+            "empirical_coverage": 0.9495,
+            "clopper_pearson_95ci": [
+              0.938974133371997,
+              0.9586815775186648
+            ],
+            "z_deviation_from_nominal": -0.10259783520850406,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 1992,
+            "n_total": 2000,
+            "empirical_coverage": 0.996,
+            "clopper_pearson_95ci": [
+              0.9921336961714644,
+              0.9982715504265234
+            ],
+            "z_deviation_from_nominal": -0.8177240883824016,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 1992,
+            "n_total": 2000,
+            "empirical_coverage": 0.996,
+            "clopper_pearson_95ci": [
+              0.9921336961714644,
+              0.9982715504265234
+            ],
+            "z_deviation_from_nominal": -1.1205933495243263,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.880815498985261,
+          "empirical_FC_quantile_997": 9.273151249289809
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 3.880815498985261,
+          "empirical_FC_phys_quantile_997": 9.273151249289809,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 1906,
+            "n_total": 2000,
+            "empirical_coverage": 0.953,
+            "clopper_pearson_95ci": [
+              0.9427887680385396,
+              0.9618549593358194
+            ],
+            "z_deviation_from_nominal": 0.6155870112510927,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 1995,
+            "n_total": 2000,
+            "empirical_coverage": 0.9975,
+            "clopper_pearson_95ci": [
+              0.9941755546654805,
+              0.9991877740248061
+            ],
+            "z_deviation_from_nominal": 0.40886204419124617,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 25.50738245393589,
+          "mean_T_det": 26.56945779434839,
+          "frac_T_det_gt_chi2_95": 0.999,
+          "frac_T_det_gt_chi2_997": 0.9835,
+          "frac_T_det_gt_9_3sigma": 0.983,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "alpha_mean_bias_deg": [
+          -0.001255399458886829,
+          -0.0015741918666006148,
+          -0.0011492230708179205,
+          -0.0006048741530611265
+        ],
+        "max_abs_alpha_bias_deg": 0.0015741918666006148,
+        "max_grad_inf": 0.011625844159425469
+      },
+      "linearized_full": {
+        "label": "Stress_linearized_full",
+        "beta_true_deg": 0.28,
+        "n_mocks": 2000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -2.146650373534314,
+          "max_chi2_free_minus_true": -2.4237469204990703e-06,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.27923437002748586,
+          "bias_deg": -0.0007656299725141702,
+          "bias_se_deg": 0.001256848826613739,
+          "bias_z_score": -0.6091663184163257,
+          "empirical_std_deg": 0.05620798827498334,
+          "bias_over_std": 0.013621372975821862
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 1901,
+            "n_total": 2000,
+            "empirical_coverage": 0.9505,
+            "clopper_pearson_95ci": [
+              0.9400626838415749,
+              0.9595896220734521
+            ],
+            "z_deviation_from_nominal": 0.10259783520852683,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 1992,
+            "n_total": 2000,
+            "empirical_coverage": 0.996,
+            "clopper_pearson_95ci": [
+              0.9921336961714644,
+              0.9982715504265234
+            ],
+            "z_deviation_from_nominal": -0.8177240883824016,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 1993,
+            "n_total": 2000,
+            "empirical_coverage": 0.9965,
+            "clopper_pearson_95ci": [
+              0.9928020382853433,
+              0.9985916961674977
+            ],
+            "z_deviation_from_nominal": -0.6896635092662321,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.8234387156270713,
+          "empirical_FC_quantile_997": 9.474451041349841
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 3.8234387156270713,
+          "empirical_FC_phys_quantile_997": 9.474451041349841,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 1894,
+            "n_total": 2000,
+            "empirical_coverage": 0.947,
+            "clopper_pearson_95ci": [
+              0.9362572070012289,
+              0.9564069564074233
+            ],
+            "z_deviation_from_nominal": -0.6155870112510927,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 1994,
+            "n_total": 2000,
+            "empirical_coverage": 0.997,
+            "clopper_pearson_95ci": [
+              0.9934817813900245,
+              0.998898281774975
+            ],
+            "z_deviation_from_nominal": 0.0,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 24.891894387575157,
+          "mean_T_det": 25.940855612805986,
+          "frac_T_det_gt_chi2_95": 0.9985,
+          "frac_T_det_gt_chi2_997": 0.981,
+          "frac_T_det_gt_9_3sigma": 0.9785,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "alpha_mean_bias_deg": [
+          0.0024007945443819604,
+          0.002302682447424206,
+          0.0028032253221545733,
+          0.003313137161914123
+        ],
+        "max_abs_alpha_bias_deg": 0.003313137161914123,
+        "max_grad_inf": 0.00882177968560427
+      },
+      "exact_diag": {
+        "label": "Stress_exact_diag",
+        "beta_true_deg": 0.28,
+        "n_mocks": 2000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -0.43781539562546357,
+          "max_chi2_free_minus_true": -1.0523584137445141e-07,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.2818860878687657,
+          "bias_deg": 0.0018860878687656513,
+          "bias_se_deg": 0.0017755431656302832,
+          "bias_z_score": 1.0622596539893903,
+          "empirical_std_deg": 0.07940470430668964,
+          "bias_over_std": 0.02375284796075682
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 1483,
+            "n_total": 2000,
+            "empirical_coverage": 0.7415,
+            "clopper_pearson_95ci": [
+              0.721717321676844,
+              0.7605722168605902
+            ],
+            "z_deviation_from_nominal": -42.78329728195089,
+            "within_3se": false
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 1835,
+            "n_total": 2000,
+            "empirical_coverage": 0.9175,
+            "clopper_pearson_95ci": [
+              0.9045708386873077,
+              0.9291888396315495
+            ],
+            "z_deviation_from_nominal": -65.00906502640088,
+            "within_3se": false
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 1843,
+            "n_total": 2000,
+            "empirical_coverage": 0.9215,
+            "clopper_pearson_95ci": [
+              0.908834303792369,
+              0.9329127420857342
+            ],
+            "z_deviation_from_nominal": -65.3291395479732,
+            "within_3se": false
+          },
+          "empirical_FC_quantile_95": 11.481823796037347,
+          "empirical_FC_quantile_997": 26.672080829819482
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 11.481823796037347,
+          "empirical_FC_phys_quantile_997": 26.672080829819482,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 1675,
+            "n_total": 2000,
+            "empirical_coverage": 0.8375,
+            "clopper_pearson_95ci": [
+              0.8205899207552374,
+              0.8534140999661746
+            ],
+            "z_deviation_from_nominal": -23.08451292191594,
+            "within_3se": false
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 1906,
+            "n_total": 2000,
+            "empirical_coverage": 0.953,
+            "clopper_pearson_95ci": [
+              0.9427887680385396,
+              0.9618549593358194
+            ],
+            "z_deviation_from_nominal": -35.97985988882567,
+            "within_3se": false
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 36.88496463077957,
+          "mean_T_det": 40.50049473516452,
+          "frac_T_det_gt_chi2_95": 0.993,
+          "frac_T_det_gt_chi2_997": 0.97,
+          "frac_T_det_gt_9_3sigma": 0.968,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "alpha_mean_bias_deg": [
+          -0.0015346946628144466,
+          -0.0023331554445349726,
+          -0.0018822169563351328,
+          -0.0011061236828386405
+        ],
+        "max_abs_alpha_bias_deg": 0.0023331554445349726,
+        "max_grad_inf": 5.806306546674023e-10
+      },
+      "naive_diag_sigma": {
+        "label": "Stress_naive_diag_sigma",
+        "beta_true_deg": 0.28,
+        "n_mocks": 2000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -0.4107657686198394,
+          "max_chi2_free_minus_true": -3.916461110975433e-07,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.280941812030325,
+          "bias_deg": 0.0009418120303249511,
+          "bias_se_deg": 0.0017763733779721728,
+          "bias_z_score": 0.5301881023459611,
+          "empirical_std_deg": 0.07944183253133412,
+          "bias_over_std": 0.011855366377071849
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 1485,
+            "n_total": 2000,
+            "empirical_coverage": 0.7425,
+            "clopper_pearson_95ci": [
+              0.72274005065932,
+              0.761546530907264
+            ],
+            "z_deviation_from_nominal": -42.57810161153385,
+            "within_3se": false
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 1836,
+            "n_total": 2000,
+            "empirical_coverage": 0.918,
+            "clopper_pearson_95ci": [
+              0.9051033032837206,
+              0.9296547998330005
+            ],
+            "z_deviation_from_nominal": -64.60020298220964,
+            "within_3se": false
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 1843,
+            "n_total": 2000,
+            "empirical_coverage": 0.9215,
+            "clopper_pearson_95ci": [
+              0.908834303792369,
+              0.9329127420857342
+            ],
+            "z_deviation_from_nominal": -65.3291395479732,
+            "within_3se": false
+          },
+          "empirical_FC_quantile_95": 11.248791590545167,
+          "empirical_FC_quantile_997": 26.535066429346273
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 11.248791590545167,
+          "empirical_FC_phys_quantile_997": 26.535066429346273,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 1667,
+            "n_total": 2000,
+            "empirical_coverage": 0.8335,
+            "clopper_pearson_95ci": [
+              0.8164375077907866,
+              0.8495785058851815
+            ],
+            "z_deviation_from_nominal": -23.905295603584065,
+            "within_3se": false
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 1905,
+            "n_total": 2000,
+            "empirical_coverage": 0.9525,
+            "clopper_pearson_95ci": [
+              0.9422429973496294,
+              0.961402453675571
+            ],
+            "z_deviation_from_nominal": -36.388721933016825,
+            "within_3se": false
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 36.11642756605096,
+          "mean_T_det": 39.666153732854035,
+          "frac_T_det_gt_chi2_95": 0.993,
+          "frac_T_det_gt_chi2_997": 0.967,
+          "frac_T_det_gt_9_3sigma": 0.967,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "alpha_mean_bias_deg": [
+          -0.0006195000427862935,
+          -0.0014444478528200166,
+          -0.0010629091240424696,
+          -0.00032039623271107044
+        ],
+        "max_abs_alpha_bias_deg": 0.0014444478528200166,
+        "max_grad_inf": 6.307594446752773e-10
+      },
+      "exact_frozen": {
+        "label": "Stress_exact_frozen",
+        "beta_true_deg": 0.28,
+        "n_mocks": 2000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -2.3072325567251397,
+          "max_chi2_free_minus_true": -2.2348871198119014e-08,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.28082608074534093,
+          "bias_deg": 0.0008260807453409069,
+          "bias_se_deg": 0.001250575285285189,
+          "bias_z_score": 0.6605605876438877,
+          "empirical_std_deg": 0.0559274269775775,
+          "bias_over_std": 0.014770583772289405
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 1901,
+            "n_total": 2000,
+            "empirical_coverage": 0.9505,
+            "clopper_pearson_95ci": [
+              0.9400626838415749,
+              0.9595896220734521
+            ],
+            "z_deviation_from_nominal": 0.10259783520852683,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 1992,
+            "n_total": 2000,
+            "empirical_coverage": 0.996,
+            "clopper_pearson_95ci": [
+              0.9921336961714644,
+              0.9982715504265234
+            ],
+            "z_deviation_from_nominal": -0.8177240883824016,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 1993,
+            "n_total": 2000,
+            "empirical_coverage": 0.9965,
+            "clopper_pearson_95ci": [
+              0.9928020382853433,
+              0.9985916961674977
+            ],
+            "z_deviation_from_nominal": -0.6896635092662321,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.8219497679961054,
+          "empirical_FC_quantile_997": 9.260472033331702
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 3.8219497679961054,
+          "empirical_FC_phys_quantile_997": 9.260472033331702,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 1906,
+            "n_total": 2000,
+            "empirical_coverage": 0.953,
+            "clopper_pearson_95ci": [
+              0.9427887680385396,
+              0.9618549593358194
+            ],
+            "z_deviation_from_nominal": 0.6155870112510927,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 1995,
+            "n_total": 2000,
+            "empirical_coverage": 0.9975,
+            "clopper_pearson_95ci": [
+              0.9941755546654805,
+              0.9991877740248061
+            ],
+            "z_deviation_from_nominal": 0.40886204419124617,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 25.29690273333597,
+          "mean_T_det": 26.342074964830534,
+          "frac_T_det_gt_chi2_95": 0.999,
+          "frac_T_det_gt_chi2_997": 0.9835,
+          "frac_T_det_gt_9_3sigma": 0.982,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "alpha_mean_bias_deg": [
+          -0.000892900276289691,
+          -0.0012229523669968147,
+          -0.0008218939689773723,
+          -0.00029055214821718
+        ],
+        "max_abs_alpha_bias_deg": 0.0012229523669968147,
+        "max_grad_inf": 0.0001892924938147189
+      },
+      "exact_lndet": {
+        "label": "Stress_exact_lndet",
+        "beta_true_deg": 0.28,
+        "n_mocks": 2000,
+        "nested_monotonicity_across_mocks": {
+          "violations_vs_beta0": 0,
+          "violations_vs_betatrue": 0,
+          "max_chi2_free_minus_zero": -2.3519456527624243,
+          "max_chi2_free_minus_true": -5.802576197311282e-10,
+          "passed": true
+        },
+        "estimator_summary": {
+          "mean_beta_hat_deg": 0.28078589943617277,
+          "bias_deg": 0.0007858994361727434,
+          "bias_se_deg": 0.0012502158443639315,
+          "bias_z_score": 0.6286110032244736,
+          "empirical_std_deg": 0.05591135229090096,
+          "bias_over_std": 0.014056169346142627
+        },
+        "T_FC_two_sided_coverage_at_truth": {
+          "CL_95_wilks": {
+            "nominal": 0.95,
+            "threshold_chi2": 3.8414588206941254,
+            "n_covered": 1898,
+            "n_total": 2000,
+            "empirical_coverage": 0.949,
+            "clopper_pearson_95ci": [
+              0.938430246568497,
+              0.9582271615092774
+            ],
+            "z_deviation_from_nominal": -0.20519567041703088,
+            "within_3se": true
+          },
+          "CL_997_wilks": {
+            "nominal": 0.997,
+            "threshold_chi2": 8.807468393511948,
+            "n_covered": 1992,
+            "n_total": 2000,
+            "empirical_coverage": 0.996,
+            "clopper_pearson_95ci": [
+              0.9921336961714644,
+              0.9982715504265234
+            ],
+            "z_deviation_from_nominal": -0.8177240883824016,
+            "within_3se": true
+          },
+          "CL_3sigma_wilks": {
+            "nominal": 0.9973002039367398,
+            "threshold_chi2": 9.0,
+            "n_covered": 1993,
+            "n_total": 2000,
+            "empirical_coverage": 0.9965,
+            "clopper_pearson_95ci": [
+              0.9928020382853433,
+              0.9985916961674977
+            ],
+            "z_deviation_from_nominal": -0.6896635092662321,
+            "within_3se": true
+          },
+          "empirical_FC_quantile_95": 3.851480439761826,
+          "empirical_FC_quantile_997": 9.303386266805406
+        },
+        "T_FC_physical_nonneg_belt": {
+          "empirical_FC_phys_quantile_95": 3.851480439761826,
+          "empirical_FC_phys_quantile_997": 9.303386266805406,
+          "note": "For beta_true=0 on boundary beta>=0, exact FC threshold approaches half-chi2_1 (2.7055 at 95%, 7.551 at 99.7%); for interior beta_true >> sigma, approaches full chi2_1 (3.8415, 8.8075)."
+        },
+        "T_excl_one_sided_upper_limit_coverage": {
+          "CL_95_onesided": {
+            "nominal": 0.95,
+            "threshold_chi2": 2.705543454095416,
+            "n_covered": 1906,
+            "n_total": 2000,
+            "empirical_coverage": 0.953,
+            "clopper_pearson_95ci": [
+              0.9427887680385396,
+              0.9618549593358194
+            ],
+            "z_deviation_from_nominal": 0.6155870112510927,
+            "within_3se": true
+          },
+          "CL_997_onesided": {
+            "nominal": 0.997,
+            "threshold_chi2": 7.550302542198003,
+            "n_covered": 1995,
+            "n_total": 2000,
+            "empirical_coverage": 0.9975,
+            "clopper_pearson_95ci": [
+              0.9941755546654805,
+              0.9991877740248061
+            ],
+            "z_deviation_from_nominal": 0.40886204419124617,
+            "within_3se": true
+          }
+        },
+        "T_det_detection_statistic_vs_H0_beta0": {
+          "median_T_det": 25.47162307207782,
+          "mean_T_det": 26.5325445641229,
+          "frac_T_det_gt_chi2_95": 0.999,
+          "frac_T_det_gt_chi2_997": 0.9835,
+          "frac_T_det_gt_9_3sigma": 0.983,
+          "interpretation": "At beta_true=0 this is the false-positive rate (nominal 5.0%, 0.30%, 0.27%); at beta_true=0.28 deg this is detection power (NEVER coverage!)."
+        },
+        "alpha_mean_bias_deg": [
+          -0.0008517219076190937,
+          -0.0011791315895192758,
+          -0.0007742933563001653,
+          -0.00023907101557439829
+        ],
+        "max_abs_alpha_bias_deg": 0.0011791315895192758,
+        "max_grad_inf": 0.011521213461563207
+      }
+    }
+  },
+  "part6_nested_model_dag_and_integrity": {
+    "exact_flat_angle_degeneracy_rel_err": 7.478021682496103e-18,
+    "clean_beta_0p28deg_dag": {
+      "models": {
+        "M0_null": {
+          "n_params": 0,
+          "objective": 13435.419478853586,
+          "beta_hat_deg": 0.0
+        },
+        "M1_alpha_only": {
+          "n_params": 4,
+          "objective": 154.54653507493583,
+          "beta_hat_deg": 0.0
+        },
+        "M2_alpha_beta": {
+          "n_params": 5,
+          "objective": 127.62196813152197,
+          "beta_hat_deg": 0.2861861878657868
+        },
+        "M1d_alpha_dustScale": {
+          "n_params": 5,
+          "objective": 131.00170516223113,
+          "beta_hat_deg": 0.0,
+          "dust_tilt_param": -0.01514977099978226
+        },
+        "M3_alpha_beta_dustScale": {
+          "n_params": 6,
+          "objective": 127.0349070696262,
+          "beta_hat_deg": 0.21506545857710116,
+          "dust_tilt_param": -0.004683438134220122
+        },
+        "M4_alpha_beta_dustScaleAsym": {
+          "n_params": 7,
+          "objective": 125.73161876981868,
+          "beta_hat_deg": 0.15576758200453178,
+          "dust_params_tilt_asym": [
+            -0.004507009717995214,
+            -0.0019352353323514014
+          ]
+        }
+      },
+      "monotonicity_audit": {
+        "passed": true,
+        "tol": 1e-06,
+        "n_edges_checked": 6,
+        "n_violations": 0,
+        "edges": [
+          {
+            "subset": "M0_null",
+            "superset": "M1_alpha_only",
+            "obj_subset": 13435.419478853586,
+            "obj_superset": 154.54653507493583,
+            "delta_obj": 13280.87294377865,
+            "delta_k": 4,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.0,
+            "wilks_sigma": 115.12309581510733
+          },
+          {
+            "subset": "M1_alpha_only",
+            "superset": "M2_alpha_beta",
+            "obj_subset": 154.54653507493583,
+            "obj_superset": 127.62196813152197,
+            "delta_obj": 26.924566943413865,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 2.1155267751573479e-07,
+            "wilks_sigma": 5.188888796593531
+          },
+          {
+            "subset": "M1_alpha_only",
+            "superset": "M1d_alpha_dustScale",
+            "obj_subset": 154.54653507493583,
+            "obj_superset": 131.00170516223113,
+            "delta_obj": 23.5448299127047,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 1.2203690256958867e-06,
+            "wilks_sigma": 4.85230150678054
+          },
+          {
+            "subset": "M2_alpha_beta",
+            "superset": "M3_alpha_beta_dustScale",
+            "obj_subset": 127.62196813152197,
+            "obj_superset": 127.0349070696262,
+            "delta_obj": 0.587061061895767,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.4435578434046819,
+            "wilks_sigma": 0.7661991006884353
+          },
+          {
+            "subset": "M1d_alpha_dustScale",
+            "superset": "M3_alpha_beta_dustScale",
+            "obj_subset": 131.00170516223113,
+            "obj_superset": 127.0349070696262,
+            "delta_obj": 3.9667980926049324,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.04640593500439085,
+            "wilks_sigma": 1.9916822268135377
+          },
+          {
+            "subset": "M3_alpha_beta_dustScale",
+            "superset": "M4_alpha_beta_dustScaleAsym",
+            "obj_subset": 127.0349070696262,
+            "obj_superset": 125.73161876981868,
+            "delta_obj": 1.3032882998075195,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.2536134503262651,
+            "wilks_sigma": 1.1416165292284093
+          }
+        ],
+        "violations": []
+      }
+    },
+    "adversarial_beta_0_dust_eb_dag": {
+      "models": {
+        "M0_null": {
+          "n_params": 0,
+          "objective": 11679.427012040338,
+          "beta_hat_deg": 0.0
+        },
+        "M1_alpha_only": {
+          "n_params": 4,
+          "objective": 191.33629736917177,
+          "beta_hat_deg": 0.0
+        },
+        "M2_alpha_beta": {
+          "n_params": 5,
+          "objective": 117.23281733271303,
+          "beta_hat_deg": 0.4806405448286588
+        },
+        "M1d_alpha_dustScale": {
+          "n_params": 5,
+          "objective": 103.44661376570787,
+          "beta_hat_deg": 0.0,
+          "dust_tilt_param": -0.029268723214327868
+        },
+        "M3_alpha_beta_dustScale": {
+          "n_params": 6,
+          "objective": 102.51000546239109,
+          "beta_hat_deg": 0.10836507144220792,
+          "dust_tilt_param": -0.024019321980314905
+        },
+        "M4_alpha_beta_dustScaleAsym": {
+          "n_params": 7,
+          "objective": 102.07204168659389,
+          "beta_hat_deg": 0.0741268718678839,
+          "dust_params_tilt_asym": [
+            -0.02390926742259529,
+            -0.0011147024922501124
+          ]
+        }
+      },
+      "monotonicity_audit": {
+        "passed": true,
+        "tol": 1e-06,
+        "n_edges_checked": 6,
+        "n_violations": 0,
+        "edges": [
+          {
+            "subset": "M0_null",
+            "superset": "M1_alpha_only",
+            "obj_subset": 11679.427012040338,
+            "obj_superset": 191.33629736917177,
+            "delta_obj": 11488.090714671167,
+            "delta_k": 4,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.0,
+            "wilks_sigma": 107.05596780316637
+          },
+          {
+            "subset": "M1_alpha_only",
+            "superset": "M2_alpha_beta",
+            "obj_subset": 191.33629736917177,
+            "obj_superset": 117.23281733271303,
+            "delta_obj": 74.10348003645875,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 7.412753598812295e-18,
+            "wilks_sigma": 8.60833782076765
+          },
+          {
+            "subset": "M1_alpha_only",
+            "superset": "M1d_alpha_dustScale",
+            "obj_subset": 191.33629736917177,
+            "obj_superset": 103.44661376570787,
+            "delta_obj": 87.88968360346391,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 6.920870098125605e-21,
+            "wilks_sigma": 9.374949792050296
+          },
+          {
+            "subset": "M2_alpha_beta",
+            "superset": "M3_alpha_beta_dustScale",
+            "obj_subset": 117.23281733271303,
+            "obj_superset": 102.51000546239109,
+            "delta_obj": 14.722811870321934,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.00012453042859516514,
+            "wilks_sigma": 3.8370316483346776
+          },
+          {
+            "subset": "M1d_alpha_dustScale",
+            "superset": "M3_alpha_beta_dustScale",
+            "obj_subset": 103.44661376570787,
+            "obj_superset": 102.51000546239109,
+            "delta_obj": 0.936608303316774,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.3331516283691919,
+            "wilks_sigma": 0.9677852568192874
+          },
+          {
+            "subset": "M3_alpha_beta_dustScale",
+            "superset": "M4_alpha_beta_dustScaleAsym",
+            "obj_subset": 102.51000546239109,
+            "obj_superset": 102.07204168659389,
+            "delta_obj": 0.4379637757972006,
+            "delta_k": 1,
+            "tol": 1e-06,
+            "passed": true,
+            "wilks_p_value": 0.5081068949036908,
+            "wilks_sigma": 0.6617883164556477
+          }
+        ],
+        "violations": []
+      }
+    },
+    "negative_monotonicity_unit_test_caught_violation": {
+      "checker_returned_passed": false,
+      "n_violations_caught": 1,
+      "unit_test_ok": true
+    },
+    "charter_sha256_self_test": {
+      "path": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\CHARTER.md",
+      "exists": true,
+      "bytes": 3410,
+      "sha256": "059b267b9635f135818dfb3e3ad9df8c89a994137686e5207a3595204660e1ec",
+      "n_lines": 22,
+      "csv_cols": null,
+      "passed": true
+    }
+  }
+}

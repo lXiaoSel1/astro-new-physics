@@ -1,0 +1,62 @@
+# Python environments & caches
+.venv/
+.venv-astro/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+
+# Large raw astronomical datasets & survey binaries (see DATA_PROVENANCE.md)
+*.fits
+*.fit
+*.fit.gz
+*.gz
+*.dat
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.tsv
+*.cbp
+*.bin
+*.zip
+*.tar
+*.bz2
+*.xz
+
+# Raw downloaded data directories (keep manifests, READMEs, and small metadata JSONs)
+data/*.csv
+nobel-N1-cosmic-birefringence/data/act_dr6/
+nobel-N1-cosmic-birefringence/data/planck_pr4/
+nobel-N1-cosmic-birefringence/data/planck_pr3/
+nobel-N1-cosmic-birefringence/data/dust_templates/
+nobel-N1-cosmic-birefringence/data/wmap_dr5/
+nobel-N3-aqn-skymaps/data/erosita/
+nobel-N3-aqn-skymaps/data/galex/
+nobel-N3-aqn-skymaps/data/whitedwarfs/
+nobel-N3-aqn-skymaps/data/sparc/
+nobel-N3-aqn-skymaps/seat-1/wave2_gaia_wd_enriched.json
+nobel-N3-aqn-skymaps/seat-1/wave2_sparc_galex_matched.json
+
+# Cached external literature downloads (arXiv PDFs/HTMLs/tarballs/text scrapes)
+**/lit_cache/
+**/evidence/src/
+**/evidence/papers/
+**/round4_papers/*_source.txt
+**/raw_overlap_snippets.txt
+**/arxiv_corpus39_abstracts.txt
+*.pdf
+*.eps
+*.html
+*.xml

@@ -1,0 +1,193 @@
+================ INSPIRE WAVE 2 ================
+
+--- bmain_tidal_stabilization_bs (total=17) ---
+  [2026-12-03] arXiv:2612.05612 (cit=0) | Skyrmion-admixed neutron stars: Radial stability and observational constraints | Becerra, L.M., Castillo, A., Lobato, R.V.
+  [2026-08-26] arXiv:2608.28688 (cit=0) | G(2) Glueball Boson Stars as Restricted Kerr Mimickers in the Thomas--Fermi Limit | Masi, Nicolò
+  [2026-04-09] arXiv:2604.08679 (cit=56) | Tidal Response of Compact Objects | Chakraborty, Sumanta, Pani, Paolo
+  [2025-12-22] arXiv:2512.19519 (cit=5) | Tidal gap: Causality bound on exotic compact objects | Russo, Benedetta, Urbano, Alfredo
+  [2025-09-10] arXiv:2509.08932 (cit=7) | Constraining dark photon dark matter with radio silence from soliton mergers around supermassive black holes | Amaral, Dorian W.P., Schiappacasse, Enrico D., Zhang, Hong-Yi
+  [2025-09] arXiv:2512.24350 (cit=0) | Self-Gravitating Scalar Field Configurations, Ultra Light Dark Matter and Galactic Scale Observations | Dave, Bihag
+  [2025-03-15] arXiv:2503.12263 (cit=681) | The Science of the Einstein Telescope | Abac, Adrian, Abramo, Raul, Albanesi, Simone
+  [2025-02-06] arXiv:2502.04068 (cit=5) | Detectability of massive boson stars using gravitational waves from fundamental oscillations | Shirke, Swarnim, Pradhan, Bikram Keshari, Chatterjee, Debarati
+  [2022-03-14] arXiv:2203.07442 (cit=39) | Multipolar structure of rotating boson stars | Vaglio, Massimo, Pacilio, Costantino, Maselli, Andrea
+  [2022-02-25] arXiv:2202.12845 (cit=33) | Neutron stars and phase diagram in a hard-wall AdS/QCD model | Bartolini, Lorenzo, Gudnason, Sven Bjarke, Leutgeb, Josef
+  [2021-12-28] arXiv:2112.14231 (cit=26) | Tidal deformability as a probe of dark matter in neutron stars | Rafiei Karkevandi, Davood, Shakeri, Soroush, Sagun, Violetta
+  [2020-11-18] arXiv:2011.09510 (cit=47) | Modifying PyUltraLight to model scalar dark matter with self-interactions | Glennon, Noah, Prescod-Weinstein, Chanda
+  [2018-11-21] arXiv:1811.09682 (cit=5) | From QCD Symmetries to Nuclei and Neutron Stars | Weise, Wolfram
+  [2018-04-21] arXiv:1804.08026 (cit=97) | Constraining black hole mimickers with gravitational wave observations | Johnson-Mcdaniel, Nathan K., Mukherjee, Arunava, Kashyap, Rahul
+  [2017-01-04] arXiv:1701.01116 (cit=465) | Testing strong-field gravity with tidal Love numbers | Cardoso, Vitor, Franzin, Edgardo, Maselli, Andrea
+
+--- bmain_disk_crossing_axion_star (total=23) ---
+  [2026-04-23] arXiv:2601.00044 (cit=0) | Born in the Dark: The Catastrophic Collapse of Fuzzy Dark Matter Solitons as the Origin of Little Red Dots | Woo, Tak-Pong
+  [2026-03-26] arXiv:2603.25546 (cit=1) | The impact of fuzzy dark matter dynamics on the accumulation and fragmentation of primordial gas | Tocher, Alexander, Fialkov, Anastasia, May, Simon
+  [2026-01-29] arXiv:2601.21676 (cit=0) | Little Red Dots and Supermassive Black Hole Seed Formation in Ultralight Dark Matter Halos | Bak, Dongsu, Lee, Jae-Weon
+  [2025-08-15] arXiv:2508.11846 (cit=5) | Dark Matter and the Early Formation of Supermassive Black Holes | Imai, Andrew, Mathews, Grant J., Tang, Guobao
+  [2025-03-15] arXiv:2503.12263 (cit=681) | The Science of the Einstein Telescope | Abac, Adrian, Abramo, Raul, Albanesi, Simone
+  [2024-06-07] arXiv:2406.04901 (cit=20) | Exotic Compact Objects: A Recent Numerical-Relativity Perspective | Bezares, Miguel, Sanchis-Gual, Nicolas
+  [2021-08-04] arXiv:2108.02244 (cit=0) | Condensates of ultralight axions and a link of leptonic scales to dark matter | Meinert, Janning Martin Hermann
+  [2020-08-31] arXiv:2009.00012 (cit=132) | Response of ultralight dark matter to supermassive black holes and binaries | Annulli, Lorenzo, Cardoso, Vitor, Vicente, Rodrigo
+  [2020-07-16] arXiv:2007.08256 (cit=114) | Simulating mixed fuzzy and cold dark matter | Schwabe, Bodo, Gosenca, Mateja, Behrens, Christoph
+  [2020-07-07] arXiv:2007.03700 (cit=65) | Stirred and shaken: Dynamical behavior of boson stars and dark matter cores | Annulli, Lorenzo, Cardoso, Vitor, Vicente, Rodrigo
+  [2020-06-18] arXiv:2006.10231 (cit=21) | Optical Lensing by Axion Stars: Observational Prospects with Radio Astrometry | Prabhu, Anirudh
+  [2019-10-03] arXiv:1910.01653 (cit=196) | First star-forming structures in fuzzy cosmic filaments | Mocz, Philip, Fialkov, Anastasia, Vogelsberger, Mark
+  [2019-09-25] arXiv:1909.11665 (cit=268) | Large-misalignment mechanism for the formation of compact axion structures: Signatures from the QCD axion to fuzzy dark matter | Arvanitaki, Asimina, Dimopoulos, Savas, Galanis, Marios
+  [2017-04-24] arXiv:1704.07286 (cit=120) | Dark stars: gravitational and electromagnetic observables | Maselli, Andrea, Pnigouras, Pantelis, Nielsen, Niklas Grønlund
+  [2016-10-26] arXiv:1610.08297 (cit=2197) | Ultralight scalars as cosmological dark matter | Hui, Lam, Ostriker, Jeremiah P., Tremaine, Scott
+
+--- bmain_baryon_potential_soliton_collapse (total=36) ---
+  [2026-04-23] arXiv:2601.00044 (cit=0) | Born in the Dark: The Catastrophic Collapse of Fuzzy Dark Matter Solitons as the Origin of Little Red Dots | Woo, Tak-Pong
+  [2026-03-26] arXiv:2603.25546 (cit=1) | The impact of fuzzy dark matter dynamics on the accumulation and fragmentation of primordial gas | Tocher, Alexander, Fialkov, Anastasia, May, Simon
+  [2026-01-29] arXiv:2601.21676 (cit=0) | Little Red Dots and Supermassive Black Hole Seed Formation in Ultralight Dark Matter Halos | Bak, Dongsu, Lee, Jae-Weon
+  [2025-08-15] arXiv:2508.11846 (cit=5) | Dark Matter and the Early Formation of Supermassive Black Holes | Imai, Andrew, Mathews, Grant J., Tang, Guobao
+  [2025-03-15] arXiv:2503.12263 (cit=681) | The Science of the Einstein Telescope | Abac, Adrian, Abramo, Raul, Albanesi, Simone
+  [2025-03-04] arXiv:2503.02607 (cit=59) | Gravitational wave probes of particle dark matter: A review | Miller, Andrew L.
+  [2024-07-16] arXiv:2407.11731 (cit=12) | Tying Knots in Particle Physics | Eto, Minoru, Hamada, Yu, Nitta, Muneto
+  [2024-06-07] arXiv:2406.04901 (cit=20) | Exotic Compact Objects: A Recent Numerical-Relativity Perspective | Bezares, Miguel, Sanchis-Gual, Nicolas
+  [2023-02-20] arXiv:2302.10206 (cit=70) | Axion star explosions: A new source for axion indirect detection | Escudero, Miguel, Pooni, Charis Kaur, Fairbairn, Malcolm
+  [2023-02-14] arXiv:2302.06902 (cit=23) | Chiral soliton lattice at next-to-leading order | Brauner, Tomáš, Kolešová, Helena
+  [2021-10-05] arXiv:2110.03428 (cit=48) | Dynamical friction from ultralight dark matter | Wang, Yourong, Easther, Richard
+  [2021-08-04] arXiv:2108.02244 (cit=0) | Condensates of ultralight axions and a link of leptonic scales to dark matter | Meinert, Janning Martin Hermann
+  [2020-08-31] arXiv:2009.00012 (cit=132) | Response of ultralight dark matter to supermassive black holes and binaries | Annulli, Lorenzo, Cardoso, Vitor, Vicente, Rodrigo
+  [2020-07-16] arXiv:2007.08256 (cit=114) | Simulating mixed fuzzy and cold dark matter | Schwabe, Bodo, Gosenca, Mateja, Behrens, Christoph
+  [2020-07-07] arXiv:2007.03700 (cit=65) | Stirred and shaken: Dynamical behavior of boson stars and dark matter cores | Annulli, Lorenzo, Cardoso, Vitor, Vicente, Rodrigo
+
+--- bmain_quintic_pulsation_axion_star (total=4) ---
+  [2025-11-26] arXiv:2511.21826 (cit=1) | Bubble nucleation from boson star collapse | Azatov, Aleksandr, Kobayashi, Takeshi, Ramberg, Nicklas
+  [2024-07-16] arXiv:2407.12084 (cit=9) | Complex structures of boson stars and anisotropic distribution of satellite galaxies | Jaramillo, Víctor, Zhou, Shuang-Yong
+  [2023-06-30] arXiv:2307.00044 (cit=21) | Self-interacting dipolar boson stars and their dynamics | Ildefonso, Pedro, Zilhão, Miguel, Herdeiro, Carlos
+  [2019-06-05] arXiv:1906.02094 (cit=38) | Probing Dynamics of Boson Stars by Fast Radio Bursts and Gravitational Wave Detection | Choi, Gongjun, He, Hong-Jian, Schiappacasse, Enrico D.
+
+--- bwild_axion_nonlinear_plasma (total=2) ---
+  [2023-11-24] arXiv:2311.14795 (cit=31) | Pulsar Nulling and Vacuum Radio Emission from Axion Clouds | Caputo, Andrea, Witte, Samuel J., Philippov, Alexander A.
+  [2015] arXiv:1501.06570 (cit=1174) | Superradiance | Brito, Richard, Cardoso, Vitor, Pani, Paolo
+
+--- bwild_axion_self_induced_transparency (total=0) ---
+
+--- bwild_axion_magnetar_harmonics (total=3) ---
+  [2026-07-05] arXiv:2607.04550 (cit=2) | Reflection polarization of close binaries as a probe of axion dark matter birefringence | Matsuoka, Tomoki, Nomura, Kimihiro, Omiya, Hidetoshi
+  [2025-03-15] arXiv:2503.12263 (cit=681) | The Science of the Einstein Telescope | Abac, Adrian, Abramo, Raul, Albanesi, Simone
+  [2014-10-22] arXiv:1410.6211 (cit=79) | Searching for stochastic gravitational waves using data from the two colocated LIGO Hanford detectors | Aasi, J., Abadie, J., Abbott, B.P.
+
+--- bwild_axion_conversion_witte_millar_noordhuis (total=10) ---
+  [2025-12-11] arXiv:2512.11023 (cit=10) | Constraints on light QCD and <math display="inline"><mi>C</mi><mi>P</mi></math>-violating axions from the death line of rotation-powered pulsars | Witte, Samuel J., Caputo, Andrea, Stelzl, Stefan
+  [2025-05-29] arXiv:2505.23892 (cit=12) | Physics beyond the Standard Model with the DSA-2000 | Berghaus, Kim V., Du, Yufeng, Lee, Vincent S.H.
+  [2025-05-26] arXiv:2505.20450 (cit=12) | Searching for axion dark matter near relaxing magnetars | Roy, Sandip, Prabhu, Anirudh, Thompson, Christopher
+  [2024-07-26] arXiv:2407.19028 (cit=9) | Axion signals from neutron star populations | Bhura, U., Battye, R.A., McDonald, J.I.
+  [2023-11-24] arXiv:2311.14795 (cit=31) | Pulsar Nulling and Vacuum Radio Emission from Axion Clouds | Caputo, Andrea, Witte, Samuel J., Philippov, Alexander A.
+  [2023-09-15] arXiv:2309.08655 (cit=34) | Generalized ray tracing for axions in astrophysical plasmas | McDonald, J.I., Witte, S.J.
+  [2023-07-21] arXiv:2307.11811 (cit=60) | Axion Clouds around Neutron Stars | Noordhuis, Dion, Prabhu, Anirudh, Weniger, Christoph
+  [2023-07-21] arXiv:2307.11812 (cit=38) | Axion-photon conversion in 3D media and astrophysical plasmas | McDonald, J.I., Garbrecht, B., Millington, P.
+  [2023-02-22] arXiv:2302.11645 (cit=15) | Axion-mediated Transport of Fast Radio Bursts Originating in Inner Magnetospheres of Magnetars | Prabhu, Anirudh
+  [2022-02-16] arXiv:2202.08274 (cit=102) | Extraterrestrial Axion Search with the Breakthrough Listen Galactic Center Survey | Foster, Joshua W., Witte, Samuel J., Lawson, Matthew
+
+--- bwild_rsit_frb_magnetar (total=0) ---
+
+--- bwild_axion_stimulated_decay_plasma (total=0) ---
+
+--- bwild_plasma_mediated_axion_self_int (total=14) ---
+  [2025-12-22] arXiv:2512.19448 (cit=1) | Confining nonlinear electrodynamics black holes: from thermodynamic phases to high-frequency phenomena with accretion process | Sucu, Erdem, Sakallı, Izzet, Donmez, Orhan
+  [2025-09-22] arXiv:2509.18313 (cit=1) | Exploring Black Hole Environments | Spieksma, Thomas F.M.
+  [2025-03-15] arXiv:2503.12263 (cit=681) | The Science of the Einstein Telescope | Abac, Adrian, Abramo, Raul, Albanesi, Simone
+  [2025-03-06] arXiv:2503.04888 (cit=28) | Acoustic misalignment mechanism for axion dark matter | Bodas, Arushi, Co, Raymond T., Ghalsasi, Akshay
+  [2024-10-25] arXiv:2410.19906 (cit=14) | Chern-Simons induced thermal friction on axion domain walls | Hassan, Saquib, Kane, Gaurang Ramakant, March-Russell, John
+  [2024-08-15] arXiv:2408.08355 (cit=31) | Model implementations of axion dark matter from kinetic misalignment | Eröncel, Cem, Sato, Ryosuke, Servant, Géraldine
+  [2024-08-08] arXiv:2408.04551 (cit=14) | Resonant conversion of axion dark radiation into terahertz electromagnetic radiation in a neutron star magnetosphere | Long, Andrew J., Schiappacasse, Enrico D.
+  [2024-04-11] arXiv:2404.07908 (cit=26) | Distributions and collision rates of ALP stars in the Milky Way | Maseizik, Dennis, Sigl, Günter
+  [2021-11-01] arXiv:2111.01150 (cit=190) | Kination cosmology from scalar fields and gravitational-wave signatures | Gouttenoire, Yann, Servant, Geraldine, Simakachorn, Peera
+  [2020-09-30] arXiv:2207.01633 (cit=37) | Beyond the Standard Model Cocktail | Gouttenoire, Yann
+  [2019-07-28] arXiv:1907.12089 (cit=4) | Parametric-resonance based phenomenology of gravitating axion configurations | Bošković, Mateja
+  [2018-05-15] arXiv:1805.05648 (cit=23) | Self-heating of Strongly Interacting Massive Particles | Kamada, Ayuki, Kim, Hee Jung, Kim, Hyungjin
+  [2016-10-09] arXiv:1610.02743 (cit=2165) | CMB-S4 Science Book, First Edition | Abazajian, Kevork N., Adshead, Peter, Ahmed, Zeeshan
+  [2016-09-12] arXiv:1609.03611 (cit=201) | Relativistic axions from collapsing Bose stars | Levkov, D.G., Panin, A.G., Tkachev, I.I.
+
+--- bwild_axion_stream_magnetar_frb (total=8) ---
+  [2026-07-27] arXiv:2607.24531 (cit=3) | R-process nucleosynthesis from magnetar giant flares in neutron star-white dwarf mergers: A unified picture of peculiar long gamma-ray bursts | Zhong, Shu-Qing, Li, Long, Zou, Le
+  [2024-01-31] arXiv:2402.00100 (cit=27) | Diffuse Axion Background | Eby, Joshua, Takhistov, Volodymyr
+  [2021-10-12] arXiv:2110.06218 (cit=100) | Coalescence of black hole–neutron star binaries | Kyutoku, Koutarou, Shibata, Masaru, Taniguchi, Keisuke
+  [2021-04-22] arXiv:2104.11389 (cit=6) | Spectral-temporal features of repeating ( one-off ) FRBs and Axion Star | Iwazaki, Aiichi
+  [2020-04-14] arXiv:2004.06486 (cit=77) | Fast radio bursts from axion stars moving through pulsar magnetospheres | Buckley, James H., Dev, P.S. Bhupal, Ferrer, Francesc
+  [2019-08-29] arXiv:1908.11191 (cit=23) | Close-in Exoplanets as Candidates of Strange Quark Matter Objects | Kuerban, Abudushataer, Geng, Jin-Jun, Huang, Yong-Feng
+  [2015-01-09] arXiv:1501.02122 (cit=35) | Coalescence of Strange-quark Planets With Strange Stars: a new Kind of Source for Gravitational Wave Bursts | Geng, J.J., Huang, Y.F., Lu, T.
+  [2012-12] arXiv:1212.2289 (cit=106) | How Gravitational-wave Observations Can Shape the Gamma-ray Burst Paradigm | Bartos, Imre, Brady, Patrick, Marka, Szabolcs
+
+================ OPENALEX WAVE 2 ================
+
+--- oa_axion_rsit (total=167) ---
+  [2002-12-31] cit=64 | Coupled Maxwell-pseudospin equations for investigation of self-induced transparency effects in a degenerate three-level quantum system in two dimensions: Finite-difference time-domain study | Gabriela M. Slavcheva, John M. Arnold, Iain D. Wallace | Physical Review A
+  [2010-04-30] cit=169 | Radiation pressure acceleration of ultrathin foils | Andrea Macchi, Silvia Veghini, T. V. Liseykina | New Journal of Physics
+  [2001-11-15] cit=0 | Polarization stability of SIT solitons | V. N. Lisin | Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+  [2015-08-25] cit=0 | Relative amplitudes of external satellites of superfine-structure multiplets in the saturated absorption spectrum of SiF4 | Igor R. Krylov, Д. А. Акулинин, Aleksei Chubykin | Optics and Spectroscopy
+  [2021-11-01] cit=14 | Dissipative aspects of extreme nonlinear optics | Nikolay N. Rosanov, Ivan A. Aleksandrov, Mikhail V. Arkhipov | Quantum Electronics
+  [2020-10-01] cit=4 | Propagation and ramification of a solitary pulse through an environmentally coupled qubit | Yibo Gao, Shijie Jin, Hou Ian | New Journal of Physics
+  [2019-07-25] cit=7 | Vector $0π$ pulse in anisotropic media | Guram T. Adamashvili | arXiv
+  [2014-08-19] cit=5 | Vector Pulsing Solitons in Semiconductor Quantum Dots | Guram T. Adamashvili, M. D. Peikrishvili, R. R. Koplatadze | arXiv
+
+--- oa_axion_charge_starvation (total=150773) ---
+  [2023-04-01] cit=16 | Axion-mediated Transport of Fast Radio Bursts Originating in Inner Magnetospheres of Magnetars | Anirudh Prabhu | The Astrophysical Journal Letters
+  [1969-08-01] cit=3453 | Pulsar Electrodynamics | Peter M. Goldreich, William H. Julian | The Astrophysical Journal
+  [2008-02-01] cit=196 | 40 Years of Pulsars : Millisecond Pulsars, Magnetars and More | Cees G. Bassa, Zhongxiang Wang, A. Cumming | CERN Document Server (European Organization for Nuclear Research)
+  [1971-03-01] cit=1408 | A Model of Pulsars | Peter Andrew Sturrock | The Astrophysical Journal
+  [1972-09-01] cit=1213 | Pulsars: Structure and Dynamics | Malvin A. Ruderman | Annual Review of Astronomy and Astrophysics
+  [1993-10-01] cit=852 | Catalog of 558 pulsars | Joseph H. Taylor, Richard N. Manchester, A. G. Lyne | The Astrophysical Journal Supplement Series
+  [1970-09-01] cit=84 | Pulsars | Antony Hewish | Annual Review of Astronomy and Astrophysics
+  [2000-07-10] cit=428 | Asymmetric Supernovae, Pulsars, Magnetars, and Gamma‐Ray Bursts | J. Craig Wheeler, Insu Yi, Peter A. Höflich | The Astrophysical Journal
+
+--- oa_axion_akhiezer_polovin (total=52) ---
+  [1964-01-01] cit=0 | ON RELATIVISTIC PLASMA OSCILLATIONS | F. Santini, Geza Szamosi | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)
+  [1957-01-01] cit=0 | RELATIVISTIC PLASMA OSCILLATIONS | A. Akhizer, R.V. Polovin | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)
+  [1968-08-15] cit=7 | A covariant treatment of relativistic plasma oscillations | Kwok-Kee Tam | Canadian Journal of Physics
+  [1967-09-01] cit=22 | Initial-Value Problem for Relativistic Plasma Oscillations | I. Lerche | Journal of Mathematical Physics
+  [1969-09-01] cit=1 | Radiation damping of relativistic plasma oscillations | Kwok-Kee Tam, John O'Hanlon, K-Kuen Tam | Il Nuovo cimento della Società italiana di fisica. B/Il Nuovo cimento B
+  [1963-01-01] cit=0 | Relativistic plasma oscillations and two-stream instability | B. Buti | Magnetohydrodynamics
+  [1992-08-01] cit=0 | Nonlinear relativistic plasma oscillations near an electron source | Natalia A. Romanova | Plasma Physics Reports
+  [1975-08-01] cit=1 | Parametric excitation of relativistic plasma oscillations by strong electromagnetic waves | A. Ferrari, Edoardo Trussoni, Lorenzo Zaninetti | Physics Letters A
+
+--- oa_axion_nonlinear_conversion_ns (total=24457) ---
+  [2025-09-09] cit=5 | Resonant Axion-Plasmon Conversion in Neutron Star Magnetospheres | Hugo Terças, José Tito Mendonça, Richard G. Bingham | Physical Review Letters
+  [2022-01-01] cit=21 | Diluted axion star collisions with neutron stars | Yang Bai, Xiaolong Du, Yuta Hamada | Journal of Cosmology and Astroparticle Physics
+  [2023-11-13] cit=35 | Generalized ray tracing for axions in astrophysical plasmas | Jamie I. McDonald, Samuel J. Witte | Physical Review D
+  [2012-01-01] cit=0 | Astrophysical plasmas near strongly magnetized compact objects | Ramandeep Gill | cIRcle (University of British Columbia)
+  [2001-01-01] cit=0 | Electromagnetic Energy Losses of a Magnetized Oscillating Neutron Star Surrounded by Plasma | Andrey N. Timokhin | Astronomische Gesellschaft Meeting Abstracts
+  [2019-06-27] cit=8 | Permanent mean spin source of the chiral magnetic effect in neutron stars | Maxim Sergeevich Dvornikov, Victor B. Semikoz | Journal of Cosmology and Astroparticle Physics
+  [2001-06-10] cit=395 | Effects of Strong Magnetic Fields on Neutron Star Structure | Christian Y. Cardall, Madappa Prakash, James M. Lattimer | The Astrophysical Journal
+  [2013-02-06] cit=168 | The neutron star zoo | Alice Kust Harding | Frontiers of Physics
+
+--- oa_axion_third_harmonic_plasma (total=7651) ---
+  [1969-04-01] cit=7 | Direct Simulation of AC Machinery Including Third-Harmonic Effcts | R. W. Koopman, Frederick C. Trutt | IEEE Transactions on Power Apparatus and Systems
+  [2019-10-16] cit=110 | Colloquium: The physics of axion stars | Eric Braaten, Hong Zhang | Reviews of Modern Physics
+  [2010-10-18] cit=81 | Magnetar oscillations - I. Strongly coupled dynamics of the crust and the core | Maarten van Hoven, Yuri Levin | Monthly Notices of the Royal Astronomical Society
+  [1998-01-01] cit=1 | A computer controlled passive multi-harmonic tuner used to optimise a power fet up to the third harmonic | Cornelius Viereck | PolyPublie (École Polytechnique de Montréal)
+  [2011-02-16] cit=26 | Frequency doubling and tripling in a Q-switched fiber laser | A. V. Denisov, Alexander G. Kuznetsov, Denis S. Kharenko | Laser Physics
+  [1987-12-01] cit=18 | Measurement of Synchronous Machine Parameters by a Modified Frequency Response Method - Part I: Theory | Juan Carlos Balda, M.F. Hadingham, R. E. Fairbairn | IEEE Transactions on Energy Conversion
+  [2015-08-29] cit=13 | Optical Quantification of Harmonic Acoustic Radiation Force Excitation in a Tissue-Mimicking Phantom | Visa Suomi, David J. Edwards, Robin O. Cleveland | Ultrasound in Medicine & Biology
+  [2014-01-01] cit=0 | Magnetic field harmonics of generator / motor starting with SFC during forced commutation operation | Tao Da-ju | Dianji yu kongzhi xuebao
+
+--- oa_rsit_frb (total=20514) ---
+  [2017-06-21] cit=1324 | Magnetars | Victoria M. Kaspi, Andrei M. Beloborodov | Annual Review of Astronomy and Astrophysics
+  [2017-07-10] cit=405 | A Flaring Magnetar in FRB 121102? | Andrei M. Beloborodov | The Astrophysical Journal Letters
+  [2020-11-04] cit=1153 | A fast radio burst associated with a Galactic magnetar | Christopher D. Bochenek, V. Ravi, K. V. Belov | Nature
+  [2007-03-06] cit=432 | Corona of Magnetars | Andrei M. Beloborodov, Christopher Thompson | The Astrophysical Journal
+  [2014-04-17] cit=1096 | THE McGILL MAGNETAR CATALOG | S. A. Olausen, Victoria M. Kaspi | The Astrophysical Journal Supplement Series
+  [2020-11-04] cit=1075 | A bright millisecond-duration radio burst from a Galactic magnetar | Bridget C. Andersen, Kevin Bandura, Mohit Bhardwaj | Nature
+  [2003-11-19] cit=294 | Explosive reconnection in magnetars | Maxim Lyutikov | Monthly Notices of the Royal Astronomical Society
+  [2020-06-01] cit=266 | Blast Waves from Magnetar Flares and Fast Radio Bursts | Andrei M. Beloborodov | The Astrophysical Journal
+
+--- oa_tidal_stabilization_axion_star (total=2275) ---
+  [2003-09-16] cit=882 | General relativistic boson stars | Franz E. Schunck, Eckehard W. Mielke | Classical and Quantum Gravity
+  [2016-04-27] cit=207 | Imaging a boson star at the Galactic center | Frederic H. Vincent, Zakaria Meliani, Philippe Grandclément | Classical and Quantum Gravity
+  [2008-02-20] cit=139 | Orbital dynamics of binary boson star systems | Carlos Palenzuela, Luis Lehner, Steven L. Liebling | Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+  [2026-10-16] cit=0 | Catastrophe structure and stability of axion stars | Anonymous, Joudy F. Jamal Beek, Jack C. M. Hughes | Physical Review D
+  [2017-06-05] cit=130 | Final fate of compact boson star mergers | Miguel Bezares, Carlos Palenzuela, C. Bona | Physical Review D
+  [2017-11-30] cit=202 | Gravitational wave signatures of highly compact boson star binaries | Carlos Palenzuela, Paolo Pani, Miguel Bezares | Physical Review D
+  [1994-12-15] cit=57 | Does a boson star rotate? | Yu-suke Kobayashi, Masumi Kasai, Toshifumi Futamase | Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+  [2020-07-02] cit=208 | How to tell an accreting boson star from a black hole | Héctor Olivares, Ziri Younsi, Christian M. Fromm | Monthly Notices of the Royal Astronomical Society
+
+--- oa_disk_crossing_axion_star_collapse (total=699) ---
+  [2003-09-23] cit=6 | Disk-Crossing Orbits | C. Hunter | Lecture Notes in Physics
+  [2005-06-01] cit=14 | Chaos in Orbits Due to Disk Crossings | C. Hunter | Annals of the New York Academy of Sciences
+  [2014-04-14] cit=10 | A SIMPLE FORMULA FOR THE THIRD INTEGRAL OF MOTION OF DISK-CROSSING STARS IN THE GALAXY | Ronaldo S. S. Vieira, Javier Ramos-Caro | The Astrophysical Journal
+  [2024-02-19] cit=9 | Jovian current disk crossings as observed by Juno JADE-I | Robert J. Wilson | Icarus
+  [2007-05-01] cit=0 | VizieR Online Data Catalog: Sydney observatory Galactic survey. Potential for detection of extreme disk-crossing stars. | Alain Fresneau, Alan E. Vaughan, Robert W. Argyle | VizieR Online Data Catalog
+  [2007-05-10] cit=9 | Sydney observatory Galactic survey: Potential for detection of extreme disk-crossing stars | Alain Fresneau, Alan E. Vaughan, Robert W. Argyle | Astronomy and Astrophysics
+  [2026-07-06] cit=2 | Global Continuation Across the Kerr Ring: Completion Data, Junction Obstructions, and Disk-Crossing Geodesics | Sabbir A. Rahman | Zenodo (CERN European Organization for Nuclear Research)
+  [2004-05-01] cit=209 | Modeling the Disruption of the Globular Cluster Palomar 5 by Galactic Tides | Walter Dehnen, Michael Odenkirchen, Eva K. Grebel | The Astronomical Journal

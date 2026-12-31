@@ -1,0 +1,13 @@
+﻿
+[asada_exotic_ml] q=Asada "astrometric microlensing" | TOTAL=0_OR_PARSE | IDS(0): 
+[verma_rentala] q=Verma Rentala "astrometric microlensing" | TOTAL=0_OR_PARSE | IDS(0): 
+[van_tilburg_astro] q="Van Tilburg" "astrometric" lensing | TOTAL=0_OR_PARSE | IDS(0): 
+[mondino_gaia] q=Mondino Gaia "dark matter" lensing | TOTAL=0_OR_PARSE | IDS(0): 
+[dabrowski_schunck] q=Dabrowski Schunck "boson" | TOTAL=0_OR_PARSE | IDS(0): 
+[heeck_qshell] q=Heeck "Q-shell" | TOTAL=0_OR_PARSE | IDS(0): 
+[verhaaren_qball] q=Verhaaren "Q-ball" | TOTAL=0_OR_PARSE | IDS(0): 
+[gauged_qball_dm] q="gauged Q-ball" "dark matter" | TOTAL=0_OR_PARSE | IDS(0): 
+[qshell_dm] q="Q-shell" "dark matter" | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh3_exotic] q="Gaia BH3" exotic | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh3_primordial] q="Gaia BH3" primordial | TOTAL=0_OR_PARSE | IDS(0): 
+[gaia_bh2_boson] q="Gaia BH2" boson | TOTAL=0_OR_PARSE | IDS(0): 

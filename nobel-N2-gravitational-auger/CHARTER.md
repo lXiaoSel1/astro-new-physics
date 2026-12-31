@@ -1,0 +1,28 @@
+# Topic N2 Charter — Black Hole Superradiance "Gravitational Atoms" & Nonlinear Gravitational Auger Effect (`arXiv:2611.18833`)
+
+- **Project Directory:** `d:\AIForMath\projects\astro-new-physics\nobel-N2-gravitational-auger\`
+- **Methodology:** `dot-six-agent-research` (6 strictly isolated seats in Wave 1; blind Wild-Brain `N2-3`, blind Red Team `N2-4`, blind Priority & Gate Reviewer `N2-6`; unblinding & confrontation in Wave 2; independent verification by `N2-5`; blind 10-gate audit by `N2-6`; external read-only Codex `gpt-6.3-astra max` audit!).
+- **Hard Scope Wall:** Work STRICTLY inside `d:\AIForMath\projects\astro-new-physics\nobel-N2-gravitational-auger\`. NEVER read, modify, or touch `d:\AIForMath\state\`, `runs\`, `workflow\`, `quality_reports\`, `track-A-hollow-gaia\`, `track-B-tidal-bosenova\`, or `nobel-N1-cosmic-birefringence\`.
+
+## Core Scientific Question (First Principles, Zero Hype)
+Ultralight bosonic fields (axions / dark photons, $\mu \sim 10^{-21}\text{–}10^{-10}\,\text{eV}$) around spinning Kerr black holes undergo **superradiant instability**, extracting rotational energy to form macroscopic hydrogen-like **"Gravitational Atoms"** ($M_{\rm cloud} \lesssim 0.1\,M_{\rm BH}$, macroscopic Compton size $r_c \sim r_g/\alpha^2$).
+In **November 2026 (`arXiv:2611.18833`)**, the **"Gravitational Auger Effect"** was proposed as a purely gravitational 2-body self-scattering/bound-to-continuum ionization process ($2\times |211\rangle \to |nlm\rangle + |\text{continuum}\rangle$ or inner-level transfer + continuum ejection mediated by gravitational self-interaction) that could deplete superradiant clouds, alter spin-down Regge trajectories, or compete with quartic self-interaction bosenovae ($\lambda\phi^4$) and binary tidal ionization!
+
+We attack this frontier from **first principles** with FOUR concrete, falsifiable pillars:
+1. **Exact Analytic & Perturbative First-Principles Audit of the Gravitational Auger Effect (`arXiv:2611.18833` + Preceding Superradiance Self-Gravity/Level-Mixing Literature):**
+   - Independently re-derive from scratch the non-relativistic Schrödinger–Poisson / Kerr-effective gravitational two-body matrix elements, selection rules ($\Delta m$, parity, energy conservation $\omega_{n_1}+\omega_{n_2} = \omega_{\rm bound} + \omega_k > \mu$), exact continuum Coulomb/Whittaker wavefunctions, and exact Auger rate $\Gamma_{\rm Auger}(\alpha, M_c/M_{\rm BH})$ — checking whether ANY algebraic factor, selection rule, relativistic Kerr horizon absorption channel, or backreaction saturation term was missed, mis-scoped, or overestimated in `2611.18833` and prior literature (`Baryakhtar+ 2021`, `Omiya+ 2022–2024`, `Baumann+ 2022`, `Tomaselli+ 2023–2026`, `Takahashi+ 2024–2026`)!
+2. **First 3D Full-FP64 Nonlinear Schrödinger–Poisson + Kerr-Effective GPU Phase Diagram (Wave 2 on RTX 5080, `< 6 GB` VRAM):**
+   - Map the true nonlinear competition in 3D between **(a) Gravitational Auger self-ionization**, **(b) Quartic self-interaction ($\lambda\phi^4$) level mixing / bosenova**, **(c) Relativistic Kerr horizon re-absorption / superradiant pumping**, and **(d) External binary companion tidal ionization** — directly testing whether the perturbative Fermi-Golden-Rule Auger rate survives full 3D nonlinear evolution, saturates via cloud backreaction/frequency shift, or triggers a genuinely new nonlinear dynamical instability/quasi-stationary multi-level attractor!
+3. **Real Public Astrophysical Black-Hole Datasets (`< 1.5 GB` Total Disk Cap, SHA-256 Verified):**
+   - Download & verify real public BH mass/spin/binary catalogs: **LVK GWTC-3 / GWTC-4.0** public posteriors/catalog summaries (Zenodo/GWOSC), **X-ray BH spin compilation** (continuum-fitting & Fe-K$\alpha$, published tables), **EHT M87\* & Sgr A\* mass/spin bounds**, and **Gaia DR3/DR4 astrometric BH binaries (`Gaia BH1, BH2, BH3`, `M33 X-7`, `Cyg X-1`)** — computing exact, coverage-calibrated revised ultralight-boson exclusion regions $(\mu, f_a)$ when Gravitational Auger depletion is switched ON vs OFF!
+4. **Adversarial Zero-Counterexample Discipline (Learning Directly From Codex Round 3!):**
+   - Mandatory **exact free-space / Hockney–Eastwood Poisson kernel** (NEVER truncated $R_{\rm trunc} = L$ across the cube without verifying corner separation / boundary error!);
+   - Mandatory **resolution convergence satisfying explicit FWHM / radial-grid criteria** for EVERY headline 3D GPU claim;
+   - Mandatory **exact energy, mass, and angular-momentum conservation audits** (`signed` balances!);
+   - Mandatory **strict separation** of perturbative analytic rates, nonlinear 3D PDE evolution, and real public BH catalog bounds (`[REAL]` vs `[SYNTHETIC]`), with zero hype words and statement-level `first-kill-check v1.9.1` overlap audit against `arXiv:2611.18833` and all 2021–Dec 2026 superradiance literature!
+
+## Hardware & Isolation Rules
+- **Wave 1 (ALL 6 SEATS): Strictly CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`, RAM `< 2 GB/seat`, **ZERO GPU usage**).
+- **Wave 2 RTX 5080 Exclusive GPU Lock:** Strictly 1 GPU seat at a time (`VRAM < 6 GB`, Full FP64), allocated ONLY by explicit Orchestrator grant.
+- **Data Budget:** Total `nobel-N2-gravitational-auger/data/` strictly `< 1.5 GB` (public catalogs/posteriors/tables only — NO multi-GB raw strain files!).
+- **Strict Wave-1 Isolation:** Each seat writes ONLY inside its own `seat-k/` directory (except `N2-1` writing `data/`). In Wave 1, `N2-3` (Blind Wild-Brain), `N2-4` (Blind Red Team), and `N2-6` (Blind Priority & 10-Gate Reviewer) MUST NOT read any other seat's files!

@@ -1,0 +1,8 @@
+# Preserve exact byte sequences (including RFC-4180 CRLF in CSV) for SHA-256 verified catalog v3
+millennium-astro-problems-v3/** -text
+
+# Preserve binary images faithfully
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

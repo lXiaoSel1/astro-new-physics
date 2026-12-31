@@ -1,0 +1,207 @@
+{
+  "runtime_sec": 572.0,
+  "M_crit_exact_1d": 3.589149,
+  "calibration_64": {
+    "0.60": {
+      "frac": 0.6,
+      "M": 2.1534893999999998,
+      "L": 22.0,
+      "dx": 0.34375,
+      "dt_base": 0.025,
+      "E_tot": -0.578380817307819,
+      "mu_chem": -0.8455284244845226,
+      "rho_max": 0.13207434315448036,
+      "R_rms": 1.951840455014295,
+      "virial": -0.0001676459138535112,
+      "Om_strip": 0.13896252386165683,
+      "wB_3d": 0.35249286435790106,
+      "wQ_3d": 0.5654573032407996,
+      "wQ_over_wB": 1.6041666666666665,
+      "dM_cons": 1.10161886983007e-12,
+      "dE_cons": 8.717953562888582e-07,
+      "peak_vram_mb": 107.414016
+    },
+    "0.75": {
+      "frac": 0.75,
+      "M": 2.69186175,
+      "L": 16.0,
+      "dx": 0.25,
+      "dt_base": 0.018,
+      "E_tot": -1.182603315104132,
+      "mu_chem": -1.4413418898575807,
+      "rho_max": 0.4154335748165327,
+      "R_rms": 1.4495276183270083,
+      "virial": -0.0001333536892347183,
+      "Om_strip": 0.247426308287996,
+      "wB_3d": 0.5853238345102935,
+      "wQ_3d": 0.9977110815516367,
+      "wQ_over_wB": 1.7045454545454548,
+      "dM_cons": 7.585538844595521e-13,
+      "dE_cons": 2.09097931795434e-06,
+      "peak_vram_mb": 107.414016
+    },
+    "0.85": {
+      "frac": 0.85,
+      "M": 3.05077665,
+      "L": 14.0,
+      "dx": 0.21875,
+      "dt_base": 0.014,
+      "E_tot": -1.7992502765018454,
+      "mu_chem": -2.0310536023602475,
+      "rho_max": 0.8952715374164014,
+      "R_rms": 1.1825129353419233,
+      "virial": -0.00011555311512018435,
+      "Om_strip": 0.36519075756209324,
+      "wB_3d": 0.7981688652413093,
+      "wQ_3d": 1.4497352858464596,
+      "wQ_over_wB": 1.816326530612245,
+      "dM_cons": 7.029379860914934e-13,
+      "dE_cons": 4.392459747054751e-06,
+      "peak_vram_mb": 107.414016
+    },
+    "0.92": {
+      "frac": 0.92,
+      "M": 3.30201708,
+      "L": 12.0,
+      "dx": 0.1875,
+      "dt_base": 0.01,
+      "E_tot": -2.3805140192544316,
+      "mu_chem": -2.635741959387843,
+      "rho_max": 1.645063859935746,
+      "R_rms": 1.0027678919453875,
+      "virial": -0.0001169640022735105,
+      "Om_strip": 0.4987961971314204,
+      "wB_3d": 0.9621779825674719,
+      "wQ_3d": 1.9243559651349438,
+      "wQ_over_wB": 2.0,
+      "dM_cons": 9.980523862999866e-13,
+      "dE_cons": 7.000899632885723e-06,
+      "peak_vram_mb": 107.414016
+    },
+    "0.96": {
+      "frac": 0.96,
+      "M": 3.44558304,
+      "L": 11.0,
+      "dx": 0.171875,
+      "dt_base": 0.008,
+      "E_tot": -2.793544923281631,
+      "mu_chem": -3.1518060676959117,
+      "rho_max": 2.5398918346387704,
+      "R_rms": 0.8891625621806861,
+      "virial": -9.852711673867187e-05,
+      "Om_strip": 0.6250641966169608,
+      "wB_3d": 1.0600265909641637,
+      "wQ_3d": 2.3809828043195065,
+      "wQ_over_wB": 2.246153846153846,
+      "dM_cons": 1.2344750953800553e-12,
+      "dE_cons": 1.1445174100546401e-05,
+      "peak_vram_mb": 107.414016
+    },
+    "0.98": {
+      "frac": 0.98,
+      "M": 3.51736602,
+      "L": 10.5,
+      "dx": 0.1640625,
+      "dt_base": 0.008,
+      "E_tot": -3.032754799636929,
+      "mu_chem": -3.5356814801042686,
+      "rho_max": 3.387765544028127,
+      "R_rms": 0.8198482859971535,
+      "virial": -7.640473246018849e-05,
+      "Om_strip": 0.727512149430395,
+      "wB_3d": 1.0763346923636123,
+      "wQ_3d": 2.7397610351073776,
+      "wQ_over_wB": 2.5454545454545463,
+      "dM_cons": 1.1977924133831103e-12,
+      "dE_cons": 2.365935953623625e-05,
+      "peak_vram_mb": 107.414016
+    }
+  },
+  "outcome_counts_by_regime": {
+    "static_prolate": {
+      "BOUND_OSCILLATION": 8,
+      "TIDAL_STRIPPED": 16
+    },
+    "single_pulse": {
+      "BOUND_OSCILLATION": 18,
+      "TIDAL_STRIPPED": 18
+    },
+    "eccentric_train": {
+      "BOUND_OSCILLATION": 35,
+      "TIDAL_STRIPPED": 1
+    },
+    "resonant_pos": {
+      "BOUND_OSCILLATION": 18,
+      "TIDAL_STRIPPED": 30
+    },
+    "resonant_ac": {
+      "BOUND_OSCILLATION": 35,
+      "TIDAL_STRIPPED": 13
+    },
+    "rotating_orbit": {
+      "BOUND_OSCILLATION": 4,
+      "TIDAL_STRIPPED": 20
+    },
+    "compressive_disk_control": {
+      "BOUND_OSCILLATION": 24
+    }
+  },
+  "total_runs": 240,
+  "collapse_hits": [],
+  "high_compression_hits": [
+    {
+      "frac": 0.96,
+      "regime": "compressive_disk_control",
+      "param": "Om/Os=1.8",
+      "om_ratio": 1.8,
+      "freq_label": "DC_disk",
+      "outcome": "BOUND_OSCILLATION",
+      "t_final": 35.5643076923077,
+      "t_event": null,
+      "rho0": 2.5398918346387704,
+      "max_rho_ratio": 4.045584239552976,
+      "final_M_box_frac": 0.9973319118752242,
+      "final_M_core_frac": 0.9970680942096081,
+      "min_M_core_frac": 0.9969283670225082,
+      "max_Rz_over_R0": 1.0,
+      "min_Rp_over_R0": 0.6655076564232606,
+      "dE_over_E0": 0.18717020819491356
+    },
+    {
+      "frac": 0.98,
+      "regime": "compressive_disk_control",
+      "param": "Om/Os=1.2",
+      "om_ratio": 1.2,
+      "freq_label": "DC_disk",
+      "outcome": "BOUND_OSCILLATION",
+      "t_final": 35.02545454545456,
+      "t_event": null,
+      "rho0": 3.387765544028127,
+      "max_rho_ratio": 106.20809486804245,
+      "final_M_box_frac": 0.9142714122327247,
+      "final_M_core_frac": 0.9091215224988479,
+      "min_M_core_frac": 0.9091215224988479,
+      "max_Rz_over_R0": 1.0,
+      "min_Rp_over_R0": 0.42482650111433246,
+      "dE_over_E0": -10.782308754200734
+    },
+    {
+      "frac": 0.98,
+      "regime": "compressive_disk_control",
+      "param": "Om/Os=1.8",
+      "om_ratio": 1.8,
+      "freq_label": "DC_disk",
+      "outcome": "BOUND_OSCILLATION",
+      "t_final": 35.02545454545456,
+      "t_event": null,
+      "rho0": 3.387765544028127,
+      "max_rho_ratio": 106.71976632550546,
+      "final_M_box_frac": 0.9059417253150891,
+      "final_M_core_frac": 0.9027716175778999,
+      "min_M_core_frac": 0.9027716175778999,
+      "max_Rz_over_R0": 1.0,
+      "min_Rp_over_R0": 0.4173522718706918,
+      "dE_over_E0": -11.06559531313304
+    }
+  ]
+}

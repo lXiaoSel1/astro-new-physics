@@ -1,0 +1,844 @@
+{
+  "metadata": {
+    "seat": "N1-6 (Strict Governance & Pre-Codex Reviewer)",
+    "wave": "Wave 5 Final Gate Audit (Closing Codex R3 Priorities 3, 4, 7, 8)",
+    "utc_timestamp": "2026-12-31T06:19:46Z",
+    "runtime_sec": 1.496,
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "thread_env": {
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2"
+    },
+    "strict_rfc8259_no_dups_all_inputs": true,
+    "manifest_per_file_keys": [
+      "bytes",
+      "group",
+      "load_verified",
+      "path",
+      "sha256",
+      "source_url",
+      "summary"
+    ],
+    "manifest_has_per_file_download_timestamp": false,
+    "synthesis_dir_files": [
+      "N1_CODEX_SUBMISSION_DOSSIER.md",
+      "N1_WAVE3_CODEX_SUBMISSION_DOSSIER.md",
+      "N1_WAVE4_CODEX_SUBMISSION_DOSSIER.md",
+      "build_wave4_dossier.py",
+      "codex_audit_N1_gpt63_astra_max_20261230.md",
+      "codex_n1_audit_prompt.md"
+    ],
+    "wave5_dossier_exists_on_disk": false
+  },
+  "overall_seat6_gate_verdict": "PASS",
+  "pinned_13_wave5_targets": {
+    "n_files": 13,
+    "n_matched": 13,
+    "all_exact_match": true,
+    "failures": [],
+    "files": {
+      "data/manifest.json": {
+        "exists": true,
+        "expected_bytes": 285878,
+        "actual_bytes": 285878,
+        "expected_sha256": "831c569599f09e526af5a71dedf1f94d6213841c5937939a7a76d3b32c15ac05",
+        "actual_sha256": "831c569599f09e526af5a71dedf1f94d6213841c5937939a7a76d3b32c15ac05",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-2/wave5_closeout.py": {
+        "exists": true,
+        "expected_bytes": 137901,
+        "actual_bytes": 137901,
+        "expected_sha256": "28b935b5de7fb1af09d6f86cc1152db9bf82e1133e3bca939d3988786650e49f",
+        "actual_sha256": "28b935b5de7fb1af09d6f86cc1152db9bf82e1133e3bca939d3988786650e49f",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-2/wave5_closeout_results.json": {
+        "exists": true,
+        "expected_bytes": 144539,
+        "actual_bytes": 144539,
+        "expected_sha256": "0ea6930afc75fa19e41a58f8370fc96590de9e082c4b27a78b4af23615c4e778",
+        "actual_sha256": "0ea6930afc75fa19e41a58f8370fc96590de9e082c4b27a78b4af23615c4e778",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-2/wave5_closeout_report.md": {
+        "exists": true,
+        "expected_bytes": 29100,
+        "actual_bytes": 29100,
+        "expected_sha256": "d0223262a6b72ddab5b583dcf4081076101dde8c79b742e794075266910b1415",
+        "actual_sha256": "d0223262a6b72ddab5b583dcf4081076101dde8c79b742e794075266910b1415",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-3/wave5_closeout.py": {
+        "exists": true,
+        "expected_bytes": 164710,
+        "actual_bytes": 164710,
+        "expected_sha256": "6d1f8b01e50a50519165d72735f4b9fba48360423b5e6a7398db7cbcdb6a6b8f",
+        "actual_sha256": "6d1f8b01e50a50519165d72735f4b9fba48360423b5e6a7398db7cbcdb6a6b8f",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-3/wave5_closeout.json": {
+        "exists": true,
+        "expected_bytes": 169268,
+        "actual_bytes": 169268,
+        "expected_sha256": "1aaa8827bfa126795be4b15963911b37582f46717fe4a2a5be60ac4939cdf67b",
+        "actual_sha256": "1aaa8827bfa126795be4b15963911b37582f46717fe4a2a5be60ac4939cdf67b",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-3/wave5_closeout_report.md": {
+        "exists": true,
+        "expected_bytes": 30703,
+        "actual_bytes": 30703,
+        "expected_sha256": "bf161c29c6e1183a96415a94759e09fdc7872fae7e031bd2db36e768d6872a9a",
+        "actual_sha256": "bf161c29c6e1183a96415a94759e09fdc7872fae7e031bd2db36e768d6872a9a",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-4/wave5_redteam_closeout.py": {
+        "exists": true,
+        "expected_bytes": 90763,
+        "actual_bytes": 90763,
+        "expected_sha256": "6f96e000e662433e9f772b2332194b0d1e2231b5eeaaa907c9a3ffd5498d82a4",
+        "actual_sha256": "6f96e000e662433e9f772b2332194b0d1e2231b5eeaaa907c9a3ffd5498d82a4",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-4/wave5_redteam_closeout.json": {
+        "exists": true,
+        "expected_bytes": 41678,
+        "actual_bytes": 41678,
+        "expected_sha256": "d7668ebfef7ca7a80f1002eac02239ae1f313fc5c7578c7c1a9ff66ca28284f2",
+        "actual_sha256": "d7668ebfef7ca7a80f1002eac02239ae1f313fc5c7578c7c1a9ff66ca28284f2",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-4/wave5_redteam_closeout.md": {
+        "exists": true,
+        "expected_bytes": 17185,
+        "actual_bytes": 17185,
+        "expected_sha256": "bb802fe68540151e6cf2b85009ecb60f0d72a8e175b22620db54bfdbc0d22bfb",
+        "actual_sha256": "bb802fe68540151e6cf2b85009ecb60f0d72a8e175b22620db54bfdbc0d22bfb",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-5/wave5_verify.py": {
+        "exists": true,
+        "expected_bytes": 212623,
+        "actual_bytes": 212623,
+        "expected_sha256": "6ebb2a5351f587b3dc6925ed57c9c92305cbd52c40ab1aa89b64e2dc3852be7f",
+        "actual_sha256": "6ebb2a5351f587b3dc6925ed57c9c92305cbd52c40ab1aa89b64e2dc3852be7f",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-5/wave5_verification_results.json": {
+        "exists": true,
+        "expected_bytes": 49203,
+        "actual_bytes": 49203,
+        "expected_sha256": "253f2f0e5dcb6bf041af95afb20049f253de31a86f4eea4e4fafccd1ac8dda74",
+        "actual_sha256": "253f2f0e5dcb6bf041af95afb20049f253de31a86f4eea4e4fafccd1ac8dda74",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-5/wave5_verification_report.md": {
+        "exists": true,
+        "expected_bytes": 15661,
+        "actual_bytes": 15661,
+        "expected_sha256": "89eca0ed2dc71937d7c3bc1abfb320e12de9eb4d947fe3d5a85d7d4a2e03dbe7",
+        "actual_sha256": "89eca0ed2dc71937d7c3bc1abfb320e12de9eb4d947fe3d5a85d7d4a2e03dbe7",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      }
+    }
+  },
+  "frozen_12_seat6_prior_files": {
+    "n_files": 12,
+    "n_matched": 12,
+    "all_exact_match": true,
+    "failures": [],
+    "files": {
+      "seat-6/baseline_rubric_and_priority.md": {
+        "exists": true,
+        "expected_bytes": 42393,
+        "actual_bytes": 42393,
+        "expected_sha256": "74fb36f90156ec43bc31e9fd6094f5ec6115af73f7cc053a5359801a60819d9f",
+        "actual_sha256": "74fb36f90156ec43bc31e9fd6094f5ec6115af73f7cc053a5359801a60819d9f",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/final_n1_pre_codex_audit.md": {
+        "exists": true,
+        "expected_bytes": 33252,
+        "actual_bytes": 33252,
+        "expected_sha256": "4009cebf5fa76848fef80c47936bfaf4bb92628b90f55880fff2bca6cb087d2b",
+        "actual_sha256": "4009cebf5fa76848fef80c47936bfaf4bb92628b90f55880fff2bca6cb087d2b",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_n1_final.json": {
+        "exists": true,
+        "expected_bytes": 9957,
+        "actual_bytes": 9957,
+        "expected_sha256": "0a28db0fbb2e8800e3e39fb9a3bbfa19d9885fb691b526b5096f6ad727e83361",
+        "actual_sha256": "0a28db0fbb2e8800e3e39fb9a3bbfa19d9885fb691b526b5096f6ad727e83361",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_n1_final.py": {
+        "exists": true,
+        "expected_bytes": 11305,
+        "actual_bytes": 11305,
+        "expected_sha256": "7e3a7221f00f541c98fc6a1b7d5af21b35dfac54587596428af7eb49582f7bdb",
+        "actual_sha256": "7e3a7221f00f541c98fc6a1b7d5af21b35dfac54587596428af7eb49582f7bdb",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_wave3.json": {
+        "exists": true,
+        "expected_bytes": 11755,
+        "actual_bytes": 11755,
+        "expected_sha256": "2f6f2dafa98fc37eaaf7a1bb9c37a81858cd69fe4c6e0f80a5abf93f6748522c",
+        "actual_sha256": "2f6f2dafa98fc37eaaf7a1bb9c37a81858cd69fe4c6e0f80a5abf93f6748522c",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_wave3.py": {
+        "exists": true,
+        "expected_bytes": 7307,
+        "actual_bytes": 7307,
+        "expected_sha256": "51437b5b36dbf62f17d415b83b937615f7132bf1de78740fdc4d6d776784dac3",
+        "actual_sha256": "51437b5b36dbf62f17d415b83b937615f7132bf1de78740fdc4d6d776784dac3",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_wave3_clopper.json": {
+        "exists": true,
+        "expected_bytes": 11818,
+        "actual_bytes": 11818,
+        "expected_sha256": "5e47ae7aa82e99fdfd5636eaf5cb4cf654feb06935226b8028a618ebab6de0e8",
+        "actual_sha256": "5e47ae7aa82e99fdfd5636eaf5cb4cf654feb06935226b8028a618ebab6de0e8",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_wave3_clopper.py": {
+        "exists": true,
+        "expected_bytes": 5038,
+        "actual_bytes": 5038,
+        "expected_sha256": "856c543aee082d7d92d3daf528ccbf0a2210d37a266b93f7d648400e11ae8c41",
+        "actual_sha256": "856c543aee082d7d92d3daf528ccbf0a2210d37a266b93f7d648400e11ae8c41",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_wave4.json": {
+        "exists": true,
+        "expected_bytes": 6842,
+        "actual_bytes": 6842,
+        "expected_sha256": "a7a0f08a7cf8942cdeec5aeefcb348ee4d5a0b3699f0842ddffe72e82ef8187d",
+        "actual_sha256": "a7a0f08a7cf8942cdeec5aeefcb348ee4d5a0b3699f0842ddffe72e82ef8187d",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/spotcheck_wave4.py": {
+        "exists": true,
+        "expected_bytes": 20302,
+        "actual_bytes": 20302,
+        "expected_sha256": "bcfb975c2cd755651cccb5d6eed65664d23ab7947258e29461d7071ee18a0208",
+        "actual_sha256": "bcfb975c2cd755651cccb5d6eed65664d23ab7947258e29461d7071ee18a0208",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/wave3_final_gate_audit.md": {
+        "exists": true,
+        "expected_bytes": 35368,
+        "actual_bytes": 35368,
+        "expected_sha256": "ca0ece5b15fb02ec499503d531e084f9f945b40e66dc23f39aec51dc89c143db",
+        "actual_sha256": "ca0ece5b15fb02ec499503d531e084f9f945b40e66dc23f39aec51dc89c143db",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      },
+      "seat-6/wave4_final_gate_audit.md": {
+        "exists": true,
+        "expected_bytes": 34109,
+        "actual_bytes": 34109,
+        "expected_sha256": "67a4f1435a4733ffc81e42fe1cbe0eca654057d9e232c2b49eebeacc339a791e",
+        "actual_sha256": "67a4f1435a4733ffc81e42fe1cbe0eca654057d9e232c2b49eebeacc339a791e",
+        "bytes_match": true,
+        "sha256_match": true,
+        "exact_match": true
+      }
+    }
+  },
+  "utf8_safe_acl_check": {
+    "target": "data/manifest.json",
+    "python_r_ok": true,
+    "file_open_ok": true,
+    "icacls_returncode": 0,
+    "icacls_decoded_safely_under_utf8_mode": true,
+    "native_encoding_used": "utf-8",
+    "preview": "d:\\AIForMath\\projects\\astro-new-physics\\nobel-N1-cosmic-birefringence\\data\\manifest.json Everyone:(I)(R) | BUILTIN\\Users:(I)(R) | S-1-5-21-1014466959-3461227646-279545202-655496785:(I)(M) | S-1-5-21-3732877339-3390520002-4136273826-38968648",
+    "pass": true
+  },
+  "seat2_ast_unified_solver": {
+    "class_found": true,
+    "fit_production_args": [
+      "self",
+      "obs_override"
+    ],
+    "class_has_multistart_param": false,
+    "fit_production_call_sites": 4,
+    "pass": true
+  },
+  "raw_invariant_audit": {
+    "passed": true,
+    "verdict": "PASS",
+    "n_failures": 0,
+    "failures": [],
+    "summary_metrics": {
+      "psd_non_psd_total_across_6_skies": 0,
+      "psd_worst_min_eig_12x12": -1.0386919606642799e-13,
+      "psd_h3_min_eig_6x6": 8.589792945138296e-06,
+      "noiseless_n_cases": 18,
+      "noiseless_max_recomp_err_deg": 2.8900437598622375e-11,
+      "noiseless_h3_5deg_max_err_deg": 2.8900437598622375e-11,
+      "noiseless_max_alpha_err_12_deg": 2.9087510178271714e-11,
+      "noiseless_branch_flips": 0,
+      "mc_total_nonlinear_fits": 13000,
+      "mc_total_non_converged": 0,
+      "cp_intervals_checked": 246,
+      "cp_max_abs_diff": 0.0,
+      "fixed_cal_H2_beta0_cov95": 0.162,
+      "fixed_cal_H2_beta0p28_cov95": 0.14,
+      "rand_cal_H2_beta0_cov95": 0.962,
+      "rand_cal_H2_beta0p28_cov95": 0.96,
+      "prior_free_H3_beta0_nonconv": 0,
+      "prior_free_H3_beta0p28_nonconv": 0,
+      "prior_free_H3_beta0_pd_elig": 467,
+      "prior_free_H3_beta0p28_pd_elig": 464,
+      "thm32_4ch_h1_beta_double_prime_rad_inv": -1.4558809370648094,
+      "thm32_3bin_det": -4.0,
+      "thm32_3bin_rank": 6,
+      "percival_2014_exact_recomp_deg": 1.979274874709062,
+      "percival_2014_omitted_den_retired_deg": 1.9846606666370672,
+      "percival_2014_m1_full": 1.0702556214751335,
+      "percival_2014_m1_denominator": 1.005449591280654,
+      "percival_2014_max_cross_seat_diff": 0.0,
+      "lollipop_wishart_pivot_T": 2.8470577348989603,
+      "lollipop_wishart_pivot_df": 101,
+      "ce1b_partA_snr_analytic": 0.1787938441358321,
+      "ce1b_partB_g_twist_81_exact": 1.3086630486846615,
+      "ce1b_partB_psi_TB_353_deg": -0.43396030393608676,
+      "ce1b_partB_E_over_B_353": 1.9992883181459575,
+      "ce1b_partB_twist_decorr_pp": 0.0011968530462480587,
+      "ce1b_max_cross_seat_diff": 4.440892098500626e-14,
+      "ce1b_zero_hardcoded_planck_pass_bool": true,
+      "act_raw_bic_crossing": 0.15259281721328624,
+      "act_cal_bic_crossing": 0.13873992949904218,
+      "act_raw_bic_cross_seat_spread": 6.938893903907228e-16,
+      "act_selfref_max_omitted_abs_corr": 0.047196231341764636,
+      "thm1_circular_variance_factor": 0.5,
+      "thm1_low_band_rms_deg": 0.00029367368901547797,
+      "thm1_necessity_ce_max_W_err": 3.3335590258932494e-16,
+      "eskilt_S5_gamma_deg": 0.29043365642892005,
+      "eskilt_S5_sigma_deg": 0.07136631402108046,
+      "eskilt_S5_Z": 4.069618284378967,
+      "hillipop_100AB_1deg_even_deg": 0.7141922245942512,
+      "hillipop_100AB_1deg_odd_deg": 0.6586363932336765,
+      "hillipop_100AB_1deg_contrast_deg": 0.05555583136057474,
+      "wilson_family_counts": [
+        36,
+        72,
+        126
+      ],
+      "seat5_gates_passed": 10,
+      "seat5_gates_total": 10,
+      "seat5_live_cells_verified": 990,
+      "seat5_nc_rejected": 8,
+      "manifest_n_files": 584,
+      "manifest_total_bytes": 1355626386,
+      "manifest_total_gib": 1.2625254560261965
+    },
+    "text_hygiene_and_citations": {
+      "n_docs_scanned": 4,
+      "n_hype_hits": 0,
+      "hype_hits": {},
+      "n_citation_errors": 0,
+      "citation_errors": [],
+      "pass": true,
+      "failures": []
+    }
+  },
+  "negative_controls_6case": {
+    "n_controls": 6,
+    "n_rejected": 6,
+    "all_6_rejected": true,
+    "cases": {
+      "NC1_ACT_400_nonconv_476_covered": {
+        "corruption": "ACT n=1590 (rho=0, b=0): num_non_converged=400 while preserving k_cov95=476/500 (tested raw & synced conv_int=100)",
+        "rejected_raw": true,
+        "rejected_synced": true,
+        "rejected": true,
+        "sample_reason": "INV3 impossible covered count at ACT/act_joint_1590_headline_murphy/murphy_rho_cross_0.0/beta_0.00deg: k68=339, k95=476 > n_eligible=100"
+      },
+      "NC2_H3_40deg_with_stale_err": {
+        "corruption": "Prior-free H3 5 deg physical-PSD beta_rec_deg=40.0 deg with stored abs_err_deg untouched (2.89e-11)",
+        "rejected": true,
+        "sample_reason": "INV2 stale abs_err at hillipop/H3/beta_5.0deg_physical_PSD_dust_EB: recomp=3.500000e+01 != stored=2.890044e-11 (beta_rec=40.0, beta_inj=5.0)"
+      },
+      "NC3_k95_lt_k68_self_consistent_CP_CI": {
+        "corruption": "ACT n=1590 k_cov95=329 < k_cov68=339 with exact self-consistent CP CI recomputed",
+        "rejected": true,
+        "sample_reason": "INV3 impossible nesting k_cov95=329 < k_cov68=339 at ACT/act_joint_1590_headline_murphy/murphy_rho_cross_0.0/beta_0.00deg"
+      },
+      "NC4_Percival_1p984661_omitted_denominator": {
+        "corruption": "Retired omitted-denominator Percival value 1.984661 deg substituted across Seat-2, Seat-4 & Seat-5",
+        "rejected": true,
+        "sample_reason": "INV5 Percival mismatch at seat-2: 1.984660666637 != exact full-denom 1.979274874709"
+      },
+      "NC5_CE1B_twist_drift_1p311485": {
+        "corruption": "CE-1B ell=81 twist multiplier drifted from 1.308663 to retired 1.311485 (tested Seat-5-only & S4+S5 synced)",
+        "rejected_single_seat": true,
+        "rejected_synced": true,
+        "rejected": true,
+        "sample_reason": "INV6 CE-1B discrepancy >= 1e-12 at partB_g_twist_81_s4_vs_s5: diff=2.822e-03"
+      },
+      "NC6_2408_06214_misattributed_as_Murphy": {
+        "corruption": "Swapped Row 6 ACT optics reference ID (2403.00763 -> 2408.06214) and injected prose ACT-optics misattribution of 2408.06214 in memory",
+        "rejected_table_row": true,
+        "rejected_prose": true,
+        "rejected": true,
+        "sample_reason": "seat-6/wave5_final_gate_audit.md L157: Table row pairs Murphy with 2408.06214 without 2403.00763"
+      }
+    }
+  },
+  "governance_and_priority": {
+    "codex_r3_priorities_1_to_8": [
+      {
+        "priority": 1,
+        "codex_requirement": "Unify production and certification optimization (Blocker #2)",
+        "seats": "N1-2, N1-4, N1-5, N1-6",
+        "status": "CLOSED",
+        "evidence": "AST-verified zero multistart toggle in fit_production(self, obs_override); 18/18 noiseless recoveries pass under exact production zero-init solver (max abs_err=2.890e-11 deg; H3 5 deg max abs_err=2.890e-11 deg; 0 flips); all 13,000 MC fits recalibrated with 0 non-convergences (prior_free_H3 nonConv 39/50 -> 0/0)."
+      },
+      {
+        "priority": 2,
+        "codex_requirement": "Repair Theorem 3.2: separate first-order estimability from nonlinear local identifiability & resolve 4ch H1 CE (Blocker #4)",
+        "seats": "N1-2, N1-4, N1-5, N1-6",
+        "status": "CLOSED",
+        "evidence": "Split into Part A (exact pointwise first-order estimability: c in row(J)) and Part B (Constant-Rank neighborhood sufficiency + Immersion Corollary B.2 applied to real HiLLiPoP H1 7/7, H2 8/8, H3 11/11). Codex 4ch H1 CE verified at 5 points (chi2<1e-30, rank 4/5, beta''(0)=-1.455881); rank-drop toy map checked; 3-bin achromatic det=-4.0 (rank 6/6) wording repaired."
+      },
+      {
+        "priority": 3,
+        "codex_requirement": "Harden scientific verification: reject impossible counts, stale errors, & corrupted displayed denominators (Blocker #8)",
+        "seats": "N1-5, N1-6",
+        "status": "CLOSED",
+        "evidence": "Seat-5 verified 990 live cells (0 mismatches, 0 physics failures) and rejected 8/8 Codex-grade adversarial negative controls; Seat-6 independently recomputes raw invariants (246/246 CP max_err=0.0e+00, count feasibility, k95>=k68, recomputed abs(beta_rec-beta_inj)) and rejects 6/6 in-memory negative controls."
+      },
+      {
+        "priority": 4,
+        "codex_requirement": "Repair dossier and hash verification: automated dossier self-audit, complete full 64-hex digests, failure-propagating exit (§4.8.D/E)",
+        "seats": "N1-6 (hashes/verifier) + Orchestrator (Wave-5 dossier)",
+        "status": "PARTIAL — SEAT HASHES CLOSED / WAVE-5 DOSSIER PENDING ASSEMBLY",
+        "evidence": "Seat-6 spotcheck_wave5.py enforces 25/25 exact full 64-hex SHA-256 + exact byte sizes (0 prefix shortcuts), strict RFC-8259 duplicate-key rejection, UTF-8-safe ACL check, 100% programmatic MD rendering, and mandatory non-zero exit code. ZERO FUTURE-CREDIT DISCLOSURE: synthesis/build_wave5_dossier.py and synthesis/N1_WAVE5_CODEX_SUBMISSION_DOSSIER.md are NOT yet built on disk at this Seat-6 cutoff; mandatory dossier self-audit & negative-control gate checklist locked in §6."
+      },
+      {
+        "priority": 5,
+        "codex_requirement": "Harmonize CE-1B auxiliary diagnostics & raw ACT BIC crossing (§4.7, §5)",
+        "seats": "N1-4, N1-5, N1-6",
+        "status": "CLOSED",
+        "evidence": "Authoritative single-spec CE-1B locked across Seat-4 & Seat-5: Part A analytic SNR=0.178793844, Part B damped-cosine g_twist(81)=1.308663048685 (retiring 1.311485), psi_TB=-0.433960 deg, E/B=1.999288, twist decorr=0.001197 pp (max cross-seat diff=4.44e-14 < 1e-12). Raw ACT BIC crossing harmonized to 0.152593 (spread 6.94e-16, retiring 0.152598); ACT self-ref 30x55x55 max omitted abs(corr)=0.04720 disclosed."
+      },
+      {
+        "priority": 6,
+        "codex_requirement": "Correct exploratory split descriptions: accurate ACT peak families & sharp zero-EB null interpretation (Blocker #6)",
+        "seats": "N1-3, N1-4, N1-5, N1-6",
+        "status": "CLOSED",
+        "evidence": "Dedicated raw-SACC ACT table reports exact per-array peak indices (4-10: {4,6,8,10} vs {5,7,9} for pa4_f220/pa5_f090/pa6_f090; 3-10: {4,6,8,10} vs {3,5,7,9} for pa5_f150/pa6_f150). HiLLiPoP 100Ax100B uniform 1 deg injection disclosed (0.714192 deg even vs 0.658636 deg odd, contrast +0.055556 deg; 3-param control 3.33e-16 deg); null sims explicitly scoped to sharp zero-EB null."
+      },
+      {
+        "priority": 7,
+        "codex_requirement": "Correct remaining formulas and citations: Percival denominator, finite-sky normalization, Murphy reference, obsolete orientation prose (§4.4, §4.9, §5, §6)",
+        "seats": "N1-2, N1-3, N1-4, N1-5, N1-6",
+        "status": "CLOSED",
+        "evidence": "Exact Percival (2014) Eqs. 8 & 18 full denominator=1.979274875 deg (m1=1.070255621, den=1.005449591; retiring 1.984661 deg; cross-seat diff=0.0e+00); Thm 1 circular-complex 0.5x low-band RMS=0.0002937 deg (retiring 0.0004155 deg) + explicit W_ABC != 0 condition; Murphy et al. (2024) corrected to arXiv:2403.00763 and Hervias-Caimapo et al. (2025) cited as arXiv:2408.06214; obsolete Seat-4 conjugation prose removed from Seat-3."
+      },
+      {
+        "priority": 8,
+        "codex_requirement": "Correct governance accounting: original locked rubric grades and route classifications applied literally (§6)",
+        "seats": "N1-6",
+        "status": "CLOSED",
+        "evidence": "Track 1 applies baseline_rubric_and_priority.md literally: 2/10 PASS (N1-G1 & N1-G9 PASS after Wave-5 unified solver & complete 22-row equation-level priority table + May/Must Not/Must Credit lists; 8/10 FAIL), D1=16, D2=13 (<17 while CE-1B/CE-2E observational compatibility is OPEN), D3=14, D4=7 (<=7 cap) -> 50/100, classified literally as KILL / NO-GO (FORMALLY RETIRED) (NO PIVOT misclassification on <8/10 gates). Track 2 reports an explicitly unblinded first-principles pre-Codex PRD/JCAP assessment."
+      }
+    ],
+    "track1_original_discovery_charter_literal": {
+      "charter_source": "seat-6/baseline_rubric_and_priority.md",
+      "gates_passed": 2,
+      "gates_failed": 8,
+      "gates_total": 10,
+      "hard_integrity_gates_failed": [
+        "N1-G3",
+        "N1-G6",
+        "N1-G7",
+        "N1-G10"
+      ],
+      "gates": [
+        {
+          "gate": "N1-G1",
+          "short_name": "Exact Finite-Angle Rotation & Convention Proof (<1e-6 deg at 0.3 & 5 deg)",
+          "grade": "PASS",
+          "literal_basis": "Upgraded from Wave-4 FAIL after Wave-5 unified zero-init production solver (AST-verified zero multistart split) recovers all 18/18 noiseless injections to max abs_err=2.890e-11 deg (H3 5 deg max abs_err=2.890e-11 deg < 1e-6 deg, max abs(alpha_err)=2.909e-11 deg, 0 flips), with unified H_ij = E[P_i^* P_j] across Seats 3, 4, and 5."
+        },
+        {
+          "gate": "N1-G2",
+          "short_name": "Full Off-Diagonal Covariance, ln det M & Shared-Data Propagation",
+          "grade": "FAIL",
+          "literal_basis": "Eskilt (2023) public array lacks off-diagonal covariance beyond illustrative AR(1) ablations; ACT self-referenced [1000.5, 3500.5] uses 30 independent 55x55 blocks (max omitted inter-bin abs(corr)=0.04720, disclosed); no joint ACTxPlanck shared-data cross-covariance under the retired discovery scope."
+        },
+        {
+          "gate": "N1-G3",
+          "short_name": "Real Downloaded Public Data Provenance Wall (URL, UTC, SHA-256, Universal Tags)",
+          "grade": "FAIL",
+          "literal_basis": "584/584 real public files (1.2625 GiB, 0 PermissionError) pass SHA-256 verification, but frozen data/manifest.json v1.2 has has_per_file_download_timestamp=False (top-level UTC only) and not every upstream table uses literal [REAL_DATA]/[SYNTHETIC_MOCK] bracket tags."
+        },
+        {
+          "gate": "N1-G4",
+          "short_name": "Published 2025-2026 Literature Benchmark Reproduction (>=2 named benchmarks)",
+          "grade": "FAIL",
+          "literal_basis": "Reproduces ACT DR6 (2509.13654) to <0.04 sigma (0.210117 +/- 0.072424 deg calibrated / 0.211953 +/- 0.072664 deg raw), but the second named benchmark (2608.06480 joint ACT+Planck MK and/or 2612.13768 ACT->Planck transfer) was retired under scope narrowing."
+        },
+        {
+          "gate": "N1-G5",
+          "short_name": "Adversarial beta_true=0 3D Dust-Decorrelation & Miscalibration Survival Test",
+          "grade": "FAIL",
+          "literal_basis": "CE-1B and CE-2E are classified strictly as synthetic existence constructions whose full multi-observable compatibility with Planck 2018 XI / Clark et al. (2021) remains explicitly OPEN; cross-experiment D_ij transfer is not tested."
+        },
+        {
+          "gate": "N1-G6",
+          "short_name": "End-to-End Frequentist Coverage in [62%,74%]/[91%,98%] or Neyman/FC Restoration",
+          "grade": "FAIL",
+          "literal_basis": "Coverage is strictly conditional parametric coverage under a frozen estimated covariance model; prior-free H2/H3 (79.4%-82.2% uncond 95% / 84.6%-87.6% cond-PD 95%) and fixed-cal H2 (14.0%-16.2% 95%) are diagnosed rather than Neyman/FC-restored."
+        },
+        {
+          "gate": "N1-G7",
+          "short_name": "Zero Nested-Model, Experiment-Wide Trials-Factor & PSD Violations",
+          "grade": "FAIL",
+          "literal_basis": "Nesting (0 violations) and physical PSD (0/48) pass completely, but exploratory HiLLiPoP Wilson-loop & odd/even null simulations use a 9-tap FIR sharp zero-EB null approximation and omit out-of-family variants rather than delivering experiment-wide masked-sky trial corrections."
+        },
+        {
+          "gate": "N1-G8",
+          "short_name": "Decisive Real-Data Tension Decomposition (2608.06480 vs 2612.13768 vs 2512.11656)",
+          "grade": "FAIL",
+          "literal_basis": "Explicitly retired under narrowed methods scope (no raw ACTxPlanck cross-spectra, 353 GHz A/B splits, SRoll2 maps, or HI4PI templates)."
+        },
+        {
+          "gate": "N1-G9",
+          "short_name": "Statement-Level Priority & Attribution Audit (first-kill-check v1.9.1)",
+          "grade": "PASS",
+          "literal_basis": "Upgraded from Wave-4 FAIL after closing all three Codex R3 §6 omissions: (i) Murphy et al. (2024) corrected to arXiv:2403.00763 and Hervias-Caimapo et al. (2025) accurately included as arXiv:2408.06214; (ii) full equation-level same/different table across all 15 mandatory N1-G9 IDs + 7 core calibration/methods references (22 rows); (iii) explicit May Say / Must Not Say / Must Credit lists + 4-line FKC block."
+        },
+        {
+          "gate": "N1-G10",
+          "short_name": "Zero-Hype, Independent Seat-5 Verification & Track-1 Deletion Score >= 65",
+          "grade": "FAIL",
+          "literal_basis": "Zero hype (0 hits) and clean-room Seat-5 verification (10/10 PASS, 8/8 NC, zero-NPZ 36-FITS rebuild) pass, but literal Track-1 Deletion Score is 50/100 (< 65/100) under the locked D4 <= 7 core-gate-failure cap."
+        }
+      ],
+      "deletion_rubric_scores": {
+        "D1_exact_theory_identifiability": 16,
+        "D2_adversarial_falsification_power": 13,
+        "D3_real_public_data_empirical_gain": 14,
+        "D4_statistical_rigor_verification": 7
+      },
+      "deletion_score_total": 50,
+      "literal_route_classification": "KILL / NO-GO (FORMALLY RETIRED)",
+      "pivot_eligibility_note": "Does NOT qualify for PIVOT: baseline_rubric_and_priority.md §5 requires 8-9/10 PASS and zero hard-gate failures on G1/G3/G6/G7/G9/G10. Literal classification is KILL / NO-GO (FORMALLY RETIRED)."
+    },
+    "track2_narrowed_methods_paper_unblinded": {
+      "assessment_status": "EXPLICITLY UNBLINDED INTERNAL PRE-CODEX ASSESSMENT (NOT A BLIND EXTERNAL REFEREE VERDICT)",
+      "target_venues": "Physical Review D / JCAP",
+      "manuscript_title": "Identifiability and Covariance Sensitivity of Isotropic Polarization Rotation in Public ACT and Planck Spectra",
+      "axes": [
+        {
+          "axis": "Mathematical soundness & identifiability",
+          "score": 21,
+          "max_score": 25,
+          "first_principles_rationale": "All five theorems (2.1, 2.2, 3.2, 1, 2A) are mathematically consistent after Wave 5: Theorem 3.2 cleanly separates first-order estimability (Part A) from Constant-Rank/Immersion nonlinear local identifiability (Part B.1/B.2) and resolves Codex's 4-channel H1 counterexample plus the 3-bin logical phrasing; Theorem 1 fixes circular-complex 0.5x normalization and requires nonzero averaged coherence W_ABC != 0; Theorem 2A locks S_5 and credits Erler et al. (2019). Deducted -4: Part B.1 is sufficient rather than a global/analytic iff outside D_fund; Thm 1 and Thm 2A adapt established ancestors (2108.11399, 1809.06446); non-Gaussian connected 4th-moment theory is out of scope."
+        },
+        {
+          "axis": "Statistical calibration & covariance diagnostics",
+          "score": 22,
+          "max_score": 25,
+          "first_principles_rationale": "Unified zero-init production solver removes the certification/MC split and eliminates all 39/500 & 50/500 prior_free_H3 non-convergences (0/13,000 nonConv; 18/18 noiseless recovery <= 2.89e-11 deg). The fixed-calibration (14.0%-16.2%) vs random-calibration (96.0%-96.2%) coverage separation remains a clear statistical result. Exact 246/246 CP CIs (max_err=0.0), 0/48 physical PSD skies, explicit ACT self-ref 30x55x55 block disclosure (0.04720 max omitted abs(corr)), and exact full-denominator Percival (2014) Eqs. 8 & 18 (1.979274875 deg) alongside Wishart pivot T=2.847058. Deducted -3: frozen-covariance conditional parametric MC (not end-to-end map-to-covariance); no official modified Hamimeche-Lewis LoLLiPoP run; weak-ID under-coverage diagnosed, not FC-restored."
+        },
+        {
+          "axis": "Real-data & adversarial scientific value",
+          "score": 20,
+          "max_score": 25,
+          "first_principles_rationale": "Raw-FITS 36-file HiLLiPoP EIV covariance rebuild, harmonized ACT DR6.02 n=1590 (raw BIC crossing 0.152593, calibrated 0.138740, B_10, 32-test SACC Wilson-loop p=0.9960, exact per-array peaks 3-10/4-10), Eskilt (2023) S_5 acoustic rotation (+0.290434 +/- 0.071366 deg, +4.070 sigma), 100Ax100B 1 deg uniform injection disclosure (+0.055556 deg contrast under sharp zero-EB null scoping), and single-spec CE-1B (<1e-12 match across Parts A & B) plus CE-2E/CE-W2-1..8 classified honestly as synthetic existence constructions. Deducted -5: CE-1B/CE-2E multi-observable Planck compatibility remains OPEN; HiLLiPoP null sims use 9-tap FIR mask approximation; parent 4.8 sigma vs 0.05 deg tension out of scope."
+        },
+        {
+          "axis": "Verification & editorial discipline",
+          "score": 18,
+          "max_score": 25,
+          "first_principles_rationale": "Seat-level Wave-5 verification is now genuinely hardened: Seat-5 (10/10 PASS, 990 live cells, 8/8 Codex-grade negative controls) and Seat-6 (25/25 full 64-hex SHA-256 + exact bytes, raw-invariant recomputation, 6/6 negative controls, non-zero exit, programmatic MD, Murphy 2403.00763 / Hervias-Caimapo 2408.06214 correction, literal two-track governance). Deducted -7 under STRICT ZERO FUTURE-CREDIT: synthesis/build_wave5_dossier.py and synthesis/N1_WAVE5_CODEX_SUBMISSION_DOSSIER.md are NOT YET BUILT or self-audited on disk at this cutoff; also manifest.json v1.2 lacks per-file UTC download timestamps."
+        }
+      ],
+      "total_score_pre_dossier": 81,
+      "max_score": 100,
+      "editorial_readiness": "CONDITIONAL GO — PROCEED TO PROGRAMMATIC WAVE-5 DOSSIER ASSEMBLY & SELF-AUDIT (CLOSING FINAL HALF OF PRIORITY 4), THEN LAUNCH CODEX ROUND 4"
+    },
+    "equation_level_reference_table_22": [
+      {
+        "idx": 1,
+        "paper": "Minami & Komatsu (2020a/b)",
+        "arxiv": "arXiv:2006.15982 / arXiv:2011.11254",
+        "utc": "2020-06-29 / 2020-11-23",
+        "published_eq": "$C_\\ell^{EB,o} = \\frac{\\tan 4\\alpha}{2}(C_\\ell^{EE,o}-C_\\ell^{BB,o}) + \\frac{\\sin 4\\beta}{2\\cos 4\\alpha}(C_\\ell^{EE,\\rm CMB}-C_\\ell^{BB,\\rm CMB}) + \\frac{C_\\ell^{EB,\\rm fg}}{\\cos 4\\alpha}$ with Gaussian $\\mathbf{M}_b(\\vec\\alpha)$ and $\\ln\\det\\mathbf{M}_b$; Planck PR3 $\\beta=0.35^\\circ\\pm0.14^\\circ$.",
+        "same_vs_different": "**Same:** Exact finite-angle rotation & $\\ln\\det\\mathbf{M}_b$ profiling. **Different:** Proves $\\sqrt{2}$ Frobenius-orthonormal determinant normalization ($\\mathrm{Thm\\ 2.1}$), exact fixed-parameter EIV score moments & Godambe sandwich $\\mathbf{F}_{\\rm deb}^{-1}\\mathbf{J}\\mathbf{F}_{\\rm deb}^{-1}$ ($\\mathrm{Thm\\ 2.2}$), and Constant-Rank/Immersion two-part identifiability ($\\mathrm{Thm\\ 3.2}$) calibrated over $13,000$ unified conditional fits."
+      },
+      {
+        "idx": 2,
+        "paper": "Clark, Kim, Hill & Hensley (2021)",
+        "arxiv": "arXiv:2105.00120",
+        "utc": "2021-04-30",
+        "published_eq": "$\\psi_\\ell^{\\rm dust} = \\frac{1}{2}\\arctan(C_\\ell^{TB}/C_\\ell^{TE})$, $C_\\ell^{EB,{\\rm d}} \\approx A_\\ell C_\\ell^{EE,{\\rm d}}\\sin(4\\psi_\\ell)$ at 353 GHz ($\\psi_\\ell\\sim 5^\\circ$).",
+        "same_vs_different": "**Same:** Evaluates $TB/TE$ vs $EB/(EE-BB)$ misalignment angles $\\psi_{TB}, \\psi_{EB}$. **Different:** Exhibits synthetic existence construction `CE-2E` where trigonometric moment weighting yields opposite signs $\\psi_{TB}=+0.144^\\circ$ vs $\\psi_{EB}=-0.120^\\circ$ despite single-layer filament structure (observational compatibility OPEN)."
+      },
+      {
+        "idx": 3,
+        "paper": "Diego-Palazuelos et al. (2022)",
+        "arxiv": "arXiv:2201.07682",
+        "utc": "2022-01-19",
+        "published_eq": "Planck PR4 NPIPE HFI MK fit with 4-bin filamentary $A_\\ell C_\\ell^{EE,{\\rm d}}\\sin 4\\psi_\\ell$: $\\beta=0.30^\\circ\\pm0.11^\\circ$ (no dust $EB$) / $0.36^\\circ\\pm0.11^\\circ$ (filament ansatz).",
+        "same_vs_different": "**Same:** Planck PR4 HFI multi-frequency likelihood framework. **Different:** Rebuilds HiLLiPoP v4.2 EIV covariance from 36 raw FITS files and separates sampling dispersion from true-parameter coverage under fixed-$\\alpha$ ($14.0\\%\\text{–}16.2\\%$ 95% cov, $+0.26^\\circ$ shrinkage bias) vs random-$\\alpha$ ($96.0\\%\\text{–}96.2\\%$) calibration ensembles."
+      },
+      {
+        "idx": 4,
+        "paper": "Eskilt & Komatsu (2022 / 2023)",
+        "arxiv": "arXiv:2205.13962 / arXiv:2303.15369",
+        "utc": "2022-05-27 / 2023-03-27",
+        "published_eq": "Joint PR4+WMAP MK $\\beta(\\nu)=\\beta_0(\\nu/150\\,\\mathrm{GHz})^n$ ($\\beta=0.342^\\circ{}^{+0.094}_{-0.091}$) and stacked HFI $D_\\ell^{EB}$ EDE tomography ($f_{\\rm sky}=0.9164$).",
+        "same_vs_different": "**Same:** Uses public Eskilt (2023) stacked HFI $D_\\ell^{EB}$ spectrum (`72` bins, `[51,1490]`). **Different:** Applies explicit $\\mathcal{S}_5=\\operatorname{span}\\{1,x^{-0.42},x^{-1},x,x^{-0.42}\\ln x\\}$ constrained-GLS projection $\\mathbf{w}_{\\rm ac}^\\top\\mathbf{G}=\\mathbf{0}$ ($\\mathrm{Thm\\ 2A}$), yielding $\\hat\\gamma_{\\rm ac}=+0.290434^\\circ\\pm0.071366^\\circ$ ($+4.070\\sigma$) with 12-leak/LOBO/AR(1) ablations."
+      },
+      {
+        "idx": 5,
+        "paper": "Vacher et al. (2023)",
+        "arxiv": "arXiv:2210.14768",
+        "utc": "2022-10-26",
+        "published_eq": "Spin-moment expansion $\\langle\\mathcal{S}_\\nu\\rangle = \\varepsilon_\\nu^P[\\mathbb{W}_0+\\mathbb{W}_1^\\beta\\ln(\\nu/\\nu_0)+\\dots]$, proving $\\bar\\beta_\\ell^{EB}\\neq\\bar\\beta_\\ell^{EE}\\neq\\bar\\beta_\\ell^{BB}$ and breaking $\\tilde r_\\nu^{E\\times B}=1$.",
+        "same_vs_different": "**Same:** Multi-component 3D dust SED/angle mixing physics generating $1-\\mathcal{R}^{BB}_{217,353}$. **Different:** Couples a closed-form 2-cloud helical MBB construction (`CE-1B`, $\\Delta\\theta_0=-1.15^\\circ$, damped-cosine $g_{\\rm twist}(81)=1.308663$) directly to real 8-field Wishart $U(1)^{N_\\nu}$ closure-phase SNR ($0.178794\\sigma$ analytic / $0.1787\\text{–}0.1788\\sigma$ Wishart)."
+      },
+      {
+        "idx": 6,
+        "paper": "Murphy et al. (2024) [CORRECTED FROM W4]",
+        "arxiv": "arXiv:2403.00763",
+        "utc": "2024-03-01",
+        "published_eq": "CODE V polarized ray-tracing ACT optics angle calibration priors: $\\sigma_{\\alpha_{\\rm PA4}}=0.09^\\circ$, $\\sigma_{\\alpha_{\\rm PA5}}=0.09^\\circ$, $\\sigma_{\\alpha_{\\rm PA6}}=0.11^\\circ$ (*Appl. Opt.* 63, 5079).",
+        "same_vs_different": "**Same:** Uses published ACT PA4/PA5/PA6 optical prior widths and within-tube correlation structure. **Different:** Maps full inter-tube prior correlation $\\rho_{\\rm inter}\\in[0,0.9]$ comparing naive $\\Delta\\mathrm{BIC}=0$ crossings ($0.138740$ $p_{\\rm eff}$-cal / $0.152593$ raw) against exact conditional Gaussian Bayes factor $B_{10}(\\tau=0.30^\\circ,\\rho=0.50)=3.815/3.967$. *(Explicitly corrects Wave-4 line 131 misattribution.)*"
+      },
+      {
+        "idx": 7,
+        "paper": "Hervías-Caimapo et al. (2025) [ADDED/CORRECTED FROM W4]",
+        "arxiv": "arXiv:2408.06214",
+        "utc": "2024-08-12",
+        "published_eq": "3D `DustFilaments` calibrated to Planck 353 GHz + HI4PI ($f_{\\rm sky}=0.664$, single-MBB GNILC extrapolation): misalignment ansatz $\\beta=0.39^\\circ\\pm0.24^\\circ$ (NPIPE) / $0.69^\\circ{}^{+0.27}_{-0.32}$ (filament) vs direct template $0.06^\\circ\\pm0.25^\\circ$ (*PRD* 111, 083532).",
+        "same_vs_different": "**Same:** Diagnoses sensitivity of $\\hat\\beta$ to dust-$EB$ modeling choices on Planck HFI. **Different:** Does NOT use `DustFilaments` or HI4PI templates; instead analyzes exact parametric covariance/prior identifiability (`H1/H2/H3`), 3D multi-cloud twist decorrelation (`CE-1B`), and synthetic $TB/EB$ sign decoupling (`CE-2E`, observational compatibility OPEN)."
+      },
+      {
+        "idx": 8,
+        "paper": "Vacher et al. (2025)",
+        "arxiv": "arXiv:2411.11649",
+        "utc": "2024-11-18",
+        "published_eq": "Pixel-by-pixel spin-moment map compression $\\mathcal{W}_\\alpha^{\\beta^\\delta\\mathcal{T}^\\gamma}$ of PySM `d12` and maximally complex Planck-$EE/BB$-compatible 3D dust for $r$.",
+        "same_vs_different": "**Same:** Motivates testing polarization estimators against multi-component 3D dust. **Different:** Focused on primordial $r$ rather than $\\beta$; our Wave-5 work uses analytic 2-cloud `CE-1B` & native `NSIDE=512` PySM2 hemispheric $EB$ checks (`Delta D_NS^EB in [+0.05535, +0.07687] uK_RJ^2`) without claiming Planck-maximal 3D map validation."
+      },
+      {
+        "idx": 9,
+        "paper": "Louis et al. (2025) [ACT DR6 Spectra]",
+        "arxiv": "arXiv:2503.14452",
+        "utc": "2025-03-18",
+        "published_eq": "ACT DR6.02 multifrequency power spectra & full SACC covariance; p. 17 first reports PA5 f090 vs f150 polarization-angle offset shifting from $\\sim 2.4\\sigma$ to $>3\\sigma$ under extended multipole cuts.",
+        "same_vs_different": "**Same:** Ingests raw ACT DR6.02 SACC spectra/covariance and credits p. 17 as prior art for PA5 cut sensitivity. **Different:** Quantifies shared-data cut-shift bound ($+0.02479^\\circ$, $0.60\\sigma$ nested GLS / $\\le 1.60\\sigma$ worst-case), $5,000$-fit ACT conditional coverage, self-ref $1650\\times1650$ max omitted $\\lvert\\mathrm{corr}\\rvert=0.04720$, and exact per-array peak splits (`3-10`/`4-10`)."
+      },
+      {
+        "idx": 10,
+        "paper": "Remazeilles (2025)",
+        "arxiv": "arXiv:2507.22109",
+        "utc": "2025-07-29",
+        "published_eq": "Field-level Hybrid $E$-$B$ NILC regression $\\widetilde{B}^{\\rm CMB}-\\widehat{B}^{\\rm CMB} = \\tan(2\\beta)\\,G\\ast\\widetilde{E}^{\\rm CMB}$ over 26 sky patches ($\\ell\\in[350,500]$): Planck PR4 $\\beta=0.32^\\circ\\pm0.12^\\circ$ ($2.7\\sigma$).",
+        "same_vs_different": "**Different:** Map-space component separation not duplicated here; our work is strictly power-spectrum-based. *(Constrained matched-filter ancestor `arXiv:1809.06446` is accurately credited to Erler et al. 2019, NOT Remazeilles.)*"
+      },
+      {
+        "idx": 11,
+        "paper": "Diego-Palazuelos & Komatsu (2025/2026)",
+        "arxiv": "arXiv:2509.13654",
+        "utc": "2025-09-17",
+        "published_eq": "ACT DR6 $EB+TB$ fit with full SACC covariance, Murphy priors ($\\Pi^{\\rm PA}$, $\\rho=0.9$), and linearized $I\\to P$ leakage $\\gamma_i$: $\\beta=0.212^\\circ\\pm0.072^\\circ$ (pre-leakage) / $0.215^\\circ\\pm0.074^\\circ$ (leakage-corrected).",
+        "same_vs_different": "**Same:** Reproduces ACT DR6.02 standalone $\\hat\\beta$ to $<0.04\\sigma$ (`0.210117 +/- 0.072424 deg` $p_{\\rm eff}$-cal / `0.211953 +/- 0.072664 deg` raw). **Different:** Uses exact finite-angle rotation, adds $n=795/1590$/self-ref $5,000$-fit conditional coverage, exact $B_{10}$ vs naive $\\Delta\\mathrm{BIC}$ audit, and 32-test correlated SACC Wilson-loop diagnostic ($p=0.9960$)."
+      },
+      {
+        "idx": 12,
+        "paper": "Guillet, Vacher, Aumont et al. (2026)",
+        "arxiv": "arXiv:2510.18305",
+        "utc": "2025-10-21",
+        "published_eq": "Spin-moment polarized SED residual-map covariance over 97% mask comparing Planck SRoll2 vs PR4 (NPIPE): SRoll2 compatible with $T$-variation dust; PR4 incompatible with both $T$- and $\\beta_d$-variation models (*A&A* 705, A177).",
+        "same_vs_different": "**Different:** SRoll2 maps are outside our narrowed public-spectrum scope and explicitly NOT analyzed here (documented as an open systematic limitation for any cosmological interpretation of Planck PR4 $\\hat\\beta$)."
+      },
+      {
+        "idx": 13,
+        "paper": "Bracco, Cukierman, Skalidis & Boulanger (2026)",
+        "arxiv": "arXiv:2512.11656",
+        "utc": "2025-12-12",
+        "published_eq": "Planck 30/217/353 + HI4PI + Gaia two-phase Local Bubble (CNM+WNM) geometry: $\\ell\\le 20$ North-dominated misalignment ($\\langle\\Delta\\psi\\rangle_{\\rm circ}=6.5^\\circ\\pm0.6^\\circ$ N vs systematic floor S); $\\ell\\le 20$ de-rotation suppresses $\\ell>200$ $TB$.",
+        "same_vs_different": "**Same:** Motivates low-$\\ell$ North-South dust parity diagnostic. **Different:** Does NOT ingest HI4PI or perform $\\ell\\le 20$ map de-rotation; instead audits native `NSIDE=512` PySM2 (`sph_harm_y`), retiring the fragile N/S ratio (`+25.17 -> -26.76`) in favor of stable $\\Delta D_{\\rm NS}^{EB}\\in[+0.05535,+0.07687]\\,\\mu\\mathrm{K}_{\\rm RJ}^2$ and synthetic `CE-W2-8`."
+      },
+      {
+        "idx": 14,
+        "paper": "Rigouzzo et al. (2026)",
+        "arxiv": "arXiv:2606.11300",
+        "utc": "2026-06-09",
+        "published_eq": "Forecasted cross-experiment relative calibration transfer (SO SAT $0.08^\\circ$ anchor $\\to$ LAT $0.10^\\circ$ & Planck $0.17^\\circ$).",
+        "same_vs_different": "**Different:** Forecast-only cross-experiment transfer; our narrowed methods paper studies single-experiment identifiability and covariance sensitivity on public ACT DR6.02 and Planck PR4 spectra without cross-experiment transfer likelihoods."
+      },
+      {
+        "idx": 15,
+        "paper": "J. R. Eskilt (2026)",
+        "arxiv": "arXiv:2608.06480",
+        "utc": "2026-08-06",
+        "published_eq": "Joint 19-map ACT DR6 + Planck PR4 MK likelihood including ACT$\\times$Planck cross-spectra ($600<\\ell<2000$): $\\beta=0.277^\\circ\\pm0.057^\\circ$ ($4.8\\sigma$, $\\chi^2=89.1/73$); dust-mitigated $0.236^\\circ\\pm0.067^\\circ$ ($3.5\\sigma$) (*PRD* 114, 043553).",
+        "same_vs_different": "**Different:** Joint ACT$\\times$Planck cross-spectra are **NOT re-estimated here** (retired under narrowed methods scope); no claim is made to confirm, refute, or decompose Eskilt's $4.8\\sigma$ joint detection."
+      },
+      {
+        "idx": 16,
+        "paper": "Lonappan, Keating & Arnold (2026a)",
+        "arxiv": "arXiv:2609.09149",
+        "utc": "2026-09-08",
+        "published_eq": "Birefringence-blind differential estimator $D_{ij,\\ell}=C_\\ell^{B_i E_j}-C_\\ell^{E_i B_j}$, $S_{ij,\\ell}=C_\\ell^{E_i E_j}+C_\\ell^{B_i B_j}$, gauge-fixed GLS network on 8 NPIPE HFI splits ($\\chi^2=8.18/7$, PTE $0.32$); Eq. (A3) separable dust SED assumption (*ApJL* 1009, L12).",
+        "same_vs_different": "**Same:** Uses antisymmetric $C_\\ell^{E_i B_j}-C_\\ell^{E_j B_i}$ combination inside $H_{ij}=\\mathbb{E}[P_i^* P_j]$. **Different:** Forms Abelian $U(1)^{N_\\nu}$ closure-phase holonomy $W_{ijk}=H_{ij}H_{jk}H_{ki}$, $\\Phi^{(2)}_{ijk}=\\arg(W_{ijk})$ (sufficiency-only $\\mathrm{Thm\\ 1}$ with $0.5\\times$ circular finite-sky floor, $W_{ABC}\\neq 0$ requirement, and explicit `CE-W2-1/2/3` blind spots)."
+      },
+      {
+        "idx": 17,
+        "paper": "Lonappan, Keating & Arnold (2026b)",
+        "arxiv": "arXiv:2612.13768",
+        "utc": "2026-12-02",
+        "published_eq": "Applies $D_{ij,\\ell}$ network (`137` pairs) to Eskilt's 19-map ACT+Planck products: $\\beta_{\\rm Planck}=0.048^\\circ\\pm0.103^\\circ_{\\rm stat}\\pm0.066^\\circ_{\\rm cal}$ ($-0.230^\\circ\\pm0.111^\\circ$, $2.1\\sigma$ below MK); ACT 90+220 vs 150+220 split $-0.458^\\circ\\pm0.176^\\circ$ ($2.60\\sigma$ local).",
+        "same_vs_different": "**Different:** ACT$\\to$Planck differential calibration transfer is **NOT re-estimated or physically resolved here** (retired under narrowed methods scope); the late-2026 $4.8\\sigma$ vs $0.05^\\circ$ tension remains open."
+      },
+      {
+        "idx": 18,
+        "paper": "Erler et al. (2019) [Constrained Filter Ancestor]",
+        "arxiv": "arXiv:1809.06446",
+        "utc": "2018-09-17",
+        "published_eq": "Constrained ILC / matched-filter projection $\\mathbf{w}^\\top\\mathbf{a}=1$, $\\mathbf{w}^\\top\\mathbf{B}=\\mathbf{0}$, $\\mathbf{w}=\\mathbf{C}^{-1}\\mathbf{A}(\\mathbf{A}^\\top\\mathbf{C}^{-1}\\mathbf{A})^{-1}\\mathbf{e}_1$.",
+        "same_vs_different": "**Same:** Exact linear-algebraic constrained-GLS projection structure used in $\\mathrm{Thm\\ 2A}$. **Different:** Applied here specifically to 1D acoustic $2(D_\\ell^{EE}-D_\\ell^{BB})$ birefringence template nulling smooth $\\mathcal{S}_5$ foreground modes on Eskilt (2023) HFI & HiLLiPoP/ACT spectra, explicitly credited to Erler et al. (2019)."
+      },
+      {
+        "idx": 19,
+        "paper": "Thyagarajan et al. (2021) [Closure-Phase Ancestor]",
+        "arxiv": "arXiv:2108.11399",
+        "utc": "2021-08-25",
+        "published_eq": "Abelian $U(1)$ interferometric gauge-invariant closure triad $\\Phi_{ijk}=\\arg(V_{ij}V_{jk}V_{ki})$ invariant under station gain phases $V_{ij}\\mapsto g_i g_j^* V_{ij}$.",
+        "same_vs_different": "**Same:** Identical Abelian $U(1)$ triad-invariant algebra. **Different:** Realized in CMB frequency-channel polarization cross-spectra $H_{ij}=\\mathbb{E}[P_i^*P_j]$ with sufficiency-only $\\beta$-invariance conditions ($\\mathrm{Thm\\ 1}$), $0.5\\times$ circular finite-sky leakage floor, and correlated `36/72/126/252` HiLLiPoP & `32`-test ACT null diagnostics."
+      },
+      {
+        "idx": 20,
+        "paper": "Tristram et al. (2023/2024) [LoLLiPoP Likelihood]",
+        "arxiv": "arXiv:2309.10034",
+        "utc": "2023-09-18",
+        "published_eq": "Official Planck PR4 low-$\\ell$ `LoLLiPoP` likelihood (§4) using modified Hamimeche-Lewis transformation and simulation-based covariance uncertainty.",
+        "same_vs_different": "**Same:** Uses public `LoLLiPoP` PR4 cross-spectra & `897x897` covariance matrix. **Different:** Explicitly withdraws quadratic `[2,30]` fits as a cosmological reionization measurement in favor of Tristram et al. §4, restricting our LoLLiPoP analysis strictly to a controlled Wishart-Schur high-dimensional covariance-instability diagnostic ($T=2.847058$, $\\mathrm{df}=101$)."
+      },
+      {
+        "idx": 21,
+        "paper": "Percival et al. (2014) [Covariance Uncertainty]",
+        "arxiv": "arXiv:1312.4841",
+        "utc": "2013-12-17",
+        "published_eq": "Eqs. (8) & (18): $A=\\frac{2}{(N_s-n_b-1)(N_s-n_b-4)}$, $B=\\frac{N_s-n_b-2}{(N_s-n_b-1)(N_s-n_b-4)}$, $m_1=\\frac{1+B(n_b-n_p)}{1+A+B(n_p+1)}$, $\\sigma_{\\rm Perc}=\\sigma_{\\rm raw}\\sqrt{m_1/h}$ (*MNRAS* 439, 2531).",
+        "same_vs_different": "**Same:** Applied verbatim with full denominator ($N_s=400, n_b=29, n_p=1$) to LoLLiPoP `[2,30]` diagnostic finite-angle uncertainty, giving $\\sigma_{\\rm Percival}=1.979274875^\\circ$ ($m_1=1.070255621$), permanently retiring Wave-4's omitted-denominator $1.984661^\\circ$."
+      },
+      {
+        "idx": 22,
+        "paper": "Planck Collaboration 2018 XI (2020)",
+        "arxiv": "arXiv:1801.04945",
+        "utc": "2018-01-15",
+        "published_eq": "Polarized Galactic dust statistics at 353 GHz ($E/B\\approx 2$, $r_{TE}\\approx 0.36$, positive $TB$ asymmetry, cross-frequency decorrelation $1-\\mathcal{R}^{BB}_{217,353}$ across masks and multipole bins).",
+        "same_vs_different": "**Same:** Benchmark diagnostic quantities computed for `CE-1B` (`E/B=1.999288`, `r_TE=0.359979`, `psi_TB=-0.433960 deg`, `1-R_BB=0.081247%` at $\\ell=81$). **Different:** All hardcoded `passes_Planck2018XI_bounds` booleans are permanently removed; full multi-observable Planck 2018 XI compatibility of `CE-1B`/`CE-2E` is explicitly marked OPEN."
+      }
+    ],
+    "may_say": [
+      "Under the narrowed title 'Identifiability and Covariance Sensitivity of Isotropic Polarization Rotation in Public ACT and Planck Spectra', all five theorems (2.1, 2.2, 3.2 [Parts A & B], 1 [sufficiency + W_ABC != 0 + 0.5x circular floor], 2A [exact S_5]) are mathematically verified against every Round-1, Round-2, and Round-3 counterexample.",
+      "A single unified zero-initialized production optimization policy passes all 18/18 noiseless finite-angle injections (max |err|=2.890e-11 deg; H3 5 deg max |err|=2.890e-11 deg, 0 branch flips) and eliminates all prior_free_H3 non-convergences across 13,000 conditional parametric Monte Carlo fits (0/13,000 non-converged).",
+      "On real Planck PR4 HiLLiPoP v4.2 (rebuilt from 36 raw FITS files without cached NPZ input), conditional parametric Monte Carlo under fixed estimated covariance separates sampling dispersion from true-parameter coverage: fixed-calibration H2 exhibits 16.2% / 14.0% 95% coverage due to ~+0.26 deg shrinkage bias versus 96.2% / 96.0% under random calibration ensembles.",
+      "On real ACT DR6.02 (n=1590), standalone rotation reproduces Diego-Palazuelos & Komatsu (2025/2026) within <0.04 sigma, harmonized raw (p_eff=1) vs calibrated naive Delta BIC=0 crossings are 0.152593 vs 0.138740, conditional coverage is nominal (94.4%-95.2% at 95%), and self-referenced 30x55x55 block coverage omits at most 0.04720 inter-bin |corr| in the full 1650x1650 SACC matrix.",
+      "On public Eskilt (2023) stacked HFI spectra, the 5-mode constrained-GLS acoustic filter (crediting Erler et al. 2019, arXiv:1809.06446) yields gamma_ac = +0.290434 +/- 0.071366 deg (+4.0696 sigma) conditional on the published calibration and foreground assumptions.",
+      "On public Planck PR4 LoLLiPoP spectra, the controlled high-dimensional Wishart-Schur pivot (T=2.847058, df=101, p=0.005346; 1,000-MC 68.0%/94.2%) diagnoses rank-299 covariance instability, and the diagnostic [2,30] exact full-denominator Percival (2014) Eqs. 8 & 18 uncertainty is 1.979274875 deg.",
+      "Synthetic existence constructions CE-1B (harmonized <1e-12 across Seats 4 & 5: analytic SNR=0.178794, ell=81 damped-cosine g_twist=1.308663), CE-2E, and CE-W2-1..8 establish algebraic/statistical failure modes while leaving full multi-observable Planck observational compatibility explicitly OPEN.",
+      "Exploratory Planck HiLLiPoP Wilson-loop (36/72/126/252) and odd/even (6/6/12/18) null simulations are model-conditional 9-tap FIR diagnostics strictly testing the sharp zero-EB null (H_0: C_ell^{EB}=0), showing no >3 sigma experiment-wide detection."
+    ],
+    "must_not_say": [
+      "Must NOT claim to confirm, refute, or resolve the cosmological reality of isotropic cosmic birefringence or the late-2026 Eskilt (4.8 sigma, 2608.06480) vs Lonappan (0.048 deg / 2.60 sigma, 2612.13768) calibration-transfer tension.",
+      "Must NOT claim unconditional map-to-inference frequentist coverage (all MC coverage is strictly conditional parametric coverage under a frozen estimated covariance model).",
+      "Must NOT claim that pointwise c in row(J(theta_0)) implies nonlinear local identifiability without constant-rank neighborhood regularity (disproved by Codex's 4-channel H1 counterexample), nor reintroduce necessity claims in Theorems 1, 2A, or 3.2.",
+      "Must NOT claim that CE-1B or CE-2E pass full multi-observable Planck 2018 XI or Clark et al. (2021) observational bounds (compatibility is explicitly OPEN).",
+      "Must NOT treat quadratic LoLLiPoP [2,30] fits as a cosmological reionization birefringence measurement in place of Tristram et al.'s (2309.10034) official modified Hamimeche-Lewis likelihood, nor cite the retired omitted-denominator Percival value 1.984661 deg.",
+      "Must NOT misattribute the ACT optical-calibration paper (Murphy et al. 2024, arXiv:2403.00763) to the 3D Galactic dust filament paper (Hervías-Caimapo et al. 2025, arXiv:2408.06214), nor misattribute the constrained matched filter (Erler et al. 2019, arXiv:1809.06446) to Remazeilles (2025, arXiv:2507.22109).",
+      "Must NOT label the retired Track-1 discovery charter as PIVOT (2/10 PASS with hard-gate failures is literally KILL / NO-GO [RETIRED]), nor grant credit for synthesis/N1_WAVE5_CODEX_SUBMISSION_DOSSIER.md before it is actually built and self-audited.",
+      "Must NOT claim experiment-wide exact significance for exploratory HiLLiPoP Wilson-loop or odd/even splits, nor treat the 2-parameter shared 5-mode HiLLiPoP odd/even filter as unbiased at arbitrary nonzero common rotation without out-of-window nuisance treatment."
+    ],
+    "must_credit": [
+      "Minami et al. (2019, arXiv:1904.12440) and Minami & Komatsu (2020a/b, arXiv:2006.15982, arXiv:2011.11254) — simultaneous (alpha_i, beta) MK rotation formalism and ln|M_b| likelihood.",
+      "Murphy et al. (2024, arXiv:2403.00763, Appl. Opt. 63, 5079) — ACT PA4/PA5/PA6 CODE V optical-calibration angle priors.",
+      "Hervías-Caimapo et al. (2025, arXiv:2408.06214, PRD 111, 083532) — 3D DustFilaments Galactic dust modeling on Planck PR4 HFI.",
+      "Louis et al. (2025, arXiv:2503.14452, p. 17) — ACT DR6.02 power spectra/covariance release and first report of PA5 90 vs 150 GHz cut sensitivity.",
+      "Diego-Palazuelos & Komatsu (2025/2026, arXiv:2509.13654, PRD 113, L101302) — ACT DR6 standalone cosmic birefringence likelihood & Murphy prior model.",
+      "Erler et al. (2019, arXiv:1809.06446) — constrained matched-filter / constrained-ILC projection ancestor of Theorem 2A.",
+      "Thyagarajan et al. (2021, arXiv:2108.11399) — Abelian U(1) interferometric closure-phase invariant ancestor of Theorem 1.",
+      "Percival et al. (2014, arXiv:1312.4841, MNRAS 439, 2531, Eqs. 8 & 18) — full-denominator simulation-covariance parameter uncertainty correction factor m_1.",
+      "Tristram et al. (2023/2024, arXiv:2309.10034, §4) — official Planck PR4 HiLLiPoP/LoLLiPoP modified Hamimeche-Lewis likelihood.",
+      "Eskilt (2026, arXiv:2608.06480), Lonappan, Keating & Arnold (2026a/b, arXiv:2609.09149, arXiv:2612.13768), Eskilt & Komatsu (2022/2023, arXiv:2205.13962, arXiv:2303.15369), Clark et al. (2021, arXiv:2105.00120), Vacher et al. (2023/2025, arXiv:2210.14768, arXiv:2411.11649), Guillet et al. (2026, arXiv:2510.18305), Bracco et al. (2026, arXiv:2512.11656), Remazeilles (2025, arXiv:2507.22109), Rigouzzo et al. (2026, arXiv:2606.11300), and Planck 2018 XI (arXiv:1801.04945)."
+    ]
+  },
+  "fatal_failures": [],
+  "post_render_self_audit": {
+    "n_checks": 84,
+    "n_errors": 0,
+    "errors": [],
+    "passed": true
+  },
+  "frozen_12_seat6_post_write_check": {
+    "n_matched": 12,
+    "n_files": 12,
+    "all_exact_match": true
+  }
+}

@@ -1,0 +1,599 @@
+[
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H1_wellspec",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 69.6,
+    "cp95_of_cov68_cond": [
+      65.36,
+      73.61
+    ],
+    "cov95_cond_pct": 95.8,
+    "cp95_of_cov95_cond": [
+      93.65,
+      97.38
+    ],
+    "cov68_uncond_pct": 69.6,
+    "cp95_of_cov68_uncond": [
+      65.36,
+      73.61
+    ],
+    "cov95_uncond_pct": 95.8,
+    "cp95_of_cov95_uncond": [
+      93.65,
+      97.38
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H1_wellspec",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 68.2,
+    "cp95_of_cov68_cond": [
+      63.92,
+      72.26
+    ],
+    "cov95_cond_pct": 96.4,
+    "cp95_of_cov95_cond": [
+      94.37,
+      97.85
+    ],
+    "cov68_uncond_pct": 68.2,
+    "cp95_of_cov68_uncond": [
+      63.92,
+      72.26
+    ],
+    "cov95_uncond_pct": 96.4,
+    "cp95_of_cov95_uncond": [
+      94.37,
+      97.85
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H2_wellspec",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 65.2,
+    "cp95_of_cov68_cond": [
+      60.84,
+      69.37
+    ],
+    "cov95_cond_pct": 94.8,
+    "cp95_of_cov95_cond": [
+      92.47,
+      96.58
+    ],
+    "cov68_uncond_pct": 65.2,
+    "cp95_of_cov68_uncond": [
+      60.84,
+      69.37
+    ],
+    "cov95_uncond_pct": 94.8,
+    "cp95_of_cov95_uncond": [
+      92.47,
+      96.58
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H2_wellspec",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 65.6,
+    "cp95_of_cov68_cond": [
+      61.25,
+      69.76
+    ],
+    "cov95_cond_pct": 93.0,
+    "cp95_of_cov95_cond": [
+      90.4,
+      95.08
+    ],
+    "cov68_uncond_pct": 65.6,
+    "cp95_of_cov68_uncond": [
+      61.25,
+      69.76
+    ],
+    "cov95_uncond_pct": 93.0,
+    "cp95_of_cov95_uncond": [
+      90.4,
+      95.08
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H3_wellspec",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 71.6,
+    "cp95_of_cov68_cond": [
+      67.43,
+      75.51
+    ],
+    "cov95_cond_pct": 95.4,
+    "cp95_of_cov95_cond": [
+      93.18,
+      97.06
+    ],
+    "cov68_uncond_pct": 71.6,
+    "cp95_of_cov68_uncond": [
+      67.43,
+      75.51
+    ],
+    "cov95_uncond_pct": 95.4,
+    "cp95_of_cov95_uncond": [
+      93.18,
+      97.06
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H3_wellspec",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 70.4,
+    "cp95_of_cov68_cond": [
+      66.19,
+      74.37
+    ],
+    "cov95_cond_pct": 96.4,
+    "cp95_of_cov95_cond": [
+      94.37,
+      97.85
+    ],
+    "cov68_uncond_pct": 70.4,
+    "cp95_of_cov68_uncond": [
+      66.19,
+      74.37
+    ],
+    "cov95_uncond_pct": 96.4,
+    "cp95_of_cov95_uncond": [
+      94.37,
+      97.85
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H1_misspec_with_real_dustEB",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 64.8,
+    "cp95_of_cov68_cond": [
+      60.44,
+      68.99
+    ],
+    "cov95_cond_pct": 93.4,
+    "cp95_of_cov95_cond": [
+      90.86,
+      95.41
+    ],
+    "cov68_uncond_pct": 64.8,
+    "cp95_of_cov68_uncond": [
+      60.44,
+      68.99
+    ],
+    "cov95_uncond_pct": 93.4,
+    "cp95_of_cov95_uncond": [
+      90.86,
+      95.41
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H1_misspec_with_real_dustEB",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 60.4,
+    "cp95_of_cov68_cond": [
+      55.96,
+      64.71
+    ],
+    "cov95_cond_pct": 90.2,
+    "cp95_of_cov95_cond": [
+      87.25,
+      92.66
+    ],
+    "cov68_uncond_pct": 60.4,
+    "cp95_of_cov68_uncond": [
+      55.96,
+      64.71
+    ],
+    "cov95_uncond_pct": 90.2,
+    "cp95_of_cov95_uncond": [
+      87.25,
+      92.66
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H2_fixed_alpha_ensemble",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 28.0,
+    "cp95_of_cov68_cond": [
+      24.1,
+      32.16
+    ],
+    "cov95_cond_pct": 95.6,
+    "cp95_of_cov95_cond": [
+      93.41,
+      97.22
+    ],
+    "cov68_uncond_pct": 28.0,
+    "cp95_of_cov68_uncond": [
+      24.1,
+      32.16
+    ],
+    "cov95_uncond_pct": 95.6,
+    "cp95_of_cov95_uncond": [
+      93.41,
+      97.22
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_H2_fixed_alpha_ensemble",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 32.6,
+    "cp95_of_cov68_cond": [
+      28.5,
+      36.9
+    ],
+    "cov95_cond_pct": 96.0,
+    "cp95_of_cov95_cond": [
+      93.89,
+      97.54
+    ],
+    "cov68_uncond_pct": 32.6,
+    "cp95_of_cov68_uncond": [
+      28.5,
+      36.9
+    ],
+    "cov95_uncond_pct": 96.0,
+    "cp95_of_cov95_uncond": [
+      93.89,
+      97.54
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_free_H1_wellspec",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 67.2,
+    "cp95_of_cov68_cond": [
+      62.89,
+      71.3
+    ],
+    "cov95_cond_pct": 95.4,
+    "cp95_of_cov95_cond": [
+      93.18,
+      97.06
+    ],
+    "cov68_uncond_pct": 67.2,
+    "cp95_of_cov68_uncond": [
+      62.89,
+      71.3
+    ],
+    "cov95_uncond_pct": 95.4,
+    "cp95_of_cov95_uncond": [
+      93.18,
+      97.06
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_free_H1_wellspec",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 67.4,
+    "cp95_of_cov68_cond": [
+      63.1,
+      71.5
+    ],
+    "cov95_cond_pct": 94.0,
+    "cp95_of_cov95_cond": [
+      91.55,
+      95.92
+    ],
+    "cov68_uncond_pct": 67.4,
+    "cp95_of_cov68_uncond": [
+      63.1,
+      71.5
+    ],
+    "cov95_uncond_pct": 94.0,
+    "cp95_of_cov95_uncond": [
+      91.55,
+      95.92
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_free_H2_wellspec",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 469,
+    "n_mc": 500,
+    "opt_fail": 12,
+    "non_pd": 20,
+    "cov68_cond_pct": 63.33,
+    "cp95_of_cov68_cond": [
+      58.78,
+      67.7
+    ],
+    "cov95_cond_pct": 86.35,
+    "cp95_of_cov95_cond": [
+      82.91,
+      89.33
+    ],
+    "cov68_uncond_pct": 59.4,
+    "cp95_of_cov68_uncond": [
+      54.89,
+      63.97
+    ],
+    "cov95_uncond_pct": 81.0,
+    "cp95_of_cov95_uncond": [
+      77.18,
+      84.47
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_free_H2_wellspec",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 463,
+    "n_mc": 500,
+    "opt_fail": 12,
+    "non_pd": 28,
+    "cov68_cond_pct": 64.36,
+    "cp95_of_cov68_cond": [
+      59.81,
+      68.73
+    ],
+    "cov95_cond_pct": 85.53,
+    "cp95_of_cov95_cond": [
+      81.99,
+      88.61
+    ],
+    "cov68_uncond_pct": 59.6,
+    "cp95_of_cov68_uncond": [
+      54.98,
+      64.11
+    ],
+    "cov95_uncond_pct": 79.2,
+    "cp95_of_cov95_uncond": [
+      75.28,
+      82.87
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_free_H3_wellspec",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 465,
+    "n_mc": 500,
+    "opt_fail": 13,
+    "non_pd": 23,
+    "cov68_cond_pct": 64.52,
+    "cp95_of_cov68_cond": [
+      59.98,
+      68.87
+    ],
+    "cov95_cond_pct": 85.81,
+    "cp95_of_cov95_cond": [
+      82.3,
+      88.85
+    ],
+    "cov68_uncond_pct": 60.0,
+    "cp95_of_cov68_uncond": [
+      55.39,
+      64.48
+    ],
+    "cov95_uncond_pct": 79.8,
+    "cp95_of_cov95_uncond": [
+      75.84,
+      83.34
+    ]
+  },
+  {
+    "group": "HiLLiPoP",
+    "config": "prior_free_H3_wellspec",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 459,
+    "n_mc": 500,
+    "opt_fail": 16,
+    "non_pd": 26,
+    "cov68_cond_pct": 67.54,
+    "cp95_of_cov68_cond": [
+      63.04,
+      71.81
+    ],
+    "cov95_cond_pct": 86.71,
+    "cp95_of_cov95_cond": [
+      83.26,
+      89.68
+    ],
+    "cov68_uncond_pct": 62.0,
+    "cp95_of_cov68_uncond": [
+      57.48,
+      66.55
+    ],
+    "cov95_uncond_pct": 79.6,
+    "cp95_of_cov95_uncond": [
+      75.53,
+      83.12
+    ]
+  },
+  {
+    "group": "ACT_SACC_795",
+    "config": "murphy_rho_cross_0.0",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 67.0,
+    "cp95_of_cov68_cond": [
+      62.69,
+      71.11
+    ],
+    "cov95_cond_pct": 95.6,
+    "cp95_of_cov95_cond": [
+      93.41,
+      97.22
+    ]
+  },
+  {
+    "group": "ACT_SACC_795",
+    "config": "murphy_rho_cross_0.0",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 67.6,
+    "cp95_of_cov68_cond": [
+      63.3,
+      71.69
+    ],
+    "cov95_cond_pct": 94.6,
+    "cp95_of_cov95_cond": [
+      92.24,
+      96.41
+    ]
+  },
+  {
+    "group": "ACT_SACC_795",
+    "config": "murphy_rho_cross_0.7",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 71.0,
+    "cp95_of_cov68_cond": [
+      66.81,
+      74.94
+    ],
+    "cov95_cond_pct": 94.2,
+    "cp95_of_cov95_cond": [
+      91.78,
+      96.08
+    ]
+  },
+  {
+    "group": "ACT_SACC_795",
+    "config": "murphy_rho_cross_0.7",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 67.6,
+    "cp95_of_cov68_cond": [
+      63.3,
+      71.69
+    ],
+    "cov95_cond_pct": 95.4,
+    "cp95_of_cov95_cond": [
+      93.18,
+      97.06
+    ]
+  },
+  {
+    "group": "ACT_SelfRef",
+    "config": "selfref_1000_3500",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 73.2,
+    "cp95_of_cov68_cond": [
+      69.09,
+      77.04
+    ],
+    "cov95_cond_pct": 97.0,
+    "cp95_of_cov95_cond": [
+      95.1,
+      98.31
+    ]
+  },
+  {
+    "group": "ACT_SelfRef",
+    "config": "selfref_1000_3500",
+    "beta_true": "beta_0.28deg",
+    "n_used_cond": 500,
+    "n_mc": 500,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 67.6,
+    "cp95_of_cov68_cond": [
+      63.3,
+      71.69
+    ],
+    "cov95_cond_pct": 94.4,
+    "cp95_of_cov95_cond": [
+      92.01,
+      96.25
+    ]
+  },
+  {
+    "group": "LoLLiPoP_Wishart_Pivot",
+    "config": "p299_Nsim400_t101",
+    "beta_true": "beta_0.00deg",
+    "n_used_cond": 1000,
+    "n_mc": 1000,
+    "opt_fail": 0,
+    "non_pd": 0,
+    "cov68_cond_pct": 68.1,
+    "cp95_of_cov68_cond": [
+      65.11,
+      70.98
+    ],
+    "cov95_cond_pct": 95.0,
+    "cp95_of_cov95_cond": [
+      93.46,
+      96.27
+    ]
+  }
+]

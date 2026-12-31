@@ -1,0 +1,393 @@
+﻿
+ID: 2612.04044
+  VERSIONS: [v1]
+        Wed, 2 Dec 2026 15:49:24 UTC
+  TITLE: Gaia Data Release 4. Microlensing events from all over the sky with photometry, astrometry, and lens masses
+  AUTHORS: Wyrzykowski, Ł.; Kaczmarek, Z.; Kruszy{ń}ska, K.; Chaudet, C.; Mauviard, L. et al. (23)
+  JREF: 
+  ABS: During 5.5 years of regular all-sky monitoring, ESA&#39;s Gaia space mission collected photometric and astrometric data for more than two billion sources. The fourth Gaia data release provides the first large-scale all-sky sample of microlensing events with combined photometric and astrometric information. We present a catalogue and analysis of microlensing candidates in Gaia DR4, with emphasis on astrometric microlensing signals and lens-mass constraints. We describe the input data, the microlensing model fits, validation against external surveys, and reliability cuts for selecting robust lens-mass measurements. We identify 1360 microlensing candidates, of which 482 are new. The catalogue includes 336 events with reliable angular Einstein-radius measurements and 192 with lens-mass posterior estimates, including candidates for eight brown dwarfs, 17 neutron stars, and 11 black holes. We also identify candidates potentially associated with sources in the Sagittarius dwarf spheroidal galaxy and the Large Magellanic Cloud. The best black-hole candidate, GaiaDR4-ULENS-0826, has an inferred lens mass of $M_L=5.81^{+11.18}_{-2.71} M_\odot$ at a distance of $D_L=1.33^{+0.93}_{-0.47} \mathrm{kpc}$. The inferred lens distribution traces not only the Galactic bulge direction, but also the nearby Carina-Sagittarius Arm and the local Orion Arm (Local Arm) towards the Galactic anticentre. The catalogue, accessible through the ESA Gaia Archive, provides the microlensing parameters derived from the joint photometric and astrometric data, photometric and astrometric time series for all events, and low-resolution spectra with their time series.
+
+ID: 2612.45019
+  VERSIONS: [v1]
+        Mon, 28 Dec 2026 15:34:36 UTC
+  TITLE: Quantum-inspired tensor networks reveal hidden anomalies across incomplete multi-band astronomical surveys
+  AUTHORS: Yang, Bin; Yu, Ce
+  JREF: 
+  ABS: Large-scale multi-band surveys (Gaia DR4, Rubin LSST, Euclid, CSST) generate massive heterogeneous streams where missing passbands, heteroscedastic noise, and non-detection limits degrade deep generative detectors. Here we introduce a continuous-feature Matrix Product State (MPS) Born machine governed by a unified quantum Positive Operator-Valued Measure (POVM) contraction that analytically marginalizes missing passbands (exact Kraus channels), measurement uncertainties, and censored upper limits without imputation or retraining, while decomposing surprisal into 1-body and multi-body entanglement terms with closed-form conditional posteriors. Across nearly 300 million real sources spanning Gaia DR4 (including 106-dimensional continuous XP spectra), ZTF, 2026 Rubin LSST alerts, and Euclid DR1, MPS outperforms modern deep and parameter-free tabular baselines while running 8-153x faster on one CPU (4.7 min for 100% of the 296,695,703-star Gaia DR4 archive; 14.3 J per million alerts on CPU and 7.6 J directly metered on an L20 GPU), yielding zero-shot recoveries of pipeline-missed dark massive companions, extragalactic novae, missing-band microlensing, hostless Rubin superluminous supernovae, and uncataloged X-ray/radio extremes.
+
+ID: 2612.44364
+  VERSIONS: [v1]
+        Mon, 28 Dec 2026 07:04:47 UTC
+  TITLE: Revisiting the Dual-quasar Classification of J0841+4825: Correlated Gaia DR4 Variability and Line-dependent Flux Ratios from JWST
+  AUTHORS: Tao, Yu
+  JREF: 
+  ABS: The two components of the z=2.95 quasar J0841+4825 are separated by 0.458 arcsec, corresponding to 3.5 kpc if they form a physical pair. We use Gaia Data Release 4 epoch images to test whether they vary independently. Over 13 visits spanning five years, the two light curves track each other closely (r=0.945). The fainter component varies by 0.47 mag, while the standard deviation of the magnitude difference is only 0.050 mag. The correlation persists in the six visits with separate readout windows. Models of light leaking from the brighter component into the fainter one fail to reproduce the observed amplitude and correlation. In archival JWST/NIRSpec spectra, the A/B flux ratio falls from 1.63-1.86 in the continuum to 1.00-1.17 in the cores of four broad emission lines. The ratio is higher in the wings of H-alpha than in its core in all six exposures least affected by microshutter leakage. These spectral differences are consistent with microlensing but can also arise in two quasars with different broad-line profiles. The correlated variability favors a gravitationally lensed quasar over two independently varying quasars. The Gaia sampling leaves the time delay unresolved, and the JWST/NIRCam images do not establish the presence of a deflector.
+
+ID: 2612.11908
+  VERSIONS: [v1]
+        Mon, 7 Dec 2026 19:00:06 UTC
+  TITLE: Do black holes in binaries and in isolation differ in mass? Probing core collapse with Gaia DR4 and microlensing
+  AUTHORS: Olejak, Aleksandra; Wyrzykowski, Łukasz; Pucek, Alicja
+  JREF: 
+  ABS: The fourth Gaia data release (DR4) provides an unprecedented opportunity to compare the masses of BHs in binaries and in isolation. The observational sample comprises 26 BH candidates in binaries, 5 isolated BHs candidates identified through microlensing, and 3 additional lower-confidence candidates. BHs in binaries exhibit a median mass of ~9 Msun, reminiscent of the mass peak inferred from gravitational-wave observations. The mass distribution of isolated BHs remains poorly constrained due to small sample sizes and large uncertainties. We investigate whether the observed mass distributions of dormant BHs in binaries and BHs detected through microlensing differ, and explore the possible implications for compact-object formation and massive binary evolution. We compare the observed mass distributions with population-synthesis predictions for BHs retained in binaries, released through binary disruption, and formed through single-star evolution, adopting different core-collapse and natal-kick prescriptions. Models allowing compact-object formation within the lower mass gap and adopting fallback-modulated natal kicks predict lower masses for BHs released through binary disruption than for those retained in binaries. Removing fallback modulation of natal kicks reverses this trend, with BHs released through binary disruption having comparable or higher characteristic masses than those retained in binaries, depending on metallicity. The conservative microlensing sample shows little evidence for distinct mass distributions and is better reproduced by models without fallback modulation of natal kicks, whereas the extended sample favours models with fallback-dependent kicks. The apparent dearth of compact objects within the lower mass gap in binaries may partly reflect preferential binary disruption rather than an intrinsic deficit in the birth mass distribution.
+
+ID: 2612.06217
+  VERSIONS: [v1]
+        Thu, 3 Dec 2026 18:25:35 UTC
+  TITLE: Microlensing black holes from Gaia Data Release 4
+  AUTHORS: Kaczmarek, Zofia; Wyrzykowski, Łukasz; Wicker, Mauritz; Kruszyńska, Katarzyna; Rybicki, Krzysztof A.
+  JREF: 
+  ABS: Gaia Data Release 4 (DR4) has provided a rich dataset of time-resolved photometric and astrometric measurements. We revisit the 28 microlensing events designated as dark remnant (neutron star or black hole) lens candidates in the Gaia DR4 microlensing catalogue with an in-depth analysis. We perform joint fits to time-series photometric and astrometric data from Gaia DR4. Equipped with the full DR4 catalogue, we analyse possible alternative explanations for observed signals, such as intrinsic variability, blending, and crowding effects. We find that Izanamisia, the lens of the GaiaDR4-ULENS-0826 event, is a black hole with a mass of $5.44^{+0.82}_{-0.70} M_\odot$. After the black hole OB110462, this is the second unambiguous discovery and mass measurement of an isolated dark stellar remnant. We also report on three strong black hole candidates (&#39;silver sample&#39;) with median inferred masses of $8.5-13.1 M_\odot$ and significant astrometric microlensing signal. Four further candidates constitute the &#39;bronze sample&#39;; they have inferred masses consistent with black hole or neutron star lenses ($1.9-4.9 M_\odot$) and significant astrometric signal, although the lower quality of their available data warrants a careful analysis accounting for potential contamination. We discuss the lenses in detail and propose how their mass constraints can be tightened with follow-up observations as well as incorporating archival data.
+
+ID: 2612.02659
+  VERSIONS: [v1]
+        Tue, 1 Dec 2026 19:33:33 UTC
+  TITLE: Gaia Data Release 4: Time delays in lensed quasars
+  AUTHORS: Gaia Collaboration; Raiteri, C. M.; Carnerero, M. I.; Braine, J.; Delchambre, L. et al. (449)
+  JREF: 
+  ABS: Gaia Data Relase 4 (DR4) provides light curves of hundreds of images of lensed quasars that span 66 months. We investigated whether they can be used to obtain precise estimates of the time delays between the brightness variations in the images of the same quasar. We cross-matched the images of known lensed quasars with Gaia-DR4 and selected those pairs of lensed images of the same quasar with the best sampling and photometry, as well as showing clear variability features. We developed two methods to estimate the time delays. The first method is based on shifting the light curves of each pair in magnitude and time to find the best-fit match by minimising the chi-squared value. The second method uses the discrete correlation function on the predictions of a Gaussian Process Regression for the light curves of the pair. Both methods include the possibility to correct the light curves for microlensing effects due to objects in the lensing galaxy system. The results of these two methods are then combined and a conservative estimate of the time delay uncertainty is given. We found 45 pairs of images for which we could estimate time delays with an uncertainty of less than 20 per cent. Twenty-two of these estimates are obtained here for the first time. The uncertainty in 17 time delays is less than 5 per cent, and these are cases of interest for cosmological applications. Six of them are new estimates. A comparison with the results produced by an automated analysis run on normalised fluxes is also discussed. Our results demonstrate the suitability of Gaia-DR4 light curves to obtain robust estimates of time delays in lensed quasars and show the value of these data for other applications.
+
+ID: 2611.24561
+  VERSIONS: [v1]
+        Wed, 18 Nov 2026 14:59:50 UTC
+  TITLE: Gaia Science Alerts microlensing events with mass estimates verifiable in Gaia Data Release 4
+  AUTHORS: Wicker, M.; Wyrzykowski, Ł.; Hundertmark, M.; Kruszyńska, K.; Bachelet, E. et al. (75)
+  JREF: 
+  ABS: Gaia Science Alerts provide an all-sky stream of photometric transients, including events consistent with gravitational microlensing. For such events, forthcoming epoch astrometry from the Gaia mission offers the possibility of testing photometric lens mass predictions. While microlensing parallax inferred from the photometric light curve can constrain the event geometry, a direct lens mass measurement additionally requires the angular Einstein radius, which may be accessible through astrometric microlensing. We aim to construct a pre-Data-Release-4 (DR4) sample of Gaia microlensing events for which the available photometry provides a measurable microlensing-parallax signal. This allows us to derive statistical predictions for the lens mass and distance. We forward-modelled these events to predict the detectability of the astrometric microlensing signal in Gaia DR4. We identify 56 Gaia Science Alerts microlensing events with 71 point-source point-lens solutions with annual parallaxes that satisfy our fit-quality, posterior-boundedness, and parallax-significance criteria. Lens masses and distances were inferred using two prior-based frameworks, pyLIMASS and the Besançon Galaxy Model, which combine the measured microlensing parameters and Gaia source information with stellar-population and Galactic models. These inferred parameters were used to simulate Gaia DR4-like along-scan astrometry and estimate the detectability of the astrometric microlensing signal. The inferred lens masses and distances remain strongly prior-dependent without a direct angular Einstein radius measurement. Among the 284 event-solution-prior branches, 47 are classified as high-confidence astrometric detections using Gaia DR4-like simulations. These predictions can be tested once epoch astrometry is released in Gaia DR4.
+
+ID: 2612.04279
+  VERSIONS: [v1]
+        Wed, 2 Dec 2026 18:20:36 UTC
+  TITLE: Gaia Data Release 4: Dormant black holes discovered in binaries
+  AUTHORS: Gaia Collaboration; Mazeh, T.; Panuzzo, P.; Holl, B.; El-Badry, K. et al. (452)
+  JREF: 
+  ABS: Context. Stellar mass black holes (BHs) in binary systems provide key constraints on massive-star evolution and supernova mechanisms. The millions of binaries identified in Gaia DR4 now offer an unprecedented opportunity to reveal dormant stellar mass BHs through their dynamical effect on luminous companion stars. Aims. We present a list of Gaia DR4 binaries with robust orbits that may have dormant BH companions. Methods. We searched the different Gaia DR4 binary catalogues for binaries with highly significant orbits and massive unseen companions, with masses higher than 5 M$_\odot$ and more than twice the mass of the luminous star, ruling out a main-sequence star as the unseen massive secondary. Results. We constructed a list of 26 high-confidence binary systems hosting a BH, 23 of which were previously unknown. The list includes 20 binaries with periods of $\sim$600--3 000 days. The periods of the other 6 are shorter than $\sim$200 days, and they include one very short-period binary with a period of 1.88 d. One of the BHs is circled by a white dwarf and two others by subdwarf B (sdB) stars. Most BH masses are below 20 M$_\odot$, except for two systems with masses of $\sim$31 (Gaia BH3) and $\sim$37 M$_\odot$ (a previously unknown object). Most binaries are at a distance of 1--2 kpc, except for five that are closer than 0.6 kpc, with one at a distance of only 200 pc. Conclusions. Gaia DR4 has increased the number of known binaries with dormant BHs by an order of magnitude, demonstrating the potential of Gaia to detect dormant BH. Although the detected BH sample is small, it is enough to suggest that the Milky Way might host $10^5$ or more dormant BH binaries.
+
+ID: 2612.41239
+  VERSIONS: [v1]
+        Thu, 24 Dec 2026 16:44:51 UTC
+  TITLE: Twelve long-period black hole binaries from Gaia DR4 and archival astrometry
+  AUTHORS: El-Badry, Kareem; Rix, Hans-Walter; Whitebook, Samuel; Shariat, Cheyanne; Lam, Casey Y. et al. (20)
+  JREF: 
+  ABS: We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries. The systems&#39; orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Using archival astrometry, mostly from ground-based surveys, we detect the motion predicted by Gaia in nine systems at high significance and tighten orbital constraints on the remaining three. Our joint fits yield $3\sigma$ lower limits of $3.2$--$18.9\,M_\odot$ on the masses of the unseen companions. With Gaia alone, these limits exceed $3\,M_\odot$ for only six systems. The sample includes a hierarchical triple and two red giants at $\simeq 9$ kpc. Although we imposed no cuts on metallicity or kinematics, seven of the 10 nondegenerate companion stars have $\mathrm{[Fe/H]}\lesssim -1$ and likely belong to the stellar halo. The four highest BH mass estimates (posterior medians of $32$--$41\,M_\odot$) all come from this group, though three remain sensitive to the adopted distances. The sample includes two new white dwarf (WD) + BH binaries at distances of 167 and 418 pc, for which archival astrometry raises the $3\sigma$ lower limits on the companion masses from below $1\,M_\odot$ to 5.1 and $4.8\,M_\odot$. The three nearest known BHs now all have WD companions. Simulations of our search suggest that WDs are $\sim 50$ times as likely as FGK stars to have a BH companion with an orbital period between 100 d and 20 yr, and $\gtrsim 250$ times as likely as M dwarfs. Our results demonstrate that existing ground-based imaging can extend the sensitivity of Gaia BH searches to orbital periods of decades.
+
+ID: 2612.05617
+  VERSIONS: [v3]
+        Thu, 24 Dec 2026 17:07:48 UTC
+  TITLE: A magnetic white dwarf merger product orbiting the nearest known black hole
+  AUTHORS: El-Badry, Kareem; Rix, Hans-Walter; Burdge, Kevin B.
+  JREF: 
+  ABS: We report discovery of Gaia BH27, a remarkable binary containing a white dwarf (WD) and a black hole (BH). The system has a 16.3-year orbital period: too long to be well-constrained based on Gaia DR4 data alone. We fit the orbit by combining astrometry from Gaia and ground-based observations spanning 26 years, yielding tight constraints on all parameters. The WD&#39;s light curve from the Zwicky Transient Facility displays coherent modulation tracing a 21.7-minute spin period. Using this signal as a clock, we track its changing light-travel time across the orbit over 10 years, obtaining an independent measurement of the orbit&#39;s size that agrees with the astrometry within a few percent. This makes it possible to tightly constrain all parameters of the orbit, including distance, fully independent of the Gaia data. We infer a BH mass of $8.9\pm 0.3\,M_\odot$ and a low eccentricity ($e=0.13$). The companion contributes less than 3% of the system&#39;s light and can only be a BH or BH + compact object binary. The WD is itself unusual: it has a carbon-dominated atmosphere, a surface magnetic field of a few MG, and a mass of $1.1\,M_\odot$. These properties, together with its rapid rotation, are hallmarks of formation through a WD+WD merger, suggesting that the system was once a triple. At a distance of only 129 pc, Gaia BH27 is now the nearest known BH. The two currently nearest known BHs both have WD companions, suggesting that WDs are the most common luminous companions to BHs. We predict that joint analyses of Gaia DR5 data and archival astrometry, particularly from the Rubin Observatory&#39;s LSST survey, will yield many more WD+BH binaries.
+
+ID: 2612.12623
+  VERSIONS: [v1]
+        Wed, 2 Dec 2026 19:00:01 UTC
+  TITLE: Dormant black holes and merging black holes have similar mass distributions
+  AUTHORS: Shariat, Cheyanne
+  JREF: 
+  ABS: We compare the mass distribution of 22 dormant black hole (BH) candidates in Gaia DR4 with that of merging BH primaries detected through gravitational waves (GWs) by LIGO, Virgo, and KAGRA (GWTC-5.0). We find that BHs in detached au-scale binaries with solar-type companions and BHs in merging GW binaries have remarkably similar mass distributions. Both show a dominant peak near 8-$10\,M_\odot$, a dearth of BHs between 15 and $30\,M_\odot$, and a smaller concentration near $35\,M_\odot$. The mass distribution of the Gaia BHs shows a robust peak at $8.0^{+0.9}_{-0.9}\,M_\odot$ (90\% credible interval), $1.9^{+1.0}_{-1.0}\,M_\odot$ below the GW merger peak at $9.9\,M_\odot$. This offset may arise because the GW distribution considers only the more massive BH in each merger. Indeed, the Gaia BH masses are consistent with random draws from the GW mass distribution when both components of merging binaries are included ($p=0.57$). The two Gaia candidates above $30\,M_\odot$ lie near the second concentration in the GW merger distribution and orbit two of the most metal-poor stars in the sample. The Gaia sample is too small to firmly establish a second peak, but these systems may hint at an association between high BH masses and low metallicity. Injection-recovery tests show that Gaia is nearly uniformly sensitive to BHs between 5 and $40\,M_\odot$ in binaries like those detected, so the main features highlighted here are robust to selection. The broad similarity of the mass distributions in BH-harboring binaries with very different evolutionary histories suggests that the BH mass distribution is largely set at formation by the core structure of massive stars before collapse.
+
+ID: 2612.35515
+  VERSIONS: [v1]
+        Mon, 21 Dec 2026 18:59:17 UTC
+  TITLE: Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing
+  AUTHORS: Mukherjee, Ananya; Bhattacharya, Sayantan
+  JREF: 
+  ABS: The imprint of local primordial non-Gaussianity on galaxy and quasar clustering grows toward large scales, where foregrounds and variations in survey depth can mimic the signal. We cross-correlate 1.95 million optically selected Gaia DR4 galaxies and quasars in six redshift shells with the Planck PR4 cosmic microwave background (CMB) lensing map over 54% of the sky at Galactic latitudes $|b|\geq20^\circ$. DESI and SDSS spectra calibrate the redshift distributions. Smaller-scale clustering constrains the tracer biases. Using these cross-spectra alone and assuming a universal halo response ($p=1$), we find $f_{\rm NL}^{\rm loc}=+1^{+29}_{-28}$ in the CMB convention (68% credible interval). For a recent-merger quasar response ($p_{\rm qso}=1.6$), we obtain $f_{\rm NL}^{\rm loc}=+7^{+43}_{-41}$, and marginalizing over $1\leq p_{\rm qso}\leq1.6$ gives $f_{\rm NL}^{\rm loc}=+5^{+37}_{-35}$. In the lowest-redshift shell, quasars cluster more strongly than predicted. Euclid imaging reveals a sharp rise in the fraction of extended hosts, but their sky distribution does not explain the excess. We trace much of it to stars in nearby dwarf galaxies and globular clusters. Masking these systems or selecting astrometrically stationary sources brings the auto-power into agreement with the model at $25\leq\ell&lt;74$. Adding the two recovered bands at $25\leq\ell&lt;56$ shifts the masked estimate of $f_{\rm NL}^{\rm loc}$ by $0.04$ and narrows its credible interval by less than 1%. An exploratory analysis with angular redshift fluctuations yields $\sigma(f_{\rm NL}^{\rm loc})\simeq15$--17 at $p=1$.
+
+ID: 2612.28167
+  VERSIONS: [v1]
+        Thu, 17 Dec 2026 08:27:35 UTC
+  TITLE: Stellar Spin--Orbit Misalignments are More Common in Long-Period and High-Eccentricity Binaries: Results from Kepler Red Giant Asteroseismology and Gaia DR4
+  AUTHORS: Li, Yaguang; Huber, Daniel; Bedding, Timothy R.; Liu, Michael C.; Hey, Daniel et al. (10)
+  JREF: 
+  ABS: Stellar spin--orbit obliquity encodes information about the formation and evolution of the system. Previous studies have primarily focused on close-in substellar companions measured via the Rossiter--McLaughlin effect, or on statistical measurements of spin--orbit alignment in binary systems using rotational line broadening. Here, we combine stellar core spin inclinations inferred from Kepler red giant g-mode asteroseismology with orbital inclinations obtained from Gaia DR4 for a total of 231 individual systems. The difference between these two inclinations provides a lower limit on the true obliquity (because both inclinations are measured relative to the line of sight). We find that close binaries with orbital periods below 300~d are generally aligned, whereas longer-period binaries exhibit a clear dependence of spin--orbit alignment on orbital eccentricity: systems with low eccentricities ($e&lt;0.4$) are mostly aligned, and those with higher eccentricities tend to be misaligned. These two populations are consistent with two distinct binary formation mechanisms: fragmentation of a common circumstellar disk produces preferentially aligned, low-eccentricity systems, while core fragmentation gives rise to misaligned, eccentric systems. Our findings further suggest that the spin orientations of red giant cores largely retain a memory of their primordial orientations, without being substantially altered during subsequent stellar evolution.
+
+ID: 2612.06266
+  VERSIONS: [v1]
+        Thu, 3 Dec 2026 18:49:20 UTC
+  TITLE: CLS-Gaia. II. Mutual Inclinations of Giant Planets
+  AUTHORS: Handley, Luke B.; Howard, Andrew W.; Sanghi, Aniket; Mawet, Dimitri; Weiss, Lauren M. et al. (10)
+  JREF: 
+  ABS: Along with the masses, eccentricities, and orbital spacings of extrasolar planets, mutual inclinations between orbits are key architectural features of planetary systems. They encode the exchange of angular momentum between stars, disks, and planets, constraining dynamics such as long-range migration, planet-planet scattering, and secular interactions. To date, mutual inclinations between giant planets in au-scale orbits have not been measured at the population level. As described in Paper I of this series, simultaneous fitting of radial velocities (RVs) and epoch astrometry breaks degeneracies in companion masses, orbital inclinations, and longitudes of ascending nodes, facilitating direct measurement of mutual inclinations. In this work, we applied the technique to Gaia-DR4 astrometry and RVs from the California Legacy Survey (CLS) --- a touchstone sample of bright stars and well-characterized planets studied over several decades. We measured the three-dimensional orbital architectures of 14 planetary systems and find that 13 of 16 giant-planet pairs have mutual inclinations that are consistent with flat, aligned architectures at $3\sigma$. We used these measurements to assess the evidence for several population models of the mutual inclinations in planetary systems. A mixture of two Rayleigh distributions is preferred, with flat architectures with $\sim$2$^\circ$ dispersion in mutual inclination for roughly three quarters ($0.71^{+0.16}_{-0.18}$) of these systems, while the remainder have misalignments of ${\sim}20^\circ$. This result suggests that most systems of multiple giant planets evolved quiescently enough to preserve their primordial coplanarity, comparable to that of Jupiter and Saturn.
+
+ID: 2612.11155
+  VERSIONS: [v2]
+        Tue, 15 Dec 2026 09:54:22 UTC
+  TITLE: Bright stars and icy mirrors redden Gaia DR4 asteroid spectra
+  AUTHORS: Mahlke, Max; Balossi, Roberto; Carry, Benoit; Tinaut-Ruano, Fernando
+  JREF: 
+  ABS: The fourth data release (DR4) of the European Space Agency&#39;s Gaia mission provides average reflectance spectra of 100,608 asteroids. As in DR3, these spectra are reddened compared with ground-based surveys, which affects their mineralogical and taxonomic interpretation. By analysing the raw epoch spectra, also released in DR4, we identify two causes. First, the DR4 mean solar analogue is built from four bright stars (G&lt;8), whose flux Gaia underestimates beyond 850nm. Combining Gaia and Hubble Space Telescope spectra of faint solar-type stars with a space-based solar spectrum, we measure directly how the stars differ from the Sun, and confirm this bias of the analogue: it is accurate for faint objects up to 850nm, and its flux is underestimated by up to 6% beyond. Second, the asteroid epoch spectra are only partially calibrated: they keep the loss of blue throughput caused by ice on the mirrors and the differences between the two telescopes and the detector rows, while the analogue is calibrated to a fixed reference state. We correct this bias with 155 faint solar twins whose parameters come from ground-based spectroscopy, and the second cause for every epoch with 4,000 faint stars observed similar to asteroids, modelling the throughput over time, per field of view and per detector row. The corrected spectra agree with the reference ground-based asteroid surveys. The cause of the reddening in DR4 is likely different from that in Gaia DR3. We publish the de-reddened spectra of all 100,608 asteroids and the code to reduce the epoch spectra.
+
+ID: 2612.10883
+  VERSIONS: [v1]
+        Mon, 7 Dec 2026 11:43:47 UTC
+  TITLE: Inner-Outer Orbital Alignment from Gaia DR4: Only Hot Singles Show Large Mutual Inclinations with Cold Jupiters
+  AUTHORS: Dai, Yuan-Zhe; Wang, Songhu; Li, Gongjie
+  JREF: 
+  ABS: We use Gaia DR4 epoch astrometry, combined with radial-velocity measurements where available, to constrain inner-outer orbital alignment in 21 systems with confirmed transiting inner planets. Within this sample, large mutual inclinations relative to their cold-Jupiter companions are detected only among hot singles (short-period planets that are not part of compact multiplanet systems), while warm planets and compact multiplanet systems are consistent with coplanarity with their outer companions, mirroring the broad pattern found in stellar-obliquity studies. More strikingly, these mutually inclined hot singles and spin-orbit-misaligned planets are confined to the same narrow range of delivery pericenters --- 2.2-4.1 tidal radii --- consistent with an inner limit set by tidal disruption of gas giants with dense cores and an outer limit set by efficient delivery through dynamical tides. The recurrence of both characteristic boundaries of high-eccentricity migration in two distinct geometric observables provides strong evidence that the mutually inclined and spin-orbit-misaligned populations share a common high-e origin.
+
+ID: 2612.35461
+  VERSIONS: [v1]
+        Mon, 21 Dec 2026 18:46:03 UTC
+  TITLE: Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4
+  AUTHORS: Chandra, Vedant; Cerny, William; Naidu, Rohan P.; Conroy, Charlie; Geha, Marla et al. (11)
+  JREF: 
+  ABS: Satellite galaxies and stellar streams encode an archaeological record of the Milky Way&#39;s merger history and enable measurements of dark matter substructure around our Galaxy. We use astrometry and low-resolution spectroscopy from Gaia DR4 to identify luminous red giant stars in the distant halo, and search for comoving substructures around them. In addition to recovering numerous known satellites and streams, we discover and characterize three previously unknown systems. Hercules II ($M_V =-2.9$, $r_\mathrm{1/2} = 43$ pc, $d_\odot = 99$ kpc, [Fe/H] $=-2.7$) and Pegasus VIII ($M_V = -2.2$, $r_\mathrm{1/2} = 51$ pc, $d_\odot = 59$ kpc, [Fe/H] $=-2.8$) are the first ultra-faint dwarf galaxy candidates confidently discovered with Gaia, with Pegasus VIII being among the most diffuse Milky Way satellites known. These candidates each host comoving members in Gaia, isochrone-filtered spatial overdensities in deep imaging from the Legacy Surveys, and spectroscopic members from public wide-field surveys. Achelous is a stellar stream ($M_V = -4.5$, $24^\circ$ long, $0.2^\circ$ wide, $d_\odot = 17$ kpc, [Fe/H] $=-1.7$) on a highly retrograde orbit, and is likely the disrupted remnant of an accreted globular cluster. Since only a minority of faint dwarf galaxies host red giants luminous enough to be detected by our search, our discoveries suggest that the census of ultra-faint satellites within $150$ kpc remains incomplete, and demonstrate the ability of Gaia data to unveil diffuse stellar systems lurking in the Galactic outskirts.
+
+ID: 2612.31722
+  VERSIONS: [v1]
+        Fri, 18 Dec 2026 22:33:32 UTC
+  TITLE: Constraints on the Radial Distribution of Dark Matter from Gaia DR4 Asteroid Orbits
+  AUTHORS: Tsai, Yu-Dai
+  JREF: 
+  ABS: We use 79,363 transits of 1,777 asteroids observed by Gaia to constrain the radial distribution of dark matter (DM). For a uniform density, our nominal one-sided $95\%$ upper limit is $8.90 \times 10^{-15}$ kg m$^{-3}$. This is $1.66 \times 10^{7}$ times the mean DM density in the solar neighborhood commonly assumed in direct detection experiments, $\bar{\rho}_{\mathrm{DM}} = 0.3$ GeV $c^{-2}$ cm$^{-3}$. The region between 1.5 and 3.5 astronomical units (au) accounts for $97.3\%$ of the response to a uniform density. Allowing the density to vary with radius, we constrain its volume-weighted average in a Gaussian window. For a standard deviation of 0.25 au, the simultaneous $95\%$ upper limit is most stringent near 2.41 au, where it reaches $10.52 \times 10^{-15}$ kg m$^{-3}$, or $1.97 \times 10^{7} \bar{\rho}_{\mathrm{DM}}$. How much does the radial distribution matter? Placing a fixed mass in the innermost and outermost of 16 equal-width shells can reduce the astrometric signal to $30\%$ of that for a uniform belt. Following the same asteroids over longer intervals and at different orbital phases helps distinguish the displacement due to DM from a small change in the initial orbit. For 787 asteroids, spreading the same number of transits over 5.49 years instead of three reduces the formal uncertainty by a median factor of 7.27. Our constraints cover a new regime of radii and provide a roadmap to ultimately discover dark matter, gravitationally, in the solar system.
+
+ID: 2612.26826
+  VERSIONS: [v1]
+        Wed, 16 Dec 2026 15:45:27 UTC
+  TITLE: A joint dynamical solution for the Galactic potential, bar pattern speed and solar parameters from Gaia DR4
+  AUTHORS: Khoperskov, Sergey; Kordopatis, Georges; van de Ven, Glenn; Steinmetz, Matthias
+  JREF: 
+  ABS: We present a global, self-consistent orbit-superposition model of the Milky Way~(MW) fitted directly to the Gaia DR4 astrometry and radial velocity data. With orbits integrated in a barred potential, our approach predicts the counts in the proper-motion and line-of-sight-velocity space across the sky and as a function of parallax. Since stars of different magnitudes are treated as magnitude `flavours&#39; of the same orbits, each with its own Gaia error kernels, no stellar population-dependent selection function is needed. Searching 16 parameters of the potential, the bar, the Sun and the astrometry, we place the Sun at $R_0=8.17^{+0.03}_{-0.05}$~kpc and find a flat rotation curve with $v_c=236.8\pm2.1$~\kms, a local stellar surface density of $30.5^{+5.4}_{-6.8}$~M$_\odot$\,pc$^{-2}$, a thin disc with a scale length of $2.11^{+0.10}_{-0.12}$~kpc, a local dark-matter density of $0.0117\pm0.0008$~M$_\odot$\,pc$^{-3}$~($0.44\pm0.03$~GeV\,cm$^{-3}$) and $(2.29\pm0.10)\times10^{11}$~M$_\odot$ within 20~kpc, with 68\% statistical intervals that include the difference between the two bar solutions described below. The one quantity that the data leave open is the pattern speed of the bar, for which a slow ($\Omega_b=35.4^{+1.8}_{-2.4}$~\kmskpc) and a fast ($48.2^{+2.3}_{-1.5}$~\kmskpc) solution fit equally well within the orbit-sampling noise. Since our model assumes a bar that rotates with a constant pattern speed, the coexistence of the two solutions may reflect the suggested deceleration of the Galactic bar, and models with a time-dependent pattern speed, fitted to the same Gaia DR4 data together with spectroscopic information, will help to establish whether the bar slows down gradually or changes its pattern speed in a sequence of rapid transitions driven by internal or external perturbations.
+
+ID: 2612.24486
+  VERSIONS: [v1]
+        Tue, 15 Dec 2026 13:42:03 UTC
+  TITLE: The circular velocity, enclosed mass, and dark matter fraction of the LMC
+  AUTHORS: Horta, Danny; Jiménez-Arranz, Óscar
+  JREF: 
+  ABS: Using in-plane velocities for $&gt;200,000$ LMC stars determined from exquisite $\textit{Gaia}$ DR4 astrometry, we determine the circular velocity profile, enclosed mass, and dark matter fraction within a $7$ kpc de-projected radius. To do so, we fit the density profile of the LMC disc using an exponential profile with a scale radius of $R_d=1.40\pm0.01$ kpc accounting for the $\textit{Gaia}$ spatial selection function; we then use this density profile measurement to determine the circular velocity profile under the assumptions of axisymmetry and equilibrium. To test the robustness of our method, we apply our method to a range of $N$-body numerical simulations of LMC-like systems in the KRATOS suite, finding that we can accurately determine $v_c$ within a $\lesssim10\%$ systematic uncertainty. From the circular velocity values, we also determine measurements of the radial acceleration, in-plane orbital frequencies, and kinematic shear and vorticity in the LMC disc across radius. Overall, we find that the mass distribution within $R&#39;\lesssim3.5$ kpc (at approximately $\sim2.5\,R_d$) is baryon dominated, and beyond this radius, becomes dark matter dominated; at $R&#39;=7$ kpc, the mass of the LMC is $\approx3/4$ comprised of dark matter.
+
+ID: 2612.18714
+  VERSIONS: [v1]
+        Fri, 11 Dec 2026 15:44:42 UTC
+  TITLE: No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy
+  AUTHORS: Chandra, Vedant; Dalal, Neal
+  JREF: 
+  ABS: Ursa Major III/UNIONS 1 (UMaIII/U1) is the most extreme ultra-faint satellite system known around the Milky Way. It remains uncertain whether this system is a star cluster or the nearest, tiniest dark-matter-dominated dwarf galaxy. N-body simulations predict that for a star cluster to survive over the $\gtrsim 10$ Gyr stellar age of the system, UMaIII/U1 is the stripped remnant of a much more massive cluster that lost most of its stars. These stripped stars should be detectable as a tidal stream around the remnant. We perform a search for this stream in Gaia DR4, sampling over the phase-space uncertainties of the system across several models of the Milky Way&#39;s gravitational potential. No significant excess of stars is found along any plausible stream track, excluding at $95\%$ confidence the least-massive surviving star cluster models by a factor of five in stream stellar mass. These results imply that either the system arrived on its present orbit within the past 3 Gyr - implausible given its inner-halo orbit - or that it is a dwarf galaxy tidally protected by dark matter. The dwarf galaxy nature of UMaIII/U1 would place some of the tightest constraints on the particle physics of dark matter, motivating more detailed spectroscopic observations of similar systems at the threshold of galaxy formation.
+
+ID: 2612.15636
+  VERSIONS: [v1]
+        Wed, 9 Dec 2026 19:00:00 UTC
+  TITLE: A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES
+  AUTHORS: Tavangar, Kiyan; Price-Whelan, Adrian M.; Chandra, Vedant; Starkman, Nathaniel; Nibauer, Jacob et al. (6)
+  JREF: 
+  ABS: Stellar streams from disrupted globular clusters are sensitive to perturbations from otherwise invisible dark matter subhalos. These encounters should leave behind morphological disturbances like under-densities, discontinuities, and off-track features. Precise data from surveys like Gaia have revealed complex structures in previously known streams like the ATLAS--Aliqa Uma (AAU) stream, which has a &#34;kink&#34; and clear density and width variations along the stream. We use astrometry from Gaia Data Release 4 (DR4) and photometry from the Dark Energy Survey to characterize the density and kinematics of AAU using thalweg, a new, flexible stream density modeling framework. We report the discovery of a new off-track &#34;spur&#34; feature in AAU spanning $\simeq 2.5^\circ$ ($\simeq 1$ kpc), which represents a $6.2\sigma$ excess over our model of the stream and background alone. Like its counterpart in the GD-1 stream, the AAU spur is asymmetrically located on one side of the stream and is potentially connected to a nearby underdensity along the stream track. Furthermore, while it is well-separated from the stream on the sky, it is broadly comoving with the stream with a slight proper motion offset of $7.8\pm 3.8$ km/s along the stream. The existence of under-densities and spurs in two well-studied streams suggests that such features may be common. Detailed stream modeling will help distinguish perturbations by dark matter subhalos from those by baryonic structures, and thus will enable novel constraints on the nature of dark matter.
+
+ID: 2612.13680
+  VERSIONS: [v1]
+        Tue, 8 Dec 2026 18:55:36 UTC
+  TITLE: Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions
+  AUTHORS: del Pino, Andrés; Martínez-García, Alberto M.; Watkins, Laura L.; van der Marel, Roeland P.; Arroyo-Polonio, José María et al. (7)
+  JREF: 
+  ABS: The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content. For decades, only the dispersion along the line of sight has been measurable, which leaves the mass largely degenerate with the anisotropy of the stellar orbits. We aim to derive more precise 3D systemic velocities of these galaxies from the proper motions (PMs) of the fourth Gaia data release (DR4) and published spectroscopic catalogs, and to study the velocity dispersion of the classical dwarf spheroidal galaxies (dSphs) in 3D. We calibrated the DR4 astrometry with quasars, globular clusters, and the dSphs themselves. We ran GetGaia 2.0 on 107 dwarf galaxies, adding line-of-sight velocities ($v_{\rm los}$) from the literature to its membership model. For the eight classical dSphs, we combined the PMs and the published $v_{\rm los}$ of their member stars in a star-by-star likelihood. We provide the systemic PMs of 63 dwarf galaxies, with total uncertainties typically 3.3 times smaller than those from DR3, and the systemic $v_{\rm los}$ of 54 of them. We detect the internal PM dispersion of Fornax, Sculptor, Ursa Minor, and Draco, with radial profiles, and 2D maps for the first three. To our knowledge, these are the first measurements of the PM dispersion of Ursa Minor, and the first that cover the full extent of these galaxies. We also detect its radial component in Ursa Major II. Only Fornax shows a significant anisotropy between the radial and the tangential directions. However, in Fornax, Sculptor, and Ursa Minor the PM dispersion is larger along the major axis than along the minor one, at the 2.7-3.7$\sigma$ level, as expected if their flattening is supported by velocity anisotropy. Combined with published $v_{\rm los}$, Gaia DR4 gives access to the velocity dispersions of the nearest dSphs in 3D, without assuming any dynamical model.
+
+ID: 2511.21823
+  VERSIONS: [v1]
+        Wed, 26 Nov 2025 19:00:07 UTC
+  TITLE: Probing Exotic Astrophysical Dark objects through Astrometric Microlensing from Gaia
+  AUTHORS: Bhandari, Lalit Singh; Rentala, Vikram; Thalapillil, Arun M.; Verma, Himanshu
+  JREF: 
+  ABS: We present the first comprehensive study of astrometric microlensing by exotic astrophysical dark objects, focusing on two theoretically motivated models -- Q-ball and boson star. We demonstrate that these extended objects generate distinctive signatures that depart markedly from point-mass lenses like primordial black holes. The smoking-gun signature for these exotic objects is the emergence of caustics, which form when the lens radius is below a critical threshold. Crossing these caustics induces discontinuous jumps in the images-centroid trajectory, a distinctive feature of these extended dark objects. We show these patterns are sensitive to the internal mass profile, with boson stars generating larger, more prominent caustic structures than Q-balls -- enabling the models to be distinguished. Using the Gaia DR3 stellar catalogue, we forecast a high-yield discovery potential, up to $\sim 6000$ detectable astrometric microlensing events for a 10-year mission, peaking for $M \sim 1-10~M_\odot$ and $R \lesssim 10~\text{AU}$. In the absence of anomalous detections, Gaia can set powerful 90% confidence level constraints on the fractional abundance of these exotic objects, reaching $f_{\mathrm{DM}} \le 10^{-3}$ in the peak region which covers masses from $10^{-1}-10^{7}~M_{\odot}$ and radii $R&lt;10^{6}~\text{AU}$. Crucially, these projected astrometric microlensing constraints are significantly stronger than existing photometric microlensing limits in the $1-10~M_\odot$ mass range. This work establishes astrometric microlensing with Gaia as a powerful, complementary, and near-future probe with the potential to discover exotic astrophysical dark objects.
+
+ID: 2511.00104
+  VERSIONS: [v2]
+        Wed, 17 Jun 2026 23:56:59 UTC
+  TITLE: Testing bosonic dark matter through white dwarf mass measurements
+  AUTHORS: Mourelle, Jorge Castelo; Sanchis-Gual, Nicolas; Font, José A.; Bustillo, Juan Calderón
+  JREF: 
+  ABS: Mass estimates of white dwarfs via electromagnetic methods, often differ from those obtained through gravitational redshift measurements, in some cases with discrepancies ranging in $5-15\%$ across independent datasets. Although many of the discrepancies reported in large spectroscopic surveys and confirmed by high-precision techniques such as astrometric microlensing and wide-binary analyses may be attributable to thermal effects, model uncertainties or measurement errors prevent a complete description of some of the observations. Here, we explore an alternative explanation based on the presence of a gravitationally coupled bosonic scalar field that contributes to the stellar mass while remaining electromagnetically invisible. We construct stationary, static mixed configurations consisting of a white dwarf that presents a bosonic scalar field (dark matter) component, forming a composite white dwarf-boson star system. We explore families of solutions showing that a scalar field fraction $f_{\rm DM} \sim 5-15\%$ to the mass contribution can account for the observed redshift excess. Our models provide a physically motivated explanation for the mass bias, might offer new observational signatures, and allow us to place preliminary constraints on the mass and compactness of the scalar field configuration. Finally, using our theoretical framework in combination with Bayesian model selection we provide plausible bounds for the mass of the constituent (ultralight) bosonic particle.
+
+ID: 2511.19606
+  VERSIONS: [v2]
+        Sat, 18 Jul 2026 08:18:37 UTC
+  TITLE: Periodic Gravitational Lensing with Oscillating Boson Stars
+  AUTHORS: Yang, Xing-Yu; Chen, Tan; Cai, Rong-Gen
+  JREF: Phys. Rev. Lett. 137, 031403 (2026)
+  ABS: We show that oscillating (real-scalar) boson stars generically host an \emph{oscillating radial caustic}. Sources near this caustic cross it every half period, thereby producing periodic caustic-crossing lensing. The resulting observables are phase locked to the lens oscillation: image-pair creation or annihilation, changing image morphology, achromatic photometric spikes, and astrometric motion. This signal provides a distinctive target for time-domain astronomy, and its detection would reveal an intrinsically time-dependent compact dark-sector object. Event-number estimates indicate a measurable discovery space with current astrometric and high-cadence photometric surveys, while null searches would constrain the abundance of such objects as dark matter. The predictions rely only on the dynamics of real-scalar condensates and extend naturally to self-interacting real scalars, including axionlike particles, and to ultralight vector bosons.
+
+ID: 2511.20761
+  VERSIONS: [v2]
+        Fri, 20 Mar 2026 09:12:02 UTC
+  TITLE: Caustic crossings in giant arcs with extended dark matter objects
+  AUTHORS: Croon, Djuna; Crossey, Benedict; Diego, Jose Maria; Kavanagh, Bradley J.; Palencia, Jose Maria
+  JREF: IPPP/25/82
+  ABS: Caustic-crossing stars observed in giant arcs behind galaxy clusters provide a powerful probe of dark matter substructure. While previous work has focused on point-like lenses such as primordial black holes, we extend this framework to extended dark objects (EDOs), including ultracompact minihalos formed from the collapse of primordial overdensities. We develop an analytic model of microlensing by EDOs embedded in a macrolensing cluster potential and derive the resulting caustics and light curves. Depending on the EDO size relative to the effective Einstein radius, we show that they may generate additional narrow caustics, leading to novel features in the light curve. Applying our framework to the MACS J1149 LS1 ``Icarus&#39;&#39; event, we constrain EDOs with radii up to $10^7 R_\odot$. Our results demonstrate that caustic-crossing events complement galactic microlensing searches, as they can probe EDOs with larger physical size. We discuss the implications for current and future observations, which promise to deliver a statistical sample of caustic transients and correspondingly sharper constraints on dark objects.
+
+ID: 2609.04308
+  VERSIONS: [v1]
+        Thu, 3 Sep 2026 18:00:00 UTC
+  TITLE: Supernova microlensing as a probe of ultracompact minihalos and primordial cosmology
+  AUTHORS: Croon, Djuna; Muñoz, Sergio Sevillano; Zumalacarregui, Miguel
+  JREF: IPPP/26/61, IFT-UAM/CSIC-26-123
+  ABS: We propose using supernova microlensing to search for ultracompact minihalos and other extended dark structures seeded by enhanced primordial small-scale power. Unlike conventional microlensing searches, which are often optimized for primordial black holes, cosmological supernovae are sensitive to lenses with physical sizes comparable to their Einstein radii (up to $\sim {\rm pc}\left(M/10^4M_\odot\right)^{1/2}$ scale), opening a qualitatively different region of dark object parameter space. We compute the extended object detection efficiency relative to point lenses. We then show how projected limits on the abundance of ultracompact minihalos can be mapped, in benchmark formation scenarios, onto constraints on the primordial power spectrum. With the Vera C. Rubin Observatory expected to deliver an unprecedented LSST supernova sample, supernova microlensing is poised to become a timely and complementary probe of small-scale structure and the physics of the early Universe.
+
+ID: 2607.18185
+  VERSIONS: [v1]
+        Mon, 20 Jul 2026 17:23:48 UTC
+  TITLE: Wide binaries in ultra-faint dwarf galaxies as a probe of extended dark objects
+  AUTHORS: Olea-Romacho, María Olalla
+  JREF: 
+  ABS: Wide stellar binaries are sensitive dynamical probes of dark matter substructure. We generalize existing point-mass disruption constraints to spherical extended dark objects and apply the resulting framework to the population of wide-binary candidates identified in the ultra-faint dwarf galaxy Bootes I. We derive 95% confidence limits on the dark matter fraction as a function of the perturber mass, the radius enclosing 90% of the mass, and the density profile, considering Navarro-Frenk-White, r^-3/2, and r^-9/4 models. Sufficiently compact objects converge to the point-mass limit, whereas finite size suppresses binary disruption when the perturber becomes comparable to the relevant encounter and binary scales. The constraints remain sensitive to dark matter fractions well below unity over a broad region of the mass-radius plane and extend to objects substantially larger than those accessible to conventional microlensing searches. As an application, we map the r^-3/2 results onto ultracompact minihalos and derive an illustrative constraint on the primordial curvature power spectrum. Ultra-faint-dwarf wide binaries therefore offer a purely gravitational probe of the abundance of extended dark matter objects and of the small-scale primordial curvature power spectrum.
+
+ID: 2407.02573
+  VERSIONS: [v2]
+        Mon, 20 Jan 2025 17:51:51 UTC
+  TITLE: Repository for extended dark matter object constraints
+  AUTHORS: Croon, Djuna; Muñoz, Sergio Sevillano
+  JREF: IPPP/24/38
+  ABS: Extended dark matter objects (EDOs) are popular dark matter candidates that interact gravitationally with the Standard Model. These gravitational interactions can be used to constrain their allowed parameter space. However, EDOs can have different formation mechanisms, sizes, and shapes, requiring a case-by-case analysis when studying their impact on different areas of cosmology. We thus present a repository of all available bounds for these objects, with a code that allows plotting user-defined combinations of all up-to-date bounds for a given shape and different radii. We propose a standard for the EDOs&#39; mass profiles so that different sets of bounds are consistent with each other, and provide instructions on using the code and contributing to the repository.
+
+ID: 2402.00107
+  VERSIONS: [v2]
+        Fri, 7 Mar 2025 16:40:03 UTC
+  TITLE: Microlensing signatures of extended dark objects using machine learning
+  AUTHORS: Romão, Miguel Crispim; Croon, Djuna
+  JREF: IPPP/24/02
+  ABS: This paper presents a machine learning-based method for the detection of the unique gravitational microlensing signatures of extended dark objects, such as boson stars, axion miniclusters and subhalos. We adapt MicroLIA, a machine learning-based package tailored to handle the challenges posed by low-cadence data in microlensing surveys. Using realistic observational timestamps, our models are trained on simulated light curves to distinguish between microlensing by point-like and extended lenses, as well as from other object classes which give a variable magnitude. We show that boson stars, examples of objects with a relatively flat mass distribution, can be confidently identified for $0.8 \lesssim r/r_E\lesssim 3$. Intriguingly, we also find that more sharply peaked structures, such as NFW-subhalos, can be distinctly recognized from point-lenses under regular observation cadence. Our findings significantly advance the potential of microlensing data in uncovering the elusive nature of extended dark objects. The code and dataset used are also provided.
+
+ID: 2109.04283
+  VERSIONS: [v2]
+        Tue, 21 Jun 2022 03:47:11 UTC
+  TITLE: Microlensing constraints on axion stars including finite lens and source size effects
+  AUTHORS: Fujikura, Kohei; Hertzberg, Mark P.; Schiappacasse, Enrico D.; Yamaguchi, Masahide
+  JREF: RESCEU-17/21
+  ABS: A fraction of light scalar dark matter, especially axions, may organize into Bose-Einstein condensates, gravitationally bound clumps, &#34;boson stars&#34;, and be present in large number in galactic halos today. We compute the expected number of gravitational microlensing events of clumps composed of the ordinary QCD axion and axion-like-particles and derive microlensing constraints from the EROS-2 survey and the Subaru Hyper Suprime-Cam observation. We perform a detailed lensing calculation, including the finite lens and source size effects in our analysis. We constrain the axion mass in terms of the fraction of dark matter collapsed into clumps, the individual clump densities, and the axion self-coupling. We also consider and constrain clumps composed of a generic scalar dark matter candidate with repulsive self-interactions. Our analysis opens up a new window for the potential discovery of dark matter.
+
+ID: 2002.08962
+  VERSIONS: [v2]
+        Mon, 13 Apr 2020 20:29:24 UTC
+  TITLE: Gravitational microlensing by dark matter in extended structures
+  AUTHORS: Croon, Djuna; McKeen, David; Raj, Nirmal
+  JREF: Phys. Rev. D 101, 083013 (2020)
+  ABS: Dark matter may be in the form of non-baryonic structures such as compact subhalos and boson stars. Structures weighing between asteroid and solar masses may be discovered via gravitational microlensing, an astronomical probe that has in the past helped constrain the population of primordial black holes and baryonic MACHOs. We investigate the non-trivial effect of the size of and density distribution within these structures on the microlensing signal, and constrain their populations using the EROS-2 and OGLE-IV surveys. Structures larger than a solar radius are generally constrained more weakly than point-like lenses, but stronger constraints may be obtained for structures with mass distributions that give rise to caustic crossings or produce larger magnifications.
+
+ID: 2007.12697
+  VERSIONS: [v1]
+        Fri, 24 Jul 2020 18:00:00 UTC
+  TITLE: Subaru through a different lens: microlensing by extended dark matter structures
+  AUTHORS: Croon, Djuna; McKeen, David; Raj, Nirmal; Wang, Zihui
+  JREF: Phys. Rev. D 102, 083021 (2020)
+  ABS: We investigate gravitational microlensing signals produced by a spatially extended object transiting in front of a finite-sized source star. The most interesting features arise for lens and source sizes comparable to the Einstein radius of the setup. Using this information, we obtain constraints from the Subaru-HSC survey of M31 on the dark matter populations of NFW subhalos and boson stars of asteroid to Earth masses. These lens profiles capture the qualitative behavior of a wide range of dark matter substructures. We find that deviations from constraints on point-like lenses (e.g. primordial black holes and MACHOs) become visible for lenses of radius 0.1 $R_\odot$ and larger, with the upper bound on lens masses weakening with increasing lens size.
+
+ID: 2003.13182
+  VERSIONS: [v2]
+        Fri, 2 Oct 2020 01:16:32 UTC
+  TITLE: Tests of Dark MACHOs: Lensing, Accretion, and Glow
+  AUTHORS: Bai, Yang; Long, Andrew J.; Lu, Sida
+  JREF: 
+  ABS: Dark matter could take the form of dark massive compact halo objects (dMACHOs); i.e., composite objects that are made up of dark-sector elementary particles, that could have a macroscopic mass from the Planck scale to above the solar mass scale, and that also admit a wide range of energy densities and sizes. Concentrating on the gravitational interaction of dMACHOs with visible matter, we map out the mass-radius parameter space that is consistent with gravitational lensing experiments, as well as anisotropies of the cosmic microwave background (CMB) based on the spherical accretion of matter onto a dMACHO in the hydrostatic approximation. For dMACHOs with a uniform-density mass profile and total mass in the range of $\sim 10^{-12} - 10\,M_\odot$, we find that a dMACHO could explain 100% of the dark matter if its radius is above $\approx 3$ times the Einstein radius of the lensing system. For a larger mass above $10\,M_\odot$, a dMACHO with radius above $\sim 1 \times 10^8 \mbox{cm} \times(M/100\,M_\odot)^{9/2}$ is consistent with CMB observables. For a lighter dMACHO with mass below $\sim 10^{-12}\,M_\odot$, there still is not a good experimental probe. Finally, we point out that heavier dMACHOs with masses $\sim 0.1\,M_\odot$ may be observed by X-ray and optical telescopes if they reside at rest in a large molecular cloud, nearby to our solar system, and accrete ordinary matter to emit photons.
+
+ID: 2403.12146
+  VERSIONS: [v2]
+        Tue, 14 May 2024 15:07:26 UTC
+  TITLE: Gaia&#39;s binary star renaissance
+  AUTHORS: El-Badry, Kareem
+  JREF: 
+  ABS: Stellar multiplicity is among the oldest and richest problems in astrophysics. Binary stars are a cornerstone of stellar mass and radius measurements that underpin modern stellar evolutionary models. Binaries are the progenitors of many of the most interesting and exotic astrophysical phenomena, ranging from type Ia supernovae to gamma ray bursts, hypervelocity stars, and most detectable stellar black holes. They are also ubiquitous, accounting for about half of all stars in the Universe. In the era of gravitational waves, wide-field surveys, and open-source stellar models, binaries are coming back stronger than a nineties trend. Much of the progress in the last decade has been enabled by the Gaia mission, which provides high-precision astrometry for more than a billion stars in the Milky Way. The Gaia data probe a wider range of binary separations and mass ratios than most previous surveys, enabling both an improved binary population census and discovery of rare objects. I summarize recent results in the study of binary stars brought about by Gaia, focusing in particular on developments related to wide ($a \gtrsim 100$ au) binaries, evidence of binarity from astrometric noise and proper motion anomaly, astrometric and radial velocity orbits from Gaia DR3, and binaries containing non-accreting compact objects. Limitations of the Gaia data, the importance of ground-based follow-up, and anticipated improvements with Gaia DR4 are also discussed.
+
+ID: 2305.07915
+  VERSIONS: [v1]
+        Sat, 13 May 2023 13:16:41 UTC
+  TITLE: The Weak Gravity Conjecture, Overcharged Shells and Gravitational Traps
+  AUTHORS: Kehagias, Alex; Kokkotas, Kostas D.; Riotto, Antonio; Taskas, John; Tringas, George
+  JREF: 
+  ABS: The Weak Gravity Conjecture predicts that in quantum gravity there should exist overcharged states, that is states with charge larger than their mass. Extending this to large masses and charges, we are expecting similar overcharged classical solutions. This has been demonstrated in higher-derivative extensions of General Relativity. In this paper we investigate the existence of overcharged solutions in General Relativity. We study the dynamics of a thin shell of mass $m$ and charge $Q$ under the action of its own gravitational and $U(1)$ fields. We show that shells with surface energy $\sigma$ and pressure $P$ obeying $P=w\sigma$ with $0\leq w\leq 1$ are necessarily undercharged $m\geq |Q|$ and always collapse to form Reissner-Nordström black holes. Nevertheless, if $-1\leq w&lt;0$, we find that overcharged $m\leq |Q|$ shells exist, which however, are inevitably stabilized at finite radial distance.
+
+ID: 2006.03424
+  VERSIONS: [v1]
+        Fri, 5 Jun 2020 13:24:56 UTC
+  TITLE: Compact, charged boson-stars, -shells in the $\mathbb{C}P^N$ gravitating nonlinear sigma model
+  AUTHORS: Sawado, Nobuyuki; Yanai, Shota
+  JREF: Phys. Rev. D 102, 045007 (2020)
+  ABS: We study $U(1)$ gauged gravitating compact $Q$-ball, $Q$-shell solutions in a nonlinear sigma model with the target space $\mathbb{C}P^N$. The models with odd integer $N$ and a special potential can be parameterized by $N$-th complex scalar fields and they support compact solutions. Implementing the $U(1)$ gauge field in the model, the behavior of the solutions become complicated than the global model. Especially, they exhibit branch, i.e., two independent solutions with same shooting parameter. The energy of the solutions in the first branch behaves as $E\sim Q^{5/6}$ for small $Q$, where $Q$ stands for the $U(1)$ Noether charge. For the large $Q$, it gradually deviates from the scaling $E\sim Q^{5/6}$ and, for the $Q$-shells it is $E\sim Q^{7/6}$, which forms the second branch. A coupling with gravity allows for harboring of the Schwarzschild black holes for the $Q$-shell solutions, forming the charged boson shells. The space-time then consist of a charged black hole in the interior of the shell, surrounded by a $Q$-shell, and the outside becomes a Reissner-Nordström space-time. These solutions inherit the scaling behavior of the flat space-time.
+
+ID: 1812.08363
+  VERSIONS: [v2]
+        Wed, 16 Jan 2019 07:41:38 UTC
+  TITLE: Gravitating compact $Q$-ball and $Q$-shell solutions in the $\mathbb{C}P^N$ nonlinear sigma model
+  AUTHORS: Klimas, Pawel; Sawado, Nobuyuki; Yanai, Shota
+  JREF: Phys. Rev. D 99, 045015 (2019)
+  ABS: We study compact gravitating $Q$-ball, $Q$-shell solutions in a sigma model with the target space $\mathbb{C}P^N$. Models with odd integer $N$ and suitable potential can be parameterized by $N$-th complex scalar fields and they support compact solutions. A coupling with gravity allows for harboring of the Schwarzschild black holes for the $Q$-shell solutions. The energy of the solutions behaves as $E\sim |Q|^{5/6}$, where $Q$ stands for the $U(1)$ Noether charge, for both the gravitating and the black hole this http URL difference from the solutions of the flat space is that upper bound of $|Q|$ appears when the coupling with gravity is stronger. The maximal value of $|Q|$ quickly reduces for larger coupling constant. It may give us a useful hint of how a star forms its shape with a certain finite number of particles.
+
+ID: 1310.3632
+  VERSIONS: [v1]
+        Mon, 14 Oct 2013 11:26:36 UTC
+  TITLE: Compact (A)dS Boson Stars and Shells
+  AUTHORS: Hartmann, Betti; Kleihaus, Burkhard; Kunz, Jutta; Schaffer, Isabell
+  JREF: Phys. Rev. D88 (2013) 124033
+  ABS: We present compact Q-balls in an (Anti-)de Sitter background in D dimensions, obtained with a V-shaped potential of the scalar field. Beyond critical values of the cosmological constant compact Q-shells arise. By including the gravitational back-reaction, we obtain boson stars and boson shells with (Anti-)de Sitter asymptotics. We analyze the physical properties of these solutions and determine their domain of existence. In four dimensions we address some astrophysical aspects.
+
+ID: astro-ph/9807141
+  VERSIONS: [v1]
+        Tue, 14 Jul 1998 16:23:17 UTC
+  TITLE: Microlensing of Circumstellar Envelopes I. Simplified considerations for diagnosing radial and azimuthal flow
+  AUTHORS: Ignace, R.; Hendry, M. A.
+  JREF: AST 98-08
+  ABS: This paper presents first results on the line profile shapes from a circumstellar envelope in bulk motion as modified by a microlensing event. Only geometrically and optically thin spherical shells in uniform expansion or rotation are considered here so as to emphasise the information content available in the profile shapes. In particular it is demonstrated that for the case of expansion, the line emission can increase by significant factors and the time variation of the profile shape is symmetric about line centre. For uniform rotation the line emission also increases significantly, but the time evolution of the profile shape is distinctly asymmetric. Thus, microlensing is seen to yield information about the velocity field in the extended envelope. We elaborate on (a) the observational advantages of tailoring microlensing programs toward detecting extended circumstellar envelopes, (b) the use of multiline observations to infer other properties of the envelopes, such as the ionization stratification, (c) the use of the continuum excess emission at infrared wavelengths as a means of probing the envelope structure, and (d) the use of polarisation for constraining the properties of ``clumpy&#39;&#39; winds.
+
+ID: 2504.09521
+  VERSIONS: [v1]
+        Sun, 13 Apr 2025 11:25:04 UTC
+  TITLE: Observing boson stars in binary systems: The case of Gaia BH1
+  AUTHORS: Passos, Pedro; Olivares-Sánchez, Héctor R.; Font, José A.; Onofre, António
+  JREF: 
+  ABS: The Gaia experiment recently reported the observation of a binary system composed of a Sun-like star orbiting a dark compact object, known as Gaia BH1. The nature of the compact object remains uncertain. While the Gaia mission identifies it as a black hole candidate, the absence of X-ray or radio detections challenges that interpretation, and alternative exotic compact objects such as boson stars have also been suggested. In this paper, we study whether a boson star could account for the observed properties of the source. To do so we compute the X-ray luminosity of the central dark object as a result of spherically symmetric (Bondi-Michel) accretion of matter, comparing our results for the cases in which the dark object is a Schwarzschild black hole or a non rotating boson star. Our model incorporates realistic interstellar medium properties, ranging from hot ionized gas to dense molecular clouds. By solving the governing equations numerically, we calculate mass accretion rates and derive the resulting Bremsstrahlung X-ray luminosities. Black holes and boson stars fundamentally differ by the absence of an event horizon in the latter, which directly impacts accretion dynamics as there is an accumulation of mass in regions closer to the boson star, which will significantly change the observed X-ray emission. For the Gaia BH1 system we find that accretion onto a black hole yields luminosities of $\sim10^{27} \ \text{erg}\, \text{cm}^{-2}\, \text{s}^{-1}$ which corresponds to an X-ray flux undetectable by Chandra sensitivity. On the other hand, boson star accretion can produce observable luminosities in the order of $10^{27} \ \text{to} \ 10^{41} \ \text{erg}\, \text{cm}^{-2}\, \text{s}^{-1}$.
+
+ID: 2611.03793
+  VERSIONS: [v1]
+        Mon, 2 Nov 2026 19:00:04 UTC
+  TITLE: Gaia&#39;s dark partners: A new signature of dissipative dark matter
+  AUTHORS: Bhalla, Badal; Dunsky, David; Ghalsasi, Akshay; Lehmann, Benjamin V.; Lodman, Jackie et al. (6)
+  JREF: MIT-CTP/6091
+  ABS: The Gaia mission has greatly improved our understanding of the stellar binary population. Beyond providing an extensive catalog of binary systems with two luminous stars, Gaia has also discovered several systems that appear to be star--black hole (BH) binaries. One of the leading candidate formation channels for these systems is dynamical exchange, in which one component of a star--star binary is ejected from the system and replaced by a BH. Exchange processes are very sensitive to the velocity distribution of the incoming objects, and become very efficient in the limit that perturbers are slow, so the exchanged binary population is a sensitive probe of slow-moving objects. A population of slow-moving, nonluminous objects is naturally produced in dissipative dark matter (DDM) scenarios, where a subcomponent of dark matter can cool to form a dark disk and dark compact objects (DCOs), including but not limited to BHs, with a small velocity dispersion. In this work, we evaluate the rate at which DCOs formed by DDM exchange into star--star binaries to form star--DCO binaries. We find that in a wide range of parameter space, even under conservative assumptions, the rate of exchange interactions is sufficient to produce the objects that Gaia has observed to date. In some portions of parameter space, the predicted exchange rate is well in excess of the rate estimated from observations. We point out the potential for competitive constraints on the DDM parameter space with current and future data, making the Gaia mission an important testbed for dark sector cooling.
+
+ID: 2112.05766
+  VERSIONS: [v2]
+        Tue, 28 Jun 2022 16:39:17 UTC
+  TITLE: How to search for Mirror Stars with Gaia
+  AUTHORS: Howe, Aaron; Setford, Jack; Curtin, David; Matzner, Christopher D.
+  JREF: 
+  ABS: We show for the first time how to conduct a direct search for dark matter using Gaia observations. Its public astrometric data may contain the signals of mirror stars, exotic compact objects made of atomic dark matter with a tiny kinetic mixing between the dark and SM photon. Mirror stars capture small amounts of interstellar material in their cores, leading to characteristic optical/IR and X-ray emissions. We develop the detailed pipeline for conducting a mirror star search using data from Gaia and other stellar catalogues, and demonstrate our methodology by conducting a search for toy mirror stars with a simplified calculation of their optical/IR emissions over a wide range of mirror star and hidden sector parameters. We also obtain projected exclusion bounds on the abundance and properties of mirror stars if no candidates are found, demonstrating that Gaia is a new and uniquely powerful probe of atomic dark matter. Our study provides the blueprint for a realistic mirror star search that includes a more complete treatment of the captured interstellar gas in the future.
+
+ID: 2311.18086
+  VERSIONS: [v1]
+        Wed, 29 Nov 2023 21:13:49 UTC
+  TITLE: Electromagnetic Signatures of Mirror Stars
+  AUTHORS: Armstrong, Isabella; Gurbuz, Berkin; Curtin, David; Matzner, Christopher
+  JREF: 
+  ABS: Mirror Stars are a generic prediction of dissipative dark matter models, including minimal atomic dark matter and twin baryons in the Mirror Twin Higgs. Mirror Stars can capture regular matter from the interstellar medium through extremely suppressed kinetic mixing interactions between the regular and the dark photon. This accumulated &#34;nugget&#34; will draw heat from the mirror star core and emit highly characteristic X-ray and optical signals. In this work, we devise a general parameterization of mirror star nugget properties that is independent of the unknown details of mirror star stellar physics, and use the Cloudy spectral synthesis code to obtain realistic and comprehensive predictions for the thermal emissions from optically thin mirror star nuggets. We find that mirror star nuggets populate an extremely well-defined and narrow region of the HR diagram that only partially overlaps with the white dwarf population. Our detailed spectral predictions, which we make publicly available, allow us to demonstrate that optically thin nuggets can be clearly distinguished from white dwarf stars by their continuum spectrum shape, and from planetary nebulae and other optically thin standard sources by their highly exotic emission line ratios. Our work will enable realistic mirror star telescope searches, which may reveal the detailed nature of dark matter.
+
+ID: 2604.00106
+  VERSIONS: [v1]
+        Tue, 31 Mar 2026 18:21:21 UTC
+  TITLE: Generalized Predictions for the Electromagnetic Signatures of Mirror Stars
+  AUTHORS: Cabral, Franco; Williamson, Stuart; Curtin, David; Matzner, Christopher D.
+  JREF: 
+  ABS: Mirror Stars are a generic prediction of dissipative dark matter models, including minimal atomic dark matter and twin baryons in the Mirror Twin Higgs. Mirror Stars capture regular atoms from the interstellar medium through highly suppressed kinetic mixing interactions between the regular and the dark photon. This results in the accumulation of a &#34;nugget&#34;, which draws heat from the mirror star core and emits distinctive X-ray and optical signals. In this work, we solve the stellar structure equations of optically thick nuggets across a wide range of the effective mirror star parameter space, and characterize their emission spectra using stellar atmosphere models. This complements an earlier analysis of lower-mass optically thin nuggets. We find that optically thick mirror star nuggets occupy distinct regions of the (stellar surface temperature, luminosity, surface gravity) space, and can be distinguished from regular stars in both HR diagrams and temperature-surface-gravity diagrams using astrometric and spectroscopic stellar catalogues. Our detailed predictions, which are publicly available, now give for the first time a general picture of mirror star signals in the optical and IR to enable realistic mirror star searches using existing catalogues and new telescope observations.
+
+ID: astro-ph/0507153
+  VERSIONS: [v2]
+        Fri, 7 Apr 2006 23:22:58 UTC
+  TITLE: Evolutionary and structural properties of mirror star MACHOs
+  AUTHORS: Berezhiani, Zurab; Ciarcelluti, Paolo; Cassisi, Santi; Pietrinferni, Adriano
+  JREF: Astropart.Phys.24:495-510,2006
+  ABS: There can exist a hidden sector of the Universe in the form of parallel &#39;&#39;mirror&#39;&#39; world which has the same particle physics as the observable world and interacts with the latter only gravitationally. Big Bang Nucleosynthesis bounds demand that the mirror sector should have a smaller temperature than the ordinary one. This implies that the mirror matter could play a role of dark matter, and in addition its chemical content should be dominated by helium. Here we study the evolutionary and structural properties of the mirror stars which essentially are similar to that of the ordinary stars but with higher helium contents. Being invisible in terms of photons, they could be observed only as MACHOs in the microlensing experiments. Using a numerical code, we compute evolution of stars with large helium abundances (Y = 0.30-0.80) and a wide range of masses, from 0.5 to 10 solar masses. We found that helium dominated mirror star should have much faster evolutionary time (up to a factor 30) than the ordinary star with the same mass. In addition, we show the diagrams of luminosities, effective temperatures, central temperatures and densities, and compute the masses of the He core at ignition and the minimum mass for carbon ignition, for different chemical compositions. The general conclusion is that mirror stars evolve faster as compared to ordinary ones, and explode earlier as type II supernovae, thus enriching the galactic halo of processed mirror gas with higher metallicity, with implications for MACHO observations and galaxy evolution.
+
+ID: astro-ph/0001362
+  VERSIONS: [v2]
+        Mon, 12 Jun 2000 21:11:10 UTC
+  TITLE: Mirror Dark Matter and Core Density of Galaxies
+  AUTHORS: Mohapatra, Rabindra N.; Teplitz, Vigdor L.
+  JREF: UMD-PP-00-051
+  ABS: We present a particle physics realization of a recent suggestion by Spergel and Steinhardt that collisional but dissipationless dark matter may resolve the core density problem in dark matter-dominated galaxies such as the dwarf galaxies. The realization is the asymmetric mirror universe model introduced to explain the neutrino puzzles and the microlensing anomaly. The mirror baryons are the dark matter particles with the desired properties. The time scales are right for resolution of the core density problem and formation of mirror stars (MACHOs observed in microlensing experiments). The mass of the region homogenized by Silk damping is between a dwarf and a large galaxy.
+
+ID: astro-ph/9902085
+  VERSIONS: [v1]
+        Thu, 4 Feb 1999 21:20:59 UTC
+  TITLE: Mirror Matter MACHOs
+  AUTHORS: Mohapatra, Rabindra N.; Teplitz, Vigdor L.
+  JREF: Phys.Lett. B462 (1999) 302-309
+  ABS: We propose that the massive compact halo objects (MACHOs) observed in the recent microlensing experiments with an apparent best fit mass of about $0.5 M_{\odot}$ are objects made out of ``mirror&#39;&#39; baryonic matter rather than familiar baryons. Such a possibility arises naturally within the framework of mirror matter models proposed recently to accomodate the sterile neutrinos that seem necessary to solve all the neutrino puzzles simultaneusly. We show that for mirror matter parameters that fit the neutrino observations, the maximum mass of mirror stars are of order $0.5 M_{\odot}$ and their main sequence lifetime is much less than the age of the universe. They are therefore likely to be black holes. Mirror matter machos have the advantage that they do not suffer from the problems encountered in the conventional red, brown or white dwarf interpretation. The calculations also apply to the question of how the world of familiar matter would be different if all fundamental mass parameters were.
+

@@ -1,0 +1,98 @@
+{
+  "sources": {
+    "NONARXIV-CLAY-NS-STATUS": {
+      "title": "Clay Mathematics Institute — Navier–Stokes Equation Problem Page",
+      "url": "https://www.claymath.org/millennium/Navier-Stokes-Equation/",
+      "checked_utc": "2026-12-31T04:00:00Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-CLAY-DEC-UPDATE": {
+      "title": "Clay Mathematics Institute — Millennium Prize Problems Update (Dec 2026)",
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "checked_utc": "2026-12-31T04:00:01Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-BUCKMASTER-NS-REPO": {
+      "title": "Alpöge 与 Buckmaster 的 2026-11-20 证明包说明",
+      "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/README.md",
+      "scope": "证书未随仓库发布，最后补丁在打包时未重建。",
+      "commit": "ad53419de079eb8f95f60313473374624a348546",
+      "sha256": "b8f97ce84a87a523d45ba109a2a1f927f81b43faca303fab8086ea1000b6c2df",
+      "checked_utc": "2026-12-31T06:00:11.107370+00:00"
+    },
+    "NONARXIV-BUCKMASTER-LEAN-README": {
+      "title": "全空间与周期初值量词及证书条件",
+      "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/README.md",
+      "scope": "每个黏性系数分别存在初值。条件定理与实际数值检验分开。",
+      "commit": "ad53419de079eb8f95f60313473374624a348546",
+      "sha256": "6c9fcebe97850fc2b26c5f2adf6f9fdaa03fb8811cbf1b1ca675c8a0dd130065",
+      "checked_utc": "2026-12-31T06:00:11.182096+00:00"
+    },
+    "NONARXIV-OPENAI-NS-2026": {
+      "title": "OpenAI (2026-09-08) — Forced 3D Navier–Stokes Blowup Announcement",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "checked_utc": "2026-12-31T04:00:03Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-KM3NET-NATURE-2025": {
+      "title": "KM3NeT Collaboration (2025, Nature 638, 376) — Observation of an ultra-high-energy cosmic neutrino (KM3-230213A)",
+      "url": "https://www.nature.com/articles/s41586-024-08543-1",
+      "checked_utc": "2026-12-31T04:00:03Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-CHEN-PRL-2025": {
+      "title": "Chen et al. (2025, Phys. Rev. Lett., DOI 10.1103/q756-hzmt) — Updated 14N(p,gamma)15O S_114(0) = 1.93 +/- 0.10 keV b",
+      "url": "https://doi.org/10.1103/q756-hzmt",
+      "checked_utc": "2026-12-31T04:00:04Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-MANDAL-SCIREP-2026": {
+      "title": "Mandal & Kosovichev (2026, Scientific Reports) — Helioseismic Deep/Tachocline Solar Dynamo Evidence",
+      "url": "https://www.nature.com/articles/s41598-025-34336-1",
+      "checked_utc": "2026-12-31T04:00:05Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-CHIME-CAT2-WEB": {
+      "title": "CHIME/FRB Collaboration (2026) — Public Catalog 2 Portal",
+      "url": "https://chime-frb.ca/catalogs/catalog2",
+      "checked_utc": "2026-12-31T04:00:06Z",
+      "scope": "沿用 v2 来源，二审查过原文或出版元数据。"
+    },
+    "NONARXIV-WB-CORRECTION": {
+      "title": "宽双星论文作者更正，2026-09-08",
+      "url": "https://github.com/HBoufourou/paperI-wide-binaries/blob/2d0c9223275bfbb2c2257ed0f4c03c06a7bd0107/README.md",
+      "scope": "作者撤回以模拟样本为观测的推断，仅保留条件模拟研究。",
+      "commit": "2d0c9223275bfbb2c2257ed0f4c03c06a7bd0107",
+      "sha256": "2ee331a6bd4511feee743905d7431a13b3c1f49605ffb9ca9615d1e0abcdd707",
+      "checked_utc": "2026-12-31T06:00:11.294866+00:00"
+    },
+    "NONARXIV-WB-PROTOCOL": {
+      "title": "历史 DR4 预登记的适用边界",
+      "url": "https://github.com/HBoufourou/paperI-wide-binaries/blob/2d0c9223275bfbb2c2257ed0f4c03c06a7bd0107/protocole/STATUS_2026-09-08.md",
+      "scope": "原预登记未验证真实 DR4 的污染和选择效应。",
+      "commit": "2d0c9223275bfbb2c2257ed0f4c03c06a7bd0107",
+      "sha256": "4d17533dcee7f39b74ccf571e55e3d8d177bf4c66d63fd67180f5a0f12f45577",
+      "checked_utc": "2026-12-31T06:00:11.417036+00:00"
+    },
+    "NONARXIV-CLAY-FEFFERMAN": {
+      "title": "Fefferman 官方题面 A–D",
+      "url": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+      "scope": "第 2 页，四种题面及正则性条件。"
+    },
+    "NONARXIV-ESA-GAIA-DR4": {
+      "title": "Gaia DR4 官方数据文档",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/",
+      "scope": "发布范围不保证每对宽双星具有必要的多历元视向速度。"
+    },
+    "NONARXIV-JWST-NIRSPEC": {
+      "title": "JWST NIRSpec 仪器手册",
+      "url": "https://jwst-docs.stsci.edu/jwst-near-infrared-spectrograph",
+      "scope": "标称波段 0.6–5.3 μm，实际覆盖取决于模式。"
+    },
+    "NONARXIV-WB-LEGACY": {
+      "title": "历史数据包 v1.0，2026-08-24",
+      "url": "https://zenodo.org/records/22073431",
+      "scope": "仅用于追溯旧稿，不能替代作者更正稿。"
+    }
+  }
+}

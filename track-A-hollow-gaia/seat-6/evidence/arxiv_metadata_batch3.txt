@@ -1,0 +1,155 @@
+﻿
+ID: 2301.00822
+  VERSIONS: [v1] Mon, 2 Jan 2023 19:00:01 UTC ; [v2] Mon, 13 Feb 2023 21:10:05 UTC ; [v3] Tue, 20 Jun 2023 20:32:26 UTC
+  TITLE: Detecting Dark Compact Objects in Gaia DR4: A Data Analysis Pipeline for Transient Astrometric Lensing Searches
+  AUTHORS: Chen, I-Kai; Kongsore, Marius; Van Tilburg, Ken
+  JREF: JCAP07(2023)037
+  ABS: The Gaia satellite is cataloging the astrometric properties of an unprecedented number of stars in the Milky Way with extraordinary precision. This provides a gateway for conducting extensive surveys of transient astrometric lensing events caused by dark compact objects. In this work, we establish a data analysis pipeline capable of searching for such events in the upcoming Gaia Data Release 4 (DR4). We use Gaia Early Data Release 3 (EDR3) and current dark matter and astrophysical black hole population models to create mock DR4 catalogs containing stellar trajectories perturbed by lensing. Our analysis of these mock catalogs suggests that Gaia DR4 will contain about 4 astrometric lensing events from astrophysical black holes at a $5\sigma$ significance level. Furthermore, we project that our data analysis pipeline applied to Gaia DR4 will result in leading constraints on compact dark matter in the mass range $1$-$10^3~M_\odot$ down to a dark matter fraction of about one percent.
+
+ID: 2503.23868
+  VERSIONS: [v1] Mon, 31 Mar 2025 09:17:48 UTC ; [v2] Fri, 15 Aug 2025 15:26:57 UTC
+  TITLE: Modelling Gaia photometry signals of dark halos
+  AUTHORS: Pappas, George; Saltas, Ippocratis D.; Eyer, Laurent
+  JREF: Phys.Rev.D 112 (2025) 6, 063011
+  ABS: We use the framework of microlensing to show that observations of binary systems, such as those made by {\it Gaia}, combined with follow-up weak lensing measurements, can provide a means to probe halos of exotic matter, possibly clumped around compact objects such as black holes. This could potentially cover a broad range of physical scenarios - from dark matter mini-halos to black holes with bosonic configurations around them, known as hair. In a dark halo-regular star binary system, assuming that light can freely propagate through the halo of the exotic matter, the companion star will produce characteristic, sizable lensing signatures due to the lens&#39;s potential deviating from a point mass gravitational potential. The signature of the multiple images, the magnification and the light-curve could be the smoking gun of such a dark halo structure. We discuss how the precise observations of the {\it Gaia} survey offer an opportunity to search for new, yet undiscovered fundamental fields interacting gravitationally with baryons.
+
+ID: 2509.13319
+  VERSIONS: [v1] Tue, 16 Sep 2025 17:59:56 UTC
+  TITLE: Constraints on Dark Matter Structures around Gaia Black Holes
+  AUTHORS: Branco, Nuno P.; Ferreira, Ricardo Z.; Rosa, João G.; Vicente, Rodrigo
+  JREF: 
+  ABS: We demonstrate that Gaia&#39;s detection of stars on wide orbits around black holes opens a new observational window on dark matter structures -- such as scalar clouds and dark matter spikes -- predicted in a range of theoretical scenarios. Using precise radial velocity measurements of these systems, we derive state-of-the-art constraints on dark matter density profiles and particle masses in previously unexplored regions of parameter space. We also test the black hole hypothesis against the alternative of a boson star composed of light scalar fields.
+
+ID: 2505.09014
+  VERSIONS: [v1] Tue, 13 May 2025 23:07:32 UTC
+  TITLE: Black hole mimickers: from theory to observation
+  AUTHORS: Bambi, Cosimo; Brustein, Ramy; Cardoso, Vitor; Chael, Andrew; Danielsson, Ulf et al. (19)
+  JREF: 
+  ABS: The black hole paradigm, while remarkably successful, raises fundamental questions-both classical and quantum-about the nature of spacetime, horizons, and singularities. Black hole mimickers, horizonless ultra-compact objects, have emerged as potential alternatives that seek to resolve some of these puzzles while remaining consistent with current observational constraints. Recent breakthroughs in gravitational-wave astronomy and horizon-scale electromagnetic imaging have opened new avenues to test this paradigm-making this an opportune moment to systematically investigate such alternatives. This vision document presents a snapshot of the field as discussed at the Black Hole Mimickers: From Theory to Observation workshop, where experts from gravitational wave astronomy, very long baseline interferometry, numerical and mathematical relativity, and high-energy physics converged to assess the current frontiers. By highlighting key open questions and proposing concrete pathways forward, this document aims to guide future efforts to probe the nature of compact objects. As the field stands at the crossroads of theoretical innovation and observational breakthroughs, we outline strategies to harness upcoming observational capabilities to fundamentally test the black hole paradigm.
+
+ID: 2105.02893
+  VERSIONS: [v1] Thu, 6 May 2021 18:00:05 UTC ; [v2] Fri, 16 Jul 2021 16:53:26 UTC ; [v3] Mon, 13 Sep 2021 21:56:57 UTC
+  TITLE: The Ubiquity of Gauged Q-Shells
+  AUTHORS: Heeck, Julian; Rajaraman, Arvind; Verhaaren, Christopher B.
+  JREF: UCI-TR-2021-14
+  ABS: Non-topological gauged soliton solutions called Q-balls arise in many scalar field theories that are invariant under a U(1) gauge symmetry. The related, but qualitatively distinct, Q-shell solitons have only been shown to exist for special potentials. We investigate gauged solitons in a generic sixth-order polynomial potential (that contains the leading effects of many effective field theories) and show that this potential generically allows for both Q-balls and Q-shells. We argue that Q-shell solutions occur in many, and perhaps all, potentials that have previously only been shown to contain Q-balls. We give simple analytic characterizations of these Q-shell solutions, leading to excellent predictions of their physical properties.
+
+ID: 2107.10280
+  VERSIONS: [v1] Wed, 21 Jul 2021 18:00:26 UTC ; [v2] Wed, 13 Oct 2021 20:11:24 UTC
+  TITLE: Proca Q-balls and Q-shells
+  AUTHORS: Heeck, Julian; Rajaraman, Arvind; Riley, Rebecca; Verhaaren, Christopher B.
+  JREF: UCI-TR-2021-17
+  ABS: Non-topological solitons such as Q-balls and Q-shells have been studied for scalar fields invariant under global and gauged U(1) symmetries. We generalize this framework to include a Proca mass for the gauge boson, which can arise either from spontaneous symmetry breaking or via the Stückelberg mechanism. A heavy (light) gauge boson leads to solitons reminiscent of the global (gauged) case, but for intermediate values these Proca solitons exhibit completely novel features such as disconnected regions of viable parameter space and Q-shells with unbounded radius. We provide numerical solutions and excellent analytic approximations for both Proca Q-balls and Q-shells. These allow us to not only demonstrate the novel features numerically, but also understand and predict their origin analytically.
+
+ID: 2604.07454
+  VERSIONS: [v1] Wed, 8 Apr 2026 18:00:29 UTC ; [v2] Wed, 12 Aug 2026 11:28:02 UTC
+  TITLE: Gauged Q-balls in flat potentials
+  AUTHORS: Heeck, Julian; Zhi, Yu
+  JREF: Phys. Rev. D 114, 036011 (2026)
+  ABS: Q-balls are large bound-state systems of scalar particles, described classically through localized solutions of the equations of motion. Promoting the required stabilizing U(1) symmetry to a gauge symmetry leads to gauged Q-balls, which cannot grow beyond some maximal size and charge on account of the repulsive gauge interactions. These gauged Q-balls have been studied extensively for scalar potentials that satisfy Coleman&#39;s thin-wall criterion; here, we explore gauged Q-balls in flat potentials, which often occur in supersymmetric models. Even though global Q-balls in flat potentials are qualitatively different from Coleman&#39;s Q-balls, we find that the gauged versions are remarkably similar. We provide analytic approximations for these solitons and compare to numerical solutions. In addition, we study Proca Q-balls, i.e. make the gauge bosons massive, which interpolates between the global and gauged cases.
+
+ID: 1804.01991
+  VERSIONS: [v1] Thu, 5 Apr 2018 18:00:01 UTC
+  TITLE: Halometry from Astrometry
+  AUTHORS: Van Tilburg, Ken; Taki, Anna-Maria; Weiner, Neal
+  JREF: 
+  ABS: Halometry---mapping out the spectrum, location, and kinematics of nonluminous structures inside the Galactic halo---can be realized via variable weak gravitational lensing of the apparent motions of stars and other luminous background sources. Modern astrometric surveys provide unprecedented positional precision along with a leap in the number of cataloged objects. Astrometry thus offers a new and sensitive probe of collapsed dark matter structures over a wide mass range, from one millionth to several million solar masses. It opens up a window into the spectrum of primordial curvature fluctuations with comoving wavenumbers between $5~\text{Mpc}^{-1}$ and $10^5~\text{Mpc}^{-1}$, scales hitherto poorly constrained. We outline detection strategies based on three classes of observables---multi-blips, templates, and correlations---that take advantage of correlated effects in the motion of many background light sources that are produced through time-domain gravitational lensing. While existing techniques based on single-source observables such as outliers and mono-blips are best suited for point-like lens targets, our methods offer parametric improvements for extended lens targets such as dark matter subhalos. Multi-blip lensing events may also unveil the existence, location, and mass of planets in the outer reaches of the Solar System, where they would likely have escaped detection by direct imaging.
+
+ID: 2002.12382
+  VERSIONS: [v1] Thu, 27 Feb 2020 19:00:07 UTC ; [v2] Fri, 15 May 2020 15:38:15 UTC
+  TITLE: Evidence for Cosmic Acceleration is Robust to Observed Correlations Between Type Ia Supernova Luminosity and Stellar Age
+  AUTHORS: Rose, B. M.; Rubin, D.; Cikota, A.; Deustua, S. E.; Dixon, S. et al. (9)
+  JREF: 
+  ABS: Type Ia Supernovae (SNe Ia) are powerful standardizable candles for constraining cosmological models and provided the first evidence of the accelerated expansion of the universe. Their precision derives from empirical correlations, now measured from $&gt;1000$ SNe Ia, between their luminosities, light-curve shapes, colors and most recently with the stellar mass of their host galaxy. As mass correlates with other galaxy properties, alternative parameters have been investigated to improve SN Ia standardization though none have been shown to significantly alter the determination of cosmological parameters. We re-examine a recent claim, based on 34 SN Ia in nearby passive host galaxies, of a 0.05 mag/Gyr dependence of standardized SN Ia luminosity on host age which if extrapolated to higher redshifts, would be a bias up to 0.25 mag, challenging the inference of dark energy. We reanalyze this sample of hosts using both the original method and a Bayesian hierarchical model and find after a fuller accounting of the uncertainties the significance of a dependence on age to be $\leq2\sigma$ and $\sim1\sigma$ after the removal of a single poorly-sampled SN Ia. To test the claim that a trend seen in old stellar populations can be applied to younger ages, we extend our analysis to a larger sample which includes young hosts. We find the residual dependence of host age (after all standardization typically employed for cosmological measurements) to be consistent with zero for 254 SNe Ia from the Pantheon sample, ruling out the large but low significance trend seen in passive hosts.
+
+ID: 2208.14460
+  VERSIONS: [v1] Tue, 30 Aug 2022 18:00:02 UTC ; [v2] Sat, 15 Oct 2022 11:29:59 UTC ; [v3] Mon, 27 Mar 2023 09:47:22 UTC ; [v4] Mon, 24 Apr 2023 11:05:22 UTC
+  TITLE: Astrometric Microlensing of Primordial Black Holes with Gaia
+  AUTHORS: Verma, Himanshu; Rentala, Vikram
+  JREF: 
+  ABS: The Gaia space telescope allows for unprecedented accuracy for astrometric measurements of stars in the Galaxy. In this work, we explore the sensitivity of Gaia to detect primordial black hole (PBH) dark matter through the distortions that PBHs would create in the apparent trajectories of background stars, an effect known as astrometric microlensing (AML). We present a novel calculation of the lensing probability, and we combine this with the existing publicly released Gaia eDR3 stellar catalog to predict the expected rate of AML events that Gaia will see. We also compute the expected distribution of a few event observables, which will be useful for reducing backgrounds. Assuming that the astrophysical background rate of AML like events due to other sources is negligible, we then compute the potential exclusion that could be set on the parameter space of PBHs with a monochromatic mass function. We find that Gaia is sensitive to PBHs in the range of $0.4~M_\odot$ - $5\times10^7~M_\odot$, and has peak sensitivity to PBHs of $\sim 10~M_\odot$ for which it can rule out as little as a fraction $3\times10^{-4}$ of dark matter composed of PBHs. With this exquisite sensitivity, Gaia has the potential to rule out a PBH origin for the gravitational wave signals seen at LIGO/Virgo. Our novel calculation of the lensing probability includes for the first time, the effect of intermediate duration lensing events, where the lensing event lasts for a few years, but for a period which is still shorter than the Gaia mission lifetime. The lower end of our predicted mass exclusion is especially sensitive to this class of events. As and when time-series data for Gaia is released, and once we have a better understanding of the backgrounds, our prediction of the lensing rate and event observable distributions will be useful to estimate the true exclusion/discovery of the PBH parameter space utilizing this data.
+
+ID: astro-ph/9807039
+  VERSIONS: [v1] Fri, 3 Jul 1998 13:52:18 UTC ; [v2] Wed, 20 Oct 1999 14:05:02 UTC ; [v3] Sun, 6 Feb 2000 18:55:46 UTC
+  TITLE: Boson Stars as Gravitational Lenses
+  AUTHORS: Dabrowski, Mariusz P.; Schunck, Franz E.
+  JREF: Astrophys.J. 535 (2000) 316-324
+  ABS: We discuss boson stars as possible gravitational lenses and study the lensing effect by these objects made of scalar particles. The mass and the size of a boson star may vary from an individual Newtonian object similar to the Sun to the general relativistic size and mass of a galaxy close to its Schwarzschild radius. We assume boson stars to be transparent which allows the light to pass through them though the light is gravitationally deflected. We assume boson stars of the mass $M = 10^{10}M_\odot$ to be on non-cosmological distance from the observer. We discuss the lens equation for these stars as well as the details of magnification. We find that there are typically three images of a star but the deflection angles may vary from arcseconds to even degrees. There is one tangential critical curve (Einstein ring) and one radial critical curve for tangential and radial magnification, respectively. Moreover, the deflection angles for the light passing in the gravitational field of boson stars can be very large (even of the order of degrees) which reflects the fact they are very strong relativistic objects. We also propose a suitable formula for the lens equation for such large deflection angles, and with the reservation that large deflection angle images are highly demagnified but in the area of the tangential critical curve, their existence may help in observational detection of suitable lenses possessing characteristic features of boson stars which could also serve as a direct evidence for scalar fields in the universe.
+
+ID: 1604.06090
+  VERSIONS: [v1] Wed, 20 Apr 2016 20:00:00 UTC ; [v2] Thu, 31 Aug 2017 16:25:43 UTC
+  TITLE: Precision decay rate calculations in quantum field theory
+  AUTHORS: Andreassen, Anders; Farhi, David; Frost, William; Schwartz, Matthew D.
+  JREF: Phys. Rev. D 95, 085011 (2017)
+  ABS: Tunneling in quantum field theory is worth understanding properly, not least because it controls the long term fate of our universe. There are however, a number of features of tunneling rate calculations which lack a desirable transparency, such as the necessity of analytic continuation, the appropriateness of using an effective instead of classical potential, and the sensitivity to short-distance physics. This paper attempts to review in pedagogical detail the physical origin of tunneling and its connection to the path integral. Both the traditional potential-deformation method and a recent more direct propagator-based method are discussed. Some new insights from using approximate semi-classical solutions are presented. In addition, we explore the sensitivity of the lifetime of our universe to short distance physics, such as quantum gravity, emphasizing a number of important subtleties.
+
+ID: 2612.05617
+  VERSIONS: [v1] Thu, 3 Dec 2026 12:53:44 UTC ; [v2] Mon, 7 Dec 2026 14:27:47 UTC ; [v3] Thu, 24 Dec 2026 17:07:48 UTC
+  TITLE: A magnetic white dwarf merger product orbiting the nearest known black hole
+  AUTHORS: El-Badry, Kareem; Rix, Hans-Walter; Burdge, Kevin B.
+  JREF: 
+  ABS: We report discovery of Gaia BH27, a remarkable binary containing a white dwarf (WD) and a black hole (BH). The system has a 16.3-year orbital period: too long to be well-constrained based on Gaia DR4 data alone. We fit the orbit by combining astrometry from Gaia and ground-based observations spanning 26 years, yielding tight constraints on all parameters. The WD&#39;s light curve from the Zwicky Transient Facility displays coherent modulation tracing a 21.7-minute spin period. Using this signal as a clock, we track its changing light-travel time across the orbit over 10 years, obtaining an independent measurement of the orbit&#39;s size that agrees with the astrometry within a few percent. This makes it possible to tightly constrain all parameters of the orbit, including distance, fully independent of the Gaia data. We infer a BH mass of $8.9\pm 0.3\,M_\odot$ and a low eccentricity ($e=0.13$). The companion contributes less than 3% of the system&#39;s light and can only be a BH or BH + compact object binary. The WD is itself unusual: it has a carbon-dominated atmosphere, a surface magnetic field of a few MG, and a mass of $1.1\,M_\odot$. These properties, together with its rapid rotation, are hallmarks of formation through a WD+WD merger, suggesting that the system was once a triple. At a distance of only 129 pc, Gaia BH27 is now the nearest known BH. The two currently nearest known BHs both have WD companions, suggesting that WDs are the most common luminous companions to BHs. We predict that joint analyses of Gaia DR5 data and archival astrometry, particularly from the Rubin Observatory&#39;s LSST survey, will yield many more WD+BH binaries.
+
+ID: 2511.19606
+  VERSIONS: [v1] Mon, 24 Nov 2025 19:00:03 UTC ; [v2] Sat, 18 Jul 2026 08:18:37 UTC
+  TITLE: Periodic Gravitational Lensing with Oscillating Boson Stars
+  AUTHORS: Yang, Xing-Yu; Chen, Tan; Cai, Rong-Gen
+  JREF: Phys. Rev. Lett. 137, 031403 (2026)
+  ABS: We show that oscillating (real-scalar) boson stars generically host an \emph{oscillating radial caustic}. Sources near this caustic cross it every half period, thereby producing periodic caustic-crossing lensing. The resulting observables are phase locked to the lens oscillation: image-pair creation or annihilation, changing image morphology, achromatic photometric spikes, and astrometric motion. This signal provides a distinctive target for time-domain astronomy, and its detection would reveal an intrinsically time-dependent compact dark-sector object. Event-number estimates indicate a measurable discovery space with current astrometric and high-cadence photometric surveys, while null searches would constrain the abundance of such objects as dark matter. The predictions rely only on the dynamics of real-scalar condensates and extend naturally to self-interacting real scalars, including axionlike particles, and to ultralight vector bosons.
+
+ID: 2511.20761
+  VERSIONS: [v1] Tue, 25 Nov 2025 19:00:07 UTC ; [v2] Fri, 20 Mar 2026 09:12:02 UTC
+  TITLE: Caustic crossings in giant arcs with extended dark matter objects
+  AUTHORS: Croon, Djuna; Crossey, Benedict; Diego, Jose Maria; Kavanagh, Bradley J.; Palencia, Jose Maria
+  JREF: IPPP/25/82
+  ABS: Caustic-crossing stars observed in giant arcs behind galaxy clusters provide a powerful probe of dark matter substructure. While previous work has focused on point-like lenses such as primordial black holes, we extend this framework to extended dark objects (EDOs), including ultracompact minihalos formed from the collapse of primordial overdensities. We develop an analytic model of microlensing by EDOs embedded in a macrolensing cluster potential and derive the resulting caustics and light curves. Depending on the EDO size relative to the effective Einstein radius, we show that they may generate additional narrow caustics, leading to novel features in the light curve. Applying our framework to the MACS J1149 LS1 ``Icarus&#39;&#39; event, we constrain EDOs with radii up to $10^7 R_\odot$. Our results demonstrate that caustic-crossing events complement galactic microlensing searches, as they can probe EDOs with larger physical size. We discuss the implications for current and future observations, which promise to deliver a statistical sample of caustic transients and correspondingly sharper constraints on dark objects.
+
+ID: 2407.02573
+  VERSIONS: [v1] Tue, 2 Jul 2024 18:00:22 UTC ; [v2] Mon, 20 Jan 2025 17:51:51 UTC
+  TITLE: Repository for extended dark matter object constraints
+  AUTHORS: Croon, Djuna; Muñoz, Sergio Sevillano
+  JREF: IPPP/24/38
+  ABS: Extended dark matter objects (EDOs) are popular dark matter candidates that interact gravitationally with the Standard Model. These gravitational interactions can be used to constrain their allowed parameter space. However, EDOs can have different formation mechanisms, sizes, and shapes, requiring a case-by-case analysis when studying their impact on different areas of cosmology. We thus present a repository of all available bounds for these objects, with a code that allows plotting user-defined combinations of all up-to-date bounds for a given shape and different radii. We propose a standard for the EDOs&#39; mass profiles so that different sets of bounds are consistent with each other, and provide instructions on using the code and contributing to the repository.
+
+ID: 2402.00107
+  VERSIONS: [v1] Wed, 31 Jan 2024 19:00:01 UTC ; [v2] Fri, 7 Mar 2025 16:40:03 UTC
+  TITLE: Microlensing signatures of extended dark objects using machine learning
+  AUTHORS: Romão, Miguel Crispim; Croon, Djuna
+  JREF: IPPP/24/02
+  ABS: This paper presents a machine learning-based method for the detection of the unique gravitational microlensing signatures of extended dark objects, such as boson stars, axion miniclusters and subhalos. We adapt MicroLIA, a machine learning-based package tailored to handle the challenges posed by low-cadence data in microlensing surveys. Using realistic observational timestamps, our models are trained on simulated light curves to distinguish between microlensing by point-like and extended lenses, as well as from other object classes which give a variable magnitude. We show that boson stars, examples of objects with a relatively flat mass distribution, can be confidently identified for $0.8 \lesssim r/r_E\lesssim 3$. Intriguingly, we also find that more sharply peaked structures, such as NFW-subhalos, can be distinctly recognized from point-lenses under regular observation cadence. Our findings significantly advance the potential of microlensing data in uncovering the elusive nature of extended dark objects. The code and dataset used are also provided.
+
+ID: 2109.04283
+  VERSIONS: [v1] Thu, 9 Sep 2021 14:05:25 UTC ; [v2] Tue, 21 Jun 2022 03:47:11 UTC
+  TITLE: Microlensing constraints on axion stars including finite lens and source size effects
+  AUTHORS: Fujikura, Kohei; Hertzberg, Mark P.; Schiappacasse, Enrico D.; Yamaguchi, Masahide
+  JREF: RESCEU-17/21
+  ABS: A fraction of light scalar dark matter, especially axions, may organize into Bose-Einstein condensates, gravitationally bound clumps, &#34;boson stars&#34;, and be present in large number in galactic halos today. We compute the expected number of gravitational microlensing events of clumps composed of the ordinary QCD axion and axion-like-particles and derive microlensing constraints from the EROS-2 survey and the Subaru Hyper Suprime-Cam observation. We perform a detailed lensing calculation, including the finite lens and source size effects in our analysis. We constrain the axion mass in terms of the fraction of dark matter collapsed into clumps, the individual clump densities, and the axion self-coupling. We also consider and constrain clumps composed of a generic scalar dark matter candidate with repulsive self-interactions. Our analysis opens up a new window for the potential discovery of dark matter.
+
+ID: 2002.08962
+  VERSIONS: [v1] Thu, 20 Feb 2020 19:00:00 UTC ; [v2] Mon, 13 Apr 2020 20:29:24 UTC
+  TITLE: Gravitational microlensing by dark matter in extended structures
+  AUTHORS: Croon, Djuna; McKeen, David; Raj, Nirmal
+  JREF: Phys. Rev. D 101, 083013 (2020)
+  ABS: Dark matter may be in the form of non-baryonic structures such as compact subhalos and boson stars. Structures weighing between asteroid and solar masses may be discovered via gravitational microlensing, an astronomical probe that has in the past helped constrain the population of primordial black holes and baryonic MACHOs. We investigate the non-trivial effect of the size of and density distribution within these structures on the microlensing signal, and constrain their populations using the EROS-2 and OGLE-IV surveys. Structures larger than a solar radius are generally constrained more weakly than point-like lenses, but stronger constraints may be obtained for structures with mass distributions that give rise to caustic crossings or produce larger magnifications.
+
+ID: 2003.13182
+  VERSIONS: [v1] Mon, 30 Mar 2020 01:32:43 UTC ; [v2] Fri, 2 Oct 2020 01:16:32 UTC
+  TITLE: Tests of Dark MACHOs: Lensing, Accretion, and Glow
+  AUTHORS: Bai, Yang; Long, Andrew J.; Lu, Sida
+  JREF: 
+  ABS: Dark matter could take the form of dark massive compact halo objects (dMACHOs); i.e., composite objects that are made up of dark-sector elementary particles, that could have a macroscopic mass from the Planck scale to above the solar mass scale, and that also admit a wide range of energy densities and sizes. Concentrating on the gravitational interaction of dMACHOs with visible matter, we map out the mass-radius parameter space that is consistent with gravitational lensing experiments, as well as anisotropies of the cosmic microwave background (CMB) based on the spherical accretion of matter onto a dMACHO in the hydrostatic approximation. For dMACHOs with a uniform-density mass profile and total mass in the range of $\sim 10^{-12} - 10\,M_\odot$, we find that a dMACHO could explain 100% of the dark matter if its radius is above $\approx 3$ times the Einstein radius of the lensing system. For a larger mass above $10\,M_\odot$, a dMACHO with radius above $\sim 1 \times 10^8 \mbox{cm} \times(M/100\,M_\odot)^{9/2}$ is consistent with CMB observables. For a lighter dMACHO with mass below $\sim 10^{-12}\,M_\odot$, there still is not a good experimental probe. Finally, we point out that heavier dMACHOs with masses $\sim 0.1\,M_\odot$ may be observed by X-ray and optical telescopes if they reside at rest in a large molecular cloud, nearby to our solar system, and accrete ordinary matter to emit photons.
+
+ID: 2112.05766
+  VERSIONS: [v1] Fri, 10 Dec 2021 19:00:01 UTC ; [v2] Tue, 28 Jun 2022 16:39:17 UTC
+  TITLE: How to search for Mirror Stars with Gaia
+  AUTHORS: Howe, Aaron; Setford, Jack; Curtin, David; Matzner, Christopher D.
+  JREF: 
+  ABS: We show for the first time how to conduct a direct search for dark matter using Gaia observations. Its public astrometric data may contain the signals of mirror stars, exotic compact objects made of atomic dark matter with a tiny kinetic mixing between the dark and SM photon. Mirror stars capture small amounts of interstellar material in their cores, leading to characteristic optical/IR and X-ray emissions. We develop the detailed pipeline for conducting a mirror star search using data from Gaia and other stellar catalogues, and demonstrate our methodology by conducting a search for toy mirror stars with a simplified calculation of their optical/IR emissions over a wide range of mirror star and hidden sector parameters. We also obtain projected exclusion bounds on the abundance and properties of mirror stars if no candidates are found, demonstrating that Gaia is a new and uniquely powerful probe of atomic dark matter. Our study provides the blueprint for a realistic mirror star search that includes a more complete treatment of the captured interstellar gas in the future.
+
+ID: 2511.00104
+  VERSIONS: [v1] Thu, 30 Oct 2025 18:01:19 UTC ; [v2] Wed, 17 Jun 2026 23:56:59 UTC
+  TITLE: Testing bosonic dark matter through white dwarf mass measurements
+  AUTHORS: Mourelle, Jorge Castelo; Sanchis-Gual, Nicolas; Font, José A.; Bustillo, Juan Calderón
+  JREF: 
+  ABS: Mass estimates of white dwarfs via electromagnetic methods, often differ from those obtained through gravitational redshift measurements, in some cases with discrepancies ranging in $5-15\%$ across independent datasets. Although many of the discrepancies reported in large spectroscopic surveys and confirmed by high-precision techniques such as astrometric microlensing and wide-binary analyses may be attributable to thermal effects, model uncertainties or measurement errors prevent a complete description of some of the observations. Here, we explore an alternative explanation based on the presence of a gravitationally coupled bosonic scalar field that contributes to the stellar mass while remaining electromagnetically invisible. We construct stationary, static mixed configurations consisting of a white dwarf that presents a bosonic scalar field (dark matter) component, forming a composite white dwarf-boson star system. We explore families of solutions showing that a scalar field fraction $f_{\rm DM} \sim 5-15\%$ to the mass contribution can account for the observed redshift excess. Our models provide a physically motivated explanation for the mass bias, might offer new observational signatures, and allow us to place preliminary constraints on the mass and compactness of the scalar field configuration. Finally, using our theoretical framework in combination with Bayesian model selection we provide plausible bounds for the mass of the constituent (ultralight) bosonic particle.
+

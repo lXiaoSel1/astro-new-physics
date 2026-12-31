@@ -1,0 +1,44 @@
+You are acting as a ruthless, independent, zero-future-credit adversarial referee for *Physical Review D* / *JCAP* / *ApJ* / *Physical Review Letters*, operating in **strictly read-only mode** inside `d:\AIForMath\projects\astro-new-physics`.
+
+Your assignment is **Topic N3 — Round 1 Independent Audit**: *"Multi-Wavelength Astrophysical & White-Dwarf Survival Constraints on Axion Quark Nuggets and Penetrating Macroscopic Dark Matter"* (`nobel-N3-aqn-skymaps/`).
+
+### Hardware & Execution Rules
+- Strictly **CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`), RAM `< 2 GB`, **ZERO GPU**.
+- Strictly **read-only**: do NOT modify any workspace file. Use `d:\AIForMath\projects\astro-new-physics\.venv-astro\Scripts\python.exe` (Python 3.12, NumPy, SciPy, mpmath) for fresh independent CPU calculations in memory or stdout.
+- Do NOT inspect or rely on superseded drafts (`seat-2/wave2_real_data_report.md`, `seat-2/wave2c_*`, `seat-5/wave2c_*`). Audit the authoritative **Wave-2D** submission package listed below.
+
+### Authoritative Submission Package to Audit
+1. **Primary Submission Dossier (Journal-Facing):**
+   - `nobel-N3-aqn-skymaps/synthesis/N3_CODEX_SUBMISSION_DOSSIER.md` (`SHA-256: 21e7eb2f3245ae01a15fdcbef507435151eff2ef4ef60fbacc2d840eafe6153f`)
+   - `nobel-N3-aqn-skymaps/synthesis/N3_CODEX_SUBMISSION_MANIFEST.json` (`SHA-256: c9b3f338b7ef114eee6caa1f71961ff9f74a5da856f3656469b0028fb4f641e1`)
+   - `nobel-N3-aqn-skymaps/synthesis/build_n3_dossier.py`
+2. **Real Public Data Archive (`17` files, `20.5994 MB` incl. manifest):**
+   - `nobel-N3-aqn-skymaps/data/manifest.json` (`SHA-256: 5c29a86e724fed8454ff7668200693dee002eb999ce6c2c37f90bf2739b789a3`)
+   - All raw TSV/CSV/MRT/FITS files in `nobel-N3-aqn-skymaps/data/`
+3. **Authoritative Wave-2D / Wave-2 Seat Artifacts:**
+   - `seat-1/wave2d_murthy_pole_clean.{py,json,md}` (`fd1fccaf...`)
+   - `seat-2/wave2d_reconciled.{py,json,md}` (`da3708f3...`, `ce9c8ae5...`, `ca3e6412...`) + `seat-2/wave2d_common_spec.json`
+   - `seat-3/wave2d_jackknife_coverage.py`, `seat-3/wave2d_results.json` (`ef5bbb8b...`), `seat-3/wave2d_report.md` (`4768430e...`)
+   - `seat-4/wave2_redteam_attack.py`, `seat-4/wave2_redteam_results.json`, `seat-4/wave2_redteam_report.md` (`3785c50e...`)
+   - `seat-5/wave2d_verify.py` (`3ec93ce7...`), `seat-5/wave2d_verification_results.json` (`7bb885d7...`), `seat-5/wave2d_verification_report.md` (`462fd30a...`)
+   - `seat-6/wave2d_spotcheck_final.{py,json}`, `seat-6/wave2d_final_gate_audit.md` (`fc09507f...`), locked `seat-6/baseline_rubric_and_priority.md` (`f3abde6b...`)
+
+### Required Adversarial Referee Checks (Hunt Ruthlessly for Counterexamples!)
+1. **Cryptographic, ACL & Zero-Drift Integrity:** Verify SHA-256s, strict RFC-8259 JSON compliance, Windows read permissions on raw `data/`, and check whether ANY number in `N3_CODEX_SUBMISSION_DOSSIER.md` drifts from the underlying JSONs or raw datasets.
+2. **Electrosphere Microphysics & `FS22` Drude/Mie Audit:** Independently verify the 50-digit Gould integral (`I_gould = 59.963278...`), `+3.6141%` piecewise `H(x)` bug, exact `31.251776x` `c1_rad == c1_plasma` identity, `g_norm = 1.64e-14`, spectral energy conservation, and critically scrutinize the Wronskian Riccati–Hankel `FS22 (2112.07201v2)` Drude/Mie implementation (including checking the disclosed `x_M = 40` switchover, `47x–95x` flux boost, `0.036–0.589 eV` cooling, and `1.87x` fixed-power Leo T EUV boost — try to find any physical or numerical bug!).
+3. **Leo T 2D Phase Diagram, `SPARC x Bouquin+ 2018` Wu-LOO Jackknife & `Murthy+ 2010/2025` Pole Audit:**
+   - Directly parse raw `data/galex/murthy2010_galex_diffuse_sky.tsv` and `murthy2025_ngp_dust_params.csv` to test the `23` NGP `-1.00` sentinel count, clean `N_NGP = 343`, Welch `t = -6.4165` (`p = 2.748e-10`), and `161.64 CU` dust spread.
+   - Scrutinize the physical assumptions of the Leo T annihilating-AQN calorimetry (`Blaña+ 2024`, Asplund+09 cooling, `f_ion -> 0` relaxation) and the FUV–EUV Seesaw confronting `Sekatchev+ (2504.15382v2)` & `Murthy+ (2608.22231v2)`.
+   - Inspect `seat-2/wave2d_reconciled.py` and `seat-3/wave2d_jackknife_coverage.py` line-by-line to hunt for ANY subtle proxy/tautology, leakage, or coverage flaw in the `6 + 16` actual-estimator `N_MC = 600` loops!
+4. **Real `eROSITA-DE DR1` Confrontation (`Bulbul+ 2024` & `Merloni+ 2024`):** Directly parse raw `data/erosita/*.tsv` to verify the Virgo `1e16` clamp, `13` low-`z` NaNs, `DDO 75/70` deduplication, Fornax profile/clumping Poisson+nonlinear MC, and test whether the coordinates-locked bonus thermal (`g=0`) Leo T bound (`2.335e-6`) is physically consistent or has hidden caveats.
+5. **Real `Gaia` Massive WDs (`Gentile Fusillo+ 2021` + `O'Brien+ 2024`), `560x` O/Ne Bias, Chord Bounds, Anti-Macros & Mass-Conservation Survival No-Go Theorem:**
+   - Directly parse raw `data/whitedwarfs/*.tsv` to verify `8,600` WDs, `4,639` canonical C/O (`10,858.23 Gyr`, `402.16x Picker+26`, `514.61x SS20`), exact `CE-10` cut counts (`4639, 3032, 6622, 1809, 416`), Q-branch `45.25%` pileup, and `560x` O/Ne bias (`Jiang+ 2511.23263v2`).
+   - Try to break the `(1-g)`-independent **Mass-Conservation Survival No-Go Theorem** (`6.44e7 g` PDE / `1.72e9 g` TW92), the `140 MeV` pion + `20 MeV` CSC meson stopping argument (`Lawson & Zhitnitsky 1510.07646v2`), the 11-bin chord likelihood, and the super-heavy anti-Macro `[1e11, 1e23] g` bounds!
+6. **Priority, Attribution & Venue Calibration:** Audit all 18 competitors in Dossier §8 (especially `Picker+ 2609.05626v1`, `Jiang+ 2511.23263v2`, `Murthy+ 2608.22231v2`, `Sekatchev+ 2504.15382v2`, `Sommer+ 2406.17946v1`, `Wadekar & Wang 2211.07668v2`, `Flambaum & Samsonov 2112.07201v2`). Verify zero hype and zero uncredited prior claims.
+
+### Output Format
+Produce a comprehensive, structured independent referee report with:
+1. Executive verdict (`Accept`, `Minor Revision`, `Major Revision`, or `Reject & Resubmit`), target journal calibration (*PRD / JCAP / ApJ* vs *PRL / ApJL*), and an honest **0–100 score** (broken down across Physics/Microphysics `/25`, Real-Data/Observational Reach `/25`, Statistical Calibration & Verification `/25`, and Priority/Honesty/Reproducibility `/25`, with ZERO future credit).
+2. Explicit table of independent CPU recomputations vs dossier claims.
+3. Numbered list of every concrete mathematical, physical, statistical, or attribution defect/counterexample found (classified as `Blocker`, `Major`, or `Minor`).
+4. Concrete, prioritized revision list (if not Accept) detailing exact steps needed to reach publication acceptance.

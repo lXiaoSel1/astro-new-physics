@@ -1,0 +1,50 @@
+﻿
+=== INSPIRE [qshell_lens] TOTAL=0 | q=("Q-shell" OR "Q-shells") AND (lensing OR microlensing OR astrometric OR shadow OR Gaia) ===
+=== INSPIRE [hollow_boson] TOTAL=33 | q=("hollow boson" OR "boson shell" OR "hollow sphere" OR "hollow") AND (microlensing OR "gravitational lensing" OR "boson star") ===
+  [2026-06-17] arXiv:2606.19472 | cites=0 | Phys.Rev.D 114 (2026) | Zhang, Zheng; Bull, Philip; Clarkson, Chris | Statistical field theory for weak gravitational lensing
+  [2026-01-25] arXiv:2601.17874 | cites=1 | Res.Astron.Astrophys. 27 (2027) | Song, Yu; Zheng, Yi | Forecasting the E$_{G}$ Measurements from the Photometric and Spectroscopic Surveys of Chinese Space Station Survey Telescope (CSST)
+  [2026-01-23] arXiv:2601.16818 | cites=12 |  | Hou, Siyuan; Xiang, Shucheng; Tsai, Yue-Lin Sming | Flux-ratio anomalies in cusp quasars reveal dark matter beyond CDM
+  [2025-07-27] arXiv:2507.20294 | cites=0 | Astrophys.J. 990 (2025) | Chen, Xinyue; Xu, Weiwei; Li, Ran | A Comparative Study of Halo Mass Estimates from Group Catalogs and Lensing Signals
+  [2025-07-25] arXiv:2507.19130 | cites=7 | Astron.Astrophys. 706 (2026) | Zhang, Zekang; Gruen, Daniel; Tortorelli, Luca | Emulating redshift mixing due to blending in weak gravitational lensing
+  [2025-06-01] arXiv:2506.01152 | cites=11 | Mon.Not.Roy.Astron.Soc. 545 (2025) | Aguirre-Santaella, Alejandra; Sánchez-Conde, Miguel A.; Ogiya, Go | New insights on low-mass dark matter subhalo tidal tracks via numerical simulations
+  [2025-05-13] arXiv:2505.09014 | cites=62 |  | Bambi, Cosimo; Brustein, Ramy; Cardoso, Vitor | Black hole mimickers: from theory to observation
+  [2025-01-05] arXiv:2501.02577 | cites=5 | Astron.Astrophys. 694 (2025) | Geng, Shuaibo; Grespan, Margherita; Thuruthipilly, Hareesh | Investigating the redshift evolution of lensing galaxy density slopes via model-independent distance ratios
+  [2024-11-11] arXiv:2411.07525 | cites=4 | Astrophys.J. 987 (2025) | Liu, Zhenjie; Xu, Kun; Zhang, Jun | The Dependence of Dark Matter Halo Properties on the Morphology of Their Central Galaxies from Weak Lensing
+  [2024-08-05] arXiv:2408.02725 | cites=5 | Astron.Astrophys. 690 (2024) | Bílek, Michal | Peculiar dark matter halos inferred from gravitational lensing as a manifestation of modified gravity
+=== INSPIRE [thinshell_ml] TOTAL=3 | q="thin shell" AND (microlensing OR "astrometric microlensing") ===
+  [2025-06-19] arXiv:2607.01687 | cites=1 | Phys.Scripta 100 (2025) | Akhtaryanova, G.F.; Karimov, R. Kh; Izmailov, R.N. | Stability regions of glued wormholes with massless Kim-Lee backreacted spacetimes as interior
+  [2023-11-13] arXiv:2311.07670 | cites=66 | Phys.Rev.D 109 (2024) | Gouttenoire, Yann; Vitagliano, Edoardo | Primordial black holes and wormholes from domain wall networks
+  [2016-04-29] arXiv:NO_ARXIV | cites=78 | Phys.Rev.D 93 (2016) | Kubo, Tomohiro; Sakai, Nobuyuki | Gravitational lensing by gravastars
+=== INSPIRE [transparent_ml] TOTAL=4 | q=transparent AND microlensing AND (dark OR boson OR Q-ball OR soliton OR lens) ===
+  [2023-11-14] arXiv:2311.08446 | cites=34 | Phys.Rev.D 110 (2024) | Mishra, Anuj; Krishnendu, N.V.; Ganguly, Apratim | Unveiling microlensing biases in testing general relativity with gravitational waves
+  [2023-05-05] arXiv:2305.03756 | cites=27 | JCAP 10 (2023) | Chatrchyan, Aleksandr; Eröncel, Cem; Koschnitzke, Matthias | ALP dark matter with non-periodic potentials: parametric resonance, halo formation and gravitational signatures
+  [2021-03-17] arXiv:2103.09923 | cites=8 | Astrophys.J. 912 (2021) | Abdurrahman, Fatima N.; Stephens, Haynes F.; Lu, Jessica R. | On the Possibility of Stellar Lenses in the Black Hole Candidate Microlensing Events MACHO-96-BLG-5 and MACHO-98-BLG-6
+  [2019-05-22] arXiv:1905.09338 | cites=133 | Mon.Not.Roy.Astron.Soc. 498 (2020) | Rusu, Cristian E.; Wong, Kenneth C.; Bonvin, Vivien | H0LiCOW XII. Lens mass model of WFI2033 − 4723 and blind measurement of its time-delay distance and H0
+=== INSPIRE [asada_astro_ml] TOTAL=1 | q=a Asada AND "astrometric microlensing" ===
+  [2002-03] arXiv:astro-ph/0203424 | cites=16 | Astrophys.J. 573 (2002) | Asada, Hideki | Perturbative approach to the astrometric microlensing due to an extrasolar planet
+=== INSPIRE [verma_rentala] TOTAL=0 | q=a Verma AND a Rentala AND microlensing ===
+=== INSPIRE [vantilburg_mondino] TOTAL=5 | q=(a "Van Tilburg" OR a Mondino) AND astrometric AND (lensing OR microlensing) ===
+  [2026-08-27] arXiv:2608.27557 | cites=1 |  | Van Tilburg, Ken; Kaplan, David E. | Discovering Substellar Dark Matter Halos with Astrometric Weak Lensing of Multiply Imaged Quasars
+  [2023-07-13] arXiv:2307.06989 | cites=7 | Phys.Rev.D 112 (2025) | Galanis, Marios; Van Tilburg, Ken; Baryakhtar, Masha | Extended-path intensity correlation: Microarcsecond astrometry with an arcsecond field of view
+  [2023-01-02] arXiv:2301.00822 | cites=13 | JCAP 07 (2023) | Chen, I-Kai; Kongsore, Marius; Van Tilburg, Ken | Detecting dark compact objects in Gaia DR4: A data analysis pipeline for transient astrometric lensing searches
+  [2019-09-25] arXiv:1909.11665 | cites=268 | Phys.Rev.D 101 (2020) | Arvanitaki, Asimina; Dimopoulos, Savas; Galanis, Marios | Large-misalignment mechanism for the formation of compact axion structures: Signatures from the QCD axion to fuzzy dark matter
+  [2018-04-05] arXiv:1804.01991 | cites=102 | JCAP 07 (2018) | Van Tilburg, Ken; Taki, Anna-Maria; Weiner, Neal | Halometry from Astrometry
+=== INSPIRE [dabrowski_schunck] TOTAL=0 | q=a Dabrowski AND a Schunck AND boson ===
+=== INSPIRE [heeck_qshell] TOTAL=4 | q=(a Heeck OR a Verhaaren) AND ("Q-shell" OR "gauged Q-ball") ===
+  [2026-04-08] arXiv:2604.07454 | cites=0 | Phys.Rev.D 114 (2026) | Heeck, Julian; Zhi, Yu | Gauged <math display="inline"><mi>Q</mi></math>-balls in flat potentials
+  [2021-07-21] arXiv:2107.10280 | cites=23 | JHEP 10 (2021) | Heeck, Julian; Rajaraman, Arvind; Riley, Rebecca | Proca Q-balls and Q-shells
+  [2021-05-06] arXiv:2105.02893 | cites=14 | Phys.Rev.D 104 (2021) | Heeck, Julian; Rajaraman, Arvind; Verhaaren, Christopher B. | Ubiquity of gauged Q-shells
+  [2021-03-11] arXiv:2103.06905 | cites=40 | Phys.Rev.D 103 (2021) | Heeck, Julian; Rajaraman, Arvind; Riley, Rebecca | Mapping Gauged Q-Balls
+=== INSPIRE [gaia_bh_mimicker] TOTAL=5 | q=("Gaia BH1" OR "Gaia BH2" OR "Gaia BH3") AND ("boson star" OR "Proca" OR "gravastar" OR "mirror star" OR "dark star" OR "Q-ball" OR "mimicker" OR "exotic" OR "dark matter") ===
+  [2025-09-16] arXiv:2509.13319 | cites=4 |  | Branco, Nuno P.; Ferreira, Ricardo Z.; Rosa, João G. | Constraints on Dark Matter Structures around Gaia Black Holes
+  [2025-05-16] arXiv:NO_ARXIV | cites=0 |  | Marín Pina, Daniel | Black hole dynamics in star clusters: Eccentric mergers and star-black hole binaries
+  [2025-04-13] arXiv:2504.09521 | cites=1 |  | Passos, Pedro; Olivares-Sánchez, Héctor R.; Font, José A. | Observing boson stars in binary systems: The case of Gaia BH1
+  [2025-03-31] arXiv:2503.23868 | cites=1 | Phys.Rev.D 112 (2025) | Pappas, George; Saltas, Ippocratis D.; Eyer, Laurent | Modeling Gaia photometry signals of dark halos
+  [2023-10-12] arXiv:2310.08673 | cites=0 | Res.Astron.Astrophys. 23 (2023) | Ji, Jianghui; Tan, Dongjie; Bao, Chunhui | PyMsOfa: A Python Package for the Standards of Fundamental Astronomy (SOFA) Service
+=== INSPIRE [gaia_dr4_newphys] TOTAL=1 | q="Gaia DR4" AND ("boson star" OR "Q-ball" OR "Q-shell" OR "mirror star" OR "dark star" OR "soliton" OR "primordial black hole" OR "exotic" OR "extended dark") ===
+  [2024-03-18] arXiv:2403.12146 | cites=48 | New Astron.Rev. 98 (2024) | El-Badry, Kareem | Gaia’s binary star renaissance
+=== INSPIRE [excited_boson_lens] TOTAL=0 | q=("excited boson" OR "multistate boson" OR "shell-like boson" OR "rotating boson") AND (microlensing OR "astrometric") ===
+=== INSPIRE [dark_star_gaia_ml] TOTAL=3 | q="dark star" AND (Gaia OR microlensing OR "astrometric microlensing") ===
+  [2025-11-03] arXiv:2511.01984 | cites=4 |  | Litterer, Jacob A.; Rosa, João G. | Dark neutron stars from a heavy dark sector
+  [2024-05-01] arXiv:2405.00775 | cites=2 | Mon.Not.Roy.Astron.Soc. 530 (2024) | Wu, Wenjie; Kroupa, Pavel; Pflamm-Altenburg, Jan | Mass segregation and velocity dispersion as evidence for a dark star cluster
+  [2011-11] arXiv:1111.5613 | cites=1 |  | Kroupa, Pavel | Star cluster formation and some implications for GAIA

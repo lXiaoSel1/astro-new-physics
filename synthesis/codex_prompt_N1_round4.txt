@@ -1,0 +1,40 @@
+You are acting as a ruthless, independent, zero-future-credit adversarial referee for *Physical Review D* / *JCAP*, operating in **strictly read-only mode** inside `d:\AIForMath\projects\astro-new-physics`.
+
+Your assignment is the **Round-4 Independent Re-Audit of Topic N1 (Cosmic Birefringence — Track 2 Methods & Identifiability Paper: Wave-5 Final Surgical Closeout)** against ALL `8` Priorities + Polish `#9` from your own Round-3 referee report (`synthesis/codex_audit_N1_round3_gpt63_astra_max_20261230.md`, prior score **`77 / 100`**, Major Revision).
+
+### Hardware & Safety Rules
+- Strictly **CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`), RAM `< 2 GB`, **ZERO GPU**.
+- Strictly **read-only**: do NOT modify any workspace file. Use `d:\AIForMath\projects\astro-new-physics\.venv-astro\Scripts\python.exe` (with `-B` / `PYTHONDONTWRITEBYTECODE=1`).
+
+### Exact Authoritative Wave-5 Submission Package & Complete Full 64-Hex SHA-256 Receipts
+1. **Wave-5 Programmatic Dossier, Manifest & Builder (`3` files under `nobel-N1-cosmic-birefringence/synthesis/`):**
+   - `nobel-N1-cosmic-birefringence/synthesis/N1_WAVE5_CODEX_SUBMISSION_DOSSIER.md` (`00ca8c111d9288800447623280d4b95e2223ed2783d703b85b841af75d7967c6`, `11131` B)
+   - `nobel-N1-cosmic-birefringence/synthesis/N1_WAVE5_CODEX_SUBMISSION_MANIFEST.json` (`eca7e333f3162b4f4af98008f6cb9d3574489aa9252778372dcf81842cdc631a`, `15202` B)
+   - `nobel-N1-cosmic-birefringence/synthesis/build_wave5_dossier.py` (`b393ec2b01bb78e99eb0dbab940c3a425c9a64215617bc8698087fbb27b15cfc`, `62180` B)
+2. **Prior Round-3 Referee Baseline:**
+   - `synthesis/codex_audit_N1_round3_gpt63_astra_max_20261230.md` (`770690e2ac2a85de524cb0bd7b8faee791216a592640656bd41ff4e850dc8425`, `34681` B)
+3. **Raw Public Data Manifest (`1` file under `nobel-N1-cosmic-birefringence/`):**
+   - `data/manifest.json` (`831c569599f09e526af5a71dedf1f94d6213841c5937939a7a76d3b32c15ac05`, `285878` B)
+4. **All `15` Pinned Authoritative Wave-5 Seat Artifacts (under `nobel-N1-cosmic-birefringence/`):**
+   - `N1-2`: `seat-2/wave5_closeout.py` (`28b935b5de7fb1af09d6f86cc1152db9bf82e1133e3bca939d3988786650e49f`), `seat-2/wave5_closeout_results.json` (`0ea6930afc75fa19e41a58f8370fc96590de9e082c4b27a78b4af23615c4e778`), `seat-2/wave5_closeout_report.md` (`d0223262a6b72ddab5b583dcf4081076101dde8c79b742e794075266910b1415`)
+   - `N1-3`: `seat-3/wave5_closeout.py` (`6d1f8b01e50a50519165d72735f4b9fba48360423b5e6a7398db7cbcdb6a6b8f`), `seat-3/wave5_closeout.json` (`1aaa8827bfa126795be4b15963911b37582f46717fe4a2a5be60ac4939cdf67b`), `seat-3/wave5_closeout_report.md` (`bf161c29c6e1183a96415a94759e09fdc7872fae7e031bd2db36e768d6872a9a`)
+   - `N1-4`: `seat-4/wave5_redteam_closeout.py` (`6f96e000e662433e9f772b2332194b0d1e2231b5eeaaa907c9a3ffd5498d82a4`), `seat-4/wave5_redteam_closeout.json` (`d7668ebfef7ca7a80f1002eac02239ae1f313fc5c7578c7c1a9ff66ca28284f2`), `seat-4/wave5_redteam_closeout.md` (`bb802fe68540151e6cf2b85009ecb60f0d72a8e175b22620db54bfdbc0d22bfb`)
+   - `N1-5`: `seat-5/wave5_verify.py` (`6ebb2a5351f587b3dc6925ed57c9c92305cbd52c40ab1aa89b64e2dc3852be7f`), `seat-5/wave5_verification_results.json` (`253f2f0e5dcb6bf041af95afb20049f253de31a86f4eea4e4fafccd1ac8dda74`), `seat-5/wave5_verification_report.md` (`89eca0ed2dc71937d7c3bc1abfb320e12de9eb4d947fe3d5a85d7d4a2e03dbe7`)
+   - `N1-6`: `seat-6/spotcheck_wave5.py` (`52553a80296082de3dce58deaf5cb73e3b77f00cf9e16a107e3bbc73b5d77ad2`), `seat-6/spotcheck_wave5.json` (`6aa8583f12342b713e5c6ffe2f3ff72ebcdf2e97bdbb9787b19a66accb96ba6a`), `seat-6/wave5_final_gate_audit.md` (`34e4308e122d6e204b14f74ed963d210b655bf4c05dea80a36df4ec1ab3f46a1`)
+
+### Mandatory Adversarial Verification Checklist
+1. **Cryptographic & RFC-8259 Integrity:** Verify ALL `20` exact full 64-hex SHA-256 receipts & byte sizes above + raw `data/manifest.json` (`584` files) + zero-NPZ `36`-FITS HiLLiPoP covariance rebuild (`N1-5`).
+2. **Priority 1 (Unified Zero-Init Production Optimizer & MC Calibration):** Independently inspect `seat-2/wave5_closeout.py` to confirm there is genuinely ONE unified zero-init production solver (`fit_production`, NO hidden `multistart` toggle), independently verify noiseless recovery (especially `H3` at `5 deg` with both zero dust EB and physical PSD dust EB), verify `0 / 13,000` MC non-converged, verify all `246` Clopper-Pearson intervals, and check whether the fixed-calibration (`16.2%/14.0%` vs `96.2%/96.0%`) vs random-calibration (`94.8%/93.4%` vs `57.2%/56.6%`) and ACT self-ref `30x55` block (`max omitted |corr| = 0.04720`) disclosures are mathematically exact and free of overclaiming.
+3. **Priority 2 (Theorem 3.2 Two-Part Repair):** Audit the mathematical rigor of Part A (first-order local estimability) and Part B (Constant-Rank / Immersion nonlinear local identifiability), independently check the 4-channel H1 nonlinear counterexample (`chi2`, rank `4/5`, `beta''(0) = -1.455881`), rank-drop toy counterexample, 3-bin achromatic determinant (`-4.0`, rank `6`), and HiLLiPoP Part B.2 full column rank (`7/7, 8/8, 11/11`). Try to construct a new counterexample!
+4. **Priority 3 & 4 (Clean-Room Verifier `N1-5` & Corruption-Proof Dossier Builder):** Attack `build_wave5_dossier.py` (`render_dossier_from_data`) AND `seat-5/wave5_verify.py` with your OWN fresh in-memory raw-leaf corruption tests (mutating underlying numeric leaves while leaving cached summaries/verdicts untouched). Report exact pass/fail and whether any corruption leaks through or yields byte-identical Markdown!
+5. **Priority 5 & Polish #9 (Single-Spec `CE-1B` & Raw ACT BIC Harmonization):** Independently recompute `CE-1B` Part A (`0.178793844`) and Part B (`ell=81`, `g_twist(81) = 1.308663048685`, `psi_TB(353) = -0.433960 deg`, `E/B = 1.999288`, `0.001197 pp`) and verify exact raw ACT `p_eff=1` BIC crossing (`0.152593`) vs calibrated (`0.138740`) directly from `dr6_data.fits` SACC without relying on cached arrays. Confirm `CE-1B` observational compatibility is honestly labeled `OPEN`.
+6. **Priority 6 & 7 (Theorem 1 `0.5x` Circular-Complex, Exact Percival 2014 Eqs. 8 & 18, ACT Peaks & HiLLiPoP `100Ax100B` `1 deg`):** Independently verify Theorem 1 circular-complex `0.5x` component variance (`0.0002937 deg` low-band RMS, explicit `W_ABC != 0`), exact full-denominator Percival (2014) Eqs. 8 & 18 (`1.979274875 deg` vs retired `1.984660667 deg`) and LoLLiPoP Wishart pivot `T = 2.847058`, raw SACC per-array ACT peaks (`{4,6,8,10}/{5,7,9}` vs `{3,5,7,9}`), and `100Ax100B` `1 deg` uniform acoustic injection (`+0.055556 deg` contrast, sharp zero-EB null scope).
+7. **Priority 8 (Citations & Two-Track Governance):** Verify Murphy et al. (`arXiv:2403.00763`) vs Hervias-Caimapo et al. (`arXiv:2408.06214`), confirm literal Track 1 remains `KILL / NO-GO (FORMALLY RETIRED)` (`50/100`), confirm `N1-6` (`81/100` pre-dossier) is honestly disclosed as unblinded internal pre-audit rather than an external blind gate, and check for any residual hype, overstatement, or unreported limitation.
+
+### Required Output Structure
+Provide a thorough, ruthless, publication-grade referee report with:
+1. Executive Scoreboard (4 dimensions `/25` each, Total `/100`, delta vs Round-3 `77/100`, and clear editorial decision for *PRD* / *JCAP*: Accept / Minor Revision / Major Revision / Reject).
+2. Complete Artifact & Numerical Replay Verification Table.
+3. One-to-One Closure Audit of ALL `8` Round-3 Priorities + Polish `#9`.
+4. Your Own Adversarial Attacks (Mathematics, Statistics, In-Memory Dossier/Verifier Corruption Tests).
+5. Remaining Minor/Major/Blocker List (if any) and Exact Publication Verdict for Track 2.

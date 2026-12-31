@@ -1,0 +1,421 @@
+{
+  "microphysics": {
+    "proca_qshell": [
+      {
+        "M_Msun": 1.0,
+        "R_E_AU": 4.036,
+        "R_s_AU": 6.054,
+        "compactness_C": 1.6305351120301032e-09,
+        "m_V_eV_for_mVR1": 2.1788797585968957e-19,
+        "m_phi_min_alpha1e-2_GeV": 49299397788834.63,
+        "m_phi_window_alpha1e-30_GeV": [
+          0.4929939778883463,
+          12208.900000000001
+        ]
+      },
+      {
+        "M_Msun": 10.0,
+        "R_E_AU": 12.763,
+        "R_s_AU": 19.144,
+        "compactness_C": 5.1562047588929426e-09,
+        "m_V_eV_for_mVR1": 6.890222784804036e-20,
+        "m_phi_min_alpha1e-2_GeV": 87668104015203.03,
+        "m_phi_window_alpha1e-30_GeV": [
+          0.8766810401520303,
+          12208.900000000001
+        ]
+      },
+      {
+        "M_Msun": 30.0,
+        "R_E_AU": 22.105,
+        "R_s_AU": 33.158,
+        "compactness_C": 8.930808616631006e-09,
+        "m_V_eV_for_mVR1": 3.978071979583102e-20,
+        "m_phi_min_alpha1e-2_GeV": 115377713459224.77,
+        "m_phi_window_alpha1e-30_GeV": [
+          1.1537771345922476,
+          12208.900000000001
+        ]
+      }
+    ],
+    "l_boson_star": [
+      {
+        "ell": 1,
+        "N_fields": 3,
+        "M_Msun": 0.1,
+        "R_s_AU": 1.914,
+        "m_phi_eV": 5.757307648136606e-14,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 1,
+        "N_fields": 3,
+        "M_Msun": 1.0,
+        "R_s_AU": 6.054,
+        "m_phi_eV": 1.0238101647940944e-14,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 1,
+        "N_fields": 3,
+        "M_Msun": 10.0,
+        "R_s_AU": 19.144,
+        "m_phi_eV": 1.8206205358418943e-15,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 1,
+        "N_fields": 3,
+        "M_Msun": 30.0,
+        "R_s_AU": 33.158,
+        "m_phi_eV": 7.98690458223053e-16,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 2,
+        "N_fields": 5,
+        "M_Msun": 0.1,
+        "R_s_AU": 1.914,
+        "m_phi_eV": 8.309957801147902e-14,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 2,
+        "N_fields": 5,
+        "M_Msun": 1.0,
+        "R_s_AU": 6.054,
+        "m_phi_eV": 1.4777426856073635e-14,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 2,
+        "N_fields": 5,
+        "M_Msun": 10.0,
+        "R_s_AU": 19.144,
+        "m_phi_eV": 2.627839391151196e-15,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      },
+      {
+        "ell": 2,
+        "N_fields": 5,
+        "M_Msun": 30.0,
+        "R_s_AU": 33.158,
+        "m_phi_eV": 1.152810377635663e-15,
+        "in_SR_free_gap_1e-16_to_2e-13": true
+      }
+    ],
+    "dark_fermi_bubble": [
+      {
+        "M_Msun": 0.1,
+        "R_s_AU": 1.914,
+        "sigma_13_MeV": 1119.94,
+        "k_F_eV": 691.96,
+        "N_f": 1.432897429711518e+62,
+        "compactness_C": 5.156204758892942e-10,
+        "fission_barrier_pct": 8.006
+      },
+      {
+        "M_Msun": 1.0,
+        "R_s_AU": 6.054,
+        "sigma_13_MeV": 1119.94,
+        "k_F_eV": 518.9,
+        "N_f": 1.91079943261205e+63,
+        "compactness_C": 1.6305351120301032e-09,
+        "fission_barrier_pct": 8.006
+      },
+      {
+        "M_Msun": 10.0,
+        "R_s_AU": 19.144,
+        "sigma_13_MeV": 1119.94,
+        "k_F_eV": 389.12,
+        "N_f": 2.5480919959536863e+64,
+        "compactness_C": 5.1562047588929426e-09,
+        "fission_barrier_pct": 8.006
+      },
+      {
+        "M_Msun": 30.0,
+        "R_s_AU": 33.158,
+        "sigma_13_MeV": 1119.94,
+        "k_F_eV": 339.19,
+        "N_f": 8.769533979739158e+64,
+        "compactness_C": 8.930808616631006e-09,
+        "fission_barrier_pct": 8.006
+      }
+    ],
+    "fermi_bubble_lensing_xi1p5": {
+      "xi": 1.5,
+      "f_w": 0.3333333333333333,
+      "kappa0": 0.5185185185185185,
+      "has_radial_caustic": true,
+      "x_r": 1.490698696169617,
+      "u_in": 0.8333333333333334,
+      "u_r": 0.8453502364727798,
+      "dth_ext_peak": 0.6629833250947279,
+      "g0": 1.0769230769230769,
+      "g_rim": 0.7842705857172559,
+      "A0": 4.313609467455621
+    }
+  },
+  "gaia_1d_al_and_2L1S": {
+    "finite_source_survival": {
+      "rho_0.0": {
+        "g0": 0.282,
+        "g_rim": 0.5328,
+        "heart_dip_pct": 47.06,
+        "A0": 1.6437,
+        "I_plat": -4e-05,
+        "dth_max": 0.5722
+      },
+      "rho_0.08": {
+        "g0": 0.2834,
+        "g_rim": 0.5196,
+        "heart_dip_pct": 45.46,
+        "A0": 1.6448,
+        "I_plat": 0.00133,
+        "dth_max": 0.5626
+      },
+      "rho_0.15": {
+        "g0": 0.2867,
+        "g_rim": 0.4876,
+        "heart_dip_pct": 41.2,
+        "A0": 1.6477,
+        "I_plat": 0.00486,
+        "dth_max": 0.5462
+      }
+    },
+    "gaia_1d_al_mc": {
+      "Ch1_Thick_HeartLoop": {
+        "G_mag": 14.5,
+        "sig_flux_pct": 0.73,
+        "sig_al_mas": 0.1489,
+        "median_chi2_p1_phot": 28378.75,
+        "median_chi2_p1_red_phot": 423.563,
+        "median_chi2_al_vs_PSPL": 35.94,
+        "median_chi2_joint_vs_BlendedFSPL": 24775.69,
+        "pct_seeds_FSPL_rejected_5sigma": 95.0,
+        "median_g0_1D_AL": 0.3488,
+        "median_grim_1D_AL": 0.3889
+      },
+      "Ch2_Exterior_50pct_HyperShift": {
+        "G_mag": 14.0,
+        "sig_flux_pct": 0.594,
+        "sig_al_mas": 0.118,
+        "median_chi2_p1_phot": 0.0,
+        "median_chi2_p1_red_phot": 0.0,
+        "median_chi2_al_vs_PSPL": 61.45,
+        "median_chi2_joint_vs_BlendedFSPL": 8.77,
+        "pct_seeds_FSPL_rejected_5sigma": 2.5,
+        "median_g0_1D_AL": 0.904,
+        "median_grim_1D_AL": 0.3728
+      },
+      "Ch3_Caustic_Ring_Shell": {
+        "G_mag": 14.5,
+        "sig_flux_pct": 0.73,
+        "sig_al_mas": 0.1489,
+        "median_chi2_p1_phot": 4257.84,
+        "median_chi2_p1_red_phot": 63.55,
+        "median_chi2_al_vs_PSPL": 70.35,
+        "median_chi2_joint_vs_BlendedFSPL": 988.23,
+        "pct_seeds_FSPL_rejected_5sigma": 67.5,
+        "median_g0_1D_AL": 0.8122,
+        "median_grim_1D_AL": 0.3961
+      }
+    },
+    "twist_vs_2L1S": {
+      "2L1S_A4_perp_s0.39_q0.92": {
+        "max_twist_mas": 0.072,
+        "twist_to_radial_ratio": 0.1152,
+        "T_twist_1D_AL_dchi2": 0.5,
+        "phot_time_asymmetry_max_dA": 0.0
+      },
+      "2L1S_A4_oblique_s0.39_q0.92": {
+        "max_twist_mas": 0.0895,
+        "twist_to_radial_ratio": 0.1074,
+        "T_twist_1D_AL_dchi2": 0.15,
+        "phot_time_asymmetry_max_dA": 0.3472
+      },
+      "2L1S_resonant_s1.15_q0.50": {
+        "max_twist_mas": 0.1688,
+        "twist_to_radial_ratio": 0.2014,
+        "T_twist_1D_AL_dchi2": 0.67,
+        "phot_time_asymmetry_max_dA": 249.1171
+      },
+      "HollowShell_xi1.5_delta0.35": {
+        "max_twist_mas": 0.0,
+        "twist_to_radial_ratio": 0.0,
+        "T_twist_1D_AL_dchi2": 0.0024,
+        "phot_time_asymmetry_max_dA": 0.0
+      }
+    }
+  },
+  "epoch_targets": [
+    {
+      "rank": 1,
+      "source_id": 6059400613544951552,
+      "role_tag": "TIER1_ACHROMATIC_50PCT_HYPER_TEST",
+      "G0": 13.611,
+      "est_sig_AL_mas": 0.1,
+      "u0_p2": -0.3297,
+      "tE_p2_d": 49.5,
+      "fs_G": 0.55,
+      "fs_BP": 0.53,
+      "fs_RP": 0.553,
+      "piE": 0.388,
+      "thE_mas": 1.99,
+      "thE_err_mas": 0.042,
+      "snr_thE": 47.8,
+      "M_est_Msun": 0.63,
+      "p2_chi2_dof": 0.075,
+      "p3_chi2_dof": 3.4,
+      "dof3_epochs": 115,
+      "test_objective": "Ultra-bright G=13.61, 47.8-sigma thE=1.99 mas, ACHROMATIC fs=(0.550,0.530,0.553) in G/BP/RP, clean p2=0.075, moderate AL excess p3=3.40. #1 test of A2 Exterior 50%-Blend Hyper-Shift & A3 Heart-Loop!"
+    },
+    {
+      "rank": 2,
+      "source_id": 2032454944878107008,
+      "role_tag": "TIER1_LONG_DEEP_JOINT_FAILURE",
+      "G0": 15.608,
+      "est_sig_AL_mas": 0.268,
+      "u0_p2": -0.0464,
+      "tE_p2_d": 276.5,
+      "fs_G": 0.468,
+      "fs_BP": 0.852,
+      "fs_RP": 0.525,
+      "piE": 0.3401,
+      "thE_mas": 1.769,
+      "thE_err_mas": 0.069,
+      "snr_thE": 25.6,
+      "M_est_Msun": 0.639,
+      "p2_chi2_dof": 83.245,
+      "p3_chi2_dof": 65.13,
+      "dof3_epochs": 108,
+      "test_objective": "Bright G=15.61, ultra-long tE=276.5d (~40+ Gaia epochs!), deep u0=-0.046, fs_G=0.468, 25.6-sigma thE=1.77 mas, massive joint p2=83.2 & p3=65.1. #1 test of M-curve + Z-cliff vs 2L1S via 1D-AL T_twist!"
+    },
+    {
+      "rank": 3,
+      "source_id": 4050302358026285312,
+      "role_tag": "TIER1_BRIGHT_NEGATIVE_THE_SNAP",
+      "G0": 14.516,
+      "est_sig_AL_mas": 0.15,
+      "u0_p2": 0.6192,
+      "tE_p2_d": 60.5,
+      "fs_G": 1.0,
+      "fs_BP": 1.0,
+      "fs_RP": 0.98,
+      "piE": 0.4087,
+      "thE_mas": -1.271,
+      "thE_err_mas": 0.053,
+      "snr_thE": -24.1,
+      "M_est_Msun": -0.382,
+      "p2_chi2_dof": 0.226,
+      "p3_chi2_dof": 17.34,
+      "dof3_epochs": 56,
+      "test_objective": "Bright G=14.52, unblended fs=1.00, tE=60.5d, clean p2=0.226, -24.1-sigma NEGATIVE thE=-1.27 mas & p3=17.34. #1 test of A3 Negative-Polarity FSPL vs A2/A3 Compact Whiplash vs parallax-sign flip!"
+    },
+    {
+      "rank": 4,
+      "source_id": 4053164279372999680,
+      "role_tag": "TIER1_BRIGHT_DEEP_U0_HEARTLOOP",
+      "G0": 15.71,
+      "est_sig_AL_mas": 0.284,
+      "u0_p2": -0.0922,
+      "tE_p2_d": 103.7,
+      "fs_G": 1.0,
+      "fs_BP": 0.989,
+      "fs_RP": 0.924,
+      "piE": 0.3645,
+      "thE_mas": 2.115,
+      "thE_err_mas": 0.099,
+      "snr_thE": 21.3,
+      "M_est_Msun": 0.712,
+      "p2_chi2_dof": 0.846,
+      "p3_chi2_dof": 34.64,
+      "dof3_epochs": 47,
+      "test_objective": "Bright G=15.71, unblended fs=1.00, deep u0=-0.092, long tE=103.7d, 21.3-sigma thE=2.11 mas, elevated p2=0.85 (8x med) & p3=34.64. Ideal Heart-Loop + Plateau Invariant A(0)=(1+g0)^2 test!"
+    },
+    {
+      "rank": 5,
+      "source_id": 4042928139682133120,
+      "role_tag": "TIER2_DEEP_U0_JOINT_NEG_THE",
+      "G0": 17.037,
+      "est_sig_AL_mas": 0.632,
+      "u0_p2": -0.088,
+      "tE_p2_d": 107.9,
+      "fs_G": 0.299,
+      "fs_BP": 0.999,
+      "fs_RP": 0.271,
+      "piE": 0.0303,
+      "thE_mas": -2.497,
+      "thE_err_mas": 0.321,
+      "snr_thE": -7.8,
+      "M_est_Msun": -10.124,
+      "p2_chi2_dof": 10.163,
+      "p3_chi2_dof": 61.58,
+      "dof3_epochs": 73,
+      "test_objective": "G=17.04, deep u0=-0.088, long tE=107.9d, strong joint failure p2=10.16 & p3=61.58 with -7.8-sigma NEGATIVE thE=-2.50 mas. Direct test of fold-caustic centroid inversion vs 2L1S!"
+    },
+    {
+      "rank": 6,
+      "source_id": 4055680099471023616,
+      "role_tag": "TIER2_MASSGAP_JOINT_EXCESS",
+      "G0": 17.263,
+      "est_sig_AL_mas": 0.729,
+      "u0_p2": 0.4356,
+      "tE_p2_d": 118.9,
+      "fs_G": 1.0,
+      "fs_BP": 1.0,
+      "fs_RP": 1.0,
+      "piE": 0.0704,
+      "thE_mas": 1.578,
+      "thE_err_mas": 0.223,
+      "snr_thE": 7.1,
+      "M_est_Msun": 2.752,
+      "p2_chi2_dof": 1.742,
+      "p3_chi2_dof": 4.58,
+      "dof3_epochs": 80,
+      "test_objective": "Mass-gap dark lens M=2.75 Msun, unblended fs=1.00, long tE=118.9d, 7.1-sigma thE=1.58 mas, simultaneous p2=1.74 (16x med) & p3=4.58. Tests hollow/extended mass-gap dark object!"
+    },
+    {
+      "rank": 7,
+      "source_id": 6028496189222706432,
+      "role_tag": "TIER2_BRIGHT_EXTREME_ASTRO_EXCESS",
+      "G0": 15.032,
+      "est_sig_AL_mas": 0.195,
+      "u0_p2": 0.5676,
+      "tE_p2_d": 86.8,
+      "fs_G": 0.854,
+      "fs_BP": 0.796,
+      "fs_RP": 0.759,
+      "piE": 0.9982,
+      "thE_mas": 5.311,
+      "thE_err_mas": 0.078,
+      "snr_thE": 68.2,
+      "M_est_Msun": 0.653,
+      "p2_chi2_dof": 1.323,
+      "p3_chi2_dof": 543.0,
+      "dof3_epochs": 82,
+      "test_objective": "Bright G=15.03, tE=86.8d, 68.2-sigma thE=5.31 mas, elevated p2=1.32 & extreme p3=543.0. Tests large-thE Heart-Loop/Whiplash vs binary-source (1L2S) orbital motion via T_twist!"
+    },
+    {
+      "rank": 8,
+      "source_id": 4511290951726598656,
+      "role_tag": "CONTROL_CLEAN_ISOLATED_BH",
+      "G0": 18.515,
+      "est_sig_AL_mas": 1.63,
+      "u0_p2": -0.6904,
+      "tE_p2_d": 104.3,
+      "fs_G": 1.0,
+      "fs_BP": 1.0,
+      "fs_RP": 1.0,
+      "piE": 0.0954,
+      "thE_mas": 4.711,
+      "thE_err_mas": 0.359,
+      "snr_thE": 13.1,
+      "M_est_Msun": 6.066,
+      "p2_chi2_dof": 0.122,
+      "p3_chi2_dof": 1.15,
+      "dof3_epochs": 96,
+      "test_objective": "Clean isolated BH control (M=6.07 Msun, tE=104.3d, fs=1.00, 13.1-sigma thE=4.71 mas, clean p2=0.12 & p3=1.15). Pipeline calibration control + 95% CL upper bound on R_s/R_E!"
+    }
+  ]
+}

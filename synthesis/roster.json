@@ -1,0 +1,37 @@
+{
+  "launched_at": "2026-12-30T05:45:00Z",
+  "datasets": {
+    "chimefrbcat2": {
+      "path": "d:/AIForMath/projects/astro-new-physics/data/chimefrbcat2.csv",
+      "rows": 5045,
+      "sub_num_0": 4539,
+      "sha256": "5108ada779d279a2547d9f9e73ae25bfdd40d8496d6ba7255ec29c6629057a48"
+    },
+    "gaiadr4_BhTwoBodyOrbit": {
+      "path": "d:/AIForMath/projects/astro-new-physics/data/gaiadr4_BhTwoBodyOrbit.csv",
+      "rows": 126,
+      "cols": 75,
+      "confidence_breakdown": {"1": 26, "2": 29, "3": 71}
+    },
+    "gaiadr4_VariMicrolensing": {
+      "path": "d:/AIForMath/projects/astro-new-physics/data/gaiadr4_VariMicrolensing.csv",
+      "rows": 1360,
+      "cols": 70,
+      "sha256": "b0a55ff80c994d164b4de7fdea9ad9e8e74f4000789cf2cc561bebfba6e27d6a"
+    }
+  },
+  "seats": {
+    "A1": {"id": "48db22be-6b90-48a8-bbce-608903d9dfb5", "role": "Track-A Tool & Data Hunter", "model": "flash", "dir": "track-A-hollow-gaia/seat-1"},
+    "A2": {"id": "1d5417f3-6a1c-40fd-a044-31777a2f223a", "role": "Track-A Blue Team Lead", "model": "inherit", "dir": "track-A-hollow-gaia/seat-2"},
+    "A3": {"id": "f3de67cf-5243-4a06-84f7-2850c6aa1275", "role": "Track-A Blind Wild-Brain", "model": "inherit", "dir": "track-A-hollow-gaia/seat-3"},
+    "A4": {"id": "c09feb67-2055-46f7-8189-7b434e187a7f", "role": "Track-A Blind Red Team", "model": "inherit", "dir": "track-A-hollow-gaia/seat-4"},
+    "A5": {"id": "00611e43-29ce-4d54-b75d-f5783170191e", "role": "Track-A Independent Verifier", "model": "flash", "dir": "track-A-hollow-gaia/seat-5"},
+    "A6": {"id": "0b2c775f-ed6f-4838-aa46-4c58ad85ccd1", "role": "Track-A Blind Value Reviewer", "model": "inherit", "dir": "track-A-hollow-gaia/seat-6"},
+    "B1": {"id": "c9ff1543-75ce-4a07-9099-de47f624d9b2", "role": "Track-B Tool & Data Hunter", "model": "flash", "dir": "track-B-tidal-bosenova/seat-1"},
+    "B2": {"id": "b4281ab9-b812-4bbf-9115-b784732b0996", "role": "Track-B Blue Team GPU Lead (RTX 5080 lock)", "model": "inherit", "dir": "track-B-tidal-bosenova/seat-2"},
+    "B3": {"id": "013bc58d-9159-46af-8b97-b8c11c68fdcd", "role": "Track-B Blind Wild-Brain", "model": "inherit", "dir": "track-B-tidal-bosenova/seat-3"},
+    "B4": {"id": "cd6853fa-b9dc-4f27-8d80-0658fe441bf8", "role": "Track-B Blind Red Team", "model": "inherit", "dir": "track-B-tidal-bosenova/seat-4"},
+    "B5": {"id": "1dc056ce-b0b3-49cb-a139-774af449dd95", "role": "Track-B Independent Verifier", "model": "flash", "dir": "track-B-tidal-bosenova/seat-5"},
+    "B6": {"id": "9e3237df-c483-4388-bd87-2c4d6ada7ed5", "role": "Track-B Blind Value Reviewer", "model": "inherit", "dir": "track-B-tidal-bosenova/seat-6"}
+  }
+}

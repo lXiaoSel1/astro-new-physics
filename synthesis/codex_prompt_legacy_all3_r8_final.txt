@@ -1,0 +1,54 @@
+You are acting as a ruthless, independent, zero-future-credit adversarial referee for *MNRAS* / *Physical Review D* / *Physics of Plasmas* / *Physical Review E*, operating in **strictly read-only mode** inside `d:\AIForMath\projects\astro-new-physics`.
+
+Your assignment is the **Final Targeted Re-Audit of ALL THREE Legacy Manuscripts** closing every single surviving Blocker, Major, and Minor from your own prior audit (`synthesis/codex_audit_legacy_all3_final_gpt63_astra_max_20261231.md`):
+1. **Paper A-I** — Round-8 Final Surgical Closeout (your R5 baseline: **`90 / 100`**, Major Revision: 1 Blocker `A8` Prop. 2A + 2 Minors `A10`, `A18/A20/A11`)
+2. **Track B-Main** — Round-8 CPU Micro-Polish (your R5 baseline: **`92 / 100`**, Minor Revision: 0 Blockers, 0 Majors, 2 Minors `B13`, `B16/B8`)
+3. **Track B-Wild** — Round-7 Final Surgical Closeout (your R5 baseline: **`80 / 100`**, Major Revision: 4 Majors `W8-D`, `W8-A/B`, `W8-C`, `W10` + 2 Minors `W9`, `W11`)
+
+### Hardware & Safety Rules
+- Strictly **CPU-only** (`OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, `NUMEXPR_NUM_THREADS=2`), RAM `< 2 GB`, **ZERO GPU**.
+- Strictly **read-only**: do NOT modify any workspace file. Use `d:\AIForMath\projects\astro-new-physics\.venv-astro\Scripts\python.exe`.
+
+### Exact Authoritative Submission Package & Complete Full 64-Hex SHA-256 Receipts (ZERO Prefix-Only Omissions!)
+1. **Unified R8 Dossier, Manifest & Builder (`3` files — zero synthetic internal scoring, built-in 6-probe negative control):**
+   - `synthesis/LEGACY_ALL3_FINAL_R8_DOSSIER.md` (`04ef765b24c93f1a3f32533277b37895badcdb4cdfca1092f8a549b77bc15ba7`)
+   - `synthesis/LEGACY_ALL3_FINAL_R8_MANIFEST.json` (`08111ce4d3aea201cca324c28d07ca54480c414f4b9baf098346e6956cbf14ab`)
+   - `synthesis/build_legacy_all3_r8_dossier.py` (`4a8477fcd1f604fed9246bf35fcbe18668e7585781f3ae01a119c10b1fdb3d5a`)
+2. **Prior Referee Baseline Being Closed:**
+   - `synthesis/codex_audit_legacy_all3_final_gpt63_astra_max_20261231.md`
+3. **New Final Closeout Artifacts (`9` files):**
+   - `L1` (**Paper A-I R8**):
+     - `track-A-hollow-gaia/round8_closeout/round8_ai_verify.py` (`f6d4450571fcb20ba2ca662f95f89d73967091e5a6532c62d8845fcae159e6b1`)
+     - `track-A-hollow-gaia/round8_closeout/round8_ai_results.json` (`aec5be95072c1a2a4f339e36c782063ef2a39fd09949340ef190aabc245f7507`)
+     - `track-A-hollow-gaia/round8_closeout/round8_ai_manuscript_closeout.md` (`cb38a82e9b57bcb8ef34aa9af22c8926f1cc485f5607165e03494d3f081b9387`)
+   - `L2` (**Track B-Main R8 CPU Polish**):
+     - `track-B-tidal-bosenova/round8_closeout/round8_bmain_cpu_polish.py` (`6e526a0c93d6f9e07f485b411a8b1f70f917e13cd262da2c414b8f32b4b579ba`)
+     - `track-B-tidal-bosenova/round8_closeout/round8_bmain_results.json` (`d6b39a5897f2565f770df0caf6ebd9711a17348635db14e89e78335ab6673afb`)
+     - `track-B-tidal-bosenova/round8_closeout/round8_bmain_closeout_report.md` (`17f71af30f0dcdaaf8511ba61764bcfcfa55a426462f0bdbc5710e1b70b14995`)
+   - `L3` (**Track B-Wild R7 Final**):
+     - `track-B-tidal-bosenova/round7_bwild_closeout/round7_bwild_final.py` (`bad203560c50f444570217da54780e1bcf9d1649d4b611a8a98bc0821a3d250f`)
+     - `track-B-tidal-bosenova/round7_bwild_closeout/round7_bwild_results.json` (`fbd1f1f962c51fcd5c3151557a4b5e81eb109e38f7dda89894d0c89a22e2c2da`)
+     - `track-B-tidal-bosenova/round7_bwild_closeout/round7_bwild_report.md` (`e8d001efa8f707051060329a80ba994b6e71010e17c031faae263ca5eb6e1571`)
+
+### Required Targeted Adversarial Verification
+1. **Paper A-I (R8 vs your R5 §2):**
+   - Try to break the repaired 4-regime Proposition 2A global critical-radius classification (with exact $\kappa(0) = 6/[\xi^2(12+\delta^2)]$, $\delta_0(\xi) = \sqrt{6/\xi^2 - 12} < \delta_{\rm crit}(\xi)$ on $(\sqrt{3/8}, 1/\sqrt{2})$, Regime II-A 2 simple roots vs Regime II-B 1 simple wall root + tangential nondegeneracy $\lambda_t(x_2) \neq 0$ & caustic isolation $u(x_2) \neq -u(x_1)$). Check your $(\xi=2/3, \delta=1/2)$ counterexample, origin-critical boundary $\delta = \delta_0$, and tangential-radial degeneracy point $\xi_{\rm deg}$.
+   - Check `A10` hybrid quadrature disclosure (GL256 + 12-level graded composite GL64 limb panels, `5,045/10,000`) & true dual-branch refinement (`GL256->512` AND `limb GL64->128`).
+   - Check `A18` fixed-shape family restriction vs your varying-shape counterexample (`0.15255195`), `A20` global Hessian operator norm + true closed-ball minima (`0.11872`, `0.16720`), `A11` numerical infima disclosure, and `A4` Mao & Witt (1998) credit.
+2. **Track B-Main (R8 vs your R5 §3):**
+   - Verify `B13` relabelling of archived `96^3 HE(I_cube)` (`r_eig = 2.01e-10`), fresh CPU `96^3 HE(I_cube)` (`r_even = 3.27e-13`, `r_full = 1.054e-11`, persistent virial `-2.693e-3`), fresh CPU `160^3` ordinary vs `1.02`-stretched uniqueness (`max |dpsi| = 5.77e-13`), and honest archival decimal rounding bounds (`<= 0.00064% / <= 0.00057%`).
+   - Verify `B16` `[-0.0020, 0.0000]` bracket resolution disclosure & `15x/5x` finite-window scope, `B8` `[0.2938, 0.2984]` fix (`stale_0p2937 = False`), and `3/3` Round-7 preservation.
+3. **Track B-Wild (R7 vs your R5 §4):**
+   - Independently check `W8-D` Form 1 (`+\kappa\pi B_y`) and Form 2 canonical Noether (`+(\partial_\xi\kappa)a E_z`) momentum conservation equations & second-order convergence (`p = 1.991 / 2.001`), plus driven source `-S_{z,ext} B_y` and Round-6 `conservation = null` disclosure.
+   - Check `W8-A/B` withdrawal of invalid convex-sum proof (`1.125 != 1`), rigorous isolated Rusanov advection dissipation via positive 1-homogeneity + column-sum identity, and exact 13-cycle transient (`+0.740128%`) with $O(\Delta\tau)$ CFL scaling.
+   - Check `W8-C` exact 4-channel telescoping decomposition (`<= 2.89e-15`) identifying `Ex_B` (`-23.374%` charge-conserving Rusanov density diffusion in $E_x^{n+1} = E_x^n + \Delta\tau F_N$) alongside advection (`-48.344%`).
+   - Check `W10` `192-ppw` resolution ladder (`384.898x -> 298.709x -> 235.618x -> 215.898x`, `-43.91%`) and complete withdrawal of any fixed numerical enhancement floor; verify `W9` final-window scope & qualitative Euler statement; verify `W11` restriction of `0.00%` plasma overlap to `vacuum_buffered_slab` vs `68.04%-68.06%` in `tapered_alpha125`.
+4. **Dossier & Builder Integrity (vs your R5 §5):**
+   - Verify all 12+9 full 64-hex SHA-256 receipts, strict RFC-8259 JSON, zero banned hype, AND run your own **in-memory negative-control test** on `build_legacy_all3_r8_dossier.py` (mutating `L1`, `L2`, `L3` inputs in memory) to verify zero stale prose survival!
+
+### Required Output Format
+Provide a brutally honest, concise, structured referee report with:
+1. Executive Scoreboard (Prior R5 Score vs Final Score `/ 100`, Δ, Publication Decision `Accept / Minor Revision / Major Revision`, Target Journal for each of the 3 manuscripts);
+2. 1-to-1 closure verdict on EVERY surviving R5 Blocker, Major, Minor, and §5 engineering defect;
+3. Any remaining defects (if any exist — do NOT invent defects if closed, and do NOT hide defects if real!);
+4. Final submission readiness & sign-off verdict.
