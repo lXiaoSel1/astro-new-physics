@@ -93,6 +93,12 @@
       "title": "历史数据包 v1.0，2026-08-24",
       "url": "https://zenodo.org/records/22073431",
       "scope": "仅用于追溯旧稿，不能替代作者更正稿。"
+    },
+    "NONARXIV-ZENODO-SCC-2026": {
+      "title": "Strong cosmic censorship fails for smooth Einstein-Maxwell data with a positive cosmological constant (Nth Research Collective / Ian D'Ambrosio, 2026-12-26 preprint)",
+      "url": "https://doi.org/10.5281/zenodo.25663790",
+      "checked_utc": "2026-12-31T20:48:26Z",
+      "scope": "2026-12-26 Zenodo/Hexagon 未同行评审预印本宣称，目前未上 arXiv 且未经独立复核，仅作开放问题前沿追踪注记。"
     }
   }
 }

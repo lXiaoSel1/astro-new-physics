@@ -949,7 +949,7 @@
       "precise_statement_en": "Distinguish continuous metric extension for specified interior data from generic weak inextendibility, linear criteria for charged de Sitter holes and nonlinear BKL dynamics.",
       "precise_statement_zh": "区分特定内部初值下的 C⁰ 度规延拓、泛型初值的弱解不可延拓、近极端带电德西特黑洞的线性判据和真空 BKL 奇点问题。",
       "why_millennium_grade_zh": "决定论取决于初值类、解的正则性及允许的延拓方式。",
-      "latest_2024_2026_progress_zh": "Dafermos–Luk 1710.01722v1 在其内部数据条件下证明跨部分柯西视界的 C⁰ 延拓。将其用于一般外部初值须证明对应外部衰减和内外连接假设。2611.09606v2 研究 Kerr–Newman–dS 耦合线性准正则模。",
+      "latest_2024_2026_progress_zh": "Dafermos–Luk 1710.01722v1 在其内部数据条件下证明跨部分柯西视界的 C⁰ 延拓。将其用于一般外部初值须证明对应外部衰减和内外连接假设。2611.09606v2 研究 Kerr–Newman–dS 耦合线性准正则模。另注：2026-12-26 出现未审稿预印本 NONARXIV-ZENODO-SCC-2026 声称无对称性推翻 Λ>0 光滑爱因斯坦–麦克斯韦强宇宙监督，目前未上 arXiv 且未经独立复核，不改变当前开放状态。",
       "still_open_audit_status": "GENUINELY_OPEN",
       "key_arxiv_refs": [
         {
@@ -1007,7 +1007,9 @@
       "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。",
       "zero_hype_caveat_zh": "C⁰ 可延拓不推出 H¹_loc 弱解延拓。线性谱隙数值不能直接构成一般非线性反例。",
       "v1_source_id": "M1-11",
-      "non_arxiv_refs": [],
+      "non_arxiv_refs": [
+        "NONARXIV-ZENODO-SCC-2026"
+      ],
       "cross_dependencies": [
         "M1-10",
         "M1-12"
@@ -3332,9 +3334,19 @@
       "precise_statement_en": "After known three-dimensional magnetostatic equilibrium constructions, determine dynamical stability, free-space relaxation and lifetime bounds for knotted high-conductivity fields.",
       "precise_statement_zh": "在已有三维磁静力平衡构造基础上，研究高磁雷诺数拓扑场的动力学稳定性、自由空间弛豫与寿命界。",
       "why_millennium_grade_zh": "拓扑不变量和边界条件决定磁场能否形成长寿命宏观结构。",
-      "latest_2024_2026_progress_zh": "Landreman 2609.26742v3 构造具有嵌套环面磁通面的非轴对称解析三维平衡。Issan 等 2610.07304v3 在这些解析族中解除仿星器对称限制。Enciso 等 2611.21574v1 才进一步构造任意纽结型环域中的光滑无零点平衡。三篇论文的适用域与构造目标不同，均不直接证明自由空间中的长期稳定性。 2507.23749v2 讨论保磁螺旋度的低正则弱解，须与光滑静态平衡区分。",
+      "latest_2024_2026_progress_zh": "Gómez-Serrano 等 2609.24739v1 给出仅具离散 C_N 旋转对称性的光滑三维磁静力平衡反例并附 Lean 4 认证，直接证伪 1967 年 Grad 存在性猜想。Landreman 2609.26742v3 构造具有嵌套环面磁通面的非轴对称解析三维平衡。Issan 等 2610.07304v3 在这些解析族中解除仿星器对称限制。Enciso 等 2611.21574v1 才进一步构造任意纽结型环域中的光滑无零点平衡。四篇论文的适用域与构造目标不同，均不直接证明自由空间中的长期稳定性。2507.23749v2 讨论保磁螺旋度的低正则弱解，须与光滑静态平衡区分。",
       "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
       "key_arxiv_refs": [
+        {
+          "arxiv_id": "2609.24739v1",
+          "base_id": "2609.24739",
+          "title": "Counterexamples to Grad's conjecture",
+          "first_author": "Javier Gómez-Serrano",
+          "published_utc": "2026-09-21T15:09:20Z",
+          "updated_utc": "2026-09-21T15:09:20Z",
+          "year": 2026,
+          "role": "正文依据"
+        },
         {
           "arxiv_id": "2609.26742v3",
           "base_id": "2609.26742",

@@ -8,10 +8,11 @@
 
 如果你刚受邀进入本仓库，建议按以下顺序浏览：
 
-1. **选题总目录（已核验定稿 v3）**：
+1. **选题总目录（已核验定稿 v3 + 2026-12-31 天文首杀补录）**：
    - 中文总览：[`millennium-astro-problems-v3/天体物理世界级未解难题简明总览_v3_20261231.md`](millennium-astro-problems-v3/天体物理世界级未解难题简明总览_v3_20261231.md)
    - 结构化总表 CSV（43 题）：[`millennium-astro-problems-v3/millennium_astrophysics_open_problems_2026_v3.csv`](millennium-astro-problems-v3/millennium_astrophysics_open_problems_2026_v3.csv)
    - v2 → v3 逐条修订回复：[`millennium-astro-problems-v3/逐条修订回复表_v2_to_v3.md`](millennium-astro-problems-v3/逐条修订回复表_v2_to_v3.md)
+   - 全仓库 49 项天文首杀与查重审计报告：[`synthesis/ASTRO_FIRST_KILL_AUDIT_20261231.md`](synthesis/ASTRO_FIRST_KILL_AUDIT_20261231.md)
 2. **老三线终审封存与勘误归档（Codex 96 / 94 / 89）**：
    - [`synthesis/LEGACY_ALL3_CAMERA_READY_ERRATA_ARCHIVE.md`](synthesis/LEGACY_ALL3_CAMERA_READY_ERRATA_ARCHIVE.md)
    - 终审报告：[`synthesis/codex_audit_legacy_all3_r8_accept_gpt63_astra_max_20261231.md`](synthesis/codex_audit_legacy_all3_r8_accept_gpt63_astra_max_20261231.md)
@@ -30,7 +31,7 @@
 
 | Track / Module | Directory | Status (2026-12-31) | Latest External Audit | Core Scientific Scope |
 |---|---|---|---|---|
-| **2026 Open Problems Catalog (v3)** | [`millennium-astro-problems-v3/`](millennium-astro-problems-v3/) | **FINALIZED & VERIFIED** | `build --check` PASS · `10/10` unit tests PASS | 43 millennium-scale astrophysics open problems (`240` pinned arXiv `vN` + `15` non-arXiv refs; Top 6: `#1 M1-09` Cosmic Dipole, `#2 M2-04`, `#3 M1-08`, `#4 M4-01`, `#5 M3-03`, `#6 M2-07`). |
+| **2026 Open Problems Catalog (v3)** | [`millennium-astro-problems-v3/`](millennium-astro-problems-v3/) | **FINALIZED & VERIFIED** | `build --check` PASS · `10/10` unit tests PASS | 43 millennium-scale astrophysics open problems (`241` pinned arXiv `vN` + `16` non-arXiv refs, incl. `2609.24739v1` Lean-4 Grad counterexample & `NONARXIV-ZENODO-SCC-2026` tracking note; Top 6: `#1 M1-09` Cosmic Dipole, `#2 M2-04`, `#3 M1-08`, `#4 M4-01`, `#5 M3-03`, `#6 M2-07`). |
 | **Paper A-I** | [`track-A-hollow-gaia/`](track-A-hollow-gaia/) | **SEALED (Camera-Ready)** | **`96 / 100`** (*MNRAS / PRD*, Minor Revision; 0 Blockers, 0 Majors) | Exact 4-regime analytic + photometric/astrometric microlensing identifiability theory for hollow/macroscopic dark-matter lenses, screened on Gaia DR4 (`8` figures included). |
 | **Track B-Main** | [`track-B-tidal-bosenova/`](track-B-tidal-bosenova/) | **SEALED (Camera-Ready)** | **`94 / 100`** (*PRD*, Minor Revision; 0 Blockers, 0 Majors) | 3D full-FP64 Gross–Pitaevskii tidal bosenova / axion-cloud focusing collapse (`160³` verification, boundary & uniqueness checks). |
 | **Track B-Wild** | [`track-B-tidal-bosenova/`](track-B-tidal-bosenova/) | **SEALED** | **`89 / 100`** (+50 gain; 0 Math Blockers; *PoP / PRE*) | 1D strong-field relativistic plasma hysteresis & numerical dissipation attribution (1 localized `W8-C` attribution split documented in errata archive). |

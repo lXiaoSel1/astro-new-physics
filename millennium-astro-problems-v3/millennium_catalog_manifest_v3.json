@@ -43,12 +43,12 @@
       "MEDIUM": 25,
       "HIGH": 6
     },
-    "arxiv_evidence": 240,
-    "core_arxiv": 197,
-    "csv_arxiv": 197,
-    "overview_arxiv": 197,
-    "response_arxiv": 135,
-    "non_arxiv_sources": 15,
+    "arxiv_evidence": 241,
+    "core_arxiv": 198,
+    "csv_arxiv": 198,
+    "overview_arxiv": 198,
+    "response_arxiv": 136,
+    "non_arxiv_sources": 16,
     "response_rows": 51,
     "acceptance_checks": 9,
     "ranked_ids": [
@@ -62,24 +62,24 @@
   },
   "source_files": {
     "arxiv_ids.json": {
-      "bytes": 4322,
-      "sha256": "67fe620f3049cc0c9b4511a8ff431137b58b83ca15464e15782997f35baa5462"
+      "bytes": 4583,
+      "sha256": "9ef9977b44e0ed0cd09a410e52e65ded042bea4c7681842e21ab6fc33e41539e"
     },
     "evidence_unified_arxiv_v3.json": {
-      "bytes": 485051,
-      "sha256": "07cc5882e87aeceb9c05a42546ece29a1e23be51a9e17f95a56220b5e72f79e0"
+      "bytes": 490571,
+      "sha256": "97ee7834350b175d14409b196ce161c26c95e65b7d33e3cc4b188eaf4a1798dc"
     },
     "evidence_non_arxiv_v3.json": {
-      "bytes": 5373,
-      "sha256": "439b888ec290bdc6b1db0ceb12665bca4d6e0964be0c35c479f698fa8fb2998b"
+      "bytes": 5962,
+      "sha256": "16bdb31b7c8d31b6d63b899f7a6d5842bf6144a6d56ab24f2fd24f69ea66d296"
     },
     "provenance.json": {
       "bytes": 2870,
       "sha256": "bd841e345c9f9f25a6514c6f880dfdec6e8d3fc8b95ffee51867e677bb8476c2"
     },
     "problems_v3_master.json": {
-      "bytes": 203245,
-      "sha256": "c3544022d00b91c324ed813bd46690b6305ac5776bf12e197540366e9328f238"
+      "bytes": 207840,
+      "sha256": "f87e8fe252c4c74bbb51eaba2afda2f816e3021e0e83447b21e6bf8c917cade8"
     },
     "id_mapping_v1_to_v3.json": {
       "bytes": 6278,
@@ -116,16 +116,16 @@
   },
   "derived_files": {
     "millennium_astrophysics_open_problems_2026_v3.csv": {
-      "bytes": 81401,
-      "sha256": "c3444e823c2633066c00071a63e819fe6f7619ad26cd1ddc6062228a7fc1b3ea"
+      "bytes": 81916,
+      "sha256": "d547a4089d0d8b27daf98ad822080564f05c30bbbcf1878df11410e202460bb6"
     },
     "天体物理世界级未解难题简明总览_v3_20261231.md": {
-      "bytes": 82653,
-      "sha256": "f6a06dfead758010b147bb77d7fcde70d0ec4b561c2b0dc35f84197aea18fc97"
+      "bytes": 83583,
+      "sha256": "eb4b78a7c7e94db81d189d16ee7c8cfecf3901d5558fd7b7d702b76769ecd0b3"
     },
     "逐条修订回复表_v2_to_v3.md": {
-      "bytes": 40668,
-      "sha256": "3b46f2369f5e13d847c3c1b8cd31e9730aad6d9bf65022c00942279cd8a7657c"
+      "bytes": 40801,
+      "sha256": "174f44b2b1eee81d8bbf3d3780f5a0a8df74e4d23f4e30381337d9850726aa2f"
     }
   }
 }
