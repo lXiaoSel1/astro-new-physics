@@ -860,8 +860,8 @@
       "precise_statement_en": "Separate subextremal vacuum Kerr perturbations from nonlinear Kerr–Newman stability, extremal dynamics, smooth uniqueness, weak cosmic censorship and generic final states.",
       "precise_statement_zh": "区分亚极端真空 Kerr 小扰动稳定性、Kerr–Newman 非线性稳定性、极端动力学、光滑唯一性、弱宇宙监督及大扰动终态问题。",
       "why_millennium_grade_zh": "小扰动定理的初值空间、对称性、荷和极端极限决定其可推广范围。",
-      "latest_2024_2026_progress_zh": "Hintz 2606.28253v2 与 Szeftel 2609.40068v2 分别在特定渐近展开与余项控制、另一套初值衰减条件下报告全亚极端真空小扰动结果。2608.23325v2 处理轴对称稳态渐近平坦真空多视界排除，2612.34877v1 控制有限渐近区域。2610.35836v1 的非轴对称特征拼接要求目标极端 Kerr 质量充分大。",
-      "still_open_audit_status": "PARTIALLY_NARROWED_STILL_OPEN",
+      "latest_2024_2026_progress_zh": "Hintz 2606.28253v2 与 Szeftel 2609.40068v2 分别在特定渐近展开与余项控制、另一套初值衰减条件下报告全亚极端真空小扰动结果。2608.23325v2 处理轴对称稳态渐近平坦真空多视界排除，2612.34877v1 控制有限渐近区域。2610.35836v1 的非轴对称特征拼接要求目标极端 Kerr 质量充分大。另注（2026-12-31 22:34 UTC）：OpenAI 公开仓 NONARXIV-OPENAI-MATH-FAM390-2026（6 篇手稿并附 CosmicCensorship.lean、StableNakedSingularities.lean、BlackHoleFormation.lean 等 Lean 4 Comparator 文档）声称存在 3+1 维光滑渐近平坦真空初值开集同时反驳弱、强宇宙监督，且黑洞形成阈值低于奇点遮蔽阈值；该仓库总说明 NONARXIV-OPENAI-MATH-README-2026 明确将其定性为未同行评审的原始研究数据，尚待独立人工核对形式化定义与学界验收。",
+      "still_open_audit_status": "CONTESTED_2026",
       "key_arxiv_refs": [
         {
           "arxiv_id": "2606.28253v2",
@@ -914,11 +914,14 @@
           "role": "正文依据"
         }
       ],
-      "exact_unsolved_core_zh": "分别证明带电耦合演化、极端阈值及不依赖轴对称性的全局结论，核对各证明初值范数与适用区域。",
-      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。分别证明带电耦合演化、极端阈值及不依赖轴对称性的全局结论，核对各证明初值范数与适用区域。",
-      "zero_hype_caveat_zh": "拼接是特定数据构造。预印本证明声明、一般初值演化与独立数学验收须分别处理。",
+      "exact_unsolved_core_zh": "独立核查 NONARXIV-OPENAI-MATH-FAM390-2026 的真空弱宇宙监督反例形式化定义与物理等价性；并分别建立带电 Kerr–Newman 全局非线性稳定性、极端黑洞阈值及不依赖轴对称性的严格验收结论。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。独立核查 NONARXIV-OPENAI-MATH-FAM390-2026 的真空弱宇宙监督反例形式化定义与物理等价性；并分别建立带电 Kerr–Newman 全局非线性稳定性、极端黑洞阈值及不依赖轴对称性的严格验收结论。",
+      "zero_hype_caveat_zh": "拼接是特定数据构造；NONARXIV-OPENAI-MATH-FAM390-2026 属未同行评审 AI 原始研究数据声明（见 NONARXIV-OPENAI-MATH-README-2026），预印本或 Lean Comparator 声明、一般初值演化与独立数学验收须严格分别处理。",
       "v1_source_id": "M1-10",
-      "non_arxiv_refs": [],
+      "non_arxiv_refs": [
+        "NONARXIV-OPENAI-MATH-FAM390-2026",
+        "NONARXIV-OPENAI-MATH-README-2026"
+      ],
       "cross_dependencies": [
         "M1-11",
         "M1-12"
@@ -937,7 +940,7 @@
       "highlight_order": null,
       "track": "",
       "priority_stage": "",
-      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。分别证明带电耦合演化、极端阈值及不依赖轴对称性的全局结论，核对各证明初值范数与适用区域。"
+      "score_reason": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。独立核查 NONARXIV-OPENAI-MATH-FAM390-2026 的真空弱宇宙监督反例形式化定义与物理等价性；并分别建立带电 Kerr–Newman 全局非线性稳定性、极端黑洞阈值及不依赖轴对称性的严格验收结论。"
     },
     {
       "problem_id": "M1-11",
@@ -949,8 +952,8 @@
       "precise_statement_en": "Distinguish continuous metric extension for specified interior data from generic weak inextendibility, linear criteria for charged de Sitter holes and nonlinear BKL dynamics.",
       "precise_statement_zh": "区分特定内部初值下的 C⁰ 度规延拓、泛型初值的弱解不可延拓、近极端带电德西特黑洞的线性判据和真空 BKL 奇点问题。",
       "why_millennium_grade_zh": "决定论取决于初值类、解的正则性及允许的延拓方式。",
-      "latest_2024_2026_progress_zh": "Dafermos–Luk 1710.01722v1 在其内部数据条件下证明跨部分柯西视界的 C⁰ 延拓。将其用于一般外部初值须证明对应外部衰减和内外连接假设。2611.09606v2 研究 Kerr–Newman–dS 耦合线性准正则模。另注：2026-12-26 出现未审稿预印本 NONARXIV-ZENODO-SCC-2026 声称无对称性推翻 Λ>0 光滑爱因斯坦–麦克斯韦强宇宙监督，目前未上 arXiv 且未经独立复核，不改变当前开放状态。",
-      "still_open_audit_status": "GENUINELY_OPEN",
+      "latest_2024_2026_progress_zh": "Dafermos–Luk 1710.01722v1 在其内部数据条件下证明跨部分柯西视界的 C⁰ 延拓。将其用于一般外部初值须证明对应外部衰减和内外连接假设。2611.09606v2 研究 Kerr–Newman–dS 耦合线性准正则模。2026-12-26 出现未审稿预印本 NONARXIV-ZENODO-SCC-2026 声称无对称性推翻 Λ>0 光滑爱因斯坦–麦克斯韦强宇宙监督（未上 arXiv 且未经独立复核）。随后于 2026-12-31 22:34 UTC，OpenAI 公开仓 NONARXIV-OPENAI-MATH-FAM390-2026（6 篇手稿 + CosmicCensorship.lean、CauchyHorizonBranching.lean、AntiDeSitterCosmicCensorship.lean 等 Lean 4 Comparator 声明）进一步声称在 3+1 维光滑渐近平坦真空初值开集上同时反驳弱、强宇宙监督，并在空 AdS 邻域给出光滑穿越（同仓库 9 月 23 日 Family 264 另含 3 篇无 Lean 形式化的近双端 Kerr 局部 SCC 稿件）；依据 NONARXIV-OPENAI-MATH-README-2026，全部内容均属未同行评审的原始研究数据，尚待独立核查定义与同行评审。",
+      "still_open_audit_status": "CONTESTED_2026",
       "key_arxiv_refs": [
         {
           "arxiv_id": "1710.01722v1",
@@ -1003,12 +1006,14 @@
           "role": "延伸阅读或竞争研究"
         }
       ],
-      "exact_unsolved_core_zh": "刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。",
-      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。",
-      "zero_hype_caveat_zh": "C⁰ 可延拓不推出 H¹_loc 弱解延拓。线性谱隙数值不能直接构成一般非线性反例。",
+      "exact_unsolved_core_zh": "独立核查 NONARXIV-OPENAI-MATH-FAM390-2026 的 Lean 4 形式化定义与几何条件是否无漏洞等价于经典强宇宙监督，复核 NONARXIV-ZENODO-SCC-2026 的 Λ>0 宣称，并严格刻画无对称性下的 BKL 类空奇点振荡渐近与联络系数局部平方可积性。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。独立核查 NONARXIV-OPENAI-MATH-FAM390-2026 的 Lean 4 形式化定义与几何条件是否无漏洞等价于经典强宇宙监督，复核 NONARXIV-ZENODO-SCC-2026 的 Λ>0 宣称，并严格刻画无对称性下的 BKL 类空奇点振荡渐近与联络系数局部平方可积性。",
+      "zero_hype_caveat_zh": "C⁰ 可延拓不推出 H¹_loc 弱解延拓；线性谱隙数值不构成一般非线性反例。NONARXIV-ZENODO-SCC-2026 与 NONARXIV-OPENAI-MATH-FAM390-2026 均属未同行评审声明（后者附 Lean Comparator 仍需人工核对定义等价性，见 NONARXIV-OPENAI-MATH-README-2026），且均未解决一般 BKL 类空奇点问题。",
       "v1_source_id": "M1-11",
       "non_arxiv_refs": [
-        "NONARXIV-ZENODO-SCC-2026"
+        "NONARXIV-ZENODO-SCC-2026",
+        "NONARXIV-OPENAI-MATH-FAM390-2026",
+        "NONARXIV-OPENAI-MATH-README-2026"
       ],
       "cross_dependencies": [
         "M1-10",
@@ -1028,7 +1033,7 @@
       "highlight_order": null,
       "track": "",
       "priority_stage": "",
-      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。刻画非线性演化中联络系数的局部平方可积性，并独立检验无对称性下的类空奇点渐近。"
+      "score_reason": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。独立核查 NONARXIV-OPENAI-MATH-FAM390-2026 的 Lean 4 形式化定义与几何条件是否无漏洞等价于经典强宇宙监督，复核 NONARXIV-ZENODO-SCC-2026 的 Λ>0 宣称，并严格刻画无对称性下的 BKL 类空奇点振荡渐近与联络系数局部平方可积性。"
     },
     {
       "problem_id": "M1-12",
@@ -2487,7 +2492,7 @@
       "precise_statement_en": "For each viscosity ν>0, prove global smooth existence for all admissible divergence-free data with zero forcing on R³ (A) or the torus (B), or exhibit admissible data and forcing precluding such a solution on R³ (C) or the torus (D).",
       "precise_statement_zh": "对任意 ν>0，在三维全空间或周期域研究不可压 Navier–Stokes 方程。A、B 要求对每个合格无散初值在零外力下整体光滑存在。C、D 分别要求给出一组合格初值和允许的外力，使相应整体解不存在。",
       "why_millennium_grade_zh": "四条路径任一成立即可回答官方问题。零外力也是允许的外力，数值证书取决于具体证明路线。",
-      "latest_2024_2026_progress_zh": "截至 2026-12-31，Clay 题目页为 Active，12 月公告没有作出授奖裁决。9 月 8 日 OpenAI 公布有外力路线。2610.08144v1 讨论中间引理的语义差异，2611.41379v1 与 2612.23519v1 分别研究光滑及 Gevrey 外力。11 月 20 日 Alpöge 与 Buckmaster 声称，对每个 ν>0，存在光滑紧支撑无散初值使全空间无整体光滑且能量有界的解，另存在光滑周期无散初值使整体光滑周期速度解不存在。两项声明均取零外力。",
+      "latest_2024_2026_progress_zh": "截至 2026-12-31，Clay 题目页为 Active，12 月公告没有作出授奖裁决。9 月 8 日 OpenAI 公布有外力路线；2610.08144v1 讨论中间引理的语义差异，2611.41379v1 与 2612.23519v1 分别研究光滑及 Gevrey 外力。11 月 20 日 Alpöge 与 Buckmaster 声称对每个 ν>0 在零外力下于 R³ 与 T³ 分别存在光滑紧支撑/周期无散初值导致无整体光滑解（见初始快照 NONARXIV-BUCKMASTER-NS-REPO）；12 月 31 日 21:18 UTC 仓库更新 NONARXIV-BUCKMASTER-NS-DEC31 补齐 89 页论文、153 文件 nsorbit 验证器（GPU 区间算术 + 终步 200-bit Arb/FLINT，作者报告 8×H200 全程 PASS）及 Hugging Face 约 1.4 TB 外部证书数据，但声明数值验证不在 Lean 内且 11 月 20 日 Lean 单元层补丁打包时仍未重建。同日 22:34 UTC，OpenAI 公开仓 NONARXIV-OPENAI-MATH-FAM388-2026（5 篇手稿 + NavierStokes.lean、NavierStokesStableBlowup.lean 等 Lean 4 Comparator 文档）另行独立声称对每个 ν>0 在零外力下于 R³（H³、L∞、L³ 开球）与 T³ 均存在稳定单点有限时间爆破；依 NONARXIV-OPENAI-MATH-README-2026 属未同行评审原始研究数据。",
       "still_open_audit_status": "CONTESTED_2026",
       "key_arxiv_refs": [
         {
@@ -2531,16 +2536,19 @@
           "role": "正文依据"
         }
       ],
-      "exact_unsolved_core_zh": "该公开仓库没有随附 Appendix B 的实际数值证书及 128 位 Arb/FLINT 区间计算。作者说明最后补丁在打包时未重建。需核对最终版本、具体证书满足条件的证明及独立重建结果。",
-      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。该公开仓库没有随附 Appendix B 的实际数值证书及 128 位 Arb/FLINT 区间计算。作者说明最后补丁在打包时未重建。需核对最终版本、具体证书满足条件的证明及独立重建结果。",
-      "zero_hype_caveat_zh": "零初值、零外力有平凡整体解。必须保留存在量词。2609.23868v1 的正缺陷充分条件不能倒用。作者声明、条件定理、独立复验和 Clay 裁定分别记录。",
+      "exact_unsolved_core_zh": "对 Alpöge–Buckmaster 路线（NONARXIV-BUCKMASTER-NS-DEC31）需独立重建补丁后的 Lean 4 证明并第三方复跑约 1.4 TB 的 200-bit Arb 数值证书；对 OpenAI Family 388 路线（NONARXIV-OPENAI-MATH-FAM388-2026）需第三方人工核对 Lean 形式化定义与 Clay A–D 题面的无漏洞等价性并经同行评审；两条无外力路线均尚未获得独立完整复验或 Clay 官方裁定。",
+      "attack_feasibility_theory_public_data": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。对 Alpöge–Buckmaster 路线（NONARXIV-BUCKMASTER-NS-DEC31）需独立重建补丁后的 Lean 4 证明并第三方复跑约 1.4 TB 的 200-bit Arb 数值证书；对 OpenAI Family 388 路线（NONARXIV-OPENAI-MATH-FAM388-2026）需第三方人工核对 Lean 形式化定义与 Clay A–D 题面的无漏洞等价性并经同行评审；两条无外力路线均尚未获得独立完整复验或 Clay 官方裁定。",
+      "zero_hype_caveat_zh": "零初值、零外力有平凡整体解，必须保留存在量词。2609.23868v1 的正缺陷充分条件不能倒用。NONARXIV-BUCKMASTER-NS-DEC31 与 NONARXIV-OPENAI-MATH-FAM388-2026 均属未完成独立完整复验与同行评审的声明（见 NONARXIV-OPENAI-MATH-README-2026）；作者声明、条件定理、独立复验与 Clay 裁定须严格分别记录。",
       "v1_source_id": "M3-01",
       "non_arxiv_refs": [
         "NONARXIV-CLAY-NS-STATUS",
         "NONARXIV-CLAY-DEC-UPDATE",
         "NONARXIV-OPENAI-NS-2026",
         "NONARXIV-BUCKMASTER-NS-REPO",
+        "NONARXIV-BUCKMASTER-NS-DEC31",
         "NONARXIV-BUCKMASTER-LEAN-README",
+        "NONARXIV-OPENAI-MATH-FAM388-2026",
+        "NONARXIV-OPENAI-MATH-README-2026",
         "NONARXIV-CLAY-FEFFERMAN"
       ],
       "cross_dependencies": [
@@ -2560,7 +2568,7 @@
       "highlight_order": 1,
       "track": "",
       "priority_stage": "",
-      "score_reason": "沿用前版初筛分，尚未实测所需数据与算力。该公开仓库没有随附 Appendix B 的实际数值证书及 128 位 Arb/FLINT 区间计算。作者说明最后补丁在打包时未重建。需核对最终版本、具体证书满足条件的证明及独立重建结果。"
+      "score_reason": "LOW_THEORY_OR_PUBLIC_DATA — 沿用前版初筛分，尚未实测所需数据与算力。对 Alpöge–Buckmaster 路线（NONARXIV-BUCKMASTER-NS-DEC31）需独立重建补丁后的 Lean 4 证明并第三方复跑约 1.4 TB 的 200-bit Arb 数值证书；对 OpenAI Family 388 路线（NONARXIV-OPENAI-MATH-FAM388-2026）需第三方人工核对 Lean 形式化定义与 Clay A–D 题面的无漏洞等价性并经同行评审；两条无外力路线均尚未获得独立完整复验或 Clay 官方裁定。"
     },
     {
       "problem_id": "M3-01b",

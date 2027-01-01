@@ -99,6 +99,38 @@
       "url": "https://doi.org/10.5281/zenodo.25663790",
       "checked_utc": "2026-12-31T20:48:26Z",
       "scope": "2026-12-26 Zenodo/Hexagon 未同行评审预印本宣称，目前未上 arXiv 且未经独立复核，仅作开放问题前沿追踪注记。"
+    },
+    "NONARXIV-BUCKMASTER-NS-DEC31": {
+      "title": "Alpöge & Buckmaster 2026-12-31 修订版证明包与 nsorbit 200-bit 验证器说明（commit 04d6f97）",
+      "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/04d6f97e4a3092e2ab0f210a319eb97b551068ee/README.md",
+      "scope": "2026-12-31 21:18 UTC 更新：发布 89 页论文、153 文件 nsorbit 验证器（GPU 区间算术 + 终步 200-bit Arb/FLINT，作者报告 8×H200 全程 PASS）及 Hugging Face 约 1.4 TB 外部证书数据；数值验证仍不在 Lean 形式化内部，11 月 20 日单元层补丁仍说明打包时未重建，尚缺第三方独立回放与 Clay 裁定。",
+      "commit": "04d6f97e4a3092e2ab0f210a319eb97b551068ee",
+      "sha256": "18254eb11f84cf4efe4bf236e04db78c7e31078f2b2d3c25376ded14ae9e1f40",
+      "checked_utc": "2027-01-01T01:25:00Z"
+    },
+    "NONARXIV-OPENAI-MATH-README-2026": {
+      "title": "OpenAI openai/math Repository README (821 manuscripts / 386 families, raw research data disclaimer, 2026-12-31T22:34:17Z)",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/README.md",
+      "scope": "2026-12-31 22:34 UTC 公开仓库总说明，明确将全部 821 篇手稿定性为原始研究数据而非经同行评审的学术论文（历史记录曾于 10 月因符号错误撤回 3 篇未形式化稿件）；即使附带 Lean 4 Comparator 也须经独立人工核对形式化定义等价性。",
+      "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+      "sha256": "b936207fd17206e816a5e1e528a1a0c25cb350921822847b1384a3f32e483ecf",
+      "checked_utc": "2027-01-01T01:08:00Z"
+    },
+    "NONARXIV-OPENAI-MATH-FAM388-2026": {
+      "title": "OpenAI openai/math Family 388 — Robust blowup in unforced 3D Navier–Stokes (5 manuscripts + Lean 4 Comparator docs, 2026-12-31T22:34:17Z)",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/388.md",
+      "scope": "2026-12-31 22:34 UTC OpenAI 原始研究数据（5 篇手稿 + NavierStokes.lean / NavierStokesStableBlowup.lean 等 Lean 4 Comparator 声明），独立于 Alpöge–Buckmaster 声称对每个正黏性系数在零外力下于 R³ 与 T³ 的开球初值上存在稳定单点有限时间爆破。未同行评审，须待独立人工核对 Lean 形式化与 Clay 官方裁定。",
+      "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+      "sha256": "7d4bdb2720643ef7d14e0f2a1017900db9159f0d8ec2b9eea0e1550d2e3096f5",
+      "checked_utc": "2027-01-01T01:08:00Z"
+    },
+    "NONARXIV-OPENAI-MATH-FAM390-2026": {
+      "title": "OpenAI openai/math Family 390 — Failure of weak and strong cosmic censorship in vacuum (6 manuscripts + Lean 4 Comparator docs, 2026-12-31T22:34:17Z)",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md",
+      "scope": "2026-12-31 22:34 UTC OpenAI 原始研究数据（6 篇手稿 + CosmicCensorship.lean / CauchyHorizonBranching.lean / AntiDeSitterCosmicCensorship.lean / StableNakedSingularities.lean / BlackHoleFormation.lean 等 Lean 4 Comparator 声明），声称在 3+1 维渐近平坦光滑真空初值开集上同时反驳弱、强宇宙监督并给出近 AdS 光滑穿越与黑洞形成低于奇点遮蔽阈值。未同行评审，须待第三方独立核查形式化定义与学界验收。",
+      "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+      "sha256": "7bfe2aeabf3508ceae3f38c5811bd2f036f43af0aad46fed01045e9692855e4a",
+      "checked_utc": "2027-01-01T01:08:00Z"
     }
   }
 }

@@ -34,9 +34,9 @@
       "Tier-M3": 22
     },
     "statuses": {
-      "GENUINELY_OPEN": 16,
-      "CONTESTED_2026": 14,
-      "PARTIALLY_NARROWED_STILL_OPEN": 13
+      "GENUINELY_OPEN": 15,
+      "CONTESTED_2026": 16,
+      "PARTIALLY_NARROWED_STILL_OPEN": 12
     },
     "feasibility": {
       "LOW": 12,
@@ -48,7 +48,7 @@
     "csv_arxiv": 198,
     "overview_arxiv": 198,
     "response_arxiv": 136,
-    "non_arxiv_sources": 16,
+    "non_arxiv_sources": 20,
     "response_rows": 51,
     "acceptance_checks": 9,
     "ranked_ids": [
@@ -70,16 +70,16 @@
       "sha256": "97ee7834350b175d14409b196ce161c26c95e65b7d33e3cc4b188eaf4a1798dc"
     },
     "evidence_non_arxiv_v3.json": {
-      "bytes": 5962,
-      "sha256": "16bdb31b7c8d31b6d63b899f7a6d5842bf6144a6d56ab24f2fd24f69ea66d296"
+      "bytes": 9574,
+      "sha256": "4b334343a898f58708147678b3c0c90a8783d3e24ffa1d4308a6a9f43d9eb58e"
     },
     "provenance.json": {
       "bytes": 2870,
       "sha256": "bd841e345c9f9f25a6514c6f880dfdec6e8d3fc8b95ffee51867e677bb8476c2"
     },
     "problems_v3_master.json": {
-      "bytes": 207840,
-      "sha256": "f87e8fe252c4c74bbb51eaba2afda2f816e3021e0e83447b21e6bf8c917cade8"
+      "bytes": 211969,
+      "sha256": "f37958d95d04615590a4312c3b330d41122cc6adc5bc0afa096a41469b41167d"
     },
     "id_mapping_v1_to_v3.json": {
       "bytes": 6278,
@@ -116,16 +116,16 @@
   },
   "derived_files": {
     "millennium_astrophysics_open_problems_2026_v3.csv": {
-      "bytes": 81916,
-      "sha256": "d547a4089d0d8b27daf98ad822080564f05c30bbbcf1878df11410e202460bb6"
+      "bytes": 86065,
+      "sha256": "d94eb14ccbe4fe0293fa0522245ac0143c542f60bcccc91e0e68a10947b091c1"
     },
     "天体物理世界级未解难题简明总览_v3_20261231.md": {
-      "bytes": 83583,
-      "sha256": "eb4b78a7c7e94db81d189d16ee7c8cfecf3901d5558fd7b7d702b76769ecd0b3"
+      "bytes": 90085,
+      "sha256": "607e23cff230ad613638b198dabb354bfd80cbe0fffe38fdc94280fd7afed770"
     },
     "逐条修订回复表_v2_to_v3.md": {
-      "bytes": 40801,
-      "sha256": "174f44b2b1eee81d8bbf3d3780f5a0a8df74e4d23f4e30381337d9850726aa2f"
+      "bytes": 41244,
+      "sha256": "db9a0d8b6702dc3aeba470cb9a55c878fb2bea0d1d4c7206442131824dad1b1d"
     }
   }
 }
