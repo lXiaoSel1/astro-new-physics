@@ -1,0 +1,3116 @@
+{
+  "certificate_type": "Independent First-Principles Modular Cross-Check of Repaired Exceptional K_{1,3} Star (Blockers B4 & B5)",
+  "fresh_prime": 1000033,
+  "fresh_prime_verified": true,
+  "cube_roots_checked": [
+    162689,
+    837343
+  ],
+  "codex_mod_1000003_sanity_match": {
+    "masses": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "signs": [
+      1,
+      1,
+      1
+    ],
+    "I0": 427067,
+    "K": 470037,
+    "cU0": {
+      "0": 794949
+    },
+    "F": {
+      "0": 65083,
+      "1": 655150,
+      "2": 266235
+    },
+    "G": {
+      "0": 272523
+    },
+    "H": {
+      "0": 822320
+    },
+    "Res_F_G": 562725,
+    "Res_F_H": 153776,
+    "alpha_nonzero_excluded": true,
+    "alpha_zero_excluded": true,
+    "both_branches_excluded": true,
+    "lagrange_jacobi_I10_verified": true
+  },
+  "fresh_prime_results": {
+    "omega_162689": {
+      "omega": 162689,
+      "total_branches": 40,
+      "nonzero_alpha_excluded": 40,
+      "zero_alpha_excluded": 40,
+      "both_excluded": 40,
+      "all_40_excluded": true,
+      "by_mass_tuple": {
+        "[1, 2, 3, 5]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583
+              },
+              "F": {
+                "0": 645558,
+                "1": 631057,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366
+              },
+              "H": {
+                "0": 845344
+              },
+              "Res_F_G": 42787,
+              "Res_F_H": 897130,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583,
+                "1": 1000028
+              },
+              "F": {
+                "0": 645558,
+                "1": 850878,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366,
+                "1": 773396
+              },
+              "H": {
+                "0": 845344,
+                "1": 240079
+              },
+              "Res_F_G": 236949,
+              "Res_F_H": 762863,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583,
+                "1": 186588
+              },
+              "F": {
+                "0": 645558,
+                "1": 230389,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366,
+                "1": 613442
+              },
+              "H": {
+                "0": 845344,
+                "1": 923583
+              },
+              "Res_F_G": 351914,
+              "Res_F_H": 735121,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583,
+                "1": 186583
+              },
+              "F": {
+                "0": 645558,
+                "1": 450210,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366,
+                "1": 386805
+              },
+              "H": {
+                "0": 845344,
+                "1": 163629
+              },
+              "Res_F_G": 436551,
+              "Res_F_H": 754157,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583,
+                "1": 813450
+              },
+              "F": {
+                "0": 645558,
+                "1": 549823,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366,
+                "1": 613228
+              },
+              "H": {
+                "0": 845344,
+                "1": 836404
+              },
+              "Res_F_G": 436551,
+              "Res_F_H": 754157,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583,
+                "1": 813445
+              },
+              "F": {
+                "0": 645558,
+                "1": 769644,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366,
+                "1": 386591
+              },
+              "H": {
+                "0": 845344,
+                "1": 76450
+              },
+              "Res_F_G": 351914,
+              "Res_F_H": 735121,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583,
+                "1": 5
+              },
+              "F": {
+                "0": 645558,
+                "1": 149155,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366,
+                "1": 226637
+              },
+              "H": {
+                "0": 845344,
+                "1": 759954
+              },
+              "Res_F_G": 236949,
+              "Res_F_H": 762863,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 109780,
+              "K": 528311,
+              "cU0": {
+                "0": 707583
+              },
+              "F": {
+                "0": 645558,
+                "1": 368976,
+                "2": 773265
+              },
+              "G": {
+                "0": 549366
+              },
+              "H": {
+                "0": 845344
+              },
+              "Res_F_G": 42787,
+              "Res_F_H": 897130,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[1, 1, 2, 3]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389
+              },
+              "F": {
+                "0": 87056,
+                "1": 598978,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832
+              },
+              "H": {
+                "0": 446989
+              },
+              "Res_F_G": 389900,
+              "Res_F_H": 572985,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389,
+                "1": 1000028
+              },
+              "F": {
+                "0": 87056,
+                "1": 749482,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832,
+                "1": 460795
+              },
+              "H": {
+                "0": 446989,
+                "1": 830584
+              },
+              "Res_F_G": 250229,
+              "Res_F_H": 964670,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389,
+                "1": 186588
+              },
+              "F": {
+                "0": 87056,
+                "1": 274702,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832,
+                "1": 60939
+              },
+              "H": {
+                "0": 446989,
+                "1": 421350
+              },
+              "Res_F_G": 696133,
+              "Res_F_H": 732469,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389,
+                "1": 186583
+              },
+              "F": {
+                "0": 87056,
+                "1": 425206,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832,
+                "1": 521734
+              },
+              "H": {
+                "0": 446989,
+                "1": 251901
+              },
+              "Res_F_G": 18313,
+              "Res_F_H": 865791,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389,
+                "1": 813450
+              },
+              "F": {
+                "0": 87056,
+                "1": 574827,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832,
+                "1": 478299
+              },
+              "H": {
+                "0": 446989,
+                "1": 748132
+              },
+              "Res_F_G": 18313,
+              "Res_F_H": 865791,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389,
+                "1": 813445
+              },
+              "F": {
+                "0": 87056,
+                "1": 725331,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832,
+                "1": 939094
+              },
+              "H": {
+                "0": 446989,
+                "1": 578683
+              },
+              "Res_F_G": 696133,
+              "Res_F_H": 732469,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389,
+                "1": 5
+              },
+              "F": {
+                "0": 87056,
+                "1": 250551,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832,
+                "1": 539238
+              },
+              "H": {
+                "0": 446989,
+                "1": 169449
+              },
+              "Res_F_G": 250229,
+              "Res_F_H": 964670,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 573532,
+              "K": 517107,
+              "cU0": {
+                "0": 724389
+              },
+              "F": {
+                "0": 87056,
+                "1": 401055,
+                "2": 249175
+              },
+              "G": {
+                "0": 554832
+              },
+              "H": {
+                "0": 446989
+              },
+              "Res_F_G": 389900,
+              "Res_F_H": 572985,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[2, 3, 5, 7]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816
+              },
+              "F": {
+                "0": 580760,
+                "1": 463577,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818
+              },
+              "H": {
+                "0": 192157
+              },
+              "Res_F_G": 328977,
+              "Res_F_H": 94190,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816,
+                "1": 1000028
+              },
+              "F": {
+                "0": 580760,
+                "1": 219417,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818,
+                "1": 512936
+              },
+              "H": {
+                "0": 192157,
+                "1": 783164
+              },
+              "Res_F_G": 607000,
+              "Res_F_H": 626813,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816,
+                "1": 186588
+              },
+              "F": {
+                "0": 580760,
+                "1": 476130,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818,
+                "1": 968380
+              },
+              "H": {
+                "0": 192157,
+                "1": 963565
+              },
+              "Res_F_G": 453236,
+              "Res_F_H": 456450,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816,
+                "1": 186583
+              },
+              "F": {
+                "0": 580760,
+                "1": 231970,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818,
+                "1": 481283
+              },
+              "H": {
+                "0": 192157,
+                "1": 746696
+              },
+              "Res_F_G": 420986,
+              "Res_F_H": 649960,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816,
+                "1": 813450
+              },
+              "F": {
+                "0": 580760,
+                "1": 768063,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818,
+                "1": 518750
+              },
+              "H": {
+                "0": 192157,
+                "1": 253337
+              },
+              "Res_F_G": 420986,
+              "Res_F_H": 649960,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816,
+                "1": 813445
+              },
+              "F": {
+                "0": 580760,
+                "1": 523903,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818,
+                "1": 31653
+              },
+              "H": {
+                "0": 192157,
+                "1": 36468
+              },
+              "Res_F_G": 453236,
+              "Res_F_H": 456450,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816,
+                "1": 5
+              },
+              "F": {
+                "0": 580760,
+                "1": 780616,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818,
+                "1": 487097
+              },
+              "H": {
+                "0": 192157,
+                "1": 216869
+              },
+              "Res_F_G": 607000,
+              "Res_F_H": 626813,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 66782,
+              "K": 39739,
+              "cU0": {
+                "0": 880816
+              },
+              "F": {
+                "0": 580760,
+                "1": 536456,
+                "2": 521639
+              },
+              "G": {
+                "0": 396818
+              },
+              "H": {
+                "0": 192157
+              },
+              "Res_F_G": 328977,
+              "Res_F_H": 94190,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[1, 1, 1, 2]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556
+              },
+              "F": {
+                "0": 311783,
+                "1": 854780,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501
+              },
+              "H": {
+                "0": 749714
+              },
+              "Res_F_G": 131303,
+              "Res_F_H": 534080,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556,
+                "1": 1000028
+              },
+              "F": {
+                "0": 311783,
+                "1": 895740,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501,
+                "1": 333038
+              },
+              "H": {
+                "0": 749714,
+                "1": 219923
+              },
+              "Res_F_G": 911153,
+              "Res_F_H": 123151,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556,
+                "1": 186588
+              },
+              "F": {
+                "0": 311783,
+                "1": 376308,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501,
+                "1": 666995
+              },
+              "H": {
+                "0": 749714,
+                "1": 872306
+              },
+              "Res_F_G": 337406,
+              "Res_F_H": 395613,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556,
+                "1": 186583
+              },
+              "F": {
+                "0": 311783,
+                "1": 417268,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501
+              },
+              "H": {
+                "0": 749714,
+                "1": 92196
+              },
+              "Res_F_G": 131303,
+              "Res_F_H": 632578,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556,
+                "1": 813450
+              },
+              "F": {
+                "0": 311783,
+                "1": 582765,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501
+              },
+              "H": {
+                "0": 749714,
+                "1": 907837
+              },
+              "Res_F_G": 131303,
+              "Res_F_H": 632578,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556,
+                "1": 813445
+              },
+              "F": {
+                "0": 311783,
+                "1": 623725,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501,
+                "1": 333038
+              },
+              "H": {
+                "0": 749714,
+                "1": 127727
+              },
+              "Res_F_G": 337406,
+              "Res_F_H": 395613,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556,
+                "1": 5
+              },
+              "F": {
+                "0": 311783,
+                "1": 104293,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501,
+                "1": 666995
+              },
+              "H": {
+                "0": 749714,
+                "1": 780110
+              },
+              "Res_F_G": 911153,
+              "Res_F_H": 123151,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 716465,
+              "K": 946340,
+              "cU0": {
+                "0": 580556
+              },
+              "F": {
+                "0": 311783,
+                "1": 145253,
+                "2": 242686
+              },
+              "G": {
+                "0": 97501
+              },
+              "H": {
+                "0": 749714
+              },
+              "Res_F_G": 131303,
+              "Res_F_H": 534080,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[1, 2, 2, 5]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486
+              },
+              "F": {
+                "0": 98544,
+                "1": 291445,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992
+              },
+              "H": {
+                "0": 542065
+              },
+              "Res_F_G": 232209,
+              "Res_F_H": 768033,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486,
+                "1": 1000028
+              },
+              "F": {
+                "0": 98544,
+                "1": 957321,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992,
+                "1": 365433
+              },
+              "H": {
+                "0": 542065,
+                "1": 736223
+              },
+              "Res_F_G": 331523,
+              "Res_F_H": 133643,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486,
+                "1": 186588
+              },
+              "F": {
+                "0": 98544,
+                "1": 417218,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992,
+                "1": 634600
+              },
+              "H": {
+                "0": 542065,
+                "1": 431204
+              },
+              "Res_F_G": 373379,
+              "Res_F_H": 275600,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486,
+                "1": 186583
+              },
+              "F": {
+                "0": 98544,
+                "1": 83061,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992
+              },
+              "H": {
+                "0": 542065,
+                "1": 167394
+              },
+              "Res_F_G": 232209,
+              "Res_F_H": 469009,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486,
+                "1": 813450
+              },
+              "F": {
+                "0": 98544,
+                "1": 916972,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992
+              },
+              "H": {
+                "0": 542065,
+                "1": 832639
+              },
+              "Res_F_G": 232209,
+              "Res_F_H": 469009,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486,
+                "1": 813445
+              },
+              "F": {
+                "0": 98544,
+                "1": 582815,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992,
+                "1": 365433
+              },
+              "H": {
+                "0": 542065,
+                "1": 568829
+              },
+              "Res_F_G": 373379,
+              "Res_F_H": 275600,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486,
+                "1": 5
+              },
+              "F": {
+                "0": 98544,
+                "1": 42712,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992,
+                "1": 634600
+              },
+              "H": {
+                "0": 542065,
+                "1": 263810
+              },
+              "Res_F_G": 331523,
+              "Res_F_H": 133643,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 756390,
+              "K": 943709,
+              "cU0": {
+                "0": 84486
+              },
+              "F": {
+                "0": 98544,
+                "1": 708588,
+                "2": 473608
+              },
+              "G": {
+                "0": 43992
+              },
+              "H": {
+                "0": 542065
+              },
+              "Res_F_G": 232209,
+              "Res_F_H": 768033,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        }
+      }
+    },
+    "omega_837343": {
+      "omega": 837343,
+      "total_branches": 40,
+      "nonzero_alpha_excluded": 40,
+      "zero_alpha_excluded": 40,
+      "both_excluded": 40,
+      "all_40_excluded": true,
+      "by_mass_tuple": {
+        "[1, 2, 3, 5]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934
+              },
+              "F": {
+                "0": 759489,
+                "1": 691063,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822
+              },
+              "H": {
+                "0": 361040
+              },
+              "Res_F_G": 639389,
+              "Res_F_H": 580215,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934,
+                "1": 1000028
+              },
+              "F": {
+                "0": 759489,
+                "1": 426637,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822,
+                "1": 483479
+              },
+              "H": {
+                "0": 361040,
+                "1": 204420
+              },
+              "Res_F_G": 330997,
+              "Res_F_H": 951746,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934,
+                "1": 813450
+              },
+              "F": {
+                "0": 759489,
+                "1": 110507,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822,
+                "1": 910413
+              },
+              "H": {
+                "0": 361040,
+                "1": 7648
+              },
+              "Res_F_G": 389946,
+              "Res_F_H": 768878,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934,
+                "1": 813445
+              },
+              "F": {
+                "0": 759489,
+                "1": 846114,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822,
+                "1": 393859
+              },
+              "H": {
+                "0": 361040,
+                "1": 212068
+              },
+              "Res_F_G": 760563,
+              "Res_F_H": 638173,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934,
+                "1": 186588
+              },
+              "F": {
+                "0": 759489,
+                "1": 153919,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822,
+                "1": 606174
+              },
+              "H": {
+                "0": 361040,
+                "1": 787965
+              },
+              "Res_F_G": 760563,
+              "Res_F_H": 638173,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934,
+                "1": 186583
+              },
+              "F": {
+                "0": 759489,
+                "1": 889526,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822,
+                "1": 89620
+              },
+              "H": {
+                "0": 361040,
+                "1": 992385
+              },
+              "Res_F_G": 389946,
+              "Res_F_H": 768878,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934,
+                "1": 5
+              },
+              "F": {
+                "0": 759489,
+                "1": 573396,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822,
+                "1": 516554
+              },
+              "H": {
+                "0": 361040,
+                "1": 795613
+              },
+              "Res_F_G": 330997,
+              "Res_F_H": 951746,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                3,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 555777,
+              "K": 594066,
+              "cU0": {
+                "0": 108934
+              },
+              "F": {
+                "0": 759489,
+                "1": 308970,
+                "2": 546053
+              },
+              "G": {
+                "0": 92822
+              },
+              "H": {
+                "0": 361040
+              },
+              "Res_F_G": 639389,
+              "Res_F_H": 580215,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[1, 1, 2, 3]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764
+              },
+              "F": {
+                "0": 221132,
+                "1": 625139,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788
+              },
+              "H": {
+                "0": 780767
+              },
+              "Res_F_G": 289004,
+              "Res_F_H": 992281,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764,
+                "1": 1000028
+              },
+              "F": {
+                "0": 221132,
+                "1": 994088,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788,
+                "1": 799048
+              },
+              "H": {
+                "0": 780767,
+                "1": 631455
+              },
+              "Res_F_G": 687306,
+              "Res_F_H": 505334,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764,
+                "1": 813450
+              },
+              "F": {
+                "0": 221132,
+                "1": 583561,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788,
+                "1": 726524
+              },
+              "H": {
+                "0": 780767,
+                "1": 976107
+              },
+              "Res_F_G": 359457,
+              "Res_F_H": 888511,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764,
+                "1": 813445
+              },
+              "F": {
+                "0": 221132,
+                "1": 952510,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788,
+                "1": 525539
+              },
+              "H": {
+                "0": 780767,
+                "1": 607529
+              },
+              "Res_F_G": 136624,
+              "Res_F_H": 158751,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764,
+                "1": 186588
+              },
+              "F": {
+                "0": 221132,
+                "1": 47523,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788,
+                "1": 474494
+              },
+              "H": {
+                "0": 780767,
+                "1": 392504
+              },
+              "Res_F_G": 136624,
+              "Res_F_H": 158751,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764,
+                "1": 186583
+              },
+              "F": {
+                "0": 221132,
+                "1": 416472,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788,
+                "1": 273509
+              },
+              "H": {
+                "0": 780767,
+                "1": 23926
+              },
+              "Res_F_G": 359457,
+              "Res_F_H": 888511,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764,
+                "1": 5
+              },
+              "F": {
+                "0": 221132,
+                "1": 5945,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788,
+                "1": 200985
+              },
+              "H": {
+                "0": 780767,
+                "1": 368578
+              },
+              "Res_F_G": 687306,
+              "Res_F_H": 505334,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 220789,
+              "K": 556857,
+              "cU0": {
+                "0": 664764
+              },
+              "F": {
+                "0": 221132,
+                "1": 374894,
+                "2": 259876
+              },
+              "G": {
+                "0": 974788
+              },
+              "H": {
+                "0": 780767
+              },
+              "Res_F_G": 289004,
+              "Res_F_H": 992281,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[2, 3, 5, 7]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597
+              },
+              "F": {
+                "0": 934839,
+                "1": 134607,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116
+              },
+              "H": {
+                "0": 262231
+              },
+              "Res_F_G": 564770,
+              "Res_F_H": 828215,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597,
+                "1": 1000028
+              },
+              "F": {
+                "0": 934839,
+                "1": 730835,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116,
+                "1": 794835
+              },
+              "H": {
+                "0": 262231,
+                "1": 555377
+              },
+              "Res_F_G": 159615,
+              "Res_F_H": 40238,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597,
+                "1": 813450
+              },
+              "F": {
+                "0": 934839,
+                "1": 90212,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116,
+                "1": 127944
+              },
+              "H": {
+                "0": 262231,
+                "1": 697486
+              },
+              "Res_F_G": 895004,
+              "Res_F_H": 315523,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597,
+                "1": 813445
+              },
+              "F": {
+                "0": 934839,
+                "1": 686440,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116,
+                "1": 922779
+              },
+              "H": {
+                "0": 262231,
+                "1": 252830
+              },
+              "Res_F_G": 940687,
+              "Res_F_H": 451513,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597,
+                "1": 186588
+              },
+              "F": {
+                "0": 934839,
+                "1": 313593,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116,
+                "1": 77254
+              },
+              "H": {
+                "0": 262231,
+                "1": 747203
+              },
+              "Res_F_G": 940687,
+              "Res_F_H": 451513,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597,
+                "1": 186583
+              },
+              "F": {
+                "0": 934839,
+                "1": 909821,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116,
+                "1": 872089
+              },
+              "H": {
+                "0": 262231,
+                "1": 302547
+              },
+              "Res_F_G": 895004,
+              "Res_F_H": 315523,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597,
+                "1": 5
+              },
+              "F": {
+                "0": 934839,
+                "1": 269198,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116,
+                "1": 205198
+              },
+              "H": {
+                "0": 262231,
+                "1": 444656
+              },
+              "Res_F_G": 159615,
+              "Res_F_H": 40238,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                2,
+                3,
+                5,
+                7
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 917468,
+              "K": 599823,
+              "cU0": {
+                "0": 200597
+              },
+              "F": {
+                "0": 934839,
+                "1": 865426,
+                "2": 658512
+              },
+              "G": {
+                "0": 494116
+              },
+              "H": {
+                "0": 262231
+              },
+              "Res_F_G": 564770,
+              "Res_F_H": 828215,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[1, 1, 1, 2]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144
+              },
+              "F": {
+                "0": 697589,
+                "1": 430780,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756
+              },
+              "H": {
+                "0": 749714
+              },
+              "Res_F_G": 848887,
+              "Res_F_H": 534080,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144,
+                "1": 1000028
+              },
+              "F": {
+                "0": 697589,
+                "1": 471740,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756,
+                "1": 164280
+              },
+              "H": {
+                "0": 749714,
+                "1": 872306
+              },
+              "Res_F_G": 337406,
+              "Res_F_H": 844943,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144,
+                "1": 813450
+              },
+              "F": {
+                "0": 697589,
+                "1": 868292,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756,
+                "1": 835753
+              },
+              "H": {
+                "0": 749714,
+                "1": 219923
+              },
+              "Res_F_G": 911153,
+              "Res_F_H": 224965,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144,
+                "1": 813445
+              },
+              "F": {
+                "0": 697589,
+                "1": 909252,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756
+              },
+              "H": {
+                "0": 749714,
+                "1": 92196
+              },
+              "Res_F_G": 848887,
+              "Res_F_H": 281243,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144,
+                "1": 186588
+              },
+              "F": {
+                "0": 697589,
+                "1": 90781,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756
+              },
+              "H": {
+                "0": 749714,
+                "1": 907837
+              },
+              "Res_F_G": 848887,
+              "Res_F_H": 281243,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144,
+                "1": 186583
+              },
+              "F": {
+                "0": 697589,
+                "1": 131741,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756,
+                "1": 164280
+              },
+              "H": {
+                "0": 749714,
+                "1": 780110
+              },
+              "Res_F_G": 911153,
+              "Res_F_H": 224965,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144,
+                "1": 5
+              },
+              "F": {
+                "0": 697589,
+                "1": 528293,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756,
+                "1": 835753
+              },
+              "H": {
+                "0": 749714,
+                "1": 127727
+              },
+              "Res_F_G": 337406,
+              "Res_F_H": 844943,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 155564,
+              "K": 25915,
+              "cU0": {
+                "0": 461144
+              },
+              "F": {
+                "0": 697589,
+                "1": 569253,
+                "2": 717566
+              },
+              "G": {
+                "0": 85756
+              },
+              "H": {
+                "0": 749714
+              },
+              "Res_F_G": 848887,
+              "Res_F_H": 534080,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        },
+        "[1, 2, 2, 5]": {
+          "nonzero_alpha_excluded": 8,
+          "zero_alpha_excluded": 8,
+          "both_excluded": 8,
+          "branches": [
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245
+              },
+              "F": {
+                "0": 405696,
+                "1": 377612,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701
+              },
+              "H": {
+                "0": 542065
+              },
+              "Res_F_G": 603393,
+              "Res_F_H": 768033,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245,
+                "1": 1000028
+              },
+              "F": {
+                "0": 405696,
+                "1": 43455,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701,
+                "1": 332920
+              },
+              "H": {
+                "0": 542065,
+                "1": 431204
+              },
+              "Res_F_G": 373379,
+              "Res_F_H": 115588,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245,
+                "1": 813450
+              },
+              "F": {
+                "0": 405696,
+                "1": 585996,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701,
+                "1": 667113
+              },
+              "H": {
+                "0": 542065,
+                "1": 736223
+              },
+              "Res_F_G": 331523,
+              "Res_F_H": 337816,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245,
+                "1": 813445
+              },
+              "F": {
+                "0": 405696,
+                "1": 251839,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701
+              },
+              "H": {
+                "0": 542065,
+                "1": 167394
+              },
+              "Res_F_G": 603393,
+              "Res_F_H": 443723,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245,
+                "1": 186588
+              },
+              "F": {
+                "0": 405696,
+                "1": 748194,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701
+              },
+              "H": {
+                "0": 542065,
+                "1": 832639
+              },
+              "Res_F_G": 603393,
+              "Res_F_H": 443723,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                1,
+                -1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245,
+                "1": 186583
+              },
+              "F": {
+                "0": 405696,
+                "1": 414037,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701,
+                "1": 332920
+              },
+              "H": {
+                "0": 542065,
+                "1": 263810
+              },
+              "Res_F_G": 331523,
+              "Res_F_H": 337816,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245,
+                "1": 5
+              },
+              "F": {
+                "0": 405696,
+                "1": 956578,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701,
+                "1": 667113
+              },
+              "H": {
+                "0": 542065,
+                "1": 568829
+              },
+              "Res_F_G": 373379,
+              "Res_F_H": 115588,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            },
+            {
+              "masses": [
+                1,
+                2,
+                2,
+                5
+              ],
+              "signs": [
+                -1,
+                -1,
+                -1
+              ],
+              "I0": 971682,
+              "K": 49181,
+              "cU0": {
+                "0": 426245
+              },
+              "F": {
+                "0": 405696,
+                "1": 622421,
+                "2": 257097
+              },
+              "G": {
+                "0": 177701
+              },
+              "H": {
+                "0": 542065
+              },
+              "Res_F_G": 603393,
+              "Res_F_H": 768033,
+              "alpha_nonzero_excluded": true,
+              "alpha_zero_excluded": true,
+              "both_branches_excluded": true,
+              "lagrange_jacobi_I10_verified": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "primary_root_40_of_40": true,
+    "conjugate_root_40_of_40": true,
+    "total_branch_checks_passed": "80/80 (40/40 x 2 conjugate cube roots)",
+    "elapsed_s": 0.273
+  },
+  "script_sha256": "c8079f4616e834e8f3ab3e3762e141a73687d05ce49d685957a29a1b5f681820",
+  "payload_sha256": "73d48139c446576f180e15518ed051b3737a835309260c4b7e0cabc0a66af239"
+}

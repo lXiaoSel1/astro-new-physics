@@ -1,0 +1,17 @@
+{
+  "schema_version": "m2_lean_audit_w5_exec_receipt_v1",
+  "script": "seat-5/audit_lean_w5.py",
+  "lean_version_verbatim": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "payload_file": "seat-5/lean_audit_w5_payload.json",
+  "payload_bytes": 15939,
+  "payload_sha256": "B7349480A8D089816CCE8669580A1B100ABEF636950A6C051A54FC317EDD7840",
+  "line_ending": "LF_single_trailing_newline",
+  "compile_elapsed_sec": {
+    "Spatial4BodySaari.lean": 1.978,
+    "Spatial4BodySaari_W2.lean": 3.928,
+    "Spatial4BodySaari_W3.lean": 3.706,
+    "Spatial4BodySaari_W4.lean": 7.996
+  },
+  "elapsed_total_sec": 17.955,
+  "exit_code": 0
+}

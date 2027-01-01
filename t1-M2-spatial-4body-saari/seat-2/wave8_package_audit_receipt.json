@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "wave7_untouched": true,
+  "abstract_words": {
+    "raw_whitespace": 214,
+    "math_unit": 187,
+    "cmda_150_250_ok": true
+  },
+  "verifier_hardening": {
+    "ast_assert_count": 0,
+    "code_token_assert_count": 0,
+    "debug_guard_present": true,
+    "opt_O_negative_control_exit_code": 1,
+    "normal_run_exit_code": 0,
+    "receipt_deterministic_replay": true
+  },
+  "notation_checks": {
+    "sec6_no_FA_Fminus_collision": true,
+    "sec7_appB_xi_parameter_clean": true
+  },
+  "equations": {
+    "main_tag_count": 44,
+    "main_sections": {
+      "2": 1,
+      "3": 8,
+      "4": 9,
+      "5": 3,
+      "6": 18,
+      "7": 5
+    },
+    "supp_tag_count": 48,
+    "supp_range": "S.1..S.48"
+  },
+  "artifacts": {
+    "M2_WAVE8_CAMERA_READY_MANUSCRIPT.md": {
+      "bytes": 108441,
+      "lines": 600,
+      "cr_count": 0,
+      "sha256": "e7fcf23d9e5bdf548ad7259ce1760737221e2139029fc492b7f980156bc1f98f"
+    },
+    "M2_WAVE8_COMPLEX_NULL_SUPPLEMENT.md": {
+      "bytes": 68446,
+      "lines": 396,
+      "cr_count": 0,
+      "sha256": "28ad8e0dc5160c27e4ad754d265bbfe802818eec47d59d25ce5239a622fb11ee"
+    },
+    "seat-2/verify_m2_w8_witnesses.py": {
+      "bytes": 32933,
+      "lines": 770,
+      "cr_count": 0,
+      "sha256": "5f8c12135ab3c65ccb06d05699def69c0cc7fff7b244fd0b84b03c8513a570a8"
+    },
+    "seat-2/m2_w8_witness_receipt.json": {
+      "bytes": 14741,
+      "lines": 520,
+      "cr_count": 0,
+      "sha256": "0f6ef56716db4f3732d5c66cbb7115694bb869c454c3afd6e1d905e45980b99f"
+    }
+  }
+}

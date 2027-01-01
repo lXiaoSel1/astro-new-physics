@@ -1,0 +1,350 @@
+{
+  "https://heasarc.gsfc.nasa.gov/FTP/caldb/data/xrism/resolve/bcf/mirror/": [
+    {
+      "name": "xa_rsl_auxtran_20140101vh001.fits",
+      "mb": 0.268
+    },
+    {
+      "name": "xa_rsl_auxtran_20190101v001.fits",
+      "mb": 0.53
+    },
+    {
+      "name": "xa_rsl_mirror_20140101vh003.fits",
+      "mb": 3.502
+    },
+    {
+      "name": "xa_rsl_mirror_20190101v001.fits",
+      "mb": 3.525
+    },
+    {
+      "name": "xa_rsl_mirror_20190101v002.fits",
+      "mb": 3.537
+    },
+    {
+      "name": "xa_rsl_mirror_20190101v003.fits",
+      "mb": 3.571
+    },
+    {
+      "name": "xa_rsl_reftrans_20190101v002.fits",
+      "mb": 352.509
+    },
+    {
+      "name": "xa_rsl_scatter_20190101v001.fits",
+      "mb": 1593.369
+    },
+    {
+      "name": "xa_rsl_telarea_20140101vh003.fits",
+      "mb": 0.029
+    },
+    {
+      "name": "xa_rsl_telarea_20190101v001.fits",
+      "mb": 0.029
+    },
+    {
+      "name": "xa_rsl_telarea_20190101v002.fits",
+      "mb": 0.029
+    }
+  ],
+  "https://heasarc.gsfc.nasa.gov/FTP/caldb/data/xrism/resolve/bcf/quanteff/": [
+    {
+      "name": "xa_rsl_blckfilt_20140101vh001.fits",
+      "mb": 1.287
+    },
+    {
+      "name": "xa_rsl_blckfilt_20190101v001.fits",
+      "mb": 2.566
+    },
+    {
+      "name": "xa_rsl_blckfilt_20190101v002.fits",
+      "mb": 2.569
+    },
+    {
+      "name": "xa_rsl_contami_20140101vh001.fits",
+      "mb": 0.282
+    },
+    {
+      "name": "xa_rsl_contami_20190101v001.fits",
+      "mb": 0.282
+    },
+    {
+      "name": "xa_rsl_fwbe_20140101vh001.fits",
+      "mb": 5.507
+    },
+    {
+      "name": "xa_rsl_fwbe_20190101v001.fits",
+      "mb": 6.785
+    },
+    {
+      "name": "xa_rsl_fwbe_20190101v002.fits",
+      "mb": 5.829
+    },
+    {
+      "name": "xa_rsl_fwfe55_20140101vh001.fits",
+      "mb": 4.228
+    },
+    {
+      "name": "xa_rsl_fwfe55_20190101v001.fits",
+      "mb": 4.239
+    },
+    {
+      "name": "xa_rsl_fwnd_20140101vh001.fits",
+      "mb": 14.702
+    },
+    {
+      "name": "xa_rsl_fwnd_20190101v001.fits",
+      "mb": 29.065
+    },
+    {
+      "name": "xa_rsl_fwopen_20190101v001.fits",
+      "mb": 0.003
+    },
+    {
+      "name": "xa_rsl_fwpoly_20140101vh001.fits",
+      "mb": 279.115
+    },
+    {
+      "name": "xa_rsl_fwpoly_20190101v001.fits",
+      "mb": 280.483
+    },
+    {
+      "name": "xa_rsl_fwpoly_20190101v002.fits",
+      "mb": 282.465
+    },
+    {
+      "name": "xa_rsl_gatevalv_20140101v001.fits",
+      "mb": 5.504
+    },
+    {
+      "name": "xa_rsl_gatevalv_20190101v002.fits",
+      "mb": 2.765
+    },
+    {
+      "name": "xa_rsl_quanteff_20140101vh001.fits",
+      "mb": 1.287
+    },
+    {
+      "name": "xa_rsl_quanteff_20190101v001.fits",
+      "mb": 47.364
+    }
+  ],
+  "https://heasarc.gsfc.nasa.gov/FTP/caldb/data/xrism/resolve/bcf/instmap/": [
+    {
+      "name": "xa_rsl_badpix_20140101vh001.fits",
+      "mb": 0.017
+    },
+    {
+      "name": "xa_rsl_badpix_20190101v001.fits",
+      "mb": 0.017
+    },
+    {
+      "name": "xa_rsl_confthre_20190101v002.fits",
+      "mb": 0.014
+    },
+    {
+      "name": "xa_rsl_confthre_20190101v003.fits",
+      "mb": 0.014
+    },
+    {
+      "name": "xa_rsl_confthre_20190101v005.fits",
+      "mb": 0.014
+    },
+    {
+      "name": "xa_rsl_confthre_20190101v006.fits",
+      "mb": 0.014
+    },
+    {
+      "name": "xa_rsl_instmap_20140101v003.fits",
+      "mb": 5.918
+    },
+    {
+      "name": "xa_rsl_instmap_20190101v002.fits",
+      "mb": 5.918
+    },
+    {
+      "name": "xa_rsl_instmap_20190101v003.fits",
+      "mb": 5.918
+    },
+    {
+      "name": "xa_rsl_instmap_20190101v004.fits",
+      "mb": 5.918
+    },
+    {
+      "name": "xa_rsl_pixmap_20140101vh001.fits",
+      "mb": 0.012
+    },
+    {
+      "name": "xa_rsl_pixmap_20190101v001.fits",
+      "mb": 0.012
+    }
+  ],
+  "https://heasarc.gsfc.nasa.gov/FTP/caldb/data/xrism/resolve/bcf/response/": [
+    {
+      "name": "xa_rsl_rmfparam_20190101v003.fits.gz",
+      "mb": 30.221
+    },
+    {
+      "name": "xa_rsl_rmfparam_20190101v004.fits.gz",
+      "mb": 77.323
+    },
+    {
+      "name": "xa_rsl_rmfparam_20190101v005.fits.gz",
+      "mb": 77.271
+    },
+    {
+      "name": "xa_rsl_rmfparam_20190101v006.fits.gz",
+      "mb": 77.039
+    },
+    {
+      "name": "xa_rsl_rmfparam_20190101v007.fits",
+      "mb": 576.487
+    }
+  ],
+  "https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/responses/": [
+    {
+      "name": "newdiag60000.rmf",
+      "mb": 3.505
+    },
+    {
+      "name": "rsl_Hp_5eV.rmf",
+      "mb": 316.763
+    },
+    {
+      "name": "rsl_Hp_L_2025.rmf",
+      "mb": 389.874
+    },
+    {
+      "name": "rsl_Lp_18eV.rmf",
+      "mb": 871.275
+    },
+    {
+      "name": "rsl_Mp_6eV.rmf",
+      "mb": 366.045
+    },
+    {
+      "name": "rsl_extbeta_GVclosed.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_extflat5_GVC_2025.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_extflatcircle_GVclosed.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pntsrc_GVC_2025.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pntsrc_fwBe_2025.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pntsrc_fwND_2025.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pointsource_GVclosed.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pointsource_fwBe_GVclosed.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pointsource_fwND_GVclosed.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "rsl_pointsource_off_GVclosed.arf",
+      "mb": 0.732
+    },
+    {
+      "name": "xrism_nxb_v3_rsl_M.rmf",
+      "mb": 26.418
+    },
+    {
+      "name": "xtd_2025.rmf",
+      "mb": 32.236
+    },
+    {
+      "name": "xtd_extflat5_R2p5_2025.arf",
+      "mb": 0.089
+    },
+    {
+      "name": "xtd_extflatcircle.arf",
+      "mb": 0.086
+    },
+    {
+      "name": "xtd_pointsource.arf",
+      "mb": 0.086
+    }
+  ],
+  "https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/": [
+    {
+      "name": "https://heasarc.gsfc.nasa.gov/docs/rss/xrism.xml"
+    },
+    {
+      "name": "https://www.nasa.gov"
+    },
+    {
+      "name": "https://www.nasa.gov"
+    },
+    {
+      "name": "https://www.nasa.gov/goddard/"
+    },
+    {
+      "name": "https://science.gsfc.nasa.gov/"
+    },
+    {
+      "name": "#skipping"
+    },
+    {
+      "name": "https://www.cosmos.esa.int/web/xrism/3rd-announcment-of-opportunity"
+    },
+    {
+      "name": "https://xrism.isas.jaxa.jp/research/proposer/index.html"
+    },
+    {
+      "name": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId=%7bA952E51B-7AD4-B180-2F8C-4E8A79AFFAED%7d&path=&method=init"
+    },
+    {
+      "name": "https://heasarc.gsfc.nasa.gov/ark/xrism/"
+    },
+    {
+      "name": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId=%7BA952E51B-7AD4-B180-2F8C-4E8A79AFFAED%7D&path=&method=init"
+    },
+    {
+      "name": "https://xrsrv1.isas.jaxa.jp/ark/"
+    },
+    {
+      "name": "https://xrism.isas.jaxa.jp/research/proposer/too/index.html"
+    },
+    {
+      "name": "#joint"
+    },
+    {
+      "name": "./approved_targets.html"
+    },
+    {
+      "name": "https://heasarc.gsfc.nasa.gov/db-perl/W3Browse/w3table.pl?tablehead=name%3Dxrismmastr&Action=More+Options"
+    },
+    {
+      "name": "ao3/index.html"
+    },
+    {
+      "name": "ao2/index.html"
+    },
+    {
+      "name": "ao1/index.html"
+    },
+    {
+      "name": "./xrism_tools.html"
+    }
+  ],
+  "proposals_links": [
+    "./responses.html",
+    "/docs/xrism/proposals/nxb_sky_rsl_bgd.html"
+  ]
+}

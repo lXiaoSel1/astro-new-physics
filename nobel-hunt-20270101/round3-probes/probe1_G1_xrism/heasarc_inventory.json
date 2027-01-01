@@ -1,0 +1,225 @@
+{
+  "root": [
+    "auxil/",
+    "log/",
+    "resolve/",
+    "xtend/"
+  ],
+  "resolve/": [
+    {
+      "name": "event_cl/",
+      "type": "dir"
+    },
+    {
+      "name": "event_uf/",
+      "type": "dir"
+    },
+    {
+      "name": "hk/",
+      "type": "dir"
+    },
+    {
+      "name": "products/",
+      "type": "dir"
+    }
+  ],
+  "resolve/event_cl/": [
+    {
+      "name": "xa201030010rsl_p0px0000_cl.evt.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/event_cl/xa201030010rsl_p0px0000_cl.evt.gz",
+      "http": 200,
+      "bytes": 236933,
+      "mb": 0.237
+    },
+    {
+      "name": "xa201030010rsl_p0px1000_cl.evt.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/event_cl/xa201030010rsl_p0px1000_cl.evt.gz",
+      "http": 200,
+      "bytes": 6953995,
+      "mb": 6.954
+    },
+    {
+      "name": "xa201030010rsl_p0px5000_cl.evt.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/event_cl/xa201030010rsl_p0px5000_cl.evt.gz",
+      "http": 200,
+      "bytes": 13085196,
+      "mb": 13.085
+    }
+  ],
+  "resolve/products/": [
+    {
+      "name": "xa201030010rsl_det_fullarray.reg.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_det_fullarray.reg.gz",
+      "http": 200,
+      "bytes": 69,
+      "mb": 0.0
+    },
+    {
+      "name": "xa201030010rsl_p0px1000_sky.img.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px1000_sky.img.gz",
+      "http": 200,
+      "bytes": 44614,
+      "mb": 0.045
+    },
+    {
+      "name": "xa201030010rsl_p0px1000_sky_2to10keV.gif.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px1000_sky_2to10keV.gif.gz",
+      "http": 200,
+      "bytes": 12573,
+      "mb": 0.013
+    },
+    {
+      "name": "xa201030010rsl_p0px1000_src.lc.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px1000_src.lc.gz",
+      "http": 200,
+      "bytes": 39215,
+      "mb": 0.039
+    },
+    {
+      "name": "xa201030010rsl_p0px1000_src.pi.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px1000_src.pi.gz",
+      "http": 200,
+      "bytes": 166229,
+      "mb": 0.166
+    },
+    {
+      "name": "xa201030010rsl_p0px1000_src_pi.gif.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px1000_src_pi.gif.gz",
+      "http": 200,
+      "bytes": 10405,
+      "mb": 0.01
+    },
+    {
+      "name": "xa201030010rsl_p0px5000_sky.img.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px5000_sky.img.gz",
+      "http": 200,
+      "bytes": 48136,
+      "mb": 0.048
+    },
+    {
+      "name": "xa201030010rsl_p0px5000_sky_2to10keV.gif.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px5000_sky_2to10keV.gif.gz",
+      "http": 200,
+      "bytes": 13379,
+      "mb": 0.013
+    },
+    {
+      "name": "xa201030010rsl_p0px5000_src.lc.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px5000_src.lc.gz",
+      "http": 200,
+      "bytes": 17707,
+      "mb": 0.018
+    },
+    {
+      "name": "xa201030010rsl_p0px5000_src.pi.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px5000_src.pi.gz",
+      "http": 200,
+      "bytes": 156878,
+      "mb": 0.157
+    },
+    {
+      "name": "xa201030010rsl_p0px5000_src_pi.gif.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px5000_src_pi.gif.gz",
+      "http": 200,
+      "bytes": 13118,
+      "mb": 0.013
+    },
+    {
+      "name": "xa201030010rsl_src_2to10keV_lc.gif.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_src_2to10keV_lc.gif.gz",
+      "http": 200,
+      "bytes": 21137,
+      "mb": 0.021
+    }
+  ],
+  "resolve/hk/": [
+    {
+      "name": "xa201030010rsl_a0.hk1.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/hk/xa201030010rsl_a0.hk1.gz",
+      "http": 200,
+      "bytes": 543920771,
+      "mb": 543.921
+    }
+  ],
+  "auxil/": [
+    {
+      "name": "xa201030010.att.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.att.gz",
+      "http": 200,
+      "bytes": 1013471119,
+      "mb": 1013.471
+    },
+    {
+      "name": "xa201030010.cat.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.cat.gz",
+      "http": 200,
+      "bytes": 11635,
+      "mb": 0.012
+    },
+    {
+      "name": "xa201030010.com.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.com.gz",
+      "http": 200,
+      "bytes": 417785,
+      "mb": 0.418
+    },
+    {
+      "name": "xa201030010.ehk.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.ehk.gz",
+      "http": 200,
+      "bytes": 83980304,
+      "mb": 83.98
+    },
+    {
+      "name": "xa201030010.mkf.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.mkf.gz",
+      "http": 200,
+      "bytes": 30268668,
+      "mb": 30.269
+    },
+    {
+      "name": "xa201030010.orb.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.orb.gz",
+      "http": 200,
+      "bytes": 1987150,
+      "mb": 1.987
+    },
+    {
+      "name": "xa201030010.tim.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010.tim.gz",
+      "http": 200,
+      "bytes": 2521194,
+      "mb": 2.521
+    },
+    {
+      "name": "xa201030010_fff.cat",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010_fff.cat",
+      "http": 200,
+      "bytes": 77760,
+      "mb": 0.078
+    },
+    {
+      "name": "xa201030010_gen.gti.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010_gen.gti.gz",
+      "http": 200,
+      "bytes": 2753,
+      "mb": 0.003
+    },
+    {
+      "name": "xa201030010gen_a0.hk.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/auxil/xa201030010gen_a0.hk.gz",
+      "http": 200,
+      "bytes": 552204294,
+      "mb": 552.204
+    }
+  ],
+  "https://heasarc.gsfc.nasa.gov/FTP/caldb/data/xrism/resolve/bcf/": [
+    "gain/",
+    "instmap/",
+    "mirror/",
+    "quanteff/",
+    "response/",
+    "teldef/",
+    "time/"
+  ]
+}

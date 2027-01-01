@@ -1,0 +1,249 @@
+{
+  "all_negative_controls_verified_lt_one": true,
+  "all_targets_certified_gt_one": true,
+  "arithmetic": {
+    "fixed_point_scale_bits": 56,
+    "implementation": "pure_python_stdlib_zero_float_exact_integer_interval_TM2",
+    "one_scaled": 72057594037927936,
+    "pi_enclosure_dec": [
+      "3.141592653589793",
+      "3.141592653589794"
+    ]
+  },
+  "certificates": [
+    {
+      "a_exact": "6/5",
+      "bisection_stats": {
+        "area_conservation_exact": true,
+        "leaf_area_exact": "9317609/25600000",
+        "leaf_count": 1691,
+        "leaves_by_mode": {
+          "bdy": 40,
+          "tm2": 1409,
+          "tmQ": 242
+        },
+        "max_mult": 2,
+        "mult_upgrades": 288,
+        "pruned_area_exact": "12199447/25600000",
+        "splits": 1774,
+        "total_evals": 3924
+      },
+      "domain_params": {
+        "delta_exact": "1/10000",
+        "eps_exact": "1/1000",
+        "u_core_exact": "17/20",
+        "u_star_exact": "2/25",
+        "x_min_exact": "1/100"
+      },
+      "energy_monotone_margin_16_minus_13a": "2/5",
+      "lambda_0_exact": "1/200",
+      "outer_tail_proofs": {
+        "D_core_S2_nonneg_verified": true,
+        "D_core_margin_2pi_m_dpsi_m_aLTr_lo": "1.118902260",
+        "D_rad_hi_S2_nonneg_verified": true,
+        "D_rad_hi_margin_2pi_m_dpsi_m_aLTr_lo": "0.530047970",
+        "D_rad_lo_neg_tail_hi": "0.000537531",
+        "D_rad_lo_neg_tail_hi_exact": "32396760081/60269580078125",
+        "D_weak_neg_tail_hi": "0.002628140",
+        "total_outer_tail_hi": "0.003165671",
+        "total_outer_tail_hi_scaled": 228110568812404
+      },
+      "r_a_sq_exact": "5/6",
+      "rayleigh_bounds": {
+        "bdy_subsum_lb_dec": "-0.000530304",
+        "certified_gt_one": true,
+        "interior_lb_dec": "1.053198453",
+        "interior_lb_scaled": 75890946581700933,
+        "margin_above_one_dec": "0.050032783",
+        "margin_above_one_scaled": 3605241974960593,
+        "net_rq_lo_dec": "1.050032783",
+        "net_rq_lo_scaled": 75662836012888529,
+        "tmQ_subsum_lb_dec": "-0.003193898"
+      },
+      "spectral_truncation": {
+        "k0_harmonics_kept": [
+          1
+        ],
+        "k2_harmonics_kept": [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "k2_negative_tail_method": "exact_parseval_plus_lambda_free_W3_bound"
+      },
+      "target_id": "OM_Plummer_ra2_5over6_lam_0p005"
+    },
+    {
+      "a_exact": "6/5",
+      "bisection_stats": {
+        "area_conservation_exact": true,
+        "leaf_area_exact": "9193339/25600000",
+        "leaf_count": 2397,
+        "leaves_by_mode": {
+          "bdy": 44,
+          "tm2": 2026,
+          "tmQ": 327
+        },
+        "max_mult": 2,
+        "mult_upgrades": 376,
+        "pruned_area_exact": "12244101/25600000",
+        "splits": 2524,
+        "total_evals": 5512
+      },
+      "domain_params": {
+        "delta_exact": "1/6400",
+        "eps_exact": "1/500",
+        "u_core_exact": "17/20",
+        "u_star_exact": "1/10",
+        "x_min_exact": "1/80"
+      },
+      "energy_monotone_margin_16_minus_13a": "2/5",
+      "lambda_0_exact": "1/100",
+      "outer_tail_proofs": {
+        "D_core_S2_nonneg_verified": true,
+        "D_core_margin_2pi_m_dpsi_m_aLTr_lo": "1.118902260",
+        "D_rad_hi_S2_nonneg_verified": true,
+        "D_rad_hi_margin_2pi_m_dpsi_m_aLTr_lo": "0.739791841",
+        "D_rad_lo_neg_tail_hi": "0.000417722",
+        "D_rad_lo_neg_tail_hi_exact": "1801958411/4313779200000",
+        "D_weak_neg_tail_hi": "0.003726040",
+        "total_outer_tail_hi": "0.004143762",
+        "total_outer_tail_hi_scaled": 298589459802047
+      },
+      "r_a_sq_exact": "5/6",
+      "rayleigh_bounds": {
+        "bdy_subsum_lb_dec": "-0.000342858",
+        "certified_gt_one": true,
+        "interior_lb_dec": "1.024168235",
+        "interior_lb_scaled": 73799098971896184,
+        "margin_above_one_dec": "0.020024474",
+        "margin_above_one_scaled": 1442915474166201,
+        "net_rq_lo_dec": "1.020024474",
+        "net_rq_lo_scaled": 73500509512094137,
+        "tmQ_subsum_lb_dec": "-0.000921989"
+      },
+      "spectral_truncation": {
+        "k0_harmonics_kept": [
+          1
+        ],
+        "k2_harmonics_kept": [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "k2_negative_tail_method": "exact_parseval_plus_lambda_free_W3_bound"
+      },
+      "target_id": "OM_Plummer_ra2_5over6_lam_0p010"
+    },
+    {
+      "a_exact": "1/1",
+      "bisection_stats": {
+        "area_conservation_exact": true,
+        "leaf_area_exact": "1243993773/3276800000",
+        "leaf_count": 5217,
+        "leaves_by_mode": {
+          "bdy": 129,
+          "tm2": 4520,
+          "tmQ": 568
+        },
+        "max_mult": 2,
+        "mult_upgrades": 678,
+        "pruned_area_exact": "1531185491/3276800000",
+        "splits": 5487,
+        "total_evals": 11740
+      },
+      "domain_params": {
+        "delta_exact": "1/90000",
+        "eps_exact": "1/4000",
+        "u_core_exact": "17/20",
+        "u_star_exact": "1/25",
+        "x_min_exact": "1/300"
+      },
+      "energy_monotone_margin_16_minus_13a": "3/1",
+      "lambda_0_exact": "1/1000",
+      "outer_tail_proofs": {
+        "D_core_S2_nonneg_verified": true,
+        "D_core_margin_2pi_m_dpsi_m_aLTr_lo": "1.391062497",
+        "D_rad_hi_S2_nonneg_verified": true,
+        "D_rad_hi_margin_2pi_m_dpsi_m_aLTr_lo": "1.194112037",
+        "D_rad_lo_neg_tail_hi": "0.000046223",
+        "D_rad_lo_neg_tail_hi_exact": "32399640001/700945961625000",
+        "D_weak_neg_tail_hi": "0.001647797",
+        "total_outer_tail_hi": "0.001694019",
+        "total_outer_tail_hi_scaled": 122066925406018
+      },
+      "r_a_sq_exact": "1/1",
+      "rayleigh_bounds": {
+        "bdy_subsum_lb_dec": "-0.000047334",
+        "certified_gt_one": true,
+        "interior_lb_dec": "1.003700108",
+        "interior_lb_scaled": 72324214939158396,
+        "margin_above_one_dec": "0.002006089",
+        "margin_above_one_scaled": 144553975824442,
+        "net_rq_lo_dec": "1.002006089",
+        "net_rq_lo_scaled": 72202148013752378,
+        "tmQ_subsum_lb_dec": "-0.000565962"
+      },
+      "spectral_truncation": {
+        "k0_harmonics_kept": [
+          1,
+          2
+        ],
+        "k2_harmonics_kept": [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "k2_negative_tail_method": "exact_parseval_plus_lambda_free_W3_bound"
+      },
+      "target_id": "OM_Plummer_ra_1p00_lam_0p001"
+    }
+  ],
+  "equilibrium_family": {
+    "distribution_function": "F(Q) = (3 sqrt(2) / (2 pi^3)) Q_+^(3/2) * (a + (16/7)(1 - a) Q_+^2)",
+    "energy_monotone_threshold": "a < 16/13 (r_a > sqrt(13)/4)",
+    "osipkov_merritt_Q": "Q = -E - (a / 2) L^2, a = 1 / r_a^2",
+    "potential": "Phi_0(r) = -(1 + r^2)^(-1/2)"
+  },
+  "front": "Front-3-M1-NL",
+  "negative_controls": [
+    {
+      "a_exact": "6/5",
+      "control_id": "high_lambda_stability_bound_a_6over5_lam_2",
+      "global_parseval_rq_hi_dec": "0.301911023",
+      "global_parseval_rq_hi_scaled": 21754981878876406,
+      "lambda_0_exact": "2/1",
+      "verified_lt_one": true
+    },
+    {
+      "a_exact": "0/1",
+      "control_id": "isotropic_plummer_antonov_bound_a_0_all_lam",
+      "global_parseval_rq_hi_dec": "0.302098113",
+      "global_parseval_rq_hi_scaled": 21768463123691686,
+      "lambda_0_exact": "all_positive_lambda",
+      "verified_lt_one": true
+    }
+  ],
+  "schema_version": "m1nl_linear_mode_exact_int_cert_w4_v1",
+  "seat": "seat-5-cleanroom",
+  "trial_potential": {
+    "h1_dot_norm_sq_dec": [
+      "0.605697820216",
+      "0.605697820217"
+    ],
+    "h1_dot_norm_sq_exact": "50239/82944",
+    "harmonic": "l = 2, m = 0 (Y_{2,0} unit L^2(S^2) normalized)",
+    "radial_formula_r": "phi_A(r) = r^2/(1 + r^2)^2 + 7 r^2/(4 + r^2)^2",
+    "radial_formula_u": "phi_A(u) = u^2 (1 - u^2) (1 + 7 / (1 + 3 u^2)^2), u = (1 + r^2)^(-1/2)"
+  }
+}

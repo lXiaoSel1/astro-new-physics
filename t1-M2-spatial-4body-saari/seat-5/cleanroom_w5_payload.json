@@ -1,0 +1,250 @@
+{
+  "schema_version": "m2_cleanroom_w5_payload_v1",
+  "seat": "Seat 5 (Cleanroom Independent Verifier -- Wave 5)",
+  "problem": "Front 2 / M2: Spatial 4-Body Saari Conjecture in R^3 (Arbitrary Positive Masses)",
+  "manuscript_numbering": "Wave-5 Main Article (Thms 3.1, 4.1, 5.1, 6.1, 7.1) + Companion Supplement (S.1-S.5)",
+  "deterministic_zero_timing_payload": true,
+  "main_thm_4_1_montgomery_uniform_comparison": {
+    "status": "VERIFIED_EXACT_Q",
+    "all_6_pair_ratios_le_S_over_M": true,
+    "S_over_M_ge_half_a_plus_b_plus_c_exact_pos_poly": true,
+    "k_times_a_plus_b_plus_c_ge_6_exact_pos_poly": true,
+    "k_S_over_M_ge_3_all_ordered_positive_masses": true,
+    "omega_H_sq_over_M_c0_neg3_ge_sqrt3": true,
+    "delta_t_H_le_3_neg_quarter_T_Mont_c0": true,
+    "equal_mass_regular_tet_kS_over_M_eq_3_and_U3_over_3Cm2_eq_U_over_I": true
+  },
+  "main_thm_6_1_antipodal_w5_repairs": {
+    "status": "VERIFIED_EXACT_Q",
+    "gradF_dot_TDelta_eq_0": true,
+    "DV_simplified_eq_neg_6_Fj_Fdd": true,
+    "dU4_dDelta_eq_p_over_4ma_DV": true,
+    "h_eq_p2_Qdd_eq_2_p2_W_factor2_repair_verified": true,
+    "inf1_c4_components_105_minus_150_plus_25_eq_neg_20_D": true,
+    "inf1_DV_eq_neg_36_m_D_over_rm3": true,
+    "inf2_cube_root_invariants_32_and_neg_4_excluded_by_36_plus_16sqrt2": true,
+    "holder_inf3_SOS_and_b1_sq_ell3_verified": true,
+    "C4_rho_2_5_second_deriv_eq_neg_4_25_c2_and_opposite_forces": true,
+    "P4_and_C4_rho_1_3_residue_nonzero_verified": true,
+    "velocity_subdominance_for_0_lt_rho_lt_2_3_verified": true
+  },
+  "supplement_S1_to_S3_complex_null_w5_repairs": {
+    "status": "VERIFIED_EXACT_Q",
+    "diff_op_t_eq_u5_exact_u_neg10_u2d2_minus_4ud": true,
+    "contracted_Xh_eq_625_18_T3_minus_5_12_Yc": true,
+    "unified_U2_eq_7_12_Yc_minus_625_36_T3_and_I12_eq_25_42_U2": true,
+    "cayley_hamilton_tr_B0_cube_P_eq_detB0_I0": true,
+    "C4_concise_w0_w1_from_wi_eq_ti_minus_1_plus_ti": true,
+    "C4_G_ab_identity_verified": true,
+    "log_order6_op_D2_plus_7D_plus_6_verified": true,
+    "log_order8_op_3D2_plus_33D_plus_84_eq_2500_detB0_I0": true,
+    "log_d_ds_sum_we_ce2_eq_2_ct2_wTv": true
+  },
+  "supplement_S4_k13_exceptional_exact_Q_omega": {
+    "status": "ALL_40_OF_40_VERIFIED_EXACT_Q_OMEGA",
+    "field": "Exact characteristic-zero Q(omega), omega^2 + omega + 1 = 0",
+    "non_null_sqrt_xi_k_sq_squared_eq_xi_k": true,
+    "cubic_U4_hom_eq_neg_35_44_times_9_m0_c2_d": true,
+    "total_branches": 40,
+    "Res_FG_nonzero": "40/40",
+    "Res_FH_nonzero": "40/40",
+    "equal_sign_U0_repaired_nonzero": "10/10",
+    "mod_1000033_dual_roots_nonzero": "80/80",
+    "codex_sec8_8_mod_1000003_benchmark": {
+      "prime": 1000003,
+      "omega_mod_p": 499501,
+      "I0_mod_p": 427067,
+      "K_mod_p": 470037,
+      "F_mod_p": {
+        "0": 65083,
+        "1": 655150,
+        "2": 266235
+      },
+      "G_mod_p": {
+        "0": 272523
+      },
+      "H_mod_p": {
+        "0": 822320
+      },
+      "cU0_mod_p": {
+        "0": 794949
+      },
+      "G0_sq_H0_mod_p": 633786,
+      "exact_match_codex_sec8_8": true
+    }
+  },
+  "main_thm_7_1_k15_90dps_interval_replay": {
+    "status": "ALL_4_OF_4_BOXES_CERTIFIED_ZERO_FLOAT_90DPS",
+    "scale_digits": 90,
+    "zero_float_arithmetic": true,
+    "outward_decimal_rounding": "strict_floor_lo_ceil_hi_distinct_endpoints",
+    "volume_convention": "Vol(0) = det[q2-q1, q3-q1, q4-q1]/6 = +(2/3)ac; det(X0) = sqrt(m1*m2*m3*m4/M)*6*Vol(0) with X0*X0^T = J0",
+    "boxes_certified": 4,
+    "witnesses": [
+      {
+        "name": "W1_equal_1111",
+        "masses": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "box_radius": "1e-12",
+        "CF_inf_ub": "9.452693315e-17",
+        "I_minus_CDF_inf_ub": "2.678649427e-5",
+        "krawczyk_contraction_certified": true,
+        "U14_box": [
+          "7.634381637e-6",
+          "7.634401361e-6"
+        ],
+        "I16_taylor_box": [
+          "6.361595487e-8",
+          "6.362390345e-8"
+        ],
+        "signed_volume_Vol0_box": [
+          "3.970440252e-1",
+          "3.970440253e-1"
+        ],
+        "raw_edge_det_6Vol0_box": [
+          "2.382264151e+0",
+          "2.382264152e+0"
+        ],
+        "jacobi_det_X0_box": [
+          "1.191132075e+0",
+          "1.191132076e+0"
+        ],
+        "Lz_box": [
+          "-4.152574552e+0",
+          "-4.152574551e+0"
+        ],
+        "min_sij0_lb": "1.258422176e+0",
+        "odd_U_and_I_contain_zero": true,
+        "lagrange_jacobi_16x15xI16_intersects_2U14": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      },
+      {
+        "name": "W2_pairwise_1122",
+        "masses": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "box_radius": "1e-12",
+        "CF_inf_ub": "9.914476453e-17",
+        "I_minus_CDF_inf_ub": "1.101054944e-5",
+        "krawczyk_contraction_certified": true,
+        "U14_box": [
+          "2.465525574e+0",
+          "2.465533806e+0"
+        ],
+        "I16_taylor_box": [
+          "2.054438842e-2",
+          "2.054777308e-2"
+        ],
+        "signed_volume_Vol0_box": [
+          "-1.663112965e-2",
+          "-1.663112964e-2"
+        ],
+        "raw_edge_det_6Vol0_box": [
+          "-9.978677786e-2",
+          "-9.978677784e-2"
+        ],
+        "jacobi_det_X0_box": [
+          "-8.147556294e-2",
+          "-8.147556293e-2"
+        ],
+        "Lz_box": [
+          "4.980979149e+0",
+          "4.980979150e+0"
+        ],
+        "min_sij0_lb": "4.210386742e-1",
+        "odd_U_and_I_contain_zero": true,
+        "lagrange_jacobi_16x15xI16_intersects_2U14": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      },
+      {
+        "name": "W3_equal_1111",
+        "masses": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "box_radius": "1e-12",
+        "CF_inf_ub": "3.965479491e-25",
+        "I_minus_CDF_inf_ub": "5.983190421e-5",
+        "krawczyk_contraction_certified": true,
+        "U14_box": [
+          "2.085976625e+4",
+          "2.085995870e+4"
+        ],
+        "I16_taylor_box": [
+          "1.737984003e+2",
+          "1.738659743e+2"
+        ],
+        "signed_volume_Vol0_box": [
+          "5.228814313e-2",
+          "5.228814314e-2"
+        ],
+        "raw_edge_det_6Vol0_box": [
+          "3.137288588e-1",
+          "3.137288589e-1"
+        ],
+        "jacobi_det_X0_box": [
+          "1.568644294e-1",
+          "1.568644295e-1"
+        ],
+        "Lz_box": [
+          "-1.394251754e-2",
+          "-1.394251752e-2"
+        ],
+        "min_sij0_lb": "2.104085097e-1",
+        "odd_U_and_I_contain_zero": true,
+        "lagrange_jacobi_16x15xI16_intersects_2U14": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      },
+      {
+        "name": "W4_pairwise_1122",
+        "masses": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "box_radius": "1e-12",
+        "CF_inf_ub": "3.947300972e-25",
+        "I_minus_CDF_inf_ub": "7.274386284e-5",
+        "krawczyk_contraction_certified": true,
+        "U14_box": [
+          "4.327682522e+4",
+          "4.327708662e+4"
+        ],
+        "I16_taylor_box": [
+          "3.605947737e+2",
+          "3.606878250e+2"
+        ],
+        "signed_volume_Vol0_box": [
+          "4.735332312e-2",
+          "4.735332313e-2"
+        ],
+        "raw_edge_det_6Vol0_box": [
+          "2.841199387e-1",
+          "2.841199388e-1"
+        ],
+        "jacobi_det_X0_box": [
+          "2.319829585e-1",
+          "2.319829586e-1"
+        ],
+        "Lz_box": [
+          "-3.637965458e+0",
+          "-3.637965457e+0"
+        ],
+        "min_sij0_lb": "3.409460374e-1",
+        "odd_U_and_I_contain_zero": true,
+        "lagrange_jacobi_16x15xI16_intersects_2U14": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      }
+    ]
+  }
+}

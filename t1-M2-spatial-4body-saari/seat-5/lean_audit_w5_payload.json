@@ -1,0 +1,596 @@
+{
+  "schema_version": "m2_lean_audit_w5_payload_v1",
+  "deterministic_zero_timing_payload": true,
+  "lean_toolchain_pin": "Lean 4.37.1 (commit 6be762c4573d467cf3159beda61a8e74cc269a36)",
+  "dependencies": "NONE (pure Lean 4.37.1 core; zero Mathlib / external imports)",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "totals": {
+    "modules": 4,
+    "total_bytes": 322592,
+    "total_lines": 6273,
+    "unique_audited_declarations": 63,
+    "theorems": 62,
+    "instances": 1,
+    "scope_map_total_references": 65,
+    "cross_referenced_declarations": {
+      "Spatial4BodySaariW3.steady_rigid_rotation_forces_planar": 2,
+      "Spatial4BodySaariW3.unsteady_planar_rigid_tumbling_dichotomy": 2
+    },
+    "ghost_declarations": 0,
+    "unmapped_declarations": 0,
+    "all_modules_zero_warnings_std3_only": true
+  },
+  "scope_map_file": "seat-5/lean_formal_scope_map_w5.json",
+  "scope_map_bytes": 23121,
+  "scope_map_sha256": "D37BA5653B135620BFB6445691D7918BF03BFFB140E7902EE8B211923B7E56C4",
+  "modules": [
+    {
+      "wave": "W1",
+      "file": "seat-5/Spatial4BodySaari.lean",
+      "sha256": "F043C81029EBFBABF5CB0FAFFF1935ABA34D5A6C34E3EF1A6C00F7A04BC71A85",
+      "bytes": 37733,
+      "lines": 818,
+      "audited_declarations": 12,
+      "theorems": 12,
+      "instances": 0,
+      "warning_count": 0,
+      "forbidden_token_count": 0,
+      "axioms_subset_standard_3": true,
+      "declarations": [
+        {
+          "name": "Spatial4BodySaari.albouy_chenciner_cosine_law",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.constant_inertia_implies_virial",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.lagrange_jacobi_first_deriv",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.lagrange_jacobi_second_deriv",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.moment_of_inertia_eq_mutual_distance_sum",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.relative_equilibrium_pair_distSq_deriv_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.rigid_rotation_angmom_dot_omega",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.saari_implies_zero_angmom_nonexistence",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.total_force_eq_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.total_torque_eq_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.unshifted_mutual_distance_inertia_identity",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaari.virial_force_sum_eq_neg_potential",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "wave": "W2",
+      "file": "seat-5/Spatial4BodySaari_W2.lean",
+      "sha256": "C178A0FEEDE292740035B316DCD4C790AD9D437B1CB55AC458ED497700837102",
+      "bytes": 92089,
+      "lines": 1783,
+      "audited_declarations": 17,
+      "theorems": 17,
+      "instances": 0,
+      "warning_count": 0,
+      "forbidden_token_count": 0,
+      "axioms_subset_standard_3": true,
+      "declarations": [
+        {
+          "name": "Spatial4BodySaariW2.baryArea_sum_identities",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.constant_inertia_regular_tetrahedron_radial_vel_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.inertia_deriv_add_angMomMatrix",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.inertia_tensor_hasDerivAt",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.newton_edgeForceMat_trace",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.newton_edgeMatrix_accel_factorization",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.ob4_accel_dot_normal_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.ob4_angmom_normal_identity",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.ob4_tumbling_coplanar_fundamental_identities",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.ob4_zero_angmom_forces_q_orthog_ndot",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.raychaudhuri_trace_decomposition",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.regular_tetrahedron_U_ddot_general",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.regular_tetrahedron_U_ddot_virial",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.regular_tetrahedron_obstruction_nonneg_and_iff",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.vertical_velocity_coplanarity_law",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.zero_angMom_noncoplanar_inertia_nonstationary",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW2.zero_angMom_stationary_inertia_implies_zero_vel",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "wave": "W3",
+      "file": "seat-5/Spatial4BodySaari_W3.lean",
+      "sha256": "AA14F7F9157C3CBF74CAD9008A4651D80E8BA55696F145B1519FF8AFDD71BBFE",
+      "bytes": 101195,
+      "lines": 1932,
+      "audited_declarations": 19,
+      "theorems": 19,
+      "instances": 0,
+      "warning_count": 0,
+      "forbidden_token_count": 0,
+      "axioms_subset_standard_3": true,
+      "declarations": [
+        {
+          "name": "Spatial4BodySaariW3.antipodal_accel_preserves_symmetry",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.antipodal_parallelogram_reduction",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.c4PositivityPoly_exact_factorization",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.c4PositivityPoly_pos_iff",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.c4_jden_pos",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.c4_kowalevskaya_charpoly",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.cayleyMenger4_finite_bounds",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.dziobek_wintner_axial_virial_identity",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.k13_jordan_chain_and_nilpotency",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.k13_kowalevskaya_charpoly",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.laplacian_coercive_bound",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.repulsive_ode_normSq_comparison",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.self_adjoint_matrix_wronskian_deriv_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.steady_rigid_rotation_forces_planar",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.unsteady_planar_rigid_tumbling_dichotomy",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.v4_disphenoid_symmetries_and_sturm_bound",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.v4_subcase1_distinct_axes_forces_reversible",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.v4_subcase2_square_crossing_Q_sqrt2_obstruction",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW3.w_imag_cayley_menger_contradiction",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "wave": "W4",
+      "file": "seat-5/Spatial4BodySaari_W4.lean",
+      "sha256": "8D20F69F87122ACACF5EAE5E5E79D863EA5837D11D5376CC0ED92B81F813D26A",
+      "bytes": 91575,
+      "lines": 1740,
+      "audited_declarations": 15,
+      "theorems": 14,
+      "instances": 1,
+      "warning_count": 0,
+      "forbidden_token_count": 0,
+      "axioms_subset_standard_3": true,
+      "declarations": [
+        {
+          "name": "Spatial4BodySaariW4.antipodal_P4_and_C4_puiseux_obstructions",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.antipodal_angMom_sq_identity",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.antipodal_dU4_dDelta_eq_p_over_4ma_DV",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.antipodal_gradF_dot_TDelta_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.antipodal_holder_inf3_impossibility",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.codex_B1_counterexample_to_Xdot_Xinv",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.general_Nd_signed_gram_congruence",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.general_Nd_signed_gram_contradiction",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.general_Nd_signed_gram_quad_identity",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.instRealCalculusRat",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.mat3_trace_sq_sym0_skew_identity",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.rat_concrete_zero_parameter_instantiation",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.rat_realCalculus_nontrivial_witness",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.velGrad_riccati_and_vol_cbrt_curvature",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Spatial4BodySaariW4.velGrad_sym_iff_L_zero",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    }
+  ]
+}

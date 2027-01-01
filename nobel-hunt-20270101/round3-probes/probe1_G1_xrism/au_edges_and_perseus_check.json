@@ -1,0 +1,108 @@
+{
+  "au_arf_jumps": {
+    "Au_M5": {
+      "E_keV": 2.206,
+      "A_before_cm2": 13.41,
+      "A_after_cm2": 13.6,
+      "step_pct": 1.45
+    },
+    "Au_M4": {
+      "E_keV": 2.291,
+      "A_before_cm2": 12.99,
+      "A_after_cm2": 14.19,
+      "step_pct": 9.24
+    },
+    "Au_M3": {
+      "E_keV": 2.743,
+      "A_before_cm2": 38.57,
+      "A_after_cm2": 40.49,
+      "step_pct": 4.98
+    },
+    "Au_M2": {
+      "E_keV": 3.148,
+      "A_before_cm2": 68.06,
+      "A_after_cm2": 70.65,
+      "step_pct": 3.81
+    },
+    "Au_M1": {
+      "E_keV": 3.425,
+      "A_before_cm2": 86.92,
+      "A_after_cm2": 89.76,
+      "step_pct": 3.27
+    }
+  },
+  "au_h1821_data_steps": {
+    "Au_M5": {
+      "E_keV": 2.206,
+      "cts_before_100eV": 548,
+      "cts_after_100eV": 556,
+      "obs_ratio": 1.0146,
+      "arf_model_ratio": 1.032,
+      "discrepancy_pct": -1.69,
+      "poisson_err_pct": 6.02,
+      "z_sigma": -0.28
+    },
+    "Au_M4": {
+      "E_keV": 2.291,
+      "cts_before_100eV": 548,
+      "cts_after_100eV": 610,
+      "obs_ratio": 1.1131,
+      "arf_model_ratio": 1.0422,
+      "discrepancy_pct": 6.81,
+      "poisson_err_pct": 5.89,
+      "z_sigma": 1.16
+    },
+    "Au_M3": {
+      "E_keV": 2.743,
+      "cts_before_100eV": 998,
+      "cts_after_100eV": 1085,
+      "obs_ratio": 1.0872,
+      "arf_model_ratio": 1.0712,
+      "discrepancy_pct": 1.49,
+      "poisson_err_pct": 4.39,
+      "z_sigma": 0.34
+    },
+    "Au_M2": {
+      "E_keV": 3.148,
+      "cts_before_100eV": 1366,
+      "cts_after_100eV": 1372,
+      "obs_ratio": 1.0044,
+      "arf_model_ratio": 1.0363,
+      "discrepancy_pct": -3.08,
+      "poisson_err_pct": 3.82,
+      "z_sigma": -0.81
+    },
+    "Au_M1": {
+      "E_keV": 3.425,
+      "cts_before_100eV": 1408,
+      "cts_after_100eV": 1440,
+      "obs_ratio": 1.0227,
+      "arf_model_ratio": 1.0183,
+      "discrepancy_pct": 0.43,
+      "poisson_err_pct": 3.75,
+      "z_sigma": 0.12
+    }
+  },
+  "perseus_icm_check": {
+    "Perseus_000155000": {
+      "object": "Perseus_CAL2",
+      "exp_ks": 53.28,
+      "c_fe25_120eV": 6987,
+      "c_cont_400eV": 5559,
+      "EW_FeXXV_eV": 382.8,
+      "implied_max_AGN_frac_at_6.5keV": 0.522
+    },
+    "Perseus_000156000": {
+      "object": "Perseus_C1",
+      "exp_ks": 58.5,
+      "c_fe25_120eV": 2736,
+      "c_cont_400eV": 2103,
+      "EW_FeXXV_eV": 400.4,
+      "implied_max_AGN_frac_at_6.5keV": 0.5
+    }
+  },
+  "h1821_ew": {
+    "EW_FeKa_eV": 11.9,
+    "EW_FeXXV_eV": 24.4
+  }
+}

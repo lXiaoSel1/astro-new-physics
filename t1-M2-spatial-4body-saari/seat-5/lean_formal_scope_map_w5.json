@@ -1,0 +1,292 @@
+{
+  "schema_version": "m2_lean_formal_scope_map_w5_v1",
+  "metadata": {
+    "document": "Machine-Readable Formal Dependency & Scope Map (Wave 5; Closes W4-M6 & Minor 9)",
+    "problem": "Front 2 / M2: Spatial 4-Body Saari Conjecture in R^3 (Arbitrary Positive Masses)",
+    "author": "Dot Seat 5 (Cleanroom Independent Verifier + Lean 4.37.1 Formalizer -- Wave 5)",
+    "manuscript_numbering": "Wave-5 Main Article (Sections 1-8; Thms 3.1, 4.1, 5.1, 6.1, 7.1) + Companion Supplement (S.1-S.5)",
+    "lean_toolchain": "Lean 4.37.1 (commit 6be762c4573d467cf3159beda61a8e74cc269a36, pure core, zero Mathlib)",
+    "global_axiom_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "inventory_summary": {
+      "W1_Spatial4BodySaari_lean": {
+        "audited_declarations": 12,
+        "theorems": 12,
+        "instances": 0,
+        "namespace": "Spatial4BodySaari"
+      },
+      "W2_Spatial4BodySaari_W2_lean": {
+        "audited_declarations": 17,
+        "theorems": 17,
+        "instances": 0,
+        "namespace": "Spatial4BodySaariW2"
+      },
+      "W3_Spatial4BodySaari_W3_lean": {
+        "audited_declarations": 19,
+        "theorems": 19,
+        "instances": 0,
+        "namespace": "Spatial4BodySaariW3"
+      },
+      "W4_Spatial4BodySaari_W4_lean": {
+        "audited_declarations": 15,
+        "theorems": 14,
+        "instances": 1,
+        "instance_name": "Spatial4BodySaariW4.instRealCalculusRat",
+        "namespace": "Spatial4BodySaariW4"
+      },
+      "cumulative_unique_audited_declarations": 63,
+      "cumulative_theorems": 62,
+      "cumulative_instances": 1,
+      "scope_map_total_references": 65,
+      "cross_referenced_declarations_counted_twice": [
+        "Spatial4BodySaariW3.steady_rigid_rotation_forces_planar",
+        "Spatial4BodySaariW3.unsteady_planar_rigid_tumbling_dichotomy"
+      ]
+    },
+    "realCalculus_interface_ground_truth": {
+      "architecture": "Four standalone single-file Lean 4.37.1 modules with zero cross-file imports and zero Mathlib imports. Each module declares its own RealCalculus typeclass in its own namespace.",
+      "per_module_interfaces": {
+        "Spatial4BodySaari.RealCalculus": "7 laws (lt_iff_le_not_le, HasDerivAt, const, add, sub, mul, congr_open, unique); no in-file Rat instance.",
+        "Spatial4BodySaariW2.RealCalculus": "9 laws (adds hasDerivAt_inv and hasDerivAt_pos_sqrt to W1 laws); no in-file Rat instance.",
+        "Spatial4BodySaariW3.RealCalculus": "6 laws (lt_iff_le_not_le, HasDerivAt, const, add, sub, mul, unique); identical 6-law signature to W4, declared in separate namespace.",
+        "Spatial4BodySaariW4.RealCalculus": "6 laws (identical signature to W3); concretely instantiated in-file by Spatial4BodySaariW4.instRealCalculusRat via genuine epsilon-delta derivative HasDerivAtQ on Lean core Rat."
+      },
+      "explicit_four_point_disclaimer": [
+        "1. Spatial4BodySaariW4.instRealCalculusRat establishes consistency and nontriviality (d/dx(x)=1, d/dx(x^2)=2x) of the laws included in Spatial4BodySaariW4.RealCalculus (and the identically signatured W3 interface), relative to the Lean 4.37.1 kernel.",
+        "2. The four standalone modules declare separate RealCalculus interfaces; W1 adds hasDerivAt_congr_open and W2 further adds hasDerivAt_inv and hasDerivAt_pos_sqrt without in-file Rat instances.",
+        "3. A rational epsilon-delta derivative instance supplies no Dedekind completeness, general intermediate/mean-value theorem, or analytic ODE existence/continuation.",
+        "4. Satisfiability of the RealCalculus typeclass alone does not establish simultaneous satisfiability of every additional hypothesis in every conditional theorem."
+      ]
+    },
+    "zero_overclaim_policy": "No complete global dynamical theorem in the manuscript is formalized end-to-end in Lean. Every entry below strictly separates machine-checked Lean algebraic/local-jet lemmas from unformalized analytic, topological, ODE, and external computer-algebra steps."
+  },
+  "manuscript_theorem_map": [
+    {
+      "manuscript_id": "Main_Section_2_Preliminaries",
+      "title": "Newtonian Preliminaries, Lagrange-Jacobi, Virial Law, and Rigid-Motion Classification",
+      "formalization_status": "ALGEBRAIC_AND_LOCAL_CALCULUS_CORE_PROVED",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.unshifted_mutual_distance_inertia_identity"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.moment_of_inertia_eq_mutual_distance_sum"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.total_force_eq_zero"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.total_torque_eq_zero"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.virial_force_sum_eq_neg_potential"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.albouy_chenciner_cosine_law"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.rigid_rotation_angmom_dot_omega"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.lagrange_jacobi_first_deriv"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.lagrange_jacobi_second_deriv"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.constant_inertia_implies_virial"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.relative_equilibrium_pair_distSq_deriv_zero"},
+        {"file": "Spatial4BodySaari.lean", "name": "Spatial4BodySaari.saari_implies_zero_angmom_nonexistence"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.dziobek_wintner_axial_virial_identity"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.steady_rigid_rotation_forces_planar"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.unsteady_planar_rigid_tumbling_dichotomy"}
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Global real-analytic ODE existence/uniqueness and collision-free continuation from bounded positions/velocities (Picard-Lindelof over R).",
+        "Instantiation of RealCalculus on Dedekind-complete R (Mathlib Real / HasDerivAt).",
+        "Full Albouy-Chenciner rigid-motion classification from arbitrary constant-distance Newtonian trajectories to rigid SO(3) Euler equations."
+      ]
+    },
+    {
+      "manuscript_id": "Main_Theorem_3_1",
+      "title": "General-N, General-R^d Imaginary-Time Rigidity at Zero Angular Momentum",
+      "formalization_status": "ALGEBRAIC_WRONSKIAN_AND_SIGNED_GRAM_CORE_PROVED",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.repulsive_ode_normSq_comparison"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.laplacian_coercive_bound"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.self_adjoint_matrix_wronskian_deriv_zero"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.general_Nd_signed_gram_congruence"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.general_Nd_signed_gram_quad_identity"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.general_Nd_signed_gram_contradiction"}
+      ],
+      "optional_4body_alternative_declarations": [
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.cayleyMenger4_finite_bounds"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.w_imag_cayley_menger_contradiction"}
+      ],
+      "optional_4body_alternative_note": "The two 4-body Cayley-Menger declarations support only the optional 4-body determinant remark in Corollary 3.2; Main Theorem 3.1's general-(N,d) proof does NOT use Cayley-Menger determinants.",
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Holomorphic continuation of a real-analytic constant-I solution to the full imaginary axis y in [0, +infty) via positive signed distances s_ij(iy) > 0 and linear-growth ODE continuation.",
+        "Continuous differential-inequality comparison ||w||'' >= kappa^2 ||w|| => ||Phi_1^{-1}||_op <= sech(kappa y) and uniform boundedness ||G(y)||_op <= C_G => Phi_1^{-1} G Phi_1^{-T} -> 0.",
+        "Integration of H'(y) = (Phi_1^T Phi_1)^{-1} > 0 establishing H(y) >= H(1) > 0 for all y >= 1."
+      ]
+    },
+    {
+      "manuscript_id": "Main_Theorem_4_1",
+      "title": "Determinant / Vol^{1/3} Curvature Law and Uniform Montgomery Coplanarity Comparison",
+      "formalization_status": "ALGEBRAIC_AND_RICCATI_DIFFERENTIAL_CORE_PROVED",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.raychaudhuri_trace_decomposition"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.newton_edgeMatrix_accel_factorization"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.newton_edgeForceMat_trace"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.velGrad_sym_iff_L_zero"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.codex_B1_counterexample_to_Xdot_Xinv"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.mat3_trace_sq_sym0_skew_identity"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.velGrad_riccati_and_vol_cbrt_curvature"}
+      ],
+      "external_exact_verifiers": [
+        "seat-5/cleanroom_w5_verify.py -> seat-5/cleanroom_w5_payload.json (exact Q verification of kS/M >= 3 and Delta t_H <= 3^{-1/4} T_Mont(c_0))"
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Jacobi formula (log det X)' = tr(X^{-1} Xdot) over R (assumed as local derivative hypothesis g' = (1/3)(tr A) g in W4-a4).",
+        "Holder lower bound W >= U_0^3 / C_m^2 and uniform Montgomery comparison Delta t_H <= 3^{-1/4} T_Mont(c_0) (verified symbolically in cleanroom_w5_verify.py).",
+        "Continuous Sturm comparison integration over [a, a + pi/omega] establishing existence of a coplanarity zero."
+      ]
+    },
+    {
+      "manuscript_id": "Main_Theorem_5_1",
+      "title": "Equal-Mass V_4-Disphenoid Complete Non-Planar Rigidity",
+      "formalization_status": "SYMMETRY_STURM_BOUND_AND_LOCAL_4JET_OBSTRUCTION_PROVED",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.v4_disphenoid_symmetries_and_sturm_bound"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.v4_subcase1_distinct_axes_forces_reversible"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.v4_subcase2_square_crossing_Q_sqrt2_obstruction"}
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Continuous Sturm integration of z'' <= -(1/2) z proving a finite-time crossing z(t_0) = 0.",
+        "Real-analytic ODE uniqueness lifting (x'(0) = y'(0) = 0, z(0) = 0) in Subcase 1 to pointwise time-reversibility and Theorem 3.1 global exclusion.",
+        "Analytic differentiation of real-valued s^{-1/2} and s^{-3/2} linking the algebraic 4-jet hypotheses of v4_subcase2_square_crossing_Q_sqrt2_obstruction to an arbitrary C^4 real solution."
+      ]
+    },
+    {
+      "manuscript_id": "Main_Theorem_6_1",
+      "title": "Spatial Antipodal Parallelogram Rigidity for Arbitrary Opposite-Pair Masses (m_a, m_a, m_b, m_b)",
+      "formalization_status": "SYMMETRY_ALGEBRAIC_ELIMINATION_HOLDER_AND_SELECTED_PUISEUX_COEFFS_PROVED",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.ob4_angmom_normal_identity"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.ob4_accel_dot_normal_zero"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.ob4_tumbling_coplanar_fundamental_identities"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.ob4_zero_angmom_forces_q_orthog_ndot"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.antipodal_parallelogram_reduction"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.antipodal_accel_preserves_symmetry"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.steady_rigid_rotation_forces_planar"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.unsteady_planar_rigid_tumbling_dichotomy"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.antipodal_gradF_dot_TDelta_zero"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.antipodal_dU4_dDelta_eq_p_over_4ma_DV"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.antipodal_angMom_sq_identity"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.antipodal_holder_inf3_impossibility"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.antipodal_P4_and_C4_puiseux_obstructions"}
+      ],
+      "external_exact_verifiers": [
+        "seat-5/cleanroom_w5_verify.py -> seat-5/cleanroom_w5_payload.json (selected symbolic identities: D_V=-6 F_j F_dd, h=2[p^2]W, End inf_1/2/3, C_4 rho=2/5 sign fix, P_4/C_4 residues)"
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Scope clarification (W4-M6): antipodal_dU4_dDelta_eq_p_over_4ma_DV proves the specified algebraic relation; linking arbitrary Newtonian trajectories to every jet expression relies on analytic/symbolic derivation outside Lean.",
+        "Irreducible algebraic curve construction in the signed-length finite cover, transcendence degree 1, and Little Picard exclusion of entire nonconstant meromorphic h(t) = 2 m_a A(t) / I_0.",
+        "Cartesian continuation on the maximal zero-free disk, compact normalization lifting, meromorphic time form omega = dA / (2 p_aa) metric completeness, and convergent Laurent-Puiseux parameterization.",
+        "Complete logical exhaustiveness of every Puiseux exponent regime and velocity-subdominance bound (cleanroom_w5_verify.py checks selected symbolic coefficients and exponent inequalities, not full case-split completeness)."
+      ]
+    },
+    {
+      "manuscript_id": "Main_Theorem_7_1",
+      "title": "Order-15 Spatial Constant-Inertia Jet Lower Bound (Universal Instantaneous Cutoff >= 16)",
+      "formalization_status": "NOT_FORMALIZED_IN_LEAN_ZERO_FLOAT_INTERVAL_BANACH_CERTIFIED",
+      "lean_declarations": [],
+      "lean_axioms_used": [],
+      "external_exact_verifiers": [
+        "seat-4/certify_k15_interval_w5.py (85-digit pure-integer outward-rounded interval Banach/Krawczyk, 4/4 boxes)",
+        "seat-5/cleanroom_w5_verify.py -> seat-5/cleanroom_w5_payload.json (independent cleanroom 90-digit zero-float interval Krawczyk, 4/4 boxes, compatible certification with fixed signed Vol(0), 6 Vol(0), and det(X_0))"
+      ],
+      "not_formalized_in_lean": [
+        "Zero-float exact-integer outward-rounded interval arithmetic and Banach/Krawczyk contraction certification are executed in pure Python (two independent compatible implementations at 10^85 and 10^90 scales), not inside Lean.",
+        "Scope precision: establishes local collision-free spatial solutions on a neighborhood of t=0 with I^(1)(0)=...=I^(15)(0)=0 and I^(16)(0)!=0 for masses (1,1,1,1) and (1,1,2,2); neither proves sufficiency at k=16 nor global collision-free continuation."
+      ]
+    },
+    {
+      "manuscript_id": "Main_Geometric_Rigidity_Props",
+      "title": "Geometric & Matrix Rigidity Propositions (Regular Tetrahedron, Inertia Non-Stationarity, Vertical-Velocity Law)",
+      "formalization_status": "REGULAR_TET_U2_EQ_0_INERTIA_NONSTAT_AND_VERTICAL_LAW_PROVED_OTHERS_EXTERNAL",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.regular_tetrahedron_U_ddot_general"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.regular_tetrahedron_U_ddot_virial"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.regular_tetrahedron_obstruction_nonneg_and_iff"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.constant_inertia_regular_tetrahedron_radial_vel_zero"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.inertia_deriv_add_angMomMatrix"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.zero_angMom_stationary_inertia_implies_zero_vel"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.inertia_tensor_hasDerivAt"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.zero_angMom_noncoplanar_inertia_nonstationary"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.baryArea_sum_identities"},
+        {"file": "Spatial4BodySaari_W2.lean", "name": "Spatial4BodySaariW2.vertical_velocity_coplanarity_law"}
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Regular tetrahedron precision (W4-M6): Lean proves the exact sum-of-squares identity U'' = (3/r_0^5) sum m_i m_j (q_ij . v_ij)^2 and hence U'' = 0 => all q_ij . v_ij = 0 (NOT from U'' >= 0 alone). The 4th-order step U^(4) = 0 => rigid motion => contradiction is proved analytically outside Lean.",
+        "L != 0 inertia non-stationarity L^T J'' L = -2 L^T V L < 0, volume-spin ceiling (log det J)'' <= -eta, principal-axis alignment, and shape-space geodesic reduction on the smooth stratum are proved analytically outside Lean."
+      ]
+    },
+    {
+      "manuscript_id": "Supplement_S1_to_S3_Complex_Null",
+      "title": "Companion Supplement S.1-S.3: Complex-Null Graph Exclusions, Unified det(B_0), C_4 Compatibility & Logarithmic Chain",
+      "formalization_status": "CHARPOLY_JORDAN_JDEN_FACTOR_AND_G_AB_POSITIVITY_ONLY",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.k13_kowalevskaya_charpoly"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.k13_jordan_chain_and_nilpotency"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.c4PositivityPoly_exact_factorization"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.c4PositivityPoly_pos_iff"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.c4_jden_pos"},
+        {"file": "Spatial4BodySaari_W3.lean", "name": "Spatial4BodySaariW3.c4_kowalevskaya_charpoly"}
+      ],
+      "external_exact_verifiers": [
+        "seat-5/cleanroom_w5_verify.py -> seat-5/cleanroom_w5_payload.json (operator u^-10(u^2 d^2 - 4 u d), contracted X_h, unified det(B_0), C_4 w_0/w_1, logarithmic 3D^2+33D+84)"
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "Graph classification exclusions (K_3, paw, M_2) and leading-balance completeness within the prescribed finite-limit rho=2/5 class.",
+        "Contracted order-8 equation X_h = (625/18)T_3 - (5/12)Y_c, unified U^[2] = (7/12)Y_c - (625/36)det(B_0)I_0, and logarithmic Jordan-chain contraction (3D^2+33D+84) sum w_e c_e^2 = 2500 det(B_0) I_0 (verified in cleanroom_w5_verify.py).",
+        "c4_jden_pos proves strict positivity of the real mass polynomial factor (m_0^5+m_2^5)(m_1^5+m_3^5) > 0, not nonvanishing of the full complex rational Jordan denominator."
+      ]
+    },
+    {
+      "manuscript_id": "Supplement_S4_Exceptional_K13",
+      "title": "Companion Supplement S.4: Repaired Exceptional K_{1,3} Star Elimination (Generic Positive Masses, L=0)",
+      "formalization_status": "ENTIRELY_EXTERNAL_TO_LEAN_EXACT_Q_OMEGA_AND_MODP_VERIFIED",
+      "lean_declarations": [],
+      "lean_axioms_used": [],
+      "external_exact_verifiers": [
+        "seat-5/cleanroom_w5_verify.py -> seat-5/cleanroom_w5_payload.json (exact characteristic-zero Q(omega) 40/40 Res(F,G)!=0 & 40/40 Res(F,H)!=0, 10/10 equal-sign U^[0] repaired, 80/80 mod 1000033 dual roots, non-null sqrt (xi_k^2)^2=xi_k, cubic -(35/44)(9 m_0 c^2 d))",
+        "seat-4/verify_k13_repaired_modp_w4.py -> seat-4/k13_repaired_modp_receipt_w4.json (independent mod p=1000033 80/80 verification)"
+      ],
+      "not_formalized_in_lean": [
+        "The entire exceptional K_{1,3} star elimination (both alpha!=0 and alpha=0 branches, non-null square roots, repaired U^[0], degree bounds, and resultants) is external to Lean.",
+        "Scope honesty: establishes nonvanishing on tested positive mass tuples and hence on a nonempty Zariski-open locus of positive masses under L=0 within the finite-limit rho=2/5 class (not universal over all algebraic mass loci or L!=0)."
+      ]
+    },
+    {
+      "manuscript_id": "Supplement_S5_Modular_Jet_Ranks",
+      "title": "Companion Supplement S.5: Exact Finite-Field Jacobian Rank Saturation (k=10 for L=0, k=12 for L!=0)",
+      "formalization_status": "ENTIRELY_EXTERNAL_TO_LEAN_EXACT_FINITE_FIELD_PYTHON_ONLY",
+      "lean_declarations": [],
+      "lean_axioms_used": [],
+      "external_exact_verifiers": [
+        "seat-5/exact_prolongation_verify.py -> seat-5/exact_rank_receipts.json",
+        "seat-5/exact_wave2_verify.py -> seat-5/exact_wave2_receipts.json"
+      ],
+      "not_formalized_in_lean": [
+        "Exact finite-field Gaussian elimination over F_p for k=1..12 on rational/Pythagorean witnesses is certified in Python, not Lean.",
+        "Establishes generic full rank on tested mass fibers and a nonempty Zariski-open parameter subset; does not exclude orbits inside exceptional lower-rank loci."
+      ]
+    },
+    {
+      "manuscript_id": "Formal_Foundation_M10",
+      "title": "Concrete Rat Epsilon-Delta Satisfiability Witness for Spatial4BodySaariW4.RealCalculus (Closes M10)",
+      "formalization_status": "CONCRETE_RAT_INSTANCE_PROVED_IN_LEAN_KERNEL",
+      "lean_declarations": [
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.instRealCalculusRat"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.rat_realCalculus_nontrivial_witness"},
+        {"file": "Spatial4BodySaari_W4.lean", "name": "Spatial4BodySaariW4.rat_concrete_zero_parameter_instantiation"}
+      ],
+      "lean_axioms_used": ["propext", "Classical.choice", "Quot.sound"],
+      "not_formalized_in_lean": [
+        "See metadata.realCalculus_interface_ground_truth.explicit_four_point_disclaimer: proves joint consistency and nontriviality of the W4 (and identically signatured W3) 6-law RealCalculus interface on Rat; does not instantiate W1/W2 extended interfaces in-file, does not provide Mathlib Real / Dedekind completeness / MVT / ODE continuation, and does not imply simultaneous satisfiability of every conditional theorem's extra hypotheses."
+      ]
+    }
+  ]
+}

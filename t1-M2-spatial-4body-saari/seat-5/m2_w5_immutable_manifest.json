@@ -1,0 +1,175 @@
+{
+  "schema_version": "m2_w5_immutable_manifest_v1",
+  "problem": "Front 2 / M2: Spatial 4-Body Saari Conjecture in R^3 (Arbitrary Positive Masses)",
+  "deterministic_zero_timing_manifest": true,
+  "environment_pins": {
+    "python_version": "3.12.10",
+    "sympy_version": "1.14.0",
+    "mpmath_version": "1.3.0",
+    "lean_version_verbatim": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lean_dependencies": "NONE (pure Lean 4.37.1 core; zero Mathlib)",
+    "thread_caps": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "replay_commands": {
+    "windows_powershell": "$env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:OPENBLAS_NUM_THREADS='1'; $env:NUMEXPR_NUM_THREADS='1'; d:\\AIForMath\\projects\\astro-new-physics\\.venv-astro\\Scripts\\python.exe -u seat-5\\run_all_m2_w5_verification.py",
+    "posix_sh_bash": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -u seat-5/run_all_m2_w5_verification.py"
+  },
+  "immutable_manuscript_inputs": [
+    {
+      "path": "M2_WAVE5_CAMERA_READY_MANUSCRIPT.md",
+      "present": true,
+      "bytes": 100927,
+      "line_ending": "LF",
+      "sha256": "13096790699329ED29BE30686912764FE9E5F10F015A35AA5CBB7C6F8FAB115E"
+    },
+    {
+      "path": "M2_WAVE5_COMPLEX_NULL_SUPPLEMENT.md",
+      "present": true,
+      "bytes": 53221,
+      "line_ending": "LF",
+      "sha256": "B151A693204D9B8E8EF414B6473316BC9DD96CA5C5BB210913AFEA6CAEF1C602"
+    }
+  ],
+  "immutable_source_scripts_and_lean": [
+    {
+      "path": "seat-5/run_all_m2_w5_verification.py",
+      "present": true,
+      "bytes": 19013,
+      "line_ending": "LF",
+      "sha256": "F4C13784DC388E94A753D467D4A41DE00E65BE9ADC64966C4AD6AFE760FC6E00"
+    },
+    {
+      "path": "seat-5/exact_prolongation_verify.py",
+      "present": true,
+      "bytes": 86200,
+      "line_ending": "LF",
+      "sha256": "60E23EA25C1F5B4CD536571971504CC3A1F916789655765B2599FD2A6C0C5E42"
+    },
+    {
+      "path": "seat-5/exact_wave2_verify.py",
+      "present": true,
+      "bytes": 60325,
+      "line_ending": "LF",
+      "sha256": "0643BCDCC4A20FE72BA6D39E0530A68BCD36429C0234DF44BD32B7221B393D2C"
+    },
+    {
+      "path": "seat-5/cleanroom_w3_theorems.py",
+      "present": true,
+      "bytes": 67216,
+      "line_ending": "LF",
+      "sha256": "FF55DD918EF272CEE203EC536D335AD304DBBEB0A1DF2C9BC92D75B5E368B5AD"
+    },
+    {
+      "path": "seat-5/cleanroom_w5_verify.py",
+      "present": true,
+      "bytes": 75348,
+      "line_ending": "LF",
+      "sha256": "9B14AFB5F67050E1794A6D2B4A2D62F54D3F9977782DD6D3FFBFCA805482BC6E"
+    },
+    {
+      "path": "seat-5/audit_lean_w5.py",
+      "present": true,
+      "bytes": 10324,
+      "line_ending": "LF",
+      "sha256": "8725F52EF0BE8F8D51800866FC445B85E84190A7666A51E177E15ADE97D562F6"
+    },
+    {
+      "path": "seat-5/Spatial4BodySaari.lean",
+      "present": true,
+      "bytes": 37733,
+      "line_ending": "LF",
+      "sha256": "F043C81029EBFBABF5CB0FAFFF1935ABA34D5A6C34E3EF1A6C00F7A04BC71A85"
+    },
+    {
+      "path": "seat-5/Spatial4BodySaari_W2.lean",
+      "present": true,
+      "bytes": 92089,
+      "line_ending": "LF",
+      "sha256": "C178A0FEEDE292740035B316DCD4C790AD9D437B1CB55AC458ED497700837102"
+    },
+    {
+      "path": "seat-5/Spatial4BodySaari_W3.lean",
+      "present": true,
+      "bytes": 101195,
+      "line_ending": "LF",
+      "sha256": "AA14F7F9157C3CBF74CAD9008A4651D80E8BA55696F145B1519FF8AFDD71BBFE"
+    },
+    {
+      "path": "seat-5/Spatial4BodySaari_W4.lean",
+      "present": true,
+      "bytes": 91575,
+      "line_ending": "LF",
+      "sha256": "8D20F69F87122ACACF5EAE5E5E79D863EA5837D11D5376CC0ED92B81F813D26A"
+    },
+    {
+      "path": "seat-5/lean_formal_scope_map_w5.json",
+      "present": true,
+      "bytes": 23121,
+      "line_ending": "LF",
+      "sha256": "D37BA5653B135620BFB6445691D7918BF03BFFB140E7902EE8B211923B7E56C4"
+    },
+    {
+      "path": "seat-2/verify_w4_repairs.py",
+      "present": true,
+      "bytes": 46449,
+      "line_ending": "LF",
+      "sha256": "62DD8C94A645481E4BB0BE361E01E4FFC9CE3B366BBFF8762A69A8ADCD571829"
+    },
+    {
+      "path": "seat-2/fix_K13_exceptional_w4.py",
+      "present": true,
+      "bytes": 31784,
+      "line_ending": "LF",
+      "sha256": "106B0C59CDAAC53D7EFDD372FB831178130CD76D03D02009724FDD33B2CA7E10"
+    },
+    {
+      "path": "seat-2/verify_w5_exact_math.py",
+      "present": true,
+      "bytes": 26891,
+      "line_ending": "LF",
+      "sha256": "B46FC2DAED869BA821CC1E223D6D176E14C01B4233DBB165B9F9019DE3BA3D14"
+    },
+    {
+      "path": "seat-4/certify_k15_interval_w5.py",
+      "present": true,
+      "bytes": 37354,
+      "line_ending": "LF",
+      "sha256": "D5A252665E8BB300CCDED43CC0A3765915C65F25047318FAC551B4CA3B2926A6"
+    },
+    {
+      "path": "seat-4/verify_k13_repaired_modp_w4.py",
+      "present": true,
+      "bytes": 28356,
+      "line_ending": "LF",
+      "sha256": "C8079F4616E834E8F3AB3E3762E141A73687D05CE49D685957A29A1B5F681820"
+    }
+  ],
+  "deterministic_canonical_payloads": [
+    {
+      "path": "seat-5/cleanroom_w5_payload.json",
+      "present": true,
+      "bytes": 7712,
+      "line_ending": "LF",
+      "sha256": "F829639BCBEDB53D457E93128D4549F0BCB6B57CCE6C4D29D9390D63230C07AE"
+    },
+    {
+      "path": "seat-5/lean_audit_w5_payload.json",
+      "present": true,
+      "bytes": 15939,
+      "line_ending": "LF",
+      "sha256": "B7349480A8D089816CCE8669580A1B100ABEF636950A6C051A54FC317EDD7840"
+    },
+    {
+      "path": "seat-4/k15_interval_w5_payload.json",
+      "present": true,
+      "bytes": 8304,
+      "line_ending": "LF",
+      "sha256": "E685E425F8CABEABFB478DA5A19CD4A219659C7B73EB595C85D2D9604556E85B"
+    }
+  ]
+}

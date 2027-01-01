@@ -1,0 +1,74 @@
+{
+  "checks": {
+    "pure_lf": {
+      "pass": true,
+      "detail": "bytes=118784"
+    },
+    "abstract_single_paragraph": {
+      "pass": true,
+      "detail": "paragraphs=1"
+    },
+    "abstract_words_le_245": {
+      "pass": true,
+      "detail": "words=232"
+    },
+    "mnras_section_order": {
+      "pass": true,
+      "detail": "h2_count=14"
+    },
+    "equation_tags_identical": {
+      "pass": true,
+      "detail": "count=20"
+    },
+    "numerical_and_appendix_blocks_byte_identical": {
+      "pass": true,
+      "detail": "missing_blocks=[]"
+    },
+    "supplement_sha_matches_manuscript": {
+      "pass": true,
+      "detail": "7af6d6f698294acfd4f58abb3d8d26e9f6a8e786e68d4210d0fe83949dde8c8e"
+    },
+    "supplement_headline_reconciliation": {
+      "pass": true,
+      "detail": "supp_keys=['metadata', 'ellis_baldwin_parameters', 'crossmatch_and_disjoint_control', 'quaia_release_map_comparison', 'table2_paired_gls_and_nested_poisson_mle', 'monopole_normalization_comparison', 'catwise_rotation_verification', 'operational_estimator_influence_comparison', 'joint_template_refits', 'table9_sensitivity_grid', 'appendix_a_extensions', 'template_transfer_and_jackknife_calibration', 'quaia_dust_stars_decomposition_and_plugin_null']"
+    },
+    "reference_count_22": {
+      "pass": true,
+      "detail": "count=22"
+    },
+    "citation_bijection_all_22_cited": {
+      "pass": true,
+      "detail": "uncited=[]"
+    },
+    "citation_bijection_no_unknown_intext_cites": {
+      "pass": true,
+      "detail": "unknown=[]"
+    },
+    "references_alphabetical": {
+      "pass": true,
+      "detail": "surnames=['abghari', 'b\u00f6hme', 'bonnefous', 'chen', 'ellis', 'elsner', 'g\u00f3rski', 'land-strykowski', 'mittal', 'mukherjee', 'oayda', 'oayda', 'planck collaboration i (akrami', 'secrest', 'secrest', 'storey-fisher', 'takeuchi', 'takeuchi', 'von hausegger', 'wagenveld', 'weaverdyck', 'williams']"
+    },
+    "all_13_markdown_pipe_tables_consistent": {
+      "pass": true,
+      "detail": "pipe_tables=13 (+ Table 4 matrix display = 14), issues=[]"
+    },
+    "zero_double_hyphen_artifacts": {
+      "pass": true,
+      "detail": "hits=[]"
+    },
+    "zero_internal_workflow_jargon": {
+      "pass": true,
+      "detail": "hits={}"
+    }
+  },
+  "failures": [],
+  "digests": {
+    "original_untouched_path": "d:\\AIForMath\\projects\\astro-new-physics\\t2-D2-cosmic-dipole\\D2_PAPER_B_FINAL_SUBMITTABLE.md",
+    "original_bytes": 110284,
+    "original_sha256": "D011E99E1F6D8B79784CF88F7ABA8BA13304FC3FC5CF2F1FAE8D864210D48752",
+    "patched_path": "d:\\AIForMath\\projects\\astro-new-physics\\t2-D2-cosmic-dipole\\D2_PAPER_B_FINAL_PC1798_PATCHED.md",
+    "patched_bytes": 118784,
+    "patched_sha256": "7D43ABD3655419B4AE9F55596FEE1B3033FB453FECC17A8722F952201C583317"
+  },
+  "overall_pass": true
+}

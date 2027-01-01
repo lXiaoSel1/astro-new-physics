@@ -1,0 +1,191 @@
+{
+  "schema_version": "m2_w5_exec_receipt_v1",
+  "utc_started": "2027-01-01T15:33:34Z",
+  "total_elapsed_sec": 198.452,
+  "stages_passed": 11,
+  "stages_total": 11,
+  "all_passed": true,
+  "exit_code": 0,
+  "immutable_manifest_file": "seat-5/m2_w5_immutable_manifest.json",
+  "immutable_manifest_bytes": 5829,
+  "immutable_manifest_sha256": "585A9ED1D2AA64611CEA7A752F36CC18D8EB42C1F6D678309C59096CD4E7BF14",
+  "missing_required_files": [],
+  "replay_commands": {
+    "windows_powershell": "$env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:OPENBLAS_NUM_THREADS='1'; $env:NUMEXPR_NUM_THREADS='1'; d:\\AIForMath\\projects\\astro-new-physics\\.venv-astro\\Scripts\\python.exe -u seat-5\\run_all_m2_w5_verification.py",
+    "posix_sh_bash": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -u seat-5/run_all_m2_w5_verification.py"
+  },
+  "stages": [
+    {
+      "stage": "W1-EXACT",
+      "label": "Seat-5 W1 exact F_p prolongation ranks (k=1..12) & identities",
+      "script": "seat-5/exact_prolongation_verify.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 5.954,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "W2-EXACT",
+      "label": "Seat-5 W2 dual-prime F_p M_{cop,0} ranks, OB-4 & Vol^{1/3}",
+      "script": "seat-5/exact_wave2_verify.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 4.197,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "W3-CLEANROOM",
+      "label": "Seat-5 W3 W2-A, K_{1,3}, C_4/G(a,b), W3-A V_4-disphenoid",
+      "script": "seat-5/cleanroom_w3_theorems.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 56.873,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "W5-CLEANROOM",
+      "label": "Seat-5 W5 Thm4.1/6.1/7.1, S.1-S.4 Q(omega) 40/40, 90-dps 4/4 k=15",
+      "script": "seat-5/cleanroom_w5_verify.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 6.583,
+      "detail": "rc=0, outputs=2/2"
+    },
+    {
+      "stage": "S2-W4-REPAIRS",
+      "label": "Seat-2 W4 symbolic verification repairs",
+      "script": "seat-2/verify_w4_repairs.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 22.538,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "S2-K13-EXACT",
+      "label": "Seat-2 W4 exceptional K_{1,3} exact symbolic check",
+      "script": "seat-2/fix_K13_exceptional_w4.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 79.096,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "S2-W5-MATH",
+      "label": "Seat-2 W5 exact symbolic math repair suite",
+      "script": "seat-2/verify_w5_exact_math.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 2.801,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "S4-K15-INT-W5",
+      "label": "Seat-4 W5 zero-float 85-dps 4/4 k=15 interval certifier (fixed Vol)",
+      "script": "seat-4/certify_k15_interval_w5.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 1.645,
+      "detail": "rc=0, outputs=2/2"
+    },
+    {
+      "stage": "S4-K13-MODP",
+      "label": "Seat-4 W4 fresh-prime p=1000033 80/80 repaired K_{1,3} certifier",
+      "script": "seat-4/verify_k13_repaired_modp_w4.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 0.353,
+      "detail": "rc=0, outputs=1/1"
+    },
+    {
+      "stage": "LEAN-W5-AUDIT",
+      "label": "Seat-5 W5 Lean 4.37.1 compile (W1-W4, 63 decls, std3) + scope closure",
+      "script": "seat-5/audit_lean_w5.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 18.05,
+      "detail": "rc=0, outputs=2/2"
+    },
+    {
+      "stage": "AUDIT-W5-GATE",
+      "label": "Wave-5 LF-canonical, 63/63 Lean closure, distinct-endpoint & Sec-12.4 gate",
+      "script": "seat-5/run_all_m2_w5_verification.py",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_sec": 0.001,
+      "errors": [],
+      "detail": "errors=0, LF/determinism/63-decls/40-40/80-80/4-boxes OK"
+    }
+  ],
+  "execution_and_legacy_receipt_hashes": [
+    {
+      "path": "seat-5/exact_rank_receipts.json",
+      "present": true,
+      "bytes": 137525,
+      "line_ending": "CRLF",
+      "sha256": "8FA1246366F9584583D79D4293E2DB5D85AD07DAB428DED725DE5D7B7966A706"
+    },
+    {
+      "path": "seat-5/exact_wave2_receipts.json",
+      "present": true,
+      "bytes": 63290,
+      "line_ending": "CRLF",
+      "sha256": "6D3F5B5937E71CDC5C0A980AC5C632824E41D33BE9BE1DD7BD9957996CBEB26B"
+    },
+    {
+      "path": "seat-5/cleanroom_w3_receipts.json",
+      "present": true,
+      "bytes": 6719,
+      "line_ending": "CRLF",
+      "sha256": "658F8BE2133BE574AE85EF503592A8925A0BB32C8EBFA9C7863A6EA1B0283468"
+    },
+    {
+      "path": "seat-5/cleanroom_w5_exec_receipt.json",
+      "present": true,
+      "bytes": 1055,
+      "line_ending": "LF",
+      "sha256": "8F0F1886177919EB33874BD1B30DB5A1FE9BF277AE035AA1A575BC416D97831A"
+    },
+    {
+      "path": "seat-5/lean_audit_w5_exec_receipt.json",
+      "present": true,
+      "bytes": 685,
+      "line_ending": "LF",
+      "sha256": "23CBAD4FB6108DE55B0A76808996A047F2B6D6AC3632D6CADDBC40C0A5DD47C5"
+    },
+    {
+      "path": "seat-2/wave4_repairs_receipt.json",
+      "present": true,
+      "bytes": 1549,
+      "line_ending": "CRLF",
+      "sha256": "D7FC0A6253B0061DB065B7CADE3F40884E274B13DAD397AA53D8A19B7EF1E381"
+    },
+    {
+      "path": "seat-2/wave4_k13_exact_receipt.json",
+      "present": true,
+      "bytes": 35681,
+      "line_ending": "CRLF",
+      "sha256": "593BB30EAECB1F4BF46590C52E63C5BAAB63571D1DD60BF7AD7A0973CC58490F"
+    },
+    {
+      "path": "seat-2/wave5_exact_math_receipt.json",
+      "present": true,
+      "bytes": 1021,
+      "line_ending": "CRLF",
+      "sha256": "B7D92F2C22CB525B887A21BDB7E717E30AFAFC21E015107580A40B258EE1DC3B"
+    },
+    {
+      "path": "seat-4/k15_interval_w5_exec_receipt.json",
+      "present": true,
+      "bytes": 494,
+      "line_ending": "LF",
+      "sha256": "B9BEBC00E5CC5F577CA68100FE7D34648D09431B635462CD3AC2B926257B918F"
+    },
+    {
+      "path": "seat-4/k13_repaired_modp_receipt_w4.json",
+      "present": true,
+      "bytes": 81596,
+      "line_ending": "CRLF",
+      "sha256": "80DCBC44A4CB192140B6C80883DBFD6900D0E6A0620EB76FF106131CA254BE00"
+    }
+  ]
+}

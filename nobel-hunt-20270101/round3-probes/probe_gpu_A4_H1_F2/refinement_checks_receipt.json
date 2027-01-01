@@ -1,0 +1,194 @@
+{
+  "timestamp_utc": "2027-01-01T23:36:05Z",
+  "probe3_ko020_convergence": {
+    "phi": {
+      "order_all": 3.972,
+      "order_axis": 4.0,
+      "e_cm": 1.69e-07,
+      "e_mf": 1.08e-08
+    },
+    "pi_phi": {
+      "order_all": 3.976,
+      "order_axis": 4.009,
+      "e_cm": 6.92e-07,
+      "e_mf": 4.4e-08
+    },
+    "h_plus_bar": {
+      "order_all": 4.034,
+      "order_axis": 4.062,
+      "e_cm": 5.65e-08,
+      "e_mf": 3.45e-09
+    },
+    "pi_plus": {
+      "order_all": 4.016,
+      "order_axis": 4.028,
+      "e_cm": 1.4e-07,
+      "e_mf": 8.63e-09
+    },
+    "h_cross_bar_twist": {
+      "order_all": 4.022,
+      "order_axis": 4.052,
+      "e_cm": 3.3e-11,
+      "e_mf": 2.03e-12
+    },
+    "pi_cross": {
+      "order_all": 3.999,
+      "order_axis": 4.078,
+      "e_cm": 9.5e-11,
+      "e_mf": 5.94e-12
+    }
+  },
+  "probe4_canonical_ngkr": {
+    "canonical_circle": {
+      "T10": {
+        "r_star": {
+          "steps_done": 128,
+          "ms_per_step": 22.086,
+          "has_nan": false,
+          "max_v_over_c": 0.99666,
+          "t_half": 0.211399,
+          "a_dyn": -3.0047,
+          "turn_init_max_fin": [
+            6.283,
+            6.283,
+            6.283
+          ],
+          "max_rel_dE": 1.365,
+          "final_rel_dE": 1.386,
+          "E_str_0_f": [
+            49.3468,
+            90.7233
+          ],
+          "E_bulk_0_f": [
+            10.3789,
+            51.7554
+          ]
+        },
+        "2r_star": {
+          "steps_done": 137,
+          "ms_per_step": 21.586,
+          "has_nan": false,
+          "max_v_over_c": 0.99482,
+          "t_half": 0.231776,
+          "a_dyn": -3.75617,
+          "turn_init_max_fin": [
+            6.283,
+            6.283,
+            6.283
+          ],
+          "max_rel_dE": 0.8589,
+          "final_rel_dE": 0.8818,
+          "E_str_0_f": [
+            52.7672,
+            79.1248
+          ],
+          "E_bulk_0_f": [
+            7.0152,
+            33.3728
+          ]
+        },
+        "a_err": 0.2500981795187539,
+        "th_err": 0.09639118444268897
+      },
+      "T50": {
+        "r_star": {
+          "steps_done": 143,
+          "ms_per_step": 21.697,
+          "has_nan": false,
+          "max_v_over_c": 0.99047,
+          "t_half": 0.245909,
+          "a_dyn": -3.61183,
+          "turn_init_max_fin": [
+            6.283,
+            6.283,
+            6.283
+          ],
+          "max_rel_dE": 0.3007,
+          "final_rel_dE": 0.3021,
+          "E_str_0_f": [
+            246.7339,
+            285.5685
+          ],
+          "E_bulk_0_f": [
+            10.3789,
+            49.2135
+          ]
+        },
+        "2r_star": {
+          "steps_done": 147,
+          "ms_per_step": 24.568,
+          "has_nan": false,
+          "max_v_over_c": 0.99006,
+          "t_half": 0.253681,
+          "a_dyn": -3.49146,
+          "turn_init_max_fin": [
+            6.283,
+            6.283,
+            6.283
+          ],
+          "max_rel_dE": 0.1943,
+          "final_rel_dE": 0.1994,
+          "E_str_0_f": [
+            250.1544,
+            275.7949
+          ],
+          "E_bulk_0_f": [
+            7.0152,
+            32.6558
+          ]
+        },
+        "a_err": 0.03332659621300002,
+        "th_err": 0.03160518728472728
+      }
+    },
+    "canonical_kink": {
+      "r2.5dx": {
+        "steps_done": 150,
+        "ms_per_step": 23.879,
+        "has_nan": false,
+        "max_v_over_c": 1.10246,
+        "t_half": null,
+        "a_dyn": -3.15831,
+        "turn_init_max_fin": [
+          5.657,
+          39.836,
+          38.537
+        ],
+        "max_rel_dE": 0.6955,
+        "final_rel_dE": 0.6955,
+        "E_str_0_f": [
+          100.531,
+          138.6607
+        ],
+        "E_bulk_0_f": [
+          9.109,
+          47.2387
+        ]
+      },
+      "r4.0dx": {
+        "steps_done": 150,
+        "ms_per_step": 24.286,
+        "has_nan": false,
+        "max_v_over_c": 1.18014,
+        "t_half": null,
+        "a_dyn": -3.13888,
+        "turn_init_max_fin": [
+          5.657,
+          56.22,
+          56.22
+        ],
+        "max_rel_dE": 0.5127,
+        "final_rel_dE": 0.5127,
+        "E_str_0_f": [
+          100.531,
+          128.0809
+        ],
+        "E_bulk_0_f": [
+          6.9406,
+          34.4906
+        ]
+      }
+    },
+    "peak_alloc_gb": 0.426
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "payload_bytes": 7963,
+  "payload_sha256": "99efaa5ef4af72e52f86a9ef0846d686ba0d7132e6b8b3d7288c99c266f02349",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.10",
+  "schema_version": "m1nl_linear_mode_cert_w4_exec_receipt_v1",
+  "script_sha256": "546a812f7fef4619efbbdc4e4c8d6628d094f62917ddaba792dc4a8072ffb9df",
+  "target_runtime_seconds": {
+    "OM_Plummer_ra2_5over6_lam_0p005": 54.97,
+    "OM_Plummer_ra2_5over6_lam_0p010": 68.275,
+    "OM_Plummer_ra_1p00_lam_0p001": 188.163
+  },
+  "thread_env": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "total_runtime_seconds": 311.467,
+  "utc_timestamp": "2027-01-01T20:21:44Z"
+}

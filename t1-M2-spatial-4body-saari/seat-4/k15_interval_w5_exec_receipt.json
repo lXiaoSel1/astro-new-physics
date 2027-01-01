@@ -1,0 +1,12 @@
+{
+  "schema": "spatial-4body-saari-k15-interval-exec-receipt-w5",
+  "timestamp_utc": "2027-01-01T15:36:34Z",
+  "runtime_sec": 1.5644,
+  "python_version": "3.12.10",
+  "payload_file": "k15_interval_w5_payload.json",
+  "payload_bytes": 8304,
+  "payload_sha256": "e685e425f8cabeabfb478da5a19cd4a219659c7b73eb595c85d2d9604556e85b",
+  "script_file": "certify_k15_interval_w5.py",
+  "script_sha256": "d5a252665e8bb300ccded43cc0a3765915c65f25047318fac551b4ca3b2926a6",
+  "all_boxes_certified": true
+}

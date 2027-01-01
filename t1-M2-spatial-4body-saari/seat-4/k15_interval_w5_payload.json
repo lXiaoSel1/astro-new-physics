@@ -1,0 +1,287 @@
+{
+  "schema": "spatial-4body-saari-k15-interval-certificate-w5",
+  "arithmetic": {
+    "mode": "exact_integer_outward_rounded_fixed_point",
+    "scale": "10^85",
+    "zero_float_trust": true,
+    "decimal_enclosure_sig_digits": 15,
+    "decimal_enclosure_rounding": "strict_outward_verified_by_exact_Fraction",
+    "recurrences": [
+      "Impl A: reduced 9D pair-vector (R,A,B) with 4 distances and Z_2 parity",
+      "Impl B: unreduced 12D Cartesian (q_1..q_4) with 6 distances, direct I[0..16] and det(J_0)"
+    ]
+  },
+  "conventions": {
+    "signed_volume": "Vol(0) = det[q_2 - q_1, q_3 - q_1, q_4 - q_1] / 6 = +(2/3) a c",
+    "raw_edge_det": "6 Vol(0) = det[q_2 - q_1, q_3 - q_1, q_4 - q_1] = +4 a c",
+    "mass_normalized_jacobi_det": "det(X_0) = det[xi_3, xi_1, xi_2] = sqrt((prod m_i)/M) * 6 Vol(0), with det(X_0)^2 = det(J_0)"
+  },
+  "num_boxes_certified": 4,
+  "all_boxes_certified": true,
+  "witnesses": [
+    {
+      "id": "W1",
+      "label": "codex_sec10_equal_1111",
+      "masses": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "center_exact": [
+        "0.5608970887602794",
+        "1.5209988126329749",
+        "1.0618098219200279",
+        "0.6952056712566894",
+        "-0.3186064466123584",
+        "-0.0950597031359743",
+        "1.0039752841540947"
+      ],
+      "radius_exact": "1e-12",
+      "contraction": {
+        "CF_inf_ub": "9.45269331452e-17",
+        "I_minus_CDF_inf_ub": "2.68372353116e-5",
+        "krawczyk_ratio_ub": "1.21364168457e-4",
+        "tight_zero_radius_ub": "9.45294700549e-17",
+        "impl_A_certified": true,
+        "impl_B_certified": true
+      },
+      "enclosures": {
+        "Vol_0_enclosure": [
+          "3.97044025286927e-1",
+          "3.97044025289092e-1"
+        ],
+        "raw_edge_det_6Vol_enclosure": [
+          "2.38226415172156e+0",
+          "2.38226415173455e+0"
+        ],
+        "mass_normalized_jacobi_det_enclosure": [
+          "1.19113207586078e+0",
+          "1.19113207586728e+0"
+        ],
+        "U14_taylor_coeff_enclosure": [
+          "7.63438163791901e-6",
+          "7.63440136061999e-6"
+        ],
+        "I16_derivative_enclosure": [
+          "1.33110469112487e+6",
+          "1.33110812990762e+6"
+        ],
+        "L_norm_enclosure": [
+          "4.71210620191744e+0",
+          "4.71210620193739e+0"
+        ],
+        "L_z_enclosure": [
+          "-4.15257455103841e+0",
+          "-4.15257455102128e+0"
+        ],
+        "min_rij_sq_lb": "1.25842217671453e+0"
+      },
+      "checks": {
+        "odd_U_all_contain_zero": true,
+        "odd_I_all_contain_zero": true,
+        "lj16_16x15xI16_intersects_2U14": true,
+        "detJ0_intersects_detX0_sq": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      }
+    },
+    {
+      "id": "W2",
+      "label": "codex_sec10_pairwise_1122",
+      "masses": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "center_exact": [
+        "0.3244374648049707",
+        "0.7433149342806159",
+        "-0.0768921507795928",
+        "-0.8284070004037290",
+        "1.2082829259775365",
+        "1.6611167835181985",
+        "-0.9526253890816502"
+      ],
+      "radius_exact": "1e-12",
+      "contraction": {
+        "CF_inf_ub": "9.91447645253e-17",
+        "I_minus_CDF_inf_ub": "1.10144331584e-5",
+        "krawczyk_ratio_ub": "1.10159197684e-4",
+        "tight_zero_radius_ub": "9.91458565607e-17",
+        "impl_A_certified": true,
+        "impl_B_certified": true
+      },
+      "enclosures": {
+        "Vol_0_enclosure": [
+          "-1.66311296418227e-2",
+          "-1.66311296412875e-2"
+        ],
+        "raw_edge_det_6Vol_enclosure": [
+          "-9.97867778509359e-2",
+          "-9.97867778477252e-2"
+        ],
+        "mass_normalized_jacobi_det_enclosure": [
+          "-8.14755629370837e-2",
+          "-8.14755629344622e-2"
+        ],
+        "U14_taylor_coeff_enclosure": [
+          "2.46552557444567e+0",
+          "2.46553380525065e+0"
+        ],
+        "I16_derivative_enclosure": [
+          "4.29880612980145e+11",
+          "4.29882048075170e+11"
+        ],
+        "L_norm_enclosure": [
+          "5.33887287089493e+0",
+          "5.33887287091831e+0"
+        ],
+        "L_z_enclosure": [
+          "4.98097914928540e+0",
+          "4.98097914930625e+0"
+        ],
+        "min_rij_sq_lb": "4.21038674273710e-1"
+      },
+      "checks": {
+        "odd_U_all_contain_zero": true,
+        "odd_I_all_contain_zero": true,
+        "lj16_16x15xI16_intersects_2U14": true,
+        "detJ0_intersects_detX0_sq": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      }
+    },
+    {
+      "id": "W3",
+      "label": "seat4_wave1_equal_1111",
+      "masses": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "center_exact": [
+        "0.229351536824598799403270",
+        "-0.073824310949828788938081",
+        "0.341973791797668575310752",
+        "-1.285236173835555301426017",
+        "-0.485365596171422733352213",
+        "1.575206396704728582521332",
+        "-0.799998693814984491748531"
+      ],
+      "radius_exact": "1e-12",
+      "contraction": {
+        "CF_inf_ub": "3.96547949073e-25",
+        "I_minus_CDF_inf_ub": "5.98741543790e-5",
+        "krawczyk_ratio_ub": "5.98741547755e-5",
+        "tight_zero_radius_ub": "3.96571693468e-25",
+        "impl_A_certified": true,
+        "impl_B_certified": true
+      },
+      "enclosures": {
+        "Vol_0_enclosure": [
+          "5.22881431346395e-2",
+          "5.22881431354014e-2"
+        ],
+        "raw_edge_det_6Vol_enclosure": [
+          "3.13728858807837e-1",
+          "3.13728858812408e-1"
+        ],
+        "mass_normalized_jacobi_det_enclosure": [
+          "1.56864429403918e-1",
+          "1.56864429406204e-1"
+        ],
+        "U14_taylor_coeff_enclosure": [
+          "2.08597662577262e+4",
+          "2.08599586927531e+4"
+        ],
+        "I16_derivative_enclosure": [
+          "3.63703755435998e+15",
+          "3.63707110667359e+15"
+        ],
+        "L_norm_enclosure": [
+          "2.12240936625651e+0",
+          "2.12240936626316e+0"
+        ],
+        "L_z_enclosure": [
+          "-1.39425175370045e-2",
+          "-1.39425175254508e-2"
+        ],
+        "min_rij_sq_lb": "2.10408509773386e-1"
+      },
+      "checks": {
+        "odd_U_all_contain_zero": true,
+        "odd_I_all_contain_zero": true,
+        "lj16_16x15xI16_intersects_2U14": true,
+        "detJ0_intersects_detX0_sq": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      }
+    },
+    {
+      "id": "W4",
+      "label": "seat4_wave1_pairwise_1122",
+      "masses": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "center_exact": [
+        "0.357731902493848336114399",
+        "0.214036998087289024636954",
+        "0.198556472590388384066110",
+        "0.820696717293676213186542",
+        "-1.299763540308193687749790",
+        "1.363593716825408645042054",
+        "1.539183200876098429292468"
+      ],
+      "radius_exact": "1e-12",
+      "contraction": {
+        "CF_inf_ub": "3.94730097119e-25",
+        "I_minus_CDF_inf_ub": "7.28321758770e-5",
+        "krawczyk_ratio_ub": "7.28321762718e-5",
+        "tight_zero_radius_ub": "3.94758848264e-25",
+        "impl_A_certified": true,
+        "impl_B_certified": true
+      },
+      "enclosures": {
+        "Vol_0_enclosure": [
+          "4.73533231277806e-2",
+          "4.73533231285224e-2"
+        ],
+        "raw_edge_det_6Vol_enclosure": [
+          "2.84119938766683e-1",
+          "2.84119938771135e-1"
+        ],
+        "mass_normalized_jacobi_det_enclosure": [
+          "2.31982958576392e-1",
+          "2.31982958580027e-1"
+        ],
+        "U14_taylor_coeff_enclosure": [
+          "4.32768252248638e+4",
+          "4.32770866114947e+4"
+        ],
+        "I16_derivative_enclosure": [
+          "7.54559934332937e+15",
+          "7.54564491780900e+15"
+        ],
+        "L_norm_enclosure": [
+          "3.68640887877844e+0",
+          "3.68640887880225e+0"
+        ],
+        "L_z_enclosure": [
+          "-3.63796545713843e+0",
+          "-3.63796545711702e+0"
+        ],
+        "min_rij_sq_lb": "3.40946037427722e-1"
+      },
+      "checks": {
+        "odd_U_all_contain_zero": true,
+        "odd_I_all_contain_zero": true,
+        "lj16_16x15xI16_intersects_2U14": true,
+        "detJ0_intersects_detX0_sq": true,
+        "ALL_CRITERIA_CERTIFIED": true
+      }
+    }
+  ]
+}

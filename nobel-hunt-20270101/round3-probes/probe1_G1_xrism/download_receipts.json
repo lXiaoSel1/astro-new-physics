@@ -1,0 +1,105 @@
+{
+  "total_bytes": 24899519,
+  "total_mb": 24.8995,
+  "files": [
+    {
+      "tag": "h1821_px1000_evt",
+      "filename": "xa201030010rsl_p0px1000_cl.evt.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/event_cl/xa201030010rsl_p0px1000_cl.evt.gz",
+      "http_status": 200,
+      "server_last_modified": "Tue, 23 Sep 2025 16:27:06 GMT",
+      "downloaded_utc": "2027-01-01T23:27:32Z",
+      "bytes": 6953995,
+      "mb": 6.954,
+      "sha256": "b86ce261da2d6964ae5267cdf9038875df920f30c0bbf3242d060f2cb4ac5ed3"
+    },
+    {
+      "tag": "h1821_px5000_evt",
+      "filename": "xa201030010rsl_p0px5000_cl.evt.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/event_cl/xa201030010rsl_p0px5000_cl.evt.gz",
+      "http_status": 200,
+      "server_last_modified": "Tue, 23 Sep 2025 16:27:09 GMT",
+      "downloaded_utc": "2027-01-01T23:27:35Z",
+      "bytes": 13085196,
+      "mb": 13.0852,
+      "sha256": "5d0155d0b7a0a50422d8d3d509d2094196330d5749b8cdb85e06a754d207e95d"
+    },
+    {
+      "tag": "h1821_px1000_pi",
+      "filename": "xa201030010rsl_p0px1000_src.pi.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px1000_src.pi.gz",
+      "http_status": 200,
+      "server_last_modified": "Tue, 23 Sep 2025 16:27:11 GMT",
+      "downloaded_utc": "2027-01-01T23:27:35Z",
+      "bytes": 166229,
+      "mb": 0.1662,
+      "sha256": "5d8d6f0537ff1aa3879aa28a81f3a3eeb79c24e6388d19efccb4a5a70565328a"
+    },
+    {
+      "tag": "h1821_px5000_pi",
+      "filename": "xa201030010rsl_p0px5000_src.pi.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/2/201030010/resolve/products/xa201030010rsl_p0px5000_src.pi.gz",
+      "http_status": 200,
+      "server_last_modified": "Tue, 23 Sep 2025 16:27:12 GMT",
+      "downloaded_utc": "2027-01-01T23:27:36Z",
+      "bytes": 156878,
+      "mb": 0.1569,
+      "sha256": "9f6dece222a67b64af8d9b6ce3537acd744c61a09e24546259f9be7851cf1e72"
+    },
+    {
+      "tag": "perseus_c1_px1000_pi",
+      "filename": "xa000156000rsl_p0px1000_src.pi.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/0/000156000/resolve/products/xa000156000rsl_p0px1000_src.pi.gz",
+      "http_status": 200,
+      "server_last_modified": "Sun, 31 Aug 2025 18:17:26 GMT",
+      "downloaded_utc": "2027-01-01T23:27:36Z",
+      "bytes": 153548,
+      "mb": 0.1535,
+      "sha256": "8502c0c4805c619bafb6f4e0d6b8524c0730f9343b8d9a219bc23ab69794a1c0"
+    },
+    {
+      "tag": "perseus_c0_px1000_pi",
+      "filename": "xa000155000rsl_p0px1000_src.pi.gz",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/xrism/data/obs/0/000155000/resolve/products/xa000155000rsl_p0px1000_src.pi.gz",
+      "http_status": 200,
+      "server_last_modified": "Sun, 31 Aug 2025 18:11:03 GMT",
+      "downloaded_utc": "2027-01-01T23:27:36Z",
+      "bytes": 155833,
+      "mb": 0.1558,
+      "sha256": "a34c2c500ded7568116ccf56dcedb9d2bb05c821e2385bc3a826edb5511e4d00"
+    },
+    {
+      "tag": "rsl_pntsrc_GVC_2025_arf",
+      "filename": "rsl_pntsrc_GVC_2025.arf",
+      "url": "https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/responses/rsl_pntsrc_GVC_2025.arf",
+      "http_status": 200,
+      "server_last_modified": "Tue, 08 Apr 2025 19:13:29 GMT",
+      "downloaded_utc": "2027-01-01T23:27:36Z",
+      "bytes": 731520,
+      "mb": 0.7315,
+      "sha256": "5c4afbe64d633d2ee6ca784632397ca11d2071fc797aef74e843c5bf9fb81e31"
+    },
+    {
+      "tag": "rsl_extbeta_GVC_arf",
+      "filename": "rsl_extbeta_GVclosed.arf",
+      "url": "https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/responses/rsl_extbeta_GVclosed.arf",
+      "http_status": 200,
+      "server_last_modified": "Thu, 08 Feb 2024 21:23:42 GMT",
+      "downloaded_utc": "2027-01-01T23:27:37Z",
+      "bytes": 731520,
+      "mb": 0.7315,
+      "sha256": "2bd1066d07603282d8ca988ce76431e07efe93af58c1cff4c934ec74d433a921"
+    },
+    {
+      "tag": "caldb_gatevalv_v002",
+      "filename": "xa_rsl_gatevalv_20190101v002.fits",
+      "url": "https://heasarc.gsfc.nasa.gov/FTP/caldb/data/xrism/resolve/bcf/quanteff/xa_rsl_gatevalv_20190101v002.fits",
+      "http_status": 200,
+      "server_last_modified": "Mon, 13 Sep 2021 19:52:28 GMT",
+      "downloaded_utc": "2027-01-01T23:27:38Z",
+      "bytes": 2764800,
+      "mb": 2.7648,
+      "sha256": "034e80eed1e90d83541ed537222acb066dbe17a41c3f2f63f2905b84842a1e65"
+    }
+  ]
+}
